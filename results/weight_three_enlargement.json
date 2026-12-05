@@ -1,0 +1,124 @@
+{
+  "cases": [
+    {
+      "residue": 12,
+      "step": 2048,
+      "mark_weight": 3,
+      "mark_size": 4,
+      "cores": [
+        {
+          "order": 171,
+          "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/couplings.json",
+          "sha256_int8": "d25dd56556ce2883cd8a9a1ba4aae342f74ea4a9974d8c4458435163586528bc"
+        },
+        {
+          "order": 3,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "05b3011ca6d74a1821fba08c8568929fe5d1c47edd8d02219adc7105c8314a72"
+        }
+      ]
+    },
+    {
+      "residue": 60,
+      "step": 2048,
+      "mark_weight": 3,
+      "mark_size": 4,
+      "cores": [
+        {
+          "order": 27,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+        },
+        {
+          "order": 19,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+        }
+      ]
+    },
+    {
+      "residue": 156,
+      "step": 51200,
+      "mark_weight": 3,
+      "mark_size": 4,
+      "cores": [
+        {
+          "order": 251,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "6d17b9371881e758e4dd4f45cd0637976efbf243009577bed4de6009cf971fdd"
+        },
+        {
+          "order": 51,
+          "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/couplings.json",
+          "sha256_int8": "f5c03efc25d40ddafdf9002651ce8e7a8f366f905d32f1dc551b118d235a6898"
+        }
+      ]
+    },
+    {
+      "residue": 236,
+      "step": 18432,
+      "mark_weight": 3,
+      "mark_size": 4,
+      "cores": [
+        {
+          "order": 11,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "dd6b285d6dbe1a16ade7fdc36817a21b0f377a0fc545a8259ee75e3acf5f3708"
+        },
+        {
+          "order": 419,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "1bfbe3bd6686a0aafd8530d82f025490b39b8db0bb0b9f8aff2a15c3a0453a79"
+        }
+      ]
+    },
+    {
+      "residue": 324,
+      "step": 28672,
+      "mark_weight": 3,
+      "mark_size": 4,
+      "cores": [
+        {
+          "order": 67,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "c54f1103f3dbf2874b6eca53a5259a03f2a628fdd44f6c298ef67382c537d7be"
+        },
+        {
+          "order": 107,
+          "source": "https://arxiv.org/html/2610.27175v2#S2",
+          "sha256_int8": "22087477ddfe933da899162243af6cee172126821b0921c8df41f8bba8d24031"
+        }
+      ]
+    }
+  ],
+  "control": {
+    "seed_order": 60,
+    "marked_columns_zero_based": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "full_matrix": {
+      "order": 2108,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "d32578b4f2cc100e15270ecf237069ce32667ae684fe53f87fb9b565fdd34b12",
+      "rows": {
+        "pairs_checked": 2220778,
+        "gcd": 512,
+        "max_abs_off_diagonal": 2048,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 2220778,
+        "gcd": 512,
+        "max_abs_off_diagonal": 2048,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  }
+}

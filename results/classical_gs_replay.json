@@ -1,0 +1,2114 @@
+{
+  "188": {
+    "order": 188,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 188)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/188.json",
+    "certificate_sha256": "cfc8bcfcfe81b32663c58822445db96d1c49f8da0401613a02d141eb0a781a0d",
+    "group_moduli": [
+      47
+    ],
+    "nonzero_shifts_checked": 46,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "260": {
+    "order": 260,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 260)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/260.json",
+    "certificate_sha256": "0ba5aeab06b921e77202cf43a551c23537d6ae151b90942267a3fff196c01c3e",
+    "group_moduli": [
+      65
+    ],
+    "nonzero_shifts_checked": 64,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "268": {
+    "order": 268,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 268)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/268.json",
+    "certificate_sha256": "bebf025286fd5963380b108a03c97146cb7a8be7a3fecd687ec3c9934aee3aef",
+    "group_moduli": [
+      67
+    ],
+    "nonzero_shifts_checked": 66,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "292": {
+    "order": 292,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 292)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/292.json",
+    "certificate_sha256": "5154b44e8d86d88d018edcc0bfafa9a78e0791425e0c9988f7071a08b81c45c4",
+    "group_moduli": [
+      73
+    ],
+    "nonzero_shifts_checked": 72,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "324": {
+    "order": 324,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 324)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/324.json",
+    "certificate_sha256": "09a536daeae1e73f2c8431940e6c96a26541f882fa1a02f415e1bd7f2610a1d7",
+    "group_moduli": [
+      81
+    ],
+    "nonzero_shifts_checked": 80,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "356": {
+    "order": 356,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 356)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/356.json",
+    "certificate_sha256": "c1f13171d8b761ec792b0a102169cd179e737afabcc0c6fe2007fec11f31e3e4",
+    "group_moduli": [
+      89
+    ],
+    "nonzero_shifts_checked": 88,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "372": {
+    "order": 372,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 372)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/372.json",
+    "certificate_sha256": "39b1a1e89c24b1d1e918796910001faef32e836860c97d056ab8ccebf0ff4e97",
+    "group_moduli": [
+      93
+    ],
+    "nonzero_shifts_checked": 92,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "412": {
+    "order": 412,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 412)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/412.json",
+    "certificate_sha256": "ca42c436814aaf52fc3d6a6f20cb494bb187e6bb8c966c41d2715ebf32064547",
+    "group_moduli": [
+      103
+    ],
+    "nonzero_shifts_checked": 102,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "476": {
+    "order": 476,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 476)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/476.json",
+    "certificate_sha256": "e5f86cc3b172080883172dd9746a8b2bd7db499be907b799cb8027ebc576c215",
+    "group_moduli": [
+      119
+    ],
+    "nonzero_shifts_checked": 118,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "836": {
+    "order": 836,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 836)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/836.json",
+    "certificate_sha256": "f1f852108a738eda2b3e9f3807b9d449797a577a24fe034a80accfa743d83675",
+    "group_moduli": [
+      209
+    ],
+    "nonzero_shifts_checked": 208,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2884": {
+    "order": 2884,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 2884)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/2884.json",
+    "certificate_sha256": "7fe821a372d679552a97f3845c283bac8186d204ad8c7cdd4839ad3b2db0256b",
+    "group_moduli": [
+      721
+    ],
+    "nonzero_shifts_checked": 720,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2916": {
+    "order": 2916,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 2916)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/2916.json",
+    "certificate_sha256": "f4f4486770febd12ca233d94747b65261db61354c03dbae41c07d90b195f512a",
+    "group_moduli": [
+      729
+    ],
+    "nonzero_shifts_checked": 728,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2924": {
+    "order": 2924,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 2924)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/2924.json",
+    "certificate_sha256": "1d504b725341473f9a72059fe129cb9a8c469438aeda8c2b209ba94e9adaf59d",
+    "group_moduli": [
+      731
+    ],
+    "nonzero_shifts_checked": 730,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2948": {
+    "order": 2948,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 2948)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/2948.json",
+    "certificate_sha256": "bb3dae1a7b71061289e8f213ad6d26ad9de3b9a7273b221c23483a02370888c3",
+    "group_moduli": [
+      737
+    ],
+    "nonzero_shifts_checked": 736,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2996": {
+    "order": 2996,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 2996)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/2996.json",
+    "certificate_sha256": "7f68dcea359f286e6888f72ff3d7845a94df74e8d01dcccbb2ec05bd55a25c44",
+    "group_moduli": [
+      749
+    ],
+    "nonzero_shifts_checked": 748,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3036": {
+    "order": 3036,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3036)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3036.json",
+    "certificate_sha256": "7ae0c8abd5314a708795463d27683fdbbb1be7f70c32ca3145859b41ce18c5c3",
+    "group_moduli": [
+      759
+    ],
+    "nonzero_shifts_checked": 758,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3060": {
+    "order": 3060,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3060)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3060.json",
+    "certificate_sha256": "72870b93813ee4ef8b2317018f62cd9bd65b00fc60c0fe371af6507bcf49cfbc",
+    "group_moduli": [
+      765
+    ],
+    "nonzero_shifts_checked": 764,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3140": {
+    "order": 3140,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3140)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3140.json",
+    "certificate_sha256": "345ecd9030bca2b6545b1f759c486fa7225dc26b6092dff44e9582701ac383a2",
+    "group_moduli": [
+      785
+    ],
+    "nonzero_shifts_checked": 784,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3172": {
+    "order": 3172,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3172)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3172.json",
+    "certificate_sha256": "94358b23cae81a6c3b5bcd3411f924dcac0c11ed67c90845e98400d5d943f881",
+    "group_moduli": [
+      793
+    ],
+    "nonzero_shifts_checked": 792,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3268": {
+    "order": 3268,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3268)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3268.json",
+    "certificate_sha256": "2081568f2f04bfd2158983d6b55ab08495eaa018ac89970d0fb9833ea530c575",
+    "group_moduli": [
+      817
+    ],
+    "nonzero_shifts_checked": 816,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3476": {
+    "order": 3476,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3476)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3476.json",
+    "certificate_sha256": "18737d7490c075029f2b23724b21f05aee7ed84f3bbc404887601924dec3ee36",
+    "group_moduli": [
+      869
+    ],
+    "nonzero_shifts_checked": 868,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3516": {
+    "order": 3516,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3516)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3516.json",
+    "certificate_sha256": "e885befbe592f9339f40d02abbd71da108f5b78f23faf15987e13e027505c9f0",
+    "group_moduli": [
+      879
+    ],
+    "nonzero_shifts_checked": 878,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3564": {
+    "order": 3564,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3564)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3564.json",
+    "certificate_sha256": "bb8bb32d3e991c2f8f0ec4d2813ca2b057f16b55965a530f4e022ebe0d629a1d",
+    "group_moduli": [
+      891
+    ],
+    "nonzero_shifts_checked": 890,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3620": {
+    "order": 3620,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3620)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3620.json",
+    "certificate_sha256": "2454c7b8cf6244d94d8e1e58964182fd2cc999b66b06836653ed5934d967163f",
+    "group_moduli": [
+      905
+    ],
+    "nonzero_shifts_checked": 904,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3652": {
+    "order": 3652,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3652)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3652.json",
+    "certificate_sha256": "8af00866ab3cfe7af45fa8bd59a3d51645e62f9b72ab35e23ffbed914aa086ce",
+    "group_moduli": [
+      913
+    ],
+    "nonzero_shifts_checked": 912,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3684": {
+    "order": 3684,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3684)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3684.json",
+    "certificate_sha256": "fedc0a3627ab525fea595424ca57ad8c44dbe47aadf1a842df54f92457558419",
+    "group_moduli": [
+      921
+    ],
+    "nonzero_shifts_checked": 920,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3732": {
+    "order": 3732,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3732)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3732.json",
+    "certificate_sha256": "262279e3438acbd3cb13af45e2e407835cd51e310b0792069ec60b43bea9e9b2",
+    "group_moduli": [
+      933
+    ],
+    "nonzero_shifts_checked": 932,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3772": {
+    "order": 3772,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3772)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3772.json",
+    "certificate_sha256": "348e361fe0e4f0bfda6a2981f430ce850fd749717cc4c4750a214b91d8e9fd71",
+    "group_moduli": [
+      943
+    ],
+    "nonzero_shifts_checked": 942,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3796": {
+    "order": 3796,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3796)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3796.json",
+    "certificate_sha256": "c50811512658126dcf0f9c697aa001a16fcf5ccd8db3dfdf98d6ec34f1d68196",
+    "group_moduli": [
+      949
+    ],
+    "nonzero_shifts_checked": 948,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3836": {
+    "order": 3836,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3836)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3836.json",
+    "certificate_sha256": "84891d01bbd7e911e0ba1fdb1af86ae6618548ed56581140af64a6d1f4c2504a",
+    "group_moduli": [
+      959
+    ],
+    "nonzero_shifts_checked": 958,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3972": {
+    "order": 3972,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 3972)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/3972.json",
+    "certificate_sha256": "ba8a9a13b79ec873c47a8b5cdd695777893aa3d85139ec5b4367fe918cfe27d2",
+    "group_moduli": [
+      993
+    ],
+    "nonzero_shifts_checked": 992,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4044": {
+    "order": 4044,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4044)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4044.json",
+    "certificate_sha256": "2a12943a9cc4228add08f1896460abe63eb45c61e1ee89e6a4ea1a41b82b2510",
+    "group_moduli": [
+      1011
+    ],
+    "nonzero_shifts_checked": 1010,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4292": {
+    "order": 4292,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4292)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4292.json",
+    "certificate_sha256": "b38494118ba2406a8ebf90726e8e3fe5084d07997a30b0fe3803767a7bcf3efb",
+    "group_moduli": [
+      1073
+    ],
+    "nonzero_shifts_checked": 1072,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4300": {
+    "order": 4300,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4300)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4300.json",
+    "certificate_sha256": "964c53da63efabc475f06ff5a814f05df275b297079f8b65b9c4e0f578014746",
+    "group_moduli": [
+      1075
+    ],
+    "nonzero_shifts_checked": 1074,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4316": {
+    "order": 4316,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4316)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4316.json",
+    "certificate_sha256": "d8aace4a40dec6977f8e6e963e0d0e7444bc4d5e7a8ee0de6a297bcbfcba64d9",
+    "group_moduli": [
+      1079
+    ],
+    "nonzero_shifts_checked": 1078,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4332": {
+    "order": 4332,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4332)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4332.json",
+    "certificate_sha256": "16f5c2be69a0a1f257541891888bb8b1fbbdda275e5f2c7573871d701c7200c8",
+    "group_moduli": [
+      1083
+    ],
+    "nonzero_shifts_checked": 1082,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4500": {
+    "order": 4500,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4500)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4500.json",
+    "certificate_sha256": "ba82490d140d124e431317706c091ceba2a895bc0a1acdf5e1289e9782b9e0a5",
+    "group_moduli": [
+      1125
+    ],
+    "nonzero_shifts_checked": 1124,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4532": {
+    "order": 4532,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4532)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4532.json",
+    "certificate_sha256": "87428ac6e3168aef3f5ae71780327bef3353b10249697dec8a247e29fc413d56",
+    "group_moduli": [
+      1133
+    ],
+    "nonzero_shifts_checked": 1132,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4556": {
+    "order": 4556,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4556)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4556.json",
+    "certificate_sha256": "a1ef624c29c613f208950f4618ac92ba8a862ce787ba9449a667e9f263b01cd7",
+    "group_moduli": [
+      1139
+    ],
+    "nonzero_shifts_checked": 1138,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4572": {
+    "order": 4572,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4572)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4572.json",
+    "certificate_sha256": "4cf8396ed379b34851487aa32bf300bad7283da922eaa23618e9a171446e62e2",
+    "group_moduli": [
+      1143
+    ],
+    "nonzero_shifts_checked": 1142,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4708": {
+    "order": 4708,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4708)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4708.json",
+    "certificate_sha256": "1f6db19fc3e379237825aa4c8a53b4e3e8543808bda52cb076aad36036a1739c",
+    "group_moduli": [
+      1177
+    ],
+    "nonzero_shifts_checked": 1176,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4740": {
+    "order": 4740,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4740)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4740.json",
+    "certificate_sha256": "1ab7109b8deb7ad87dd8695ab46f431748f02aa978760d5a0e296cd984119e59",
+    "group_moduli": [
+      1185
+    ],
+    "nonzero_shifts_checked": 1184,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4812": {
+    "order": 4812,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4812)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4812.json",
+    "certificate_sha256": "cf8949f12c8b78477858fb27b1c99b8e3b9ecc56f0e452ddd496786d4bd12f34",
+    "group_moduli": [
+      1203
+    ],
+    "nonzero_shifts_checked": 1202,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4828": {
+    "order": 4828,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4828)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4828.json",
+    "certificate_sha256": "c4ab400c95dce34ac8bbff6096bf909f1290730b3556ba7026788246423cf5a4",
+    "group_moduli": [
+      1207
+    ],
+    "nonzero_shifts_checked": 1206,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4860": {
+    "order": 4860,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4860)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4860.json",
+    "certificate_sha256": "9b575b1554b5b1da9879e2439ee701ac4f193a654a0a9177e089edb6c3cd8f7f",
+    "group_moduli": [
+      1215
+    ],
+    "nonzero_shifts_checked": 1214,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4964": {
+    "order": 4964,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 4964)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/4964.json",
+    "certificate_sha256": "7138d84501443e920e2d8930fe7c4dbf59e78287113cafa992859af23bf69338",
+    "group_moduli": [
+      1241
+    ],
+    "nonzero_shifts_checked": 1240,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5068": {
+    "order": 5068,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5068)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5068.json",
+    "certificate_sha256": "e58ca522f3226db7e120d4b6e8c7af51ad3103a5c5692bbc257411bc2b671abb",
+    "group_moduli": [
+      1267
+    ],
+    "nonzero_shifts_checked": 1266,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5076": {
+    "order": 5076,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5076)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5076.json",
+    "certificate_sha256": "c52f28616edbd3a6e0a7692d3b828f4038d57ec25187a1a9136e6535e33c7008",
+    "group_moduli": [
+      1269
+    ],
+    "nonzero_shifts_checked": 1268,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5084": {
+    "order": 5084,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5084)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5084.json",
+    "certificate_sha256": "dddca641e88fbdb96e5ee6606ea5920e3c0a6b391789b58d410c2d161039b859",
+    "group_moduli": [
+      1271
+    ],
+    "nonzero_shifts_checked": 1270,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5252": {
+    "order": 5252,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5252)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5252.json",
+    "certificate_sha256": "797df9309229ff6f730e89d24832d49f4bc871b3dd0cd694ac6f4879875bf5af",
+    "group_moduli": [
+      1313
+    ],
+    "nonzero_shifts_checked": 1312,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5300": {
+    "order": 5300,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5300)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5300.json",
+    "certificate_sha256": "a46eaca43fe09dc5787d03e6aa9535395a63d4eb249ca0ccf17e598ba32722bd",
+    "group_moduli": [
+      1325
+    ],
+    "nonzero_shifts_checked": 1324,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5332": {
+    "order": 5332,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5332)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5332.json",
+    "certificate_sha256": "7195fb6a1f210640409908dd74e145be8437090432d990b2c24ce83bf1357944",
+    "group_moduli": [
+      1333
+    ],
+    "nonzero_shifts_checked": 1332,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5340": {
+    "order": 5340,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5340)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5340.json",
+    "certificate_sha256": "8bfdd12c322f34f984c14a7adb88a5c336bda3cfd5771692ed2ee248ccc3ff7b",
+    "group_moduli": [
+      1335
+    ],
+    "nonzero_shifts_checked": 1334,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5372": {
+    "order": 5372,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5372)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5372.json",
+    "certificate_sha256": "bbd1d4e78fb9123fafa3e0b12ae0c2103f1c71187833341456e5d472104f2dea",
+    "group_moduli": [
+      1343
+    ],
+    "nonzero_shifts_checked": 1342,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5476": {
+    "order": 5476,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5476)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5476.json",
+    "certificate_sha256": "002823006e4c5052c65805e77135028fd1dde53c530f639bebcb78baab355884",
+    "group_moduli": [
+      1369
+    ],
+    "nonzero_shifts_checked": 1368,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5572": {
+    "order": 5572,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5572)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5572.json",
+    "certificate_sha256": "1e204b6c924ac6c6574f3a94568ea024fe0908b0b9c7ae138854c706a1e7a970",
+    "group_moduli": [
+      1393
+    ],
+    "nonzero_shifts_checked": 1392,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5612": {
+    "order": 5612,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5612)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5612.json",
+    "certificate_sha256": "6da660aeaa5d1994dc85ffaf7be2b383da789263e0dd6bb519ee47accbe81b11",
+    "group_moduli": [
+      1403
+    ],
+    "nonzero_shifts_checked": 1402,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5628": {
+    "order": 5628,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5628)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5628.json",
+    "certificate_sha256": "6773e2656cefc042b20ea85da0b86fc7d34ae322fe7dc471e6d1df4c8c5edd8e",
+    "group_moduli": [
+      1407
+    ],
+    "nonzero_shifts_checked": 1406,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5700": {
+    "order": 5700,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5700)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5700.json",
+    "certificate_sha256": "463abe6a4898073d987ef1433c991af7859edc786b3deeec67653eef0718708d",
+    "group_moduli": [
+      1425
+    ],
+    "nonzero_shifts_checked": 1424,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5876": {
+    "order": 5876,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 5876)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/5876.json",
+    "certificate_sha256": "5189a96c91820dc7b9a5bfdc60045843fc1b905dab01bc28e4f4ea31e7bd02d6",
+    "group_moduli": [
+      1469
+    ],
+    "nonzero_shifts_checked": 1468,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6036": {
+    "order": 6036,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6036)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6036.json",
+    "certificate_sha256": "76de0b58bd773963e08c7ce095ac91b712185a053e03ba823ce144816c743afe",
+    "group_moduli": [
+      1509
+    ],
+    "nonzero_shifts_checked": 1508,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6140": {
+    "order": 6140,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6140)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6140.json",
+    "certificate_sha256": "f1dca0097f9d2aeb3c41be70bbfd40540efe08902dfe4624094f54a5aca59c3e",
+    "group_moduli": [
+      1535
+    ],
+    "nonzero_shifts_checked": 1534,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6292": {
+    "order": 6292,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6292)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6292.json",
+    "certificate_sha256": "fa1d2838cedbec2397d85f51687b8601de6926ceba47181804988b68a5ae9c93",
+    "group_moduli": [
+      1573
+    ],
+    "nonzero_shifts_checked": 1572,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6348": {
+    "order": 6348,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6348)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6348.json",
+    "certificate_sha256": "23c00cb17c90fc60f33c7cdb21782cd705d79f4244a0f5bbe80141964b2f4a03",
+    "group_moduli": [
+      1587
+    ],
+    "nonzero_shifts_checked": 1586,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6356": {
+    "order": 6356,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6356)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6356.json",
+    "certificate_sha256": "9c5d0105ac998a20078eee0b26483f912c4865b433f81d8990ecf10de2359aae",
+    "group_moduli": [
+      1589
+    ],
+    "nonzero_shifts_checked": 1588,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6396": {
+    "order": 6396,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6396)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6396.json",
+    "certificate_sha256": "f85d56e1cbf1a57aac1742aef69b609c54ee9b85c22ad4139eed8ef5901ed8e4",
+    "group_moduli": [
+      1599
+    ],
+    "nonzero_shifts_checked": 1598,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6500": {
+    "order": 6500,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6500)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6500.json",
+    "certificate_sha256": "d27e3c7ecfb5f2e2ee628665a87f476b7363e4c6b259a91764fa65b154e082fc",
+    "group_moduli": [
+      1625
+    ],
+    "nonzero_shifts_checked": 1624,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6588": {
+    "order": 6588,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6588)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6588.json",
+    "certificate_sha256": "9de194cc2480f1b451846726c696b50acde9cbabf6c317cbefa5eac41d7cecda",
+    "group_moduli": [
+      1647
+    ],
+    "nonzero_shifts_checked": 1646,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6612": {
+    "order": 6612,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6612)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6612.json",
+    "certificate_sha256": "f1cf2bc29e83d4ef5cdf98e52335cdbe593f031f12c9391df00e653ba6e56db6",
+    "group_moduli": [
+      1653
+    ],
+    "nonzero_shifts_checked": 1652,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6636": {
+    "order": 6636,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6636)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6636.json",
+    "certificate_sha256": "0987887891455bb427bab9b3a2741f0e6e4cf6630cb058b7331507b6dc4142f6",
+    "group_moduli": [
+      1659
+    ],
+    "nonzero_shifts_checked": 1658,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6644": {
+    "order": 6644,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6644)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6644.json",
+    "certificate_sha256": "61b31f543c40572f94a2e0c0219431699264384633ba0209113998f764657e5d",
+    "group_moduli": [
+      1661
+    ],
+    "nonzero_shifts_checked": 1660,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6756": {
+    "order": 6756,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6756)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6756.json",
+    "certificate_sha256": "805c8dd18e45a00d04c7903729c66077ba0f127d1d4a753fefc6d963c0b1de13",
+    "group_moduli": [
+      1689
+    ],
+    "nonzero_shifts_checked": 1688,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6844": {
+    "order": 6844,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6844)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6844.json",
+    "certificate_sha256": "e66267fbda03feecb54fd78f088ff64b4ac1f3f33a45b95616daf498a7fff01c",
+    "group_moduli": [
+      1711
+    ],
+    "nonzero_shifts_checked": 1710,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6892": {
+    "order": 6892,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 6892)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/6892.json",
+    "certificate_sha256": "3ac910ef9fc40908a00384d348e762a369a30a37f452810301220a554bcf8464",
+    "group_moduli": [
+      1723
+    ],
+    "nonzero_shifts_checked": 1722,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7092": {
+    "order": 7092,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7092)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7092.json",
+    "certificate_sha256": "a99fd99aadab73829de0567af6c84c4aa401c6402fe5004169bffb2152086081",
+    "group_moduli": [
+      1773
+    ],
+    "nonzero_shifts_checked": 1772,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7100": {
+    "order": 7100,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7100)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7100.json",
+    "certificate_sha256": "cdfcc752b425578e6c2ddc5d856d7fb84228b4bb38457657e5f1a820e70b7cc0",
+    "group_moduli": [
+      1775
+    ],
+    "nonzero_shifts_checked": 1774,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7124": {
+    "order": 7124,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7124)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7124.json",
+    "certificate_sha256": "6e377e8599d94b9afc6b48672074e6b4a977bde100cfee6de9e39e44c2477849",
+    "group_moduli": [
+      1781
+    ],
+    "nonzero_shifts_checked": 1780,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7268": {
+    "order": 7268,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7268)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7268.json",
+    "certificate_sha256": "56860dd9b0204776eb4fbeb2a77559ff4fc10ae0137d60d8c53dfc4d83b111a4",
+    "group_moduli": [
+      1817
+    ],
+    "nonzero_shifts_checked": 1816,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7316": {
+    "order": 7316,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7316)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7316.json",
+    "certificate_sha256": "df5da4e78fc2199cf3183752888ce5db874e7358e8f3987edcb05b93bdef373f",
+    "group_moduli": [
+      1829
+    ],
+    "nonzero_shifts_checked": 1828,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7372": {
+    "order": 7372,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7372)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7372.json",
+    "certificate_sha256": "9b80d46cef6a529e3881587f06d87efbfd5cb05b97ee1109a449c290bf8fed91",
+    "group_moduli": [
+      1843
+    ],
+    "nonzero_shifts_checked": 1842,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7380": {
+    "order": 7380,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7380)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7380.json",
+    "certificate_sha256": "9628d00020b748609a20bc4fead4d3ed837e697bdd6a841a776738530c3b61fa",
+    "group_moduli": [
+      1845
+    ],
+    "nonzero_shifts_checked": 1844,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7636": {
+    "order": 7636,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7636)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7636.json",
+    "certificate_sha256": "2136f0f9f6c58043c9e7300587ce331b11344fd3530a2db58bd762110e4781c5",
+    "group_moduli": [
+      1909
+    ],
+    "nonzero_shifts_checked": 1908,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7660": {
+    "order": 7660,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7660)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7660.json",
+    "certificate_sha256": "b0c78d3bc7c0a7f84ce003cc82349f1e2b9c1ba1164f64de30ec73ffce3096ea",
+    "group_moduli": [
+      1915
+    ],
+    "nonzero_shifts_checked": 1914,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7676": {
+    "order": 7676,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7676)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7676.json",
+    "certificate_sha256": "1c329583352a8e5c0f64efd946d629486764a8a146da2b23676287d7a7fffe43",
+    "group_moduli": [
+      1919
+    ],
+    "nonzero_shifts_checked": 1918,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7828": {
+    "order": 7828,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7828)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7828.json",
+    "certificate_sha256": "ff0e1c79e4e77d2acf87d4c9589531afa7117296ea0fc2537ef2f0929253c131",
+    "group_moduli": [
+      1957
+    ],
+    "nonzero_shifts_checked": 1956,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7900": {
+    "order": 7900,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7900)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7900.json",
+    "certificate_sha256": "6fad1f4f758a24a3a91788d70773464da5b18e45481cc17c624812be8c9210fa",
+    "group_moduli": [
+      1975
+    ],
+    "nonzero_shifts_checked": 1974,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7932": {
+    "order": 7932,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 7932)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/7932.json",
+    "certificate_sha256": "50c91c358277fa34210641da5da53d0cb9d4b2364610ee25c324037ff0637ea7",
+    "group_moduli": [
+      1983
+    ],
+    "nonzero_shifts_checked": 1982,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8084": {
+    "order": 8084,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8084)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8084.json",
+    "certificate_sha256": "6370f0f5f25a0b741b1c088acde0539d041d70bceacfa9f5d35fba96aad68634",
+    "group_moduli": [
+      2021
+    ],
+    "nonzero_shifts_checked": 2020,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8140": {
+    "order": 8140,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8140)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8140.json",
+    "certificate_sha256": "f4f0438ad69c19acdb563c0184193f5e851b8e722cf732db3257fe83293f454d",
+    "group_moduli": [
+      2035
+    ],
+    "nonzero_shifts_checked": 2034,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8340": {
+    "order": 8340,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8340)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8340.json",
+    "certificate_sha256": "666a2ccb80bfba8a458914e73adc40bd179fb58ee284560a28a5cdf2066e4aba",
+    "group_moduli": [
+      2085
+    ],
+    "nonzero_shifts_checked": 2084,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8372": {
+    "order": 8372,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8372)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8372.json",
+    "certificate_sha256": "14cfde40e551f5ac36377932483c0d231fab47a59cef1838cc28a32c862b1946",
+    "group_moduli": [
+      2093
+    ],
+    "nonzero_shifts_checked": 2092,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8428": {
+    "order": 8428,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8428)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8428.json",
+    "certificate_sha256": "6e0acb0e923918436d39414111cdb841853d093a4d13a6366fe4681e178a1eb6",
+    "group_moduli": [
+      2107
+    ],
+    "nonzero_shifts_checked": 2106,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8652": {
+    "order": 8652,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8652)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8652.json",
+    "certificate_sha256": "436b3be8a0ab3de7bc51419cbbe34ec233ac86267894f9eeee007d05e6ac7ccf",
+    "group_moduli": [
+      2163
+    ],
+    "nonzero_shifts_checked": 2162,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8692": {
+    "order": 8692,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8692)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8692.json",
+    "certificate_sha256": "b5fdc13ef80d5b436fce131745ab60eaef645290338f7e9ed6267968260c8ec6",
+    "group_moduli": [
+      2173
+    ],
+    "nonzero_shifts_checked": 2172,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8892": {
+    "order": 8892,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8892)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8892.json",
+    "certificate_sha256": "94a3f9f670a597499012d6cb714d18aae7af29ce226c03465cb4a21538c59343",
+    "group_moduli": [
+      2223
+    ],
+    "nonzero_shifts_checked": 2222,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8908": {
+    "order": 8908,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8908)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8908.json",
+    "certificate_sha256": "26529c9cc09ccafa6fb71f7e16512a3a90a95358a0668b8dc491c02ff08dc421",
+    "group_moduli": [
+      2227
+    ],
+    "nonzero_shifts_checked": 2226,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8940": {
+    "order": 8940,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 8940)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/8940.json",
+    "certificate_sha256": "2b5868061c1f913a553e2b5e6a8003dc05f20c2c9c2809344eef9fb6e9875cf8",
+    "group_moduli": [
+      2235
+    ],
+    "nonzero_shifts_checked": 2234,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9108": {
+    "order": 9108,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9108)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9108.json",
+    "certificate_sha256": "9e8071e2f3728dab731ba903969a5891c1e0f18febc75bc9d32350c3ddbc4751",
+    "group_moduli": [
+      2277
+    ],
+    "nonzero_shifts_checked": 2276,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9164": {
+    "order": 9164,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9164)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9164.json",
+    "certificate_sha256": "940bb0bf7284a0ec5b2ad8a8e01adca2acc538b70655368494aa460d706e4e78",
+    "group_moduli": [
+      2291
+    ],
+    "nonzero_shifts_checked": 2290,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9180": {
+    "order": 9180,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9180)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9180.json",
+    "certificate_sha256": "186559a1b47393d758d9451ea1ec71108bebfc57e72cabde06d28c576cea862a",
+    "group_moduli": [
+      2295
+    ],
+    "nonzero_shifts_checked": 2294,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9212": {
+    "order": 9212,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9212)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9212.json",
+    "certificate_sha256": "51ff53b77b547ebcf9886cf3e87c41e8b1af1eb24c40b1df98121e504c497ed7",
+    "group_moduli": [
+      2303
+    ],
+    "nonzero_shifts_checked": 2302,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9396": {
+    "order": 9396,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9396)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9396.json",
+    "certificate_sha256": "59c92892991e105b7a0bcccec96deba29a90fbef43a936bc06825539bd9b112c",
+    "group_moduli": [
+      2349
+    ],
+    "nonzero_shifts_checked": 2348,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9436": {
+    "order": 9436,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9436)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9436.json",
+    "certificate_sha256": "b96f15d45b0f85fb24dab954d934f22caba8ff8fb564b5e74c2a3f9d3bcd19f7",
+    "group_moduli": [
+      2359
+    ],
+    "nonzero_shifts_checked": 2358,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9452": {
+    "order": 9452,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9452)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9452.json",
+    "certificate_sha256": "d2fd4e9d80008373db4a45e7a359e228784d65e35ed6410262fbf4269e656bc3",
+    "group_moduli": [
+      2363
+    ],
+    "nonzero_shifts_checked": 2362,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9660": {
+    "order": 9660,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9660)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9660.json",
+    "certificate_sha256": "f71626137b85339e740a5864b3ddb419693a41bfe1b9cf435b6c996ebcd02e7e",
+    "group_moduli": [
+      2415
+    ],
+    "nonzero_shifts_checked": 2414,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9676": {
+    "order": 9676,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9676)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9676.json",
+    "certificate_sha256": "9e64a3bcc87e52932a846f083465acc546eb1a32d39e7c1a4ea0f5285847a9e1",
+    "group_moduli": [
+      2419
+    ],
+    "nonzero_shifts_checked": 2418,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9684": {
+    "order": 9684,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9684)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9684.json",
+    "certificate_sha256": "7d868c8b7c07ea1c8b6d87cf8895f525a2c94f0b6972ac851b50ee9f58633277",
+    "group_moduli": [
+      2421
+    ],
+    "nonzero_shifts_checked": 2420,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "9980": {
+    "order": 9980,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 9980)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/9980.json",
+    "certificate_sha256": "976b038e60b811d7f7fc48ca9f1f1b36131239b7ac652fe38e7a61271b3c6e5e",
+    "group_moduli": [
+      2495
+    ],
+    "nonzero_shifts_checked": 2494,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "10492": {
+    "order": 10492,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 10492)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/10492.json",
+    "certificate_sha256": "2797e5854efc061e65319901575a5a842160f617c894ca6ba99b113f7f7e0c00",
+    "group_moduli": [
+      43,
+      61
+    ],
+    "nonzero_shifts_checked": 2622,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "10644": {
+    "order": 10644,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 10644)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/10644.json",
+    "certificate_sha256": "d4798410b5a6c7b97b20df2a023f905ce44d3f5c90398e911fad22da6045153b",
+    "group_moduli": [
+      3,
+      887
+    ],
+    "nonzero_shifts_checked": 2660,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "10932": {
+    "order": 10932,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 10932)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/10932.json",
+    "certificate_sha256": "f211233820013da37b526db544eb0933cc1b95ae72ba7c9cfa9d6e50f1f3ae0f",
+    "group_moduli": [
+      3,
+      911
+    ],
+    "nonzero_shifts_checked": 2732,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "11260": {
+    "order": 11260,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 11260)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/11260.json",
+    "certificate_sha256": "71573ceab728311579598f94bed2142644f91bf21b8e04cf5012fb745b4c971a",
+    "group_moduli": [
+      5,
+      563
+    ],
+    "nonzero_shifts_checked": 2814,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "12236": {
+    "order": 12236,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 12236)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/12236.json",
+    "certificate_sha256": "2857e418041d2511fed6b57ddce5845721040621dfa642ba731df8e2bcd34810",
+    "group_moduli": [
+      7,
+      437
+    ],
+    "nonzero_shifts_checked": 3058,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "12508": {
+    "order": 12508,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 12508)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/12508.json",
+    "certificate_sha256": "4c6b519d69d8f5775cd98494d28c396527ff855baa400cc8e7cbf051463ef6a6",
+    "group_moduli": [
+      59,
+      53
+    ],
+    "nonzero_shifts_checked": 3126,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "12732": {
+    "order": 12732,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 12732)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/12732.json",
+    "certificate_sha256": "d9c8db4c44db7fb46847a7f7c7a73b2b3fa83e8698086f18bff8f5a6452f631d",
+    "group_moduli": [
+      3,
+      1061
+    ],
+    "nonzero_shifts_checked": 3182,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "13804": {
+    "order": 13804,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 13804)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/13804.json",
+    "certificate_sha256": "65afe3c5a69fcbb83563f5decc35b41866a7755f6399a7a7f1f377623efed087",
+    "group_moduli": [
+      17,
+      203
+    ],
+    "nonzero_shifts_checked": 3450,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "13812": {
+    "order": 13812,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 13812)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/13812.json",
+    "certificate_sha256": "cbcc20542a8f13eb413e506bf3beeeea722f3fb1596ab842bf3eaa8b5a71dd4a",
+    "group_moduli": [
+      3,
+      1151
+    ],
+    "nonzero_shifts_checked": 3452,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "14812": {
+    "order": 14812,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 14812)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/14812.json",
+    "certificate_sha256": "149686ffadb9cf78aef424ac8ddc3a347c04c87268dd5d9f3792cd7aa0b029e3",
+    "group_moduli": [
+      23,
+      161
+    ],
+    "nonzero_shifts_checked": 3702,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "15052": {
+    "order": 15052,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 15052)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/15052.json",
+    "certificate_sha256": "ec2b21f87542ce23f9dbec39af17e79ccbbcb4d4cfd21b64ed688ef67b5e7558",
+    "group_moduli": [
+      53,
+      71
+    ],
+    "nonzero_shifts_checked": 3762,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "15324": {
+    "order": 15324,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 15324)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/15324.json",
+    "certificate_sha256": "90a2ae6d233e8a72aac19da3e5edcf7341664b932f3172f5c595eae69925e41d",
+    "group_moduli": [
+      3,
+      1277
+    ],
+    "nonzero_shifts_checked": 3830,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "15764": {
+    "order": 15764,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 15764)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/15764.json",
+    "certificate_sha256": "7252b63cf63ab1396a00529ab6e9acbfa593222726cabd26dc9baa91385e3db8",
+    "group_moduli": [
+      7,
+      563
+    ],
+    "nonzero_shifts_checked": 3940,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "16308": {
+    "order": 16308,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 16308)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/16308.json",
+    "certificate_sha256": "1e7fb13136d49b1380c9cd3aef6b641c676aa91828c01139971419a58d098300",
+    "group_moduli": [
+      9,
+      453
+    ],
+    "nonzero_shifts_checked": 4076,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "16332": {
+    "order": 16332,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 16332)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/16332.json",
+    "certificate_sha256": "c72fe7b6efe0c58b5e525ec495e1bd88af80e35c5417c897dc5fee4f51106c53",
+    "group_moduli": [
+      3,
+      1361
+    ],
+    "nonzero_shifts_checked": 4082,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "16852": {
+    "order": 16852,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 16852)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/16852.json",
+    "certificate_sha256": "5935c46ccf2f6ad905aa9d2824cef74f7690bc86b7b70de3e85f11dfa40d44ab",
+    "group_moduli": [
+      11,
+      383
+    ],
+    "nonzero_shifts_checked": 4212,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "17596": {
+    "order": 17596,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 17596)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/17596.json",
+    "certificate_sha256": "5c37ebc6206d005e040424bfa13b4dfe71c88fba629eda3db92857de5a94be09",
+    "group_moduli": [
+      53,
+      83
+    ],
+    "nonzero_shifts_checked": 4398,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "17876": {
+    "order": 17876,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 17876)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/17876.json",
+    "certificate_sha256": "f020226d73e58d2d98d8aed689d0a5b36637b72d53b92a160b39ff6ed73aaebd",
+    "group_moduli": [
+      109,
+      41
+    ],
+    "nonzero_shifts_checked": 4468,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "18108": {
+    "order": 18108,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 18108)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/18108.json",
+    "certificate_sha256": "52e99998a1de6b20a456fb4e11333dcea61389849b922b2762e2776a240d7e7f",
+    "group_moduli": [
+      9,
+      503
+    ],
+    "nonzero_shifts_checked": 4526,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "18124": {
+    "order": 18124,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 18124)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/18124.json",
+    "certificate_sha256": "2cc6994c75347f5cde1273a08e71b7eff3d63d8eeb34802e8f1763d661f715eb",
+    "group_moduli": [
+      23,
+      197
+    ],
+    "nonzero_shifts_checked": 4530,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "18636": {
+    "order": 18636,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 18636)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/18636.json",
+    "certificate_sha256": "a7919e049f78c666e26dbda7619cd9ff3554cd2d70306ff2e8a5015db5ba262b",
+    "group_moduli": [
+      3,
+      1553
+    ],
+    "nonzero_shifts_checked": 4658,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "19124": {
+    "order": 19124,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 19124)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/19124.json",
+    "certificate_sha256": "da25b33a803a05940733e0180b124bf30b8a26d04087179ba64054c9769e7a68",
+    "group_moduli": [
+      7,
+      683
+    ],
+    "nonzero_shifts_checked": 4780,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "19644": {
+    "order": 19644,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 19644)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/19644.json",
+    "certificate_sha256": "491202db3ad45644aca7c51f3a59dc40d3bf7ce1ca14d94b44916ba314d11352",
+    "group_moduli": [
+      3,
+      1637
+    ],
+    "nonzero_shifts_checked": 4910,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "19916": {
+    "order": 19916,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 19916)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/19916.json",
+    "certificate_sha256": "2b01fb1878ba26c920c069299b78039d4b0f976c4ecbcb50b1992b2f3fe5a66c",
+    "group_moduli": [
+      13,
+      383
+    ],
+    "nonzero_shifts_checked": 4978,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "21452": {
+    "order": 21452,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 21452)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/21452.json",
+    "certificate_sha256": "03e3530e08441883bff71a39208e9d8f2b3d1feaec09c3cb746eeb50d3cf8ef9",
+    "group_moduli": [
+      31,
+      173
+    ],
+    "nonzero_shifts_checked": 5362,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "21484": {
+    "order": 21484,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 21484)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/21484.json",
+    "certificate_sha256": "d9f2bb0ec29663c1de12c2eaa79a68c023c38108c05512b9b1b4dc7964cb9c8c",
+    "group_moduli": [
+      41,
+      131
+    ],
+    "nonzero_shifts_checked": 5370,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "23020": {
+    "order": 23020,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 23020)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/23020.json",
+    "certificate_sha256": "e98fef505aa686902c22d259f77a2eb52f356737672d6a0aacd802655edc2905",
+    "group_moduli": [
+      5,
+      1151
+    ],
+    "nonzero_shifts_checked": 5754,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "26092": {
+    "order": 26092,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 26092)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/26092.json",
+    "certificate_sha256": "b26e4d264017dab8c9c90448ba5d03c57e2d985c212aa95d9edb2015cff395c1",
+    "group_moduli": [
+      11,
+      593
+    ],
+    "nonzero_shifts_checked": 6522,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "26604": {
+    "order": 26604,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 26604)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/26604.json",
+    "certificate_sha256": "94d670b2e1bebff28b8b8c93a847b1254f5f33adc1e847058c736c772da2be03",
+    "group_moduli": [
+      3,
+      2217
+    ],
+    "nonzero_shifts_checked": 6650,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "26860": {
+    "order": 26860,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 26860)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/26860.json",
+    "certificate_sha256": "28194f430059cf4c29e6c385797c2d8f92638f0674212224e49d62fc2d47ca87",
+    "group_moduli": [
+      17,
+      395
+    ],
+    "nonzero_shifts_checked": 6714,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "28652": {
+    "order": 28652,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 28652)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/28652.json",
+    "certificate_sha256": "bc1375f978103f1e001aa70208270a3a637d2c0ad88a167a6d0db1e449e7b276",
+    "group_moduli": [
+      13,
+      551
+    ],
+    "nonzero_shifts_checked": 7162,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "30956": {
+    "order": 30956,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 30956)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/30956.json",
+    "certificate_sha256": "b8c1f6d4fde83f32f02cd7e7150beb22986952a1de2c6d65cf214c8eb5796b9f",
+    "group_moduli": [
+      109,
+      71
+    ],
+    "nonzero_shifts_checked": 7738,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "34540": {
+    "order": 34540,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 34540)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/34540.json",
+    "certificate_sha256": "e4d7410cda52e9bb164ccba4efa4059e9095bdb67ce5fbc75dd10b9cb519b54f",
+    "group_moduli": [
+      5,
+      1727
+    ],
+    "nonzero_shifts_checked": 8634,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "36332": {
+    "order": 36332,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 36332)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/36332.json",
+    "certificate_sha256": "76a96ee6ba22aa856d566712b61554bdfdddd3b8648fb238f3dd1414071403bb",
+    "group_moduli": [
+      31,
+      293
+    ],
+    "nonzero_shifts_checked": 9082,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "36844": {
+    "order": 36844,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 36844)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/36844.json",
+    "certificate_sha256": "3f16ec4c7edf543cbfacd9fd3288fb8d041f4c347cae0bd68353ff2e1519c94f",
+    "group_moduli": [
+      151,
+      61
+    ],
+    "nonzero_shifts_checked": 9210,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "38636": {
+    "order": 38636,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 38636)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/38636.json",
+    "certificate_sha256": "6d6ab8af3cab7f17653bc31a069405925e0432486cf99d46a88da90a29d5bb4f",
+    "group_moduli": [
+      13,
+      743
+    ],
+    "nonzero_shifts_checked": 9658,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "39916": {
+    "order": 39916,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 39916)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/39916.json",
+    "certificate_sha256": "b951bbc2b3ef0ae0438264b669ccb865dbea2441b9c184d72927964af78d0c8f",
+    "group_moduli": [
+      17,
+      587
+    ],
+    "nonzero_shifts_checked": 9978,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "42220": {
+    "order": 42220,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 42220)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/42220.json",
+    "certificate_sha256": "690395a0385513c34d614f081e68c264b6e27863e62f8fc47dbec4226d9e4a45",
+    "group_moduli": [
+      5,
+      2111
+    ],
+    "nonzero_shifts_checked": 10554,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "42476": {
+    "order": 42476,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 42476)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/42476.json",
+    "certificate_sha256": "df26d90df128ab576f430ca25da59aae7d99892b3d5440d019b05524bd28f09e",
+    "group_moduli": [
+      7,
+      1517
+    ],
+    "nonzero_shifts_checked": 10618,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "45036": {
+    "order": 45036,
+    "status": "verified_exact",
+    "source": "results/classical_gs_replay.json (order 45036)",
+    "construction": "group-developed Goethals-Seidel",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/45036.json",
+    "certificate_sha256": "1c13967734f61892ec27da84ad09b737cf9bcd517e5a590e215917dd2ff396d1",
+    "group_moduli": [
+      9,
+      1251
+    ],
+    "nonzero_shifts_checked": 11258,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  }
+}

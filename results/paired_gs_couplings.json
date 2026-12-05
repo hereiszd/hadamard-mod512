@@ -1,0 +1,210 @@
+[
+  {
+    "b": 94,
+    "d": 2,
+    "group": [
+      47
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/188.json",
+    "certificate": "data/sources/yum/classical_gs/188.json",
+    "certificate_sha256": "cfc8bcfcfe81b32663c58822445db96d1c49f8da0401613a02d141eb0a781a0d",
+    "translations_per_word": 47,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 130,
+    "d": 2,
+    "group": [
+      65
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/260.json",
+    "certificate": "data/sources/yum/classical_gs/260.json",
+    "certificate_sha256": "0ba5aeab06b921e77202cf43a551c23537d6ae151b90942267a3fff196c01c3e",
+    "translations_per_word": 65,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 134,
+    "d": 2,
+    "group": [
+      67
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/268.json",
+    "certificate": "data/sources/yum/classical_gs/268.json",
+    "certificate_sha256": "bebf025286fd5963380b108a03c97146cb7a8be7a3fecd687ec3c9934aee3aef",
+    "translations_per_word": 67,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 146,
+    "d": 2,
+    "group": [
+      73
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/292.json",
+    "certificate": "data/sources/yum/classical_gs/292.json",
+    "certificate_sha256": "5154b44e8d86d88d018edcc0bfafa9a78e0791425e0c9988f7071a08b81c45c4",
+    "translations_per_word": 73,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 162,
+    "d": 2,
+    "group": [
+      81
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/324.json",
+    "certificate": "data/sources/yum/classical_gs/324.json",
+    "certificate_sha256": "09a536daeae1e73f2c8431940e6c96a26541f882fa1a02f415e1bd7f2610a1d7",
+    "translations_per_word": 81,
+    "explicit_coupling_checked": true,
+    "status": "VERIFIED",
+    "word_indices_zero_based": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "translations_zero_based": [
+      41,
+      41,
+      0,
+      0
+    ],
+    "coupling_sha256": "7e142956ae185f257a5048d8754e4db21284793a5081612e8a7195b3f5f9df59"
+  },
+  {
+    "b": 178,
+    "d": 2,
+    "group": [
+      89
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/356.json",
+    "certificate": "data/sources/yum/classical_gs/356.json",
+    "certificate_sha256": "c1f13171d8b761ec792b0a102169cd179e737afabcc0c6fe2007fec11f31e3e4",
+    "translations_per_word": 89,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 186,
+    "d": 2,
+    "group": [
+      93
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/372.json",
+    "certificate": "data/sources/yum/classical_gs/372.json",
+    "certificate_sha256": "39b1a1e89c24b1d1e918796910001faef32e836860c97d056ab8ccebf0ff4e97",
+    "translations_per_word": 93,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 206,
+    "d": 2,
+    "group": [
+      103
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/412.json",
+    "certificate": "data/sources/yum/classical_gs/412.json",
+    "certificate_sha256": "ca42c436814aaf52fc3d6a6f20cb494bb187e6bb8c966c41d2715ebf32064547",
+    "translations_per_word": 103,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 238,
+    "d": 2,
+    "group": [
+      119
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/476.json",
+    "certificate": "data/sources/yum/classical_gs/476.json",
+    "certificate_sha256": "e5f86cc3b172080883172dd9746a8b2bd7db499be907b799cb8027ebc576c215",
+    "translations_per_word": 119,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 418,
+    "d": 2,
+    "group": [
+      209
+    ],
+    "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/classical/gs_words/836.json",
+    "certificate": "data/sources/yum/classical_gs/836.json",
+    "certificate_sha256": "f1f852108a738eda2b3e9f3807b9d449797a577a24fe034a80accfa743d83675",
+    "translations_per_word": 209,
+    "explicit_coupling_checked": true,
+    "status": "VERIFIED",
+    "word_indices_zero_based": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "translations_zero_based": [
+      105,
+      105,
+      0,
+      0
+    ],
+    "coupling_sha256": "61bc5c117d8f2ab7db8fe3089b9a8dae655d9b58fad5c378b69094f4850e90ac"
+  },
+  {
+    "b": 134,
+    "d": 2,
+    "group": [
+      67
+    ],
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493",
+    "certificate": "data/sources/skew/sage_268.json",
+    "certificate_sha256": "a0da5ce05c24b3cd1e1c31a8bd65ed109753a881fddd435d507642c5fe4f4cce",
+    "translations_per_word": 67,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 146,
+    "d": 2,
+    "group": [
+      73
+    ],
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493",
+    "certificate": "data/sources/skew/sage_292.json",
+    "certificate_sha256": "a747c2a414674989ba8f9df46b8fefbd0a596d8278c5345b953d0a6a4dacd76c",
+    "translations_per_word": 73,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 186,
+    "d": 2,
+    "group": [
+      93
+    ],
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493",
+    "certificate": "data/sources/skew/sage_372.json",
+    "certificate_sha256": "07407c05883a8e694f75eb3382e84d84e82e589bfa35eab629eec60a01305d7d",
+    "translations_per_word": 93,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  },
+  {
+    "b": 206,
+    "d": 2,
+    "group": [
+      103
+    ],
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493",
+    "certificate": "data/sources/skew/sage_412.json",
+    "certificate_sha256": "e309404bf284dfa6374eb99c5d78562a71062e848d22db571d13f40c7af12e0d",
+    "translations_per_word": 103,
+    "explicit_coupling_checked": false,
+    "status": "EXCLUDED"
+  }
+]

@@ -1,0 +1,2136 @@
+[
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1932,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 26,
+      "257": 0
+    },
+    "ordered_tuples_in_scope": 676,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 11,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              413
+            ],
+            [
+              0,
+              485
+            ],
+            [
+              0,
+              493
+            ],
+            [
+              0,
+              509
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            314,
+            386,
+            394,
+            410,
+            414,
+            458,
+            466,
+            474,
+            482,
+            486,
+            490,
+            494,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 908,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 26,
+      "257": 0
+    },
+    "ordered_tuples_in_scope": 456976,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 11,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              413
+            ],
+            [
+              0,
+              485
+            ],
+            [
+              0,
+              493
+            ],
+            [
+              0,
+              509
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            0,
+            4,
+            116,
+            188,
+            196,
+            212,
+            216,
+            260,
+            268,
+            276,
+            284,
+            288,
+            292,
+            296,
+            308,
+            312,
+            316,
+            332,
+            340,
+            348,
+            356,
+            360,
+            364,
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            404,
+            408,
+            412,
+            416,
+            420,
+            428,
+            432,
+            436,
+            440,
+            444,
+            448,
+            452,
+            456,
+            460,
+            464,
+            468,
+            472,
+            476,
+            480,
+            484,
+            488,
+            492,
+            496,
+            500,
+            504,
+            508
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1932,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 2,
+      "257": 0
+    },
+    "ordered_tuples_in_scope": 4,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 2,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              509
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 908,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 2,
+      "257": 0
+    },
+    "ordered_tuples_in_scope": 16,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 2,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              509
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            0,
+            4,
+            500,
+            504,
+            508
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1932,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 6,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 36962,
+      "257": 3300
+    },
+    "ordered_tuples_in_scope": 1377079444,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110,
+      216,
+      217,
+      218,
+      135,
+      136,
+      137,
+      270,
+      271,
+      272
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 19358,
+        "signature_keys": 19358,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 908,
+    "group_order": 513,
+    "group_moduli": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index_on_prime_factor": 6,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39,
+      3,
+      39,
+      39
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 36962,
+      "257": 3300
+    },
+    "ordered_tuples_in_scope": 1955859007267989136,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110,
+      216,
+      217,
+      218,
+      135,
+      136,
+      137,
+      270,
+      271,
+      272
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 19358,
+        "pivot_coordinate": 0,
+        "projection_columns": [
+          3,
+          4,
+          6,
+          7,
+          9,
+          10,
+          2,
+          5
+        ],
+        "eligible_unordered_pairs": 25221769,
+        "full_vector_comparisons": 0,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 2444,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      128,
+      128
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 2,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 8,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      3
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 4,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 1932,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      128,
+      128
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 2,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 128,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      3
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 4,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            0,
+            4,
+            500,
+            504,
+            508
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 2444,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 4,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 6,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 40,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      5
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 8,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              493
+            ],
+            [
+              0,
+              497
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            10,
+            14,
+            18,
+            26,
+            30,
+            34,
+            474,
+            478,
+            482,
+            490,
+            494,
+            498,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 1932,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 4,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 6,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 2176,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      5
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 8,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              493
+            ],
+            [
+              0,
+              497
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            436,
+            440,
+            444,
+            448,
+            452,
+            456,
+            460,
+            464,
+            468,
+            472,
+            476,
+            480,
+            484,
+            488,
+            492,
+            496,
+            500,
+            504,
+            508
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 2444,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 8,
+    "orbit_sizes": [
+      1,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 70,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 4904,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 72,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              17
+            ],
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              25
+            ],
+            [
+              0,
+              45
+            ],
+            [
+              0,
+              49
+            ],
+            [
+              0,
+              485
+            ],
+            [
+              0,
+              489
+            ],
+            [
+              0,
+              493
+            ],
+            [
+              0,
+              497
+            ],
+            [
+              0,
+              501
+            ],
+            [
+              0,
+              505
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            6,
+            10,
+            14,
+            18,
+            22,
+            26,
+            30,
+            34,
+            38,
+            42,
+            46,
+            50,
+            54,
+            58,
+            62,
+            66,
+            70,
+            74,
+            90,
+            94,
+            98,
+            458,
+            462,
+            466,
+            470,
+            474,
+            478,
+            482,
+            486,
+            490,
+            494,
+            498,
+            502,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 1932,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 8,
+    "orbit_sizes": [
+      1,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 70,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 24127616,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 72,
+        "distinct_pair_keys": 2627,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 2444,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 16,
+    "orbit_sizes": [
+      1,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 12870,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 165636904,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5,
+      15,
+      45,
+      13,
+      37,
+      23,
+      19,
+      25,
+      43
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 12872,
+        "signature_keys": 12872,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 4,
+    "seed_order": 1932,
+    "group_order": 257,
+    "group_moduli": [
+      257
+    ],
+    "index_on_prime_factor": 16,
+    "orbit_sizes": [
+      1,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 12870,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 27435586616895616,
+    "target_paf_mod512": 120,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5,
+      15,
+      45,
+      13,
+      37,
+      23,
+      19,
+      25,
+      43
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 12872,
+        "pivot_coordinate": 0,
+        "projection_columns": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "eligible_unordered_pairs": 82114099,
+        "full_vector_comparisons": 0,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1420,
+    "group_order": 769,
+    "group_moduli": [
+      769
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      384,
+      384
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 2,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 8,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      7
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 4,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1420,
+    "group_order": 769,
+    "group_moduli": [
+      769
+    ],
+    "index_on_prime_factor": 4,
+    "orbit_sizes": [
+      1,
+      192,
+      192,
+      192,
+      192
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 6,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 40,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 8,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              13
+            ],
+            [
+              0,
+              497
+            ],
+            [
+              0,
+              501
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            6,
+            10,
+            14,
+            18,
+            22,
+            26,
+            482,
+            486,
+            490,
+            494,
+            498,
+            502,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1420,
+    "group_order": 769,
+    "group_moduli": [
+      769
+    ],
+    "index_on_prime_factor": 8,
+    "orbit_sizes": [
+      1,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 70,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 4904,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      7,
+      4,
+      26,
+      2,
+      13
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 72,
+        "signature_keys": 72,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1420,
+    "group_order": 769,
+    "group_moduli": [
+      769
+    ],
+    "index_on_prime_factor": 12,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 1056,
+      "257": 992
+    },
+    "ordered_tuples_in_scope": 2099200,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14,
+      5,
+      13,
+      3,
+      26,
+      6,
+      21
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 2048,
+        "signature_keys": 2048,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 1420,
+    "group_order": 769,
+    "group_moduli": [
+      769
+    ],
+    "index_on_prime_factor": 16,
+    "orbit_sizes": [
+      1,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 12870,
+      "257": 2
+    },
+    "ordered_tuples_in_scope": 165636904,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      23,
+      10,
+      65,
+      2,
+      13,
+      16,
+      35,
+      20,
+      7,
+      4,
+      26,
+      5,
+      53
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 12872,
+        "signature_keys": 12872,
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 908,
+    "group_order": 1025,
+    "group_moduli": [
+      5,
+      5,
+      41
+    ],
+    "index_on_prime_factor": 2,
+    "orbit_sizes": [
+      1,
+      20,
+      20,
+      12,
+      240,
+      240,
+      12,
+      240,
+      240
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 26,
+      "257": 0
+    },
+    "ordered_tuples_in_scope": 676,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      3,
+      41,
+      42,
+      44,
+      205,
+      206,
+      208
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 26,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              21
+            ],
+            [
+              0,
+              25
+            ],
+            [
+              0,
+              373
+            ],
+            [
+              0,
+              377
+            ],
+            [
+              0,
+              437
+            ],
+            [
+              0,
+              441
+            ],
+            [
+              0,
+              469
+            ],
+            [
+              0,
+              473
+            ],
+            [
+              0,
+              485
+            ],
+            [
+              0,
+              489
+            ],
+            [
+              0,
+              509
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            18,
+            22,
+            26,
+            42,
+            46,
+            50,
+            234,
+            238,
+            242,
+            298,
+            302,
+            306,
+            330,
+            334,
+            338,
+            346,
+            350,
+            354,
+            362,
+            366,
+            370,
+            374,
+            378,
+            394,
+            398,
+            402,
+            410,
+            414,
+            418,
+            426,
+            430,
+            434,
+            438,
+            442,
+            446,
+            450,
+            458,
+            462,
+            466,
+            470,
+            474,
+            482,
+            486,
+            490,
+            494,
+            498,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 908,
+    "group_order": 1025,
+    "group_moduli": [
+      5,
+      5,
+      41
+    ],
+    "index_on_prime_factor": 4,
+    "orbit_sizes": [
+      1,
+      10,
+      10,
+      10,
+      10,
+      12,
+      120,
+      120,
+      120,
+      120,
+      12,
+      120,
+      120,
+      120,
+      120
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 842,
+      "257": 112
+    },
+    "ordered_tuples_in_scope": 721508,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      6,
+      2,
+      3,
+      41,
+      42,
+      47,
+      43,
+      44,
+      205,
+      206,
+      211,
+      207,
+      208
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 954,
+        "single_shift_obstruction": {
+          "shift_index": 41,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              0,
+              9
+            ],
+            [
+              0,
+              37
+            ],
+            [
+              0,
+              41
+            ],
+            [
+              0,
+              325
+            ],
+            [
+              0,
+              329
+            ],
+            [
+              0,
+              357
+            ],
+            [
+              0,
+              361
+            ],
+            [
+              0,
+              389
+            ],
+            [
+              0,
+              393
+            ],
+            [
+              0,
+              397
+            ],
+            [
+              0,
+              401
+            ],
+            [
+              0,
+              405
+            ],
+            [
+              0,
+              409
+            ],
+            [
+              0,
+              429
+            ],
+            [
+              0,
+              433
+            ],
+            [
+              0,
+              437
+            ],
+            [
+              0,
+              441
+            ],
+            [
+              0,
+              469
+            ],
+            [
+              0,
+              473
+            ],
+            [
+              0,
+              477
+            ],
+            [
+              0,
+              481
+            ],
+            [
+              0,
+              485
+            ],
+            [
+              0,
+              489
+            ],
+            [
+              0,
+              509
+            ],
+            [
+              1,
+              181
+            ],
+            [
+              1,
+              185
+            ],
+            [
+              1,
+              189
+            ],
+            [
+              1,
+              193
+            ],
+            [
+              1,
+              221
+            ],
+            [
+              1,
+              225
+            ],
+            [
+              1,
+              229
+            ],
+            [
+              1,
+              233
+            ],
+            [
+              1,
+              261
+            ],
+            [
+              1,
+              265
+            ],
+            [
+              1,
+              301
+            ],
+            [
+              1,
+              305
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            6,
+            10,
+            14,
+            18,
+            22,
+            26,
+            34,
+            38,
+            42,
+            46,
+            50,
+            54,
+            58,
+            74,
+            78,
+            82,
+            90,
+            94,
+            98,
+            138,
+            142,
+            146,
+            170,
+            174,
+            178,
+            202,
+            206,
+            210,
+            214,
+            218,
+            222,
+            226,
+            234,
+            238,
+            242,
+            246,
+            250,
+            254,
+            258,
+            266,
+            270,
+            274,
+            278,
+            282,
+            286,
+            290,
+            294,
+            298,
+            302,
+            306,
+            310,
+            314,
+            318,
+            322,
+            326,
+            330,
+            334,
+            338,
+            346,
+            350,
+            354,
+            358,
+            362,
+            366,
+            370,
+            374,
+            378,
+            382,
+            386,
+            390,
+            394,
+            398,
+            402,
+            406,
+            410,
+            414,
+            418,
+            422,
+            426,
+            430,
+            434,
+            438,
+            442,
+            446,
+            450,
+            454,
+            458,
+            462,
+            466,
+            470,
+            474,
+            478,
+            482,
+            486,
+            490,
+            494,
+            498,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "rank": 2,
+    "seed_order": 396,
+    "group_order": 1281,
+    "group_moduli": [
+      3,
+      7,
+      61
+    ],
+    "index_on_prime_factor": 1,
+    "orbit_sizes": [
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180
+    ],
+    "row_sum_condition": "each sum is 1 mod 256, with even many sums 257 mod 512",
+    "masks_by_sum_mod512": {
+      "1": 240,
+      "257": 652
+    },
+    "ordered_tuples_in_scope": 482704,
+    "target_paf_mod512": 118,
+    "shift_representatives": [
+      1,
+      61,
+      62,
+      183,
+      184,
+      427,
+      428,
+      488,
+      489,
+      610,
+      611,
+      854,
+      855,
+      915,
+      916,
+      1037,
+      1038
+    ],
+    "subsearches": [
+      {
+        "unique_signatures": 150,
+        "single_shift_obstruction": {
+          "shift_index": 1,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              213
+            ],
+            [
+              0,
+              225
+            ],
+            [
+              0,
+              229
+            ],
+            [
+              0,
+              233
+            ],
+            [
+              1,
+              173
+            ],
+            [
+              1,
+              177
+            ],
+            [
+              1,
+              181
+            ],
+            [
+              1,
+              185
+            ],
+            [
+              1,
+              197
+            ],
+            [
+              1,
+              201
+            ],
+            [
+              1,
+              205
+            ],
+            [
+              1,
+              209
+            ],
+            [
+              1,
+              253
+            ],
+            [
+              1,
+              257
+            ]
+          ],
+          "attainable_paf_residues_with_even_parity": [
+            2,
+            346,
+            350,
+            354,
+            358,
+            362,
+            366,
+            370,
+            374,
+            378,
+            382,
+            386,
+            390,
+            394,
+            398,
+            402,
+            406,
+            410,
+            414,
+            418,
+            426,
+            430,
+            434,
+            438,
+            442,
+            446,
+            450,
+            454,
+            458,
+            462,
+            466,
+            506,
+            510
+          ]
+        },
+        "complete": true
+      }
+    ],
+    "status": "EXCLUDED"
+  }
+]

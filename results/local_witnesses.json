@@ -1,0 +1,37 @@
+{
+  "116": {
+    "status": "verified_exact",
+    "source": "results/controls.json",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "matrix_sha256": "f5b699b515793c8b9436769df3e7a708c001f27f781c3f04860a79bd2243d451"
+  },
+  "628": {
+    "status": "verified_exact",
+    "source": "results/controls.json",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "matrix_sha256": "4ff74cea2bb211646b058c018a288ca12fd60c2ca93b7294985ca2e079be140e"
+  },
+  "1652": {
+    "status": "verified_exact",
+    "source": "results/controls.json",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "matrix_sha256": "f89519ff308235ae8d25692ff798ca368e42139408e2c6cb5300b0add29cdc7a"
+  },
+  "2396": {
+    "status": "verified_exact",
+    "source": "results/controls.json",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "matrix_sha256": "d095e0205c5ea7b456aae2dff14dd141178a16f5f4f252d6b3fca2537717372f"
+  },
+  "2676": {
+    "status": "verified_mod512_two_sided",
+    "source": "results/controls.json",
+    "rows_gcd": 512,
+    "columns_gcd": 512,
+    "matrix_sha256": "8fa1674c816505397f55e9f1f009259aae47f3ef9f21a7ea0ffd9dcbb89262b6"
+  }
+}

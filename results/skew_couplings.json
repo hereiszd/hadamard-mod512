@@ -1,0 +1,171 @@
+[
+  {
+    "b": 204,
+    "d": 1,
+    "q": 67,
+    "group_moduli": [
+      3,
+      17
+    ],
+    "certificate": "data/sources/skew/generated_204.json",
+    "certificate_sha256": "f9628180f46c9ab18db85ad2de2bfa4d1891f4d4c47135bce457a118aa70e402",
+    "matrix_sha256": "81bc330d96d5b5fde8c58daa2a182c657cd28c75ca4cc7384093ce645d1beec7",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 50,
+    "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/skew/PALEY_SKEW.md"
+  },
+  {
+    "b": 220,
+    "d": 1,
+    "q": 109,
+    "group_moduli": [
+      55
+    ],
+    "certificate": "data/sources/skew/sage_220.json",
+    "certificate_sha256": "04e2167194110d8270aca7923e6a381e6c01aefc621764de974b4a569dc0637e",
+    "matrix_sha256": "c0e174b896edd5412c1354a5e2baca47f902a0e817b261c88a9cf5c50ad9787a",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 54,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/matrices/hadamard_matrix.py#L3086"
+  },
+  {
+    "b": 268,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      67
+    ],
+    "certificate": "data/sources/skew/sage_268.json",
+    "certificate_sha256": "a0da5ce05c24b3cd1e1c31a8bd65ed109753a881fddd435d507642c5fe4f4cce",
+    "matrix_sha256": "7583890a53db659c0b9e8821de12c9bde80022e353a6cdb43d393028f9e4655c",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 66,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 276,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      69
+    ],
+    "certificate": "data/sources/skew/sage_276.json",
+    "certificate_sha256": "0e8bce298db3c6b9afe2532849fd8210fd17edb5c4da234c8ab4f27fc8f1af0d",
+    "matrix_sha256": "6a785bc5ab71da256d122a9ff0aeeb36f3ba53531fe2a56f9c6d924599c4844f",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 68,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/matrices/hadamard_matrix.py#L3297"
+  },
+  {
+    "b": 292,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      73
+    ],
+    "certificate": "data/sources/skew/sage_292.json",
+    "certificate_sha256": "a747c2a414674989ba8f9df46b8fefbd0a596d8278c5345b953d0a6a4dacd76c",
+    "matrix_sha256": "298fbb02703675b0d4d2b50460e42ac0426e533deb2dc028715449b854016fda",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 72,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 300,
+    "d": 1,
+    "q": 149,
+    "group_moduli": [
+      75
+    ],
+    "certificate": "data/sources/skew/sage_300.json",
+    "certificate_sha256": "608afdd7e14a489ef6d7b2875012c2d6411d0ac2bc486edacb0ffdc3d5f5f51b",
+    "matrix_sha256": "491181e95212750dfbe15e898f031ed3b8ce435a95a36765a4c43773b3dbcfaa",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 74,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/matrices/hadamard_matrix.py#L3086"
+  },
+  {
+    "b": 372,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      93
+    ],
+    "certificate": "data/sources/skew/sage_372.json",
+    "certificate_sha256": "07407c05883a8e694f75eb3382e84d84e82e589bfa35eab629eec60a01305d7d",
+    "matrix_sha256": "eaea454c4f4ce96bd8717cfa72dd4d6acd1ee457f0970b6245868fb69d63465f",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 92,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 388,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      97
+    ],
+    "certificate": "data/sources/skew/sage_388.json",
+    "certificate_sha256": "d6c9bf47a6edc1d1bf8124086a7f87c58f7984d3b3a471379dcf36d09d884e43",
+    "matrix_sha256": "a5915b13c6aeff38714b493b6f9657f2839b93a52e82669a4bdf4b3c6447a573",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 96,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 412,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      103
+    ],
+    "certificate": "data/sources/skew/sage_412.json",
+    "certificate_sha256": "e309404bf284dfa6374eb99c5d78562a71062e848d22db571d13f40c7af12e0d",
+    "matrix_sha256": "362b4110412947b31d82b785a85a57becb833e784186a34c064e44783ca0140e",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 102,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 452,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      113
+    ],
+    "certificate": "data/sources/skew/sage_452.json",
+    "certificate_sha256": "25eb6928537e43b495de37145d0cf4dedc17de1da2375fe464e65a73103e07fc",
+    "matrix_sha256": "c641ca6c8a8433a5fe41bb280cb054dc2894f2a9402820f4c05ce3ee414f3749",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 112,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 484,
+    "d": 1,
+    "q": null,
+    "group_moduli": [
+      121
+    ],
+    "certificate": "data/sources/skew/sage_484.json",
+    "certificate_sha256": "5c4d6b1f2ff63cd0e19c1abd28d9254026c45f817af2b96c96c70a028c751186",
+    "matrix_sha256": "0e03d1237e68c2b5b3654d73da29a5d055c011d15502863d2e1670d582254609",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 120,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/combinat/designs/difference_family.py#L2493"
+  },
+  {
+    "b": 996,
+    "d": 1,
+    "q": 331,
+    "group_moduli": [
+      249
+    ],
+    "certificate": "data/sources/skew/skew_996.json",
+    "certificate_sha256": "0c546afaa2e7981a4a3d0ed2cdc4644c6336becea9c5fd69b7dbc2bfb6a01efa",
+    "matrix_sha256": "ef8fcb9dd1505c7dbb597d3437657e277e42a0b213f6d46666bf504b4bb7f54f",
+    "explicit_coupling_checked": true,
+    "nonzero_shifts_checked": 248,
+    "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/skew/996/certificate.json"
+  }
+]

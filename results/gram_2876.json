@@ -1,0 +1,14 @@
+{
+  "order": 2876,
+  "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0",
+  "rows": {
+    "gcd": 256,
+    "bad_pairs_mod512": 525312,
+    "gram_entries_checked": 8271376
+  },
+  "columns": {
+    "gcd": 256,
+    "bad_pairs_mod512": 525312,
+    "gram_entries_checked": 8271376
+  }
+}

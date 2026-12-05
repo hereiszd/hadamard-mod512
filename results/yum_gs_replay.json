@@ -1,0 +1,487 @@
+{
+  "3788": {
+    "order": 3788,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 3788)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/3788.json",
+    "certificate_sha256": "a92b3a8d370408acc948b1c9b28752bbbb96776960e3853a1e72163f79d36d85",
+    "group_lengths": [
+      947
+    ],
+    "word_sums": [
+      [
+        517,
+        -171,
+        -429,
+        87
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      512
+    ],
+    "nonzero_shifts_checked": 946,
+    "group_pairs_checked": 0,
+    "rows_gcd": 512,
+    "columns_gcd": 512
+  },
+  "9148": {
+    "order": 9148,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 9148)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/9148.json",
+    "certificate_sha256": "6c8530e8b9bb5996309fc8f8aa3e293e0b67871fcb73cacf57cd837223299230",
+    "group_lengths": [
+      2287
+    ],
+    "word_sums": [
+      [
+        -2031,
+        1017,
+        -507,
+        1271
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      3072
+    ],
+    "nonzero_shifts_checked": 2286,
+    "group_pairs_checked": 0,
+    "rows_gcd": 3072,
+    "columns_gcd": 3072
+  },
+  "10732": {
+    "order": 10732,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 10732)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/10732.json",
+    "certificate_sha256": "c95d72bb35db1c138ce484a4d2b30767e3c565bc4e2651acef2d2ed538d49908",
+    "group_lengths": [
+      2683
+    ],
+    "word_sums": [
+      [
+        -297,
+        299,
+        1491,
+        597
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      1024
+    ],
+    "nonzero_shifts_checked": 2682,
+    "group_pairs_checked": 0,
+    "rows_gcd": 1024,
+    "columns_gcd": 1024
+  },
+  "11708": {
+    "order": 11708,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 11708)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/11708.json",
+    "certificate_sha256": "7a305d8385cd79383b93758548ab8804115ed118f864e9dc635ca905038606d6",
+    "group_lengths": [
+      293,
+      439,
+      439,
+      439,
+      439,
+      439,
+      439
+    ],
+    "word_sums": [
+      [
+        -293,
+        -293,
+        -145,
+        145
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ],
+      [
+        -147,
+        -147,
+        1,
+        291
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      11264,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240,
+      10240
+    ],
+    "nonzero_shifts_checked": 2920,
+    "group_pairs_checked": 21
+  },
+  "12468": {
+    "order": 12468,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 12468)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/12468.json",
+    "certificate_sha256": "718a45eeacd64159ff8a6b487cbdd03e0a6c9cfb5e83535dc6174d4074c18f11",
+    "group_lengths": [
+      3117
+    ],
+    "word_sums": [
+      [
+        3,
+        -1037,
+        1,
+        -1
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      1024
+    ],
+    "nonzero_shifts_checked": 3116,
+    "group_pairs_checked": 0,
+    "rows_gcd": 1024,
+    "columns_gcd": 1024
+  },
+  "13548": {
+    "order": 13548,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 13548)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/13548.json",
+    "certificate_sha256": "7420132b1a9a884aa8e23c0cbc45a0bd6f45991e05317f439b38220b795608f3",
+    "group_lengths": [
+      3387
+    ],
+    "word_sums": [
+      [
+        1131,
+        -1127,
+        -2255,
+        -2255
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      11264
+    ],
+    "nonzero_shifts_checked": 3386,
+    "group_pairs_checked": 0,
+    "rows_gcd": 11264,
+    "columns_gcd": 11264
+  },
+  "14068": {
+    "order": 14068,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 14068)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/14068.json",
+    "certificate_sha256": "cb4695849d74c7caeb71716a46d0554671a40bccad2a16e7909fd0ede1f580a8",
+    "group_lengths": [
+      3517
+    ],
+    "word_sums": [
+      [
+        1173,
+        1173,
+        1173,
+        -1757
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      2048
+    ],
+    "nonzero_shifts_checked": 3516,
+    "group_pairs_checked": 0,
+    "rows_gcd": 2048,
+    "columns_gcd": 2048
+  },
+  "15828": {
+    "order": 15828,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 15828)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/15828.json",
+    "certificate_sha256": "c6bb04447412b80e0a95b3dfe3098b26aa70eef1b510c574235712c126b25e02",
+    "group_lengths": [
+      3957
+    ],
+    "word_sums": [
+      [
+        1321,
+        -1319,
+        -2635,
+        -1317
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      9216
+    ],
+    "nonzero_shifts_checked": 3956,
+    "group_pairs_checked": 0,
+    "rows_gcd": 9216,
+    "columns_gcd": 9216
+  },
+  "15852": {
+    "order": 15852,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 15852)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/15852.json",
+    "certificate_sha256": "1e2ec41f9fae7e98fbe35b76849bd60717286510faf00ec83c353959184604be",
+    "group_lengths": [
+      3963
+    ],
+    "word_sums": [
+      [
+        439,
+        -439,
+        439,
+        -3957
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      12288
+    ],
+    "nonzero_shifts_checked": 3962,
+    "group_pairs_checked": 0,
+    "rows_gcd": 12288,
+    "columns_gcd": 12288
+  },
+  "17084": {
+    "order": 17084,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 17084)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/17084.json",
+    "certificate_sha256": "7dc600959cf36837c8cdeb3f9c6be8cf686408eac896b40fe21b4c621e3dd726",
+    "group_lengths": [
+      4271
+    ],
+    "word_sums": [
+      [
+        1,
+        4269,
+        4269,
+        4269
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      12800
+    ],
+    "nonzero_shifts_checked": 4270,
+    "group_pairs_checked": 0,
+    "rows_gcd": 12800,
+    "columns_gcd": 12800
+  },
+  "17844": {
+    "order": 17844,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 17844)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/17844.json",
+    "certificate_sha256": "e99c2ee46b03c98156bceb2cdf2a8afbf4cb77600526374c8f8b6b75a7b70641",
+    "group_lengths": [
+      4461
+    ],
+    "word_sums": [
+      [
+        1489,
+        -1487,
+        -2971,
+        -2971
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      14848
+    ],
+    "nonzero_shifts_checked": 4460,
+    "group_pairs_checked": 0,
+    "rows_gcd": 14848,
+    "columns_gcd": 14848
+  },
+  "19132": {
+    "order": 19132,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 19132)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/19132.json",
+    "certificate_sha256": "a380e89ba1d3cf917e5f93edcf56e75c407df00011f8b7833f703d362fc00a05",
+    "group_lengths": [
+      4783
+    ],
+    "word_sums": [
+      [
+        1,
+        4781,
+        4781,
+        4781
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      14336
+    ],
+    "nonzero_shifts_checked": 4782,
+    "group_pairs_checked": 0,
+    "rows_gcd": 14336,
+    "columns_gcd": 14336
+  },
+  "20660": {
+    "order": 20660,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 20660)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/20660.json",
+    "certificate_sha256": "c4931d11d05c506f9037505d358a1bd7dd5723a31ccb9324195b0534185d78e4",
+    "group_lengths": [
+      5165
+    ],
+    "word_sums": [
+      [
+        1033,
+        -3,
+        1033,
+        -3
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      2048
+    ],
+    "nonzero_shifts_checked": 5164,
+    "group_pairs_checked": 0,
+    "rows_gcd": 2048,
+    "columns_gcd": 2048
+  },
+  "21428": {
+    "order": 21428,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 21428)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/21428.json",
+    "certificate_sha256": "bf3a9cb7bec49e8b4adf465a39b5c6d9610bee981a5865c4f79df07096028c58",
+    "group_lengths": [
+      5357
+    ],
+    "word_sums": [
+      [
+        5347,
+        4375,
+        2431,
+        -475
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      512
+    ],
+    "nonzero_shifts_checked": 5356,
+    "group_pairs_checked": 0,
+    "rows_gcd": 512,
+    "columns_gcd": 512
+  },
+  "25324": {
+    "order": 25324,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 25324)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/25324.json",
+    "certificate_sha256": "dfe90bdc7d0c5c671d0eacd1f987b734b2e067c8b6916593f24c6abaedc81df3",
+    "group_lengths": [
+      2095,
+      2095,
+      2141
+    ],
+    "word_sums": [
+      [
+        -1,
+        1,
+        -1675,
+        -2095
+      ],
+      [
+        -1,
+        1,
+        -1675,
+        -2095
+      ],
+      [
+        1069,
+        1071,
+        -2141,
+        -1
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      512,
+      512,
+      19968
+    ],
+    "nonzero_shifts_checked": 6328,
+    "group_pairs_checked": 3
+  },
+  "29676": {
+    "order": 29676,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 29676)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/29676.json",
+    "certificate_sha256": "48080251aef6e48a8bf95363fd93b48733b9f5f6dfd2577b9bfda31636c3c9a8",
+    "group_lengths": [
+      7419
+    ],
+    "word_sums": [
+      [
+        823,
+        -823,
+        823,
+        -7413
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      23040
+    ],
+    "nonzero_shifts_checked": 7418,
+    "group_pairs_checked": 0,
+    "rows_gcd": 23040,
+    "columns_gcd": 23040
+  },
+  "41196": {
+    "order": 41196,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_gs_replay.json (order 41196)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/data/words/41196.json",
+    "certificate_sha256": "cc3212b886a543926b881ebab0fe536112a8f79660b3b428d734f9d1b1b5465c",
+    "group_lengths": [
+      10299
+    ],
+    "word_sums": [
+      [
+        3435,
+        -3431,
+        -6863,
+        -6863
+      ]
+    ],
+    "within_group_off_diagonal_gcds": [
+      34304
+    ],
+    "nonzero_shifts_checked": 10298,
+    "group_pairs_checked": 0,
+    "rows_gcd": 34304,
+    "columns_gcd": 34304
+  }
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "b": 66,
+    "d": 2,
+    "explicit_coupling_checked": true,
+    "source": "https://github.com/sagemath/sage/blob/8c9249af83a5625d04deba682e7771ba2937b55c/src/sage/graphs/generators/smallgraphs.py#L3418",
+    "certificate": "data/sources/conference/gritsenko_66.json",
+    "certificate_sha256": "9f5c809a4b340b8046d287de9ecf4aed72bc546f1b01a6864136c31b1ce0412a",
+    "conference_sha256": "da1091c504f8d4a3edea61ed6bd082f34df05b2552432da48f1a6a31f7d553a4"
+  },
+  {
+    "b": 86,
+    "d": 2,
+    "explicit_coupling_checked": true,
+    "source": "https://arxiv.org/html/2610.08893v1#S2",
+    "certificate": "data/sources/conference/verma_86.json",
+    "certificate_sha256": "94b592c9f669c8591799ee4d4eee67258057029a34d6ac65a9eb3ff6439dc6ab",
+    "conference_sha256": "09a0ea2fccf21c7db92f2cff962ea167d7cd4d712ec047d95c1095a0d898caae"
+  },
+  {
+    "b": 118,
+    "d": 2,
+    "explicit_coupling_checked": true,
+    "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/symmetric/940/certificate.json",
+    "certificate": "data/sources/conference/propus_940.json",
+    "certificate_sha256": "a91c8ba84a6191f53038acd3f7ec39de59ed9664597894e24787f5722854edcb",
+    "conference_sha256": "fab877d365537bcdcb49bbd40d96e4f2da8c4e0c9bf288c32ba81c9e71358488"
+  }
+]

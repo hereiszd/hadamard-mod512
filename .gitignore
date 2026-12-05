@@ -1,0 +1,9 @@
+/AGENTS.md
+/skills/
+/data/sources/math74/*.png
+/data/sources/math74/*.tmp
+__pycache__/
+.venv/
+.venv-*/
+*.pyc
+*.tmp

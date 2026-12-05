@@ -1,0 +1,21 @@
+{
+  "order": 2876,
+  "seed_order": 828,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "rank": 4,
+  "inner_fibres": "zero, quadratic residues, quadratic nonresidues",
+  "outer_symmetry": "free",
+  "one_uniform_word": false,
+  "outer_norm_sector": 0,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 840.6976601,
+  "branches": 205026,
+  "conflicts": 116025,
+  "seconds_limit": 840.0,
+  "workers": 7
+}

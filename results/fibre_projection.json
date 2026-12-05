@@ -1,0 +1,464 @@
+[
+  {
+    "order": 2876,
+    "seed_order": 1852,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      198,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 637,
+    "complementary_half_rank_signatures": 0,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "seed_order": 1932,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      118,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 637,
+    "complementary_half_rank_signatures": 0,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "seed_order": 1980,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      70,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 637,
+    "complementary_half_rank_signatures": 0,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2876,
+    "seed_order": 828,
+    "rank": 4,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      200,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 11885,
+    "complementary_half_rank_signatures": 348,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2956,
+    "seed_order": 908,
+    "rank": 4,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      120,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 11885,
+    "complementary_half_rank_signatures": 1028,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 956,
+    "rank": 4,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "moment_target": [
+      72,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 2634,
+    "one_word_signatures": 637,
+    "half_rank_signatures": 11885,
+    "complementary_half_rank_signatures": 390,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2876,
+    "seed_order": 1852,
+    "rank": 2,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      198,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 3055,
+    "complementary_half_rank_signatures": 226,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2956,
+    "seed_order": 1932,
+    "rank": 2,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      118,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 3055,
+    "complementary_half_rank_signatures": 368,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 1980,
+    "rank": 2,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      70,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 3055,
+    "complementary_half_rank_signatures": 20,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2876,
+    "seed_order": 828,
+    "rank": 4,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      200,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 51539,
+    "complementary_half_rank_signatures": 42726,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2956,
+    "seed_order": 908,
+    "rank": 4,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      120,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 51539,
+    "complementary_half_rank_signatures": 43168,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 956,
+    "rank": 4,
+    "outer_size": 27,
+    "quadratic_fibre_field_size": 19,
+    "moment_target": [
+      72,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 16422,
+    "one_word_signatures": 3055,
+    "half_rank_signatures": 51539,
+    "complementary_half_rank_signatures": 39704,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2876,
+    "seed_order": 828,
+    "rank": 2,
+    "outer_size": 25,
+    "quadratic_fibre_field_size": 41,
+    "moment_target": [
+      198,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 10206,
+    "one_word_signatures": 2527,
+    "half_rank_signatures": 2527,
+    "complementary_half_rank_signatures": 128,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2956,
+    "seed_order": 908,
+    "rank": 2,
+    "outer_size": 25,
+    "quadratic_fibre_field_size": 41,
+    "moment_target": [
+      118,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 10206,
+    "one_word_signatures": 2527,
+    "half_rank_signatures": 2527,
+    "complementary_half_rank_signatures": 128,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 956,
+    "rank": 2,
+    "outer_size": 25,
+    "quadratic_fibre_field_size": 41,
+    "moment_target": [
+      70,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 10206,
+    "one_word_signatures": 2527,
+    "half_rank_signatures": 2527,
+    "complementary_half_rank_signatures": 32,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2876,
+    "seed_order": 828,
+    "rank": 2,
+    "outer_size": 41,
+    "quadratic_fibre_field_size": 25,
+    "moment_target": [
+      198,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 157728,
+    "one_word_signatures": 18290,
+    "half_rank_signatures": 18290,
+    "complementary_half_rank_signatures": 4596,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2956,
+    "seed_order": 908,
+    "rank": 2,
+    "outer_size": 41,
+    "quadratic_fibre_field_size": 25,
+    "moment_target": [
+      118,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 157728,
+    "one_word_signatures": 18290,
+    "half_rank_signatures": 18290,
+    "complementary_half_rank_signatures": 3012,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 956,
+    "rank": 2,
+    "outer_size": 41,
+    "quadratic_fibre_field_size": 25,
+    "moment_target": [
+      70,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 157728,
+    "one_word_signatures": 18290,
+    "half_rank_signatures": 18290,
+    "complementary_half_rank_signatures": 3490,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 2876,
+    "seed_order": 316,
+    "rank": 2,
+    "outer_size": 21,
+    "quadratic_fibre_field_size": 61,
+    "moment_target": [
+      198,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 4326,
+    "one_word_signatures": 1192,
+    "half_rank_signatures": 1192,
+    "complementary_half_rank_signatures": 0,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "seed_order": 396,
+    "rank": 2,
+    "outer_size": 21,
+    "quadratic_fibre_field_size": 61,
+    "moment_target": [
+      118,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 4326,
+    "one_word_signatures": 1192,
+    "half_rank_signatures": 1192,
+    "complementary_half_rank_signatures": 62,
+    "status": "UNDECIDED_BY_PROJECTION"
+  },
+  {
+    "order": 3004,
+    "seed_order": 444,
+    "rank": 2,
+    "outer_size": 21,
+    "quadratic_fibre_field_size": 61,
+    "moment_target": [
+      70,
+      0,
+      0
+    ],
+    "moment_moduli": [
+      512,
+      1024,
+      2
+    ],
+    "one_word_profiles": 4326,
+    "one_word_signatures": 1192,
+    "half_rank_signatures": 1192,
+    "complementary_half_rank_signatures": 0,
+    "status": "EXCLUDED"
+  }
+]

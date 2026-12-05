@@ -1,0 +1,183 @@
+{
+  "10172": {
+    "order": 10172,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 10172)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/patch_candidates.json",
+    "certificate_sha256": "8931ee1fdc15e5d57e83e49f85330aeef1fca4db0230a0dec05b1a20751c5221",
+    "construction": "rank-2 inflation",
+    "seed_order": 4028,
+    "group_moduli": [
+      7,
+      439
+    ],
+    "masks": [
+      510,
+      58
+    ],
+    "word_sums": [
+      -3071,
+      1
+    ],
+    "nonzero_shifts_checked": 3072,
+    "paf_histogram": {
+      "5702": 438,
+      "2630": 2634
+    }
+  },
+  "14284": {
+    "order": 14284,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 14284)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/patch_candidates.json",
+    "certificate_sha256": "8931ee1fdc15e5d57e83e49f85330aeef1fca4db0230a0dec05b1a20751c5221",
+    "construction": "rank-4 inflation",
+    "seed_order": 1996,
+    "group_moduli": [
+      7,
+      439
+    ],
+    "masks": [
+      58,
+      154,
+      510,
+      154
+    ],
+    "word_sums": [
+      1,
+      1,
+      -3071,
+      1
+    ],
+    "nonzero_shifts_checked": 3072,
+    "paf_histogram": {
+      "5688": 438,
+      "2616": 2628,
+      "8760": 6
+    }
+  },
+  "16316": {
+    "order": 16316,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 16316)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/patch_candidates.json",
+    "certificate_sha256": "8931ee1fdc15e5d57e83e49f85330aeef1fca4db0230a0dec05b1a20751c5221",
+    "construction": "rank-4 inflation",
+    "seed_order": 4028,
+    "group_moduli": [
+      7,
+      439
+    ],
+    "masks": [
+      0,
+      58,
+      0,
+      510
+    ],
+    "word_sums": [
+      3073,
+      1,
+      3073,
+      -3071
+    ],
+    "nonzero_shifts_checked": 3072,
+    "paf_histogram": {
+      "11848": 438,
+      "8776": 2634
+    }
+  },
+  "29164": {
+    "order": 29164,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 29164)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/patch_candidates.json",
+    "certificate_sha256": "8931ee1fdc15e5d57e83e49f85330aeef1fca4db0230a0dec05b1a20751c5221",
+    "construction": "rank-4 inflation",
+    "seed_order": 12780,
+    "group_moduli": [
+      17,
+      241
+    ],
+    "masks": [
+      510,
+      452,
+      510,
+      58
+    ],
+    "word_sums": [
+      -4095,
+      1,
+      -4095,
+      1
+    ],
+    "nonzero_shifts_checked": 4096,
+    "paf_histogram": {
+      "15896": 240,
+      "7704": 3856
+    }
+  },
+  "29420": {
+    "order": 29420,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 29420)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/patch_candidates.json",
+    "certificate_sha256": "8931ee1fdc15e5d57e83e49f85330aeef1fca4db0230a0dec05b1a20751c5221",
+    "construction": "rank-4 inflation",
+    "seed_order": 10988,
+    "group_moduli": [
+      11,
+      419
+    ],
+    "masks": [
+      58,
+      58,
+      0,
+      58
+    ],
+    "word_sums": [
+      1,
+      1,
+      4609,
+      1
+    ],
+    "nonzero_shifts_checked": 4608,
+    "paf_histogram": {
+      "17176": 418,
+      "3352": 4190
+    }
+  },
+  "19148": {
+    "order": 19148,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 19148)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/lean/Hadamard256Infl/R2/B19148.lean",
+    "certificate_sha256": "61a65340b7f5bb386424107f23f835b573f04698fd5cc70d2b678bb2909e6a90",
+    "construction": "bordered GS",
+    "group_moduli": [
+      4786
+    ],
+    "word_sums": [
+      2,
+      0,
+      0,
+      0
+    ],
+    "nonzero_shifts_checked": 4785
+  },
+  "11516": {
+    "order": 11516,
+    "status": "verified_mod512_two_sided",
+    "source": "results/yum_inflation_replay.json (order 11516)",
+    "certificate_source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/infl_export/cp_11516.json",
+    "certificate_sha256": "0c8740df5be76d79cec39e28794129ba3c181684a1d9419c0b010c58524d63b1",
+    "construction": "rank-8 developed inflation",
+    "seed_order": 3324,
+    "group_moduli": [
+      5,
+      5,
+      41
+    ],
+    "row_and_column_local_congruences": 131200,
+    "row_and_column_cross_gram_checked": true
+  }
+}

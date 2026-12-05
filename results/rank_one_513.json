@@ -1,0 +1,179 @@
+{
+  "patch_order": 513,
+  "hypothesis": "two-sided rank-one inflation of a two-sided seed",
+  "admissible_residues": [
+    4,
+    20,
+    28,
+    172
+  ],
+  "excluded_residues": [
+    12,
+    36,
+    44,
+    52,
+    60,
+    68,
+    76,
+    84,
+    92,
+    100,
+    108,
+    116,
+    124,
+    132,
+    140,
+    148,
+    156,
+    164,
+    180,
+    188,
+    196,
+    204,
+    212,
+    220,
+    228,
+    236,
+    244,
+    252,
+    260,
+    268,
+    276,
+    284,
+    292,
+    300,
+    308,
+    316,
+    324,
+    332,
+    340,
+    348,
+    356,
+    364,
+    372,
+    380,
+    388,
+    396,
+    404,
+    412,
+    420,
+    428,
+    436,
+    444,
+    452,
+    460,
+    468,
+    476,
+    484,
+    492,
+    500,
+    508
+  ],
+  "proof": "OVERNIGHT_2026-12-06.md",
+  "positive_controls": [
+    {
+      "residue": 4,
+      "outer_core": 171,
+      "inner_core": 3,
+      "full_matrix": {
+        "order": 516,
+        "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+        "sha256_packed_rows": "a4db76176b49424f12083de30daba12611cd2c2d81186173a3d403b1443bc6cc",
+        "rows": {
+          "pairs_checked": 132870,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        },
+        "columns": {
+          "pairs_checked": 132870,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        }
+      }
+    },
+    {
+      "residue": 20,
+      "outer_core": 27,
+      "inner_core": 19,
+      "full_matrix": {
+        "order": 532,
+        "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+        "sha256_packed_rows": "4ffd4fbb23f06ecf554fcb61d0351732c4e504580189a14898e57fc1dc75d780",
+        "rows": {
+          "pairs_checked": 141246,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        },
+        "columns": {
+          "pairs_checked": 141246,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        }
+      }
+    },
+    {
+      "residue": 28,
+      "outer_core": 19,
+      "inner_core": 27,
+      "full_matrix": {
+        "order": 540,
+        "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+        "sha256_packed_rows": "1f9fd55bec4c9dc1bd8aea2379445d502545deacfef0a83cc0fbbf5b6a978f15",
+        "rows": {
+          "pairs_checked": 145530,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        },
+        "columns": {
+          "pairs_checked": 145530,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        }
+      }
+    },
+    {
+      "residue": 172,
+      "outer_core": 3,
+      "inner_core": 171,
+      "full_matrix": {
+        "order": 684,
+        "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+        "sha256_packed_rows": "166df4107d293e12cedeccda8f03a5b2d6e1b57612be8ec5511baff6b474a9ec",
+        "rows": {
+          "pairs_checked": 233586,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        },
+        "columns": {
+          "pairs_checked": 233586,
+          "gcd": 512,
+          "max_abs_off_diagonal": 512,
+          "mod512": true,
+          "bad_pairs_mod512": 0,
+          "first_failure_mod512": null
+        }
+      }
+    }
+  ]
+}

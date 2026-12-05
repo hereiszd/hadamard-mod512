@@ -1,0 +1,209 @@
+{
+  "order": 3004,
+  "seed_order": 1980,
+  "rank": 8,
+  "group_moduli": [
+    3,
+    43
+  ],
+  "formula": "4 PAF(W) + 3 PAF(V) + PAF(Z), V and Z symmetric",
+  "orbit_sizes": [
+    1,
+    21,
+    21,
+    1,
+    21,
+    21,
+    1,
+    21,
+    21
+  ],
+  "nonzero_shift_representatives": [
+    1,
+    2,
+    43,
+    44,
+    45,
+    86,
+    87,
+    88
+  ],
+  "target_mod512": 76,
+  "unrestricted_W_masks": 512,
+  "symmetric_masks": 32,
+  "ordered_triples_in_scope": 524288,
+  "passing_mod512_patch_paf": 0,
+  "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/kit256/r6/dyadic_verified.json",
+  "published_masks": [
+    23,
+    510,
+    0
+  ],
+  "published_weighted_paf_at_representatives": [
+    844,
+    844,
+    332,
+    332,
+    332,
+    332,
+    332,
+    332
+  ],
+  "published_reconstruction": {
+    "order": 3004,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "5f363607c83c2cb1cd4f3eedee84571684755296fbf136a3b2b85540e6f15fea",
+    "rows": {
+      "pairs_checked": 4510506,
+      "gcd": 256,
+      "max_abs_off_diagonal": 2816,
+      "mod512": false,
+      "bad_pairs_mod512": 2059920,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 2816
+      }
+    },
+    "columns": {
+      "pairs_checked": 4510506,
+      "gcd": 256,
+      "max_abs_off_diagonal": 2816,
+      "mod512": false,
+      "bad_pairs_mod512": 2055760,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 2816
+      }
+    }
+  },
+  "seed_corner": {
+    "input_columns_zero_based": [
+      0,
+      13,
+      23,
+      85,
+      201,
+      245,
+      105,
+      303
+    ],
+    "leading_row_signs": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "leading_column_signs_after_row0_normalization": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "p257_additional_cases": [
+    {
+      "order": 2876,
+      "seed_order": 828,
+      "group_order": 257,
+      "rank": 8,
+      "index": 2,
+      "target_mod512": 204,
+      "ordered_triples_in_scope": 512,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 2956,
+      "seed_order": 908,
+      "group_order": 257,
+      "rank": 8,
+      "index": 2,
+      "target_mod512": 124,
+      "ordered_triples_in_scope": 512,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 3004,
+      "seed_order": 956,
+      "group_order": 257,
+      "rank": 8,
+      "index": 2,
+      "target_mod512": 76,
+      "ordered_triples_in_scope": 512,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 2876,
+      "seed_order": 828,
+      "group_order": 257,
+      "rank": 8,
+      "index": 4,
+      "target_mod512": 204,
+      "ordered_triples_in_scope": 32768,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 2956,
+      "seed_order": 908,
+      "group_order": 257,
+      "rank": 8,
+      "index": 4,
+      "target_mod512": 124,
+      "ordered_triples_in_scope": 32768,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 3004,
+      "seed_order": 956,
+      "group_order": 257,
+      "rank": 8,
+      "index": 4,
+      "target_mod512": 76,
+      "ordered_triples_in_scope": 32768,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 2876,
+      "seed_order": 828,
+      "group_order": 257,
+      "rank": 8,
+      "index": 8,
+      "target_mod512": 204,
+      "ordered_triples_in_scope": 134217728,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 2956,
+      "seed_order": 908,
+      "group_order": 257,
+      "rank": 8,
+      "index": 8,
+      "target_mod512": 124,
+      "ordered_triples_in_scope": 134217728,
+      "passing_mod512_patch_paf": 0
+    },
+    {
+      "order": 3004,
+      "seed_order": 956,
+      "group_order": 257,
+      "rank": 8,
+      "index": 8,
+      "target_mod512": 76,
+      "ordered_triples_in_scope": 134217728,
+      "passing_mod512_patch_paf": 0
+    }
+  ]
+}

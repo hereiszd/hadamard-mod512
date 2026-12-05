@@ -1,0 +1,197 @@
+{
+  "method": "integer bitset Hamming distances",
+  "math74_seeds": {
+    "116": {
+      "order": 116,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "f5b699b515793c8b9436769df3e7a708c001f27f781c3f04860a79bd2243d451",
+      "rows": {
+        "pairs_checked": 6670,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 6670,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "source": "https://www.math74.com/Hadamard/00/Hadamard_0116.png",
+      "source_sha256": "78e1fe41b37703f1877e8fc4cc4948a28c0c5ed7eddaff10daa35cb4e974ec70",
+      "pixels_per_entry": 8
+    },
+    "628": {
+      "order": 628,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "4ff74cea2bb211646b058c018a288ca12fd60c2ca93b7294985ca2e079be140e",
+      "rows": {
+        "pairs_checked": 196878,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 196878,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "source": "https://www.math74.com/Hadamard/00/Hadamard_0628.png",
+      "source_sha256": "2f2df833602e23dfc7413c6e5845255a7d42a9e96a2cc7e4bd50c3b6a1c8cab9",
+      "pixels_per_entry": 1
+    },
+    "1652": {
+      "order": 1652,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "f89519ff308235ae8d25692ff798ca368e42139408e2c6cb5300b0add29cdc7a",
+      "rows": {
+        "pairs_checked": 1363726,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 1363726,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "source": "https://www.math74.com/Hadamard/01/Hadamard_1652.png",
+      "source_sha256": "277d07145ff01a4ebb3654cb797cb1b3b406815fe7943888ea4fbc3a52be6f97",
+      "pixels_per_entry": 1
+    }
+  },
+  "splice_2676": {
+    "order": 2676,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "8fa1674c816505397f55e9f1f009259aae47f3ef9f21a7ea0ffd9dcbb89262b6",
+    "rows": {
+      "pairs_checked": 3579150,
+      "gcd": 512,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 3579150,
+      "gcd": 512,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "b": 10,
+    "d": 2,
+    "input_orders": [
+      1652,
+      116,
+      116,
+      116,
+      116,
+      116,
+      116,
+      116,
+      116,
+      116
+    ],
+    "normalization_116": {
+      "input_columns_zero_based": [
+        0,
+        7
+      ],
+      "leading_row_signs": [
+        1,
+        1
+      ],
+      "leading_column_signs_after_row0_normalization": [
+        1,
+        1
+      ]
+    },
+    "normalization_1652": {
+      "input_columns_zero_based": [
+        1,
+        0
+      ],
+      "leading_row_signs": [
+        1,
+        1
+      ],
+      "leading_column_signs_after_row0_normalization": [
+        1,
+        1
+      ]
+    },
+    "coupling_file": "data/sources/yum/couplings.json"
+  },
+  "published_2876": {
+    "order": 2876,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0",
+    "rows": {
+      "pairs_checked": 4134250,
+      "gcd": 256,
+      "max_abs_off_diagonal": 2816,
+      "mod512": false,
+      "bad_pairs_mod512": 525312,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 2816
+      }
+    },
+    "columns": {
+      "pairs_checked": 4134250,
+      "gcd": 256,
+      "max_abs_off_diagonal": 2816,
+      "mod512": false,
+      "bad_pairs_mod512": 525312,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 2816
+      }
+    }
+  },
+  "hanson_2396": {
+    "order": 2396,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "d095e0205c5ea7b456aae2dff14dd141178a16f5f4f252d6b3fca2537717372f",
+    "rows": {
+      "pairs_checked": 2869210,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 2869210,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "source": "https://doi.org/10.5281/zenodo.24761030",
+    "source_uncompressed_sha256": "5541488d9d8542767e99d419aa0bb9677a2fe9a1aa647604a506883570bc45b1"
+  }
+}
