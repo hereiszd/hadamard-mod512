@@ -1,0 +1,42 @@
+[
+  {
+    "outer": 9,
+    "inner_mod512": 191,
+    "scope": "symmetric",
+    "split_inner": false,
+    "word_count": 16384,
+    "distinct_word_signatures": 8192,
+    "pairs_checked": 33558528,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 9,
+    "inner_mod512": 283,
+    "scope": "symmetric",
+    "split_inner": false,
+    "word_count": 16384,
+    "distinct_word_signatures": 8192,
+    "pairs_checked": 33558528,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 9,
+    "inner_mod512": 335,
+    "scope": "symmetric",
+    "split_inner": false,
+    "word_count": 16384,
+    "distinct_word_signatures": 8192,
+    "pairs_checked": 33558528,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 9,
+    "inner_mod512": 411,
+    "scope": "symmetric",
+    "split_inner": false,
+    "word_count": 16384,
+    "distinct_word_signatures": 8192,
+    "pairs_checked": 33558528,
+    "status": "EXCLUDED"
+  }
+]

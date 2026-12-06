@@ -1,0 +1,22 @@
+{
+  "order": 2956,
+  "seed_order": 1932,
+  "rank": 2,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "point": 1,
+  "split_words": 2,
+  "outer_symmetry": "reflection",
+  "outer_norm_sector": 0,
+  "seconds_limit": 1300.0,
+  "random_seed": 2956,
+  "workers": 1,
+  "status": "INFEASIBLE",
+  "elapsed_seconds": 64.9796908,
+  "branches": 123617,
+  "conflicts": 21418
+}

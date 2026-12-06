@@ -1,0 +1,13 @@
+{
+  "order": 2876,
+  "seed_field": 157,
+  "group_order": 641,
+  "coset_index": 20,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 946.5658451,
+  "conflicts": 122352,
+  "branches": 1412345,
+  "seconds_limit": 3000.0,
+  "workers": 4,
+  "random_seed": 2876
+}

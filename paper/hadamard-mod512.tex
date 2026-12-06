@@ -1,0 +1,555 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in,top=0.92in,bottom=0.92in]{geometry}
+\usepackage{microtype,booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,urlcolor=blue!55!black,citecolor=blue!55!black]{hyperref}
+\hypersetup{pdftitle={Finite reductions and constructions for two-sided Hadamard matrices modulo 512},
+            pdfauthor={Yuyi Gu},pdfsubject={Research draft}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\T}{^{\mathsf T}}
+\newcommand{\PAF}{\operatorname{PAF}}
+\newcommand{\one}{\mathbf{1}}
+\title{Finite reductions and constructions for two-sided\\
+Hadamard matrices modulo 512}
+\author{Yuyi Gu}
+\date{Draft, 6 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We study sign matrices \(H\) of order \(n\) for which
+\(HH\T\equiv H\T H\equiv nI\pmod{512}\).
+Block composition and marked enlargements reduce the existence problem to
+4,089 finite base orders. The present certificates leave 407 base orders
+unresolved and give complete coverage in 29 of the 64 residue classes
+\(n\equiv4\pmod 8\) modulo 512. We give an explicit matrix construction
+at order 2956 using sign sequences constant on 18 multiplicative cosets
+of \(\F_{739}^{\times}\). We also give quadratic-character templates
+with both signs of \(\chi(-1)\), including a construction at order
+14660. The smallest orders still open in the reduction are 2876 and
+3004.
+\end{abstract}
+
+\section{Setting and results}
+
+Let \(I_n\) and \(J_n\) denote the identity and all-ones matrices of
+order \(n\). A sign matrix is a matrix with entries in \(\{1,-1\}\).
+We say that \(H\) is two-sided modulo \(M\) if it is a square sign
+matrix of order \(n\) and
+\[
+                   HH\T\equiv H\T H\equiv nI_n\pmod M.
+\]
+All matrix congruences are entrywise. We write \(\mathcal H(n)\)
+for the assertion that such a matrix exists at \(M=512\).
+
+Yum proved the corresponding two-sided statement modulo 256 at every
+positive order divisible by four \cite{yum}. If \(H\) is one of those
+matrices, tensoring \(H\) with the order-two Sylvester matrix multiplies
+both Gram matrices by 2, with the appropriate identity factor. It follows
+that \(\mathcal H(n)\) holds whenever \(8\mid n\).
+Here we work with the remaining 64 residue classes. Kline's polynomial
+threshold supplies a general large-order existence theorem for this
+problem \cite{kline}. Our reduction uses smaller class-specific cutoffs
+and retains an explicit list of the orders below them.
+
+\begin{theorem}\label{thm:results}
+The following statements hold for the certificates and recurrences
+described below.
+\begin{enumerate}
+  \item \(\mathcal H(n)\) holds for every positive multiple of four
+  less than 3004, with the possible exception of 2876.
+  \item \(\mathcal H(2956)\) and \(\mathcal H(14660)\) hold.
+  These certificates complete the classes \(396\) and \(324\)
+  modulo 512, respectively.
+  \item The existence problem at every positive multiple of four
+  is reduced to the 407 unresolved orders in the accompanying ledger.
+\end{enumerate}
+\end{theorem}
+
+We give the recurrences in Section~\ref{sec:reduction}, the construction
+at order 2956 in Section~\ref{sec:prime}, and the quadratic templates in
+Section~\ref{sec:fibres}. The finite counts and verification procedures
+appear in Section~\ref{sec:ledger}.
+
+\section{Reduction by composition and enlargement}\label{sec:reduction}
+
+\subsection{Block composition}
+
+We use the following specialization of Yum's composition and transpose
+identities \cite{yum}. Let \(d\in\{1,2\}\) and let \(A\) be the symmetric
+Sylvester matrix of order \(d\). Suppose that the integers \(n_i\), for
+\(1\le i\le b\), and \(N=\sum_i(n_i-d)\) all belong to the same nonzero
+residue class modulo 512. Suppose that \(\mathcal H(n_i)\) holds.
+Normalize the sign matrices in blocks
+\[
+ H_i=\begin{pmatrix} A&B_i\\ C_i&D_i\end{pmatrix},
+ \qquad E_i=C_i A/d .
+\]
+For \(d=2\), first normalize the first row and column to \(+1\).
+A remaining row has an entry \(-1\), since an all-positive remaining row
+would have inner product \(n_i\) with the first row. The indicated row
+and column then give the required \(2\times2\) corner after permutation.
+Each row of \(E_i\) is a signed unit vector.
+
+Let \(P\) be a \(b\times b\) array of \(d\times d\) blocks. Require
+\(P_{ii}=0\), require each off-diagonal block to be a signed permutation
+matrix, and impose the integer identities
+\[
+                 P\T=-P,\qquad PP\T=(b-1)I_{bd}.
+\]
+Define \(K_{ii}=D_i\) and \(K_{ij}=E_iP_{ij}B_j\) for \(i\ne j\).
+The rows of \(E_i\) ensure that these are sign blocks. The row Gram
+conditions on \(H_i\) give
+\[
+ B_iB_i\T\equiv(n_i-d)I_d,\quad
+ B_iD_i\T\equiv-dE_i\T,\quad
+ D_iD_i\T\equiv n_iI_{n_i-d}-dE_iE_i\T .
+\]
+The \(i\)-th diagonal block of \(KK\T\) is therefore
+\(n_iI_{n_i-d}+(N-n_i)E_iE_i\T\) modulo 512. In an off-diagonal
+block, the two terms containing \(D_i\) or \(D_j\) cancel by
+\(P_{ji}\T=-P_{ij}\). The remaining terms are
+\((N-d)E_i(PP\T)_{ij}E_j\T\) modulo 512, which vanish.
+
+To verify the column Gram matrix, apply the same argument to the
+transposed \(H_i\) with \(P'=(I_b\otimes A)P\T(I_b\otimes A)/d\).
+The resulting matrix is \(K\T\). Conjugation of a signed permutation
+block by \(A/\sqrt d\) preserves signed permutation blocks: in
+dimension two it interchanges the coordinate swap and
+\(\operatorname{diag}(1,-1)\), which generate the blocks together with
+\(-I_2\). The exact identities on \(P'\) follow from those on \(P\)
+and \(A^2=dI_d\). Thus \(K\) also satisfies the column condition.
+
+For a fixed residue \(a\), suppose \(T=b(a-d)>a\) and
+\(T\equiv a\pmod{512}\). At each order \(n\ge T\) in that residue,
+use one input of order \(n-(T-a)\) and \(b-1\) inputs of order \(a\).
+Composition gives the following consequence.
+\begin{proposition}\label{prop:prefix}
+If the assertions \(\mathcal H(a),\mathcal H(a+512),\ldots,
+\mathcal H(T-512)\) hold, then \(\mathcal H(n)\) holds throughout
+the positive residue class \(a\) modulo 512.
+\end{proposition}
+The proof is strong induction on \(n\) in this class. For \(a=4\) we
+can take \(J_n-2I_n\). Both Gram matrices are
+\(4I_n+(n-4)J_n\).
+
+\subsection{A universal mark of weight three}\label{sec:marks}
+
+We use a sparse enlargement of the type studied by Kline
+\cite{kline}. Put
+\[
+ U=\begin{pmatrix}
+ 0&1&1&1\\
+ -1&0&1&-1\\
+ -1&-1&0&1\\
+ -1&1&-1&0
+ \end{pmatrix}.
+\]
+It satisfies \(UU\T=U\T U=3I_4\).
+Let \(H\) be two-sided modulo 512 of order \(h\equiv4\pmod 8\).
+Choose any four rows of \(H\). Each column of \(U\) specifies signs
+in three of those rows, up to an overall sign. With a reference row
+\(r_1\), the count of columns with two prescribed relative signs
+\(\varepsilon,\eta\) is
+\[
+  \frac{h+\varepsilon\langle r_1,r_2\rangle
+           +\eta\langle r_1,r_3\rangle
+           +\varepsilon\eta\langle r_2,r_3\rangle}{4}
+       \equiv h/4\pmod{128}.
+\]
+Since \(h/4\) is odd, the count is positive. Two columns of \(U\)
+overlap on two specified rows, and their inner product on these rows
+is zero. Hence the same column of \(H\) cannot realize both
+relative-sign patterns. We obtain four distinct columns and can
+switch their signs to make every nonzero entry of \(U\) agree with
+the selected submatrix of \(H\).
+
+Let \(C_x\) be a regular skew core of order \(x\), with zero diagonal,
+off-diagonal signs, and identities
+\(C_x\one=0\) and \(C_xC_x\T=xI_x-J_x\).
+For core orders \(u,v\), set \(p=uv\) and
+\[
+ W=I_p + C_u\otimes J_v+I_u\otimes C_v .
+\]
+The two skew summands have disjoint supports and zero mixed products.
+Thus \(W\) is a sign matrix with diagonal and row and column sums equal
+to \(1\), and both Gram matrices equal
+\[
+              (v+1)I_p+(p-1)(I_u\otimes J_v)-vJ_p .
+\]
+Suppose \(p\equiv1\pmod{512}\) and \(h\equiv3(v+1)\pmod{512}\).
+Duplicate the four selected rows and columns \(p\) times.
+Use \(U_{ij}W\) at a nonzero entry of the mark and retain the
+original sign times \(J_p\) at a zero entry. Between expanded row
+groups \(i,j\) the change to the old inner product times \(J_p\) is
+\[
+              (UU\T)_{ij}(WW\T-J_p).
+\]
+In a single expanded group, the result is
+\(hJ_p+3(v+1)(I_p-J_p)\equiv hI_p\).
+The unchanged and mixed row groups follow from \(p\equiv1\)
+and the row sums of \(W\). The transpose argument uses \(U\T U=3I_4\)
+and the column sums of \(W\). This proves an enlargement step of
+\(4(p-1)\) at order \(h\). The residue of \(h\) is preserved, so the
+step can be iterated.
+
+The ledger also records enlargements rooted at explicit seed
+matrices. Their marks persist when one chooses the same diagonal
+copy in every expanded group. This gives an arithmetic progression
+from each verified root. For a common period \(s\) in class \(a\),
+if every phase has a root \(h_r\), the last order in phase \(r\)
+preceding its root is \(h_r-s\). The progressions cover all orders
+in the class from \(\max(a,\max_r(h_r-s)+512)\) onward.
+The ledger replays 620 rooted progressions and uses complete phase
+covers to shorten seven prefixes.
+
+\section{The order 2956 construction}\label{sec:prime}
+
+\subsection{From four sequences to a matrix}
+
+Let \(G\) be a finite abelian group of order \(m\). For a sign function
+\(f\) on \(G\) define its periodic autocorrelation by
+\[
+              \PAF_f(t)=\sum_{x\in G} f(x)f(x+t).
+\]
+The group-developed matrix \(A_f\) has \((x,y)\)-entry \(f(y-x)\).
+All such matrices and their transposes commute. If \(R\) sends
+\(x\) to \(-x\), then \(RA_fR=A_f\T\).
+For four functions let \(A,B,C,D\) be their developed matrices.
+Use the Goethals--Seidel array \cite{goethals}
+\[
+ K=\begin{pmatrix}
+ A&-BR&-CR&-DR\\
+ BR&A&-D\T R&C\T R\\
+ CR&D\T R&A&-B\T R\\
+ DR&-C\T R&B\T R&A
+ \end{pmatrix}.
+\]
+The off-diagonal Gram blocks vanish by the commutation relations
+and \(RA_fR=A_f\T\). Each diagonal block is
+\(AA\T+BB\T+CC\T+DD\T\). The transpose of the array is the
+same formula with \(A\) transposed and \(B,C,D\) negated. The two
+Gram matrices thus coincide. In particular, a combined
+autocorrelation congruent to zero at every nonzero shift gives
+a two-sided matrix of order \(4m\).
+
+\subsection{An explicit certificate}
+
+\begin{proposition}\label{prop:2956}
+There is a sign matrix of order 2956 whose two Gram matrices are
+\[
+          2956I_{2956}+512\,I_4\otimes(J_{739}-I_{739}).
+\]
+\end{proposition}
+
+\begin{proof}
+Work on the additive group of \(\F_{739}\). The number 3 is a primitive
+root: its powers with exponents \(738/2\), \(738/3\), and \(738/41\)
+are \(738\), \(320\), and \(478\) modulo 739, respectively.
+Label zero by 0 and \(3^e\) by \(1+(e\bmod18)\).
+For each of the four integers
+\[
+                 505082,\qquad 343294,\qquad 492510,\qquad 514994
+\]
+take the sign at \(x\) to be \(-1\) if the bit with index
+\(\ell(x)\) is set and \(+1\) otherwise, indexing from bit 0.
+These words are constant on the cosets of the subgroup of order 41.
+Their sums are \(-327,-327,-245,-327\). Summing the four
+autocorrelations gives 2956 at zero and 512 at each other shift.
+Appendix~\ref{sec:checker} gives a short integer check of that identity.
+Applying the array above gives the stated Gram matrices.
+\end{proof}
+
+An assembly of the full matrix independently checked
+\(4{,}367{,}490\) unordered pairs on each side. The greatest common
+divisor of the off-diagonal entries was 512 in both cases.
+Every pair met the congruence.
+
+\subsection{Search on prime fields}
+
+For \(n=4q\) with \(q\) prime, we search four sign functions constant on
+the cosets of a common subgroup of \(\F_q^\times\). Normalize the sign
+at zero and write \(S_i\) for the sum of each word. The identity
+\(\sum_t\PAF_{f_i}(t)=S_i^2\) gives
+\(\sum_i S_i^2\equiv4q\pmod{512}\).
+The combined autocorrelations are constant on the nonzero shift
+cosets. For each admissible group, we match pairs of vectors of
+representative correlations and check any resulting quadruple
+at every shift.
+
+When the subgroup contains \(-1\), each normalized negative set
+\(D_i\) is symmetric and has even size. Writing \(k_i=|D_i|\), one
+has
+\[
+ \PAF_{f_i}(t)=q-4k_i+4|D_i\cap(D_i-t)|.
+\]
+For \(t\ne0\) the involution \(x\mapsto-x-t\) pairs the elements
+of \(D_i\cap(D_i-t)\), apart from the possible fixed point
+\(-t/2\). Hence the mod-8 autocorrelation equation requires that
+each nonzero point belong to an odd number of the four negative
+sets. This gives a condition on the bitwise exclusive-or of the
+four masks. Common multiplication by a nonzero field element
+permutes the shifts, allowing an orbit reduction in the pair search.
+
+The exhaustive search through subgroup index 15 covered 429
+maximal-divisor cases on 282 prime orders. It yielded 25 witnesses.
+The order-2956 witness came from a separate search at index 18,
+in which at most six nonzero cosets per word could carry the
+minority sign. The order-2876 search through index 15 and the
+order-3004 searches at indices 6, 10, and 15 gave no witness in
+their respective scopes. Additional runs at indices 25 and 30 for
+order 3004 reached their time limits. These statuses are recorded
+separately in the data.
+
+\section{Quadratic-character templates}\label{sec:fibres}
+
+Use \(G=\Z_r\times\F_q\), with \(r\) odd and \(q\) an odd prime
+power. Let \(\chi\) be the quadratic character extended by
+\(\chi(0)=0\), and put \(\epsilon=\chi(-1)\). In each fibre assign
+a sign at zero, a sign on nonzero squares, and a sign on
+nonsquares. Equivalently, write each word as
+\[
+             f(x,y)=U_x+V_x\chi(y)+D_x\one_{\{0\}}(y).
+\]
+The character identities
+\(\sum_y\chi(y)=0\) and
+\(\sum_y\chi(y)\chi(y+t)=q\one_{\{0\}}(t)-1\)
+give the combined autocorrelation at \((s,t)\) in the form
+\[
+                    X_s+K_s\one_{\{0\}}(t)+Y_s\chi(t),
+\]
+where the sums are over the four words and over \(x\in\Z_r\)
+and \(x'=x+s\):
+\begin{align*}
+ X_s&=\sum (qU_xU_{x'}+U_xD_{x'}+D_xU_{x'}-V_xV_{x'}),\\
+ K_s&=\sum (qV_xV_{x'}+D_xD_{x'}),\\
+ Y_s&=\sum (D_xV_{x'}+\epsilon V_xD_{x'}).
+\end{align*}
+The resulting conditions are \(X_s+K_s\equiv4rq\)
+at \(s=0\), \(X_s+K_s\equiv0\) at \(s\ne0\), and
+\(X_s+Y_s\equiv X_s-Y_s\equiv0\) at all outer shifts.
+The coefficients are affine in \(q\) for each fixed choice of
+fibre signs and fixed \(\epsilon\). Checking the relevant residue
+of \(q\) therefore certifies every prime power in that residue.
+
+For \(q\equiv1\pmod4\) the two terms in \(Y_s\) add. In particular
+the square and nonsquare shifts must be checked separately even
+at \(s=0\). The following concrete example uses this case.
+
+\begin{proposition}\label{prop:14660}
+For every prime power \(q\equiv221\) or \(477\pmod{512}\), there is a
+two-sided sign matrix of order \(20q\) modulo 512.
+\end{proposition}
+
+\begin{proof}
+Take \(r=5\). Encode the three signs of a fibre by the integer
+with four binary digits \((a,b,c,b)\), with the most significant
+digit \(a\), and convert a digit \(z\) to the sign \(1-2z\).
+The four rows of codes, in outer cyclic order, are
+\[
+ \begin{pmatrix}
+ 0&8&10&7&13\\
+ 0&0&2&0&10\\
+ 0&5&0&7&15\\
+ 0&0&13&8&15
+ \end{pmatrix}.
+\]
+Substitution gives combined autocorrelation \(20q\) at zero,
+\(14q-22\) at \(s=0,t\ne0\), and zero at \(s\ne0\).
+The congruence \(14q-22\equiv0\pmod{512}\) is equivalent to the two
+stated residues. The Goethals--Seidel array now applies.
+\end{proof}
+
+For \(q=733\), this gives order 14660. Independent integer replay
+checked all 3,664 nonzero shifts of the four words.
+Table~\ref{tab:products} lists further examples. Its last column
+gives the nonzero value attained at nonzero shifts. In each listed
+case the other nonzero shifts have value zero.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}rrrlr@{}}
+\toprule
+Order & \(r\) & \(q\) & Character at \(-1\) & Nonzero value\\
+\midrule
+4460   & 5  & 223  & \(-1\) & 3,072\\
+4676   & 7  & 167  & \(-1\) & 3,584\\
+7924   & 7  & 283  & \(-1\) & 5,632\\
+10516  & 11 & 239  & \(-1\) & 10,240\\
+14660  & 5  & 733  & \(+1\) & 10,240\\
+47404  & 7  & 1693 & \(+1\) & 16,896\\
+48532  & 11 & 1103 & \(-1\) & 43,008\\
+65996  & 7  & 2357 & \(+1\) & 47,104\\
+102348 & 9  & 2843 & \(-1\) & 82,432\\
+184268 & 7  & 6581 & \(+1\) & 131,584\\
+\bottomrule
+\end{tabular}
+\caption{Quadratic-fibre examples checked by integer periodic
+autocorrelation.}\label{tab:products}
+\end{table}
+
+\section{Finite ledger and reproducibility}\label{sec:ledger}
+
+For each residue we evaluate the usable splice and enlargement
+cutoffs and retain a shortest verified prefix. The largest listed
+base order is 221644. A base can be supplied by an ordinary Hadamard
+matrix or by a certificate modulo 512. For ordinary constructions we
+use Paley inputs \cite{paley}, the Cooper--Wallis product \cite{cw},
+and the constructions surveyed by Egan et al.\ \cite{egan}. We
+replayed 96 periodic \(T\)-matrix inputs and 108 Williamson-type
+inputs from the pinned Math74 catalogue \cite{math74}. The
+Williamson-type recursion of Miyamoto and the \(T\)-sequence
+consequences of Yang multiplication give additional ordinary
+orders \cite[Theorem~2.5]{djokovicbase}\cite[Proposition~2.1]{yang}.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Base evidence & Orders\\
+\midrule
+Ordinary existence by a constructive theorem & 2,964\\
+Ordinary certificate replayed & 525\\
+Two-sided modulo 512 by a construction identity & 167\\
+Two-sided modulo 512 certificate replayed & 26\\
+Modulo 256 witness as the strongest registered evidence & 48\\
+Remaining base orders awaiting evidence & 359\\
+\midrule
+Total & 4,089\\
+\bottomrule
+\end{tabular}
+\caption{Evidence for the selected finite base orders on
+6 December 2026.}\label{tab:ledger}
+\end{table}
+
+The complete classes among \(a\equiv4\pmod8\) are
+\[
+ \begin{gathered}
+ 4,12,20,28,36,44,52,60,68,84,100,108,116,124,132,140,\\
+ 172,180,196,244,308,324,348,356,396,412,420,452,484 .
+ \end{gathered}
+\]
+The first unresolved orders are \(2876,3004,3452,3884,4076\).
+Every positive multiple of four below 3004 other than 2876
+is either a verified base or is obtained by one of the
+recurrences. This follows by the cutoff induction in
+Proposition~\ref{prop:prefix}, the rooted covers in
+Section~\ref{sec:marks}, and Sylvester doubling for multiples
+of eight. The same reasoning proves
+Theorem~\ref{thm:results} for the complete classes and shows
+that the unresolved table suffices for the full conjecture.
+
+The \href{https://github.com/hereiszd/hadamard-mod512}{repository}
+contains the row-level ledger, the chosen recurrence parameters,
+source hashes, and the search receipts. The finite ledger is
+regenerated with \path{python -B tools/reduction.py} and checked
+with \path{python -B tools/audit_research.py}.
+The compact certificate of Proposition~\ref{prop:2956} is in
+\path{results/prime_coset_sparse.json}. The command below assembles
+the matrix and independently checks both integer Gram matrices.
+\begin{verbatim}
+python -B tools/search_prime_cosets.py --orders 2956 \
+  --verify-matrices --output results/prime_coset_sparse.json
+\end{verbatim}
+Full matrix verification uses an integer count of unequal entries
+for each unordered row or column pair. The direct sequence
+replays use integer products and sums. Each completed enumeration
+or interrupted search records its group, parameters and scope.
+An interrupted range remains open in the ledger.
+
+\appendix
+\section{Certificate check at order 2956}\label{sec:checker}
+
+The following standalone Python code checks the autocorrelation
+identity in Proposition~\ref{prop:2956}. It requires only integer
+arithmetic.
+\begin{verbatim}
+q, rank = 739, 4
+labels = [0] * q
+for exponent in range(q - 1):
+    labels[pow(3, exponent, q)] = 1 + exponent % 18
+assert labels.count(0) == 1
+assert all(labels.count(k) == 41 for k in range(1, 19))
+masks = [505082, 343294, 492510, 514994]
+words = [[1 - 2 * ((mask >> label) & 1) for label in labels]
+         for mask in masks]
+assert [sum(word) for word in words] == [-327, -327, -245, -327]
+for shift in range(q):
+    correlation = sum(word[x] * word[(x + shift) % q]
+                      for word in words for x in range(q))
+    assert correlation == (rank * q if shift == 0 else 512)
+\end{verbatim}
+
+\begingroup
+\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1.5pt}
+\setlength{\parsep}{0pt}
+
+\bibitem{cw}
+J.~Cooper and J.~Wallis.
+\newblock A construction for Hadamard arrays.
+\newblock \emph{Bulletin of the Australian Mathematical Society},
+7(2):269--277, 1972.
+\newblock \href{https://doi.org/10.1017/S0004972700045019}{doi:10.1017/S0004972700045019}.
+
+\bibitem{yang}
+D.~Z. Djokovi\'c.
+\newblock Hadamard matrices of small order and Yang conjecture.
+\newblock \emph{Journal of Combinatorial Designs}, 18(4):254--259, 2010.
+\newblock \href{https://arxiv.org/abs/0912.5091}{arXiv:0912.5091}.
+
+\bibitem{djokovicbase}
+D.~Z. Djokovi\'c.
+\newblock Small orders of Hadamard matrices and base sequences.
+\newblock \emph{International Mathematical Forum}, 6(62):3061--3067, 2011.
+\newblock \href{https://arxiv.org/abs/1008.2043}{arXiv:1008.2043}.
+
+\bibitem{egan}
+R.~Egan, I.~S. Kotsireas, S.~London, and P.~\'O Cath\'ain.
+\newblock Recent progress in the construction of Hadamard matrices.
+\newblock \href{https://arxiv.org/abs/2610.27175v2}{arXiv:2610.27175v2}, 2026.
+
+\bibitem{goethals}
+J.~M. Goethals and J.~J. Seidel.
+\newblock A skew Hadamard matrix of order 36.
+\newblock \emph{Journal of the Australian Mathematical Society},
+11(3):343--344, 1970.
+\newblock \href{https://doi.org/10.1017/S144678870000673X}{doi:10.1017/S144678870000673X}.
+
+\bibitem{kline}
+J.~Kline.
+\newblock A polynomial threshold for two-sided modular Hadamard matrices.
+\newblock Zenodo, version 0.2.0, 2026.
+\newblock \href{https://doi.org/10.5281/zenodo.24787793}{doi:10.5281/zenodo.24787793}.
+
+\bibitem{math74}
+Math74.
+\newblock Hadamard Matrix Explorer, version 65.
+\newblock \href{https://www.math74.com/Hadamard/Data/}{Data archive}, December 2026.
+
+\bibitem{paley}
+R.~E. A.~C. Paley.
+\newblock On orthogonal matrices.
+\newblock \emph{Journal of Mathematics and Physics}, 12:311--320, 1933.
+\newblock \href{https://doi.org/10.1002/sapm1933121311}{doi:10.1002/sapm1933121311}.
+
+\bibitem{yum}
+K.~Yum.
+\newblock Modular Hadamard matrices modulo 256 of every order
+divisible by four.
+\newblock Zenodo, version 2, 2026.
+\newblock \href{https://doi.org/10.5281/zenodo.24743367}{doi:10.5281/zenodo.24743367}.
+
+\end{thebibliography}
+\endgroup
+\end{document}

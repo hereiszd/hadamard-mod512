@@ -1,0 +1,1393 @@
+{
+  "10060": {
+    "order": 10060,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 10060)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10060/certificate.json",
+    "certificate_sha256": "68770625bc5f0f7768c0b41f79a1d6bd48cb1966a30fdcb452ea8a527fb058d2",
+    "sequence_group": [
+      2515
+    ],
+    "nonzero_shifts_checked": 2514,
+    "t_matrix_order": 5
+  },
+  "10180": {
+    "order": 10180,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 10180)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10180/certificate.json",
+    "certificate_sha256": "f7634c0c4074a19bc474c4a23c0b8990318e0d11d8b33038d6ddae7f2bc285ef",
+    "seed_order": 2036,
+    "field": 509,
+    "t": 5,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5,
+    "williamson_type_order": 127
+  },
+  "10444": {
+    "order": 10444,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 10444)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10444/certificate.json",
+    "certificate_sha256": "db451f1bb6090f9f7410c95731169315e546b84e9fb3ffdaf2523d1fd57878ee",
+    "seed_order": 1492,
+    "field": 373,
+    "t": 7,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 7,
+    "williamson_type_order": 93
+  },
+  "11572": {
+    "order": 11572,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 11572)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/11572/certificate.json",
+    "certificate_sha256": "10b65669d3d721f3da49358451ad49267339d04272d5f677e0c79934fa13a965",
+    "sequence_group": [
+      2893
+    ],
+    "nonzero_shifts_checked": 2892,
+    "t_matrix_order": 11
+  },
+  "12052": {
+    "order": 12052,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 12052)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12052/certificate.json",
+    "certificate_sha256": "58128d1156d1ffc5e9655e0e423c9ac3e2261f714d62c10cea3c3d3c67a39dae",
+    "sequence_group": [
+      3013
+    ],
+    "nonzero_shifts_checked": 3012,
+    "t_matrix_order": 23
+  },
+  "12068": {
+    "order": 12068,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 12068)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12068/certificate.json",
+    "certificate_sha256": "63f6949ec75f4217c7cd973d846ddb724a510fcc9b5788c099f2ec09e08c0d52",
+    "sequence_group": [
+      3017
+    ],
+    "nonzero_shifts_checked": 3016,
+    "t_matrix_order": 7
+  },
+  "12388": {
+    "order": 12388,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 12388)",
+    "construction": "cooper-wallis",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12388/certificate.json",
+    "certificate_sha256": "30b003502b645ac32f74d0bf53e73db1e921117284a6540d9ad37cc56a2a91a0",
+    "t": 163,
+    "w": 19,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 163,
+    "williamson_type_order": 19
+  },
+  "12596": {
+    "order": 12596,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 12596)",
+    "construction": "cooper-wallis-bordered",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12596/certificate.json",
+    "certificate_sha256": "33bbc2857d635580373f9865d285ee09ee63f9ab5c350bc6e8888820dbb3caf3",
+    "t": 67,
+    "w": 47,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 67,
+    "williamson_type_order": 47
+  },
+  "12892": {
+    "order": 12892,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 12892)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12892/certificate.json",
+    "certificate_sha256": "b54d8886338219c62613a32bd488e9ba4073f401c2d4bcdbe46fe678244b0578",
+    "sequence_group": [
+      3223
+    ],
+    "nonzero_shifts_checked": 3222,
+    "t_matrix_order": 11
+  },
+  "13076": {
+    "order": 13076,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 13076)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13076/certificate.json",
+    "certificate_sha256": "c93bb0ed0f8134f384517cb7ef2ebf0eefc4e4d4ee558951f637caa29889d97b",
+    "sequence_group": [
+      3269
+    ],
+    "nonzero_shifts_checked": 3268,
+    "t_matrix_order": 7
+  },
+  "13092": {
+    "order": 13092,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 13092)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
+    "certificate_sha256": "398b24b30f8fc79969a5c11aa9308e1b982098b16d74a247af2ead76e2d65298",
+    "sequence_group": [
+      3273
+    ],
+    "nonzero_shifts_checked": 3272,
+    "t_matrix_order": 3
+  },
+  "13116": {
+    "order": 13116,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 13116)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13116/certificate.json",
+    "certificate_sha256": "2a93ca20c8776f9cbe753c1080972cc2c9c75e3f6ed937d199423882b6b7cc6b",
+    "seed_order": 4372,
+    "field": 1093,
+    "t": 3,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3
+  },
+  "13676": {
+    "order": 13676,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 13676)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13676/certificate.json",
+    "certificate_sha256": "6be1b7db540957c266567f22dd81b66bec53170f94617b8ade5d20df6dbc2f35",
+    "sequence_group": [
+      3419
+    ],
+    "nonzero_shifts_checked": 3418,
+    "t_matrix_order": 13
+  },
+  "13988": {
+    "order": 13988,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 13988)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13988/certificate.json",
+    "certificate_sha256": "a12925ebdab66233a86eaa05ab92767e2a3731d340401c9854b1dd2fc60b4ec7",
+    "seed_order": 1076,
+    "field": 269,
+    "t": 13,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 13,
+    "williamson_type_order": 67
+  },
+  "14316": {
+    "order": 14316,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 14316)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/14316/certificate.json",
+    "certificate_sha256": "912115c58a85de17e0e416fec92639293a0f9138cebcb0647d6a1da060403d93",
+    "seed_order": 4772,
+    "field": 1193,
+    "t": 3,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3,
+    "williamson_type_order": 298
+  },
+  "14532": {
+    "order": 14532,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 14532)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/14532/certificate.json",
+    "certificate_sha256": "0d109cae1af03538df507f7e3bce444f36c92df0da6db5a230cc70c0d2dc4720",
+    "sequence_group": [
+      3633
+    ],
+    "nonzero_shifts_checked": 3632,
+    "t_matrix_order": 21
+  },
+  "14996": {
+    "order": 14996,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 14996)",
+    "construction": "cooper-wallis",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/14996/certificate.json",
+    "certificate_sha256": "aefa0867373a6a283218693137c0f8bd1bed6a6e9a4a6639ee56c703fd5e5294",
+    "t": 163,
+    "w": 23,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 163,
+    "williamson_type_order": 23
+  },
+  "15236": {
+    "order": 15236,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 15236)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/15236/certificate.json",
+    "certificate_sha256": "58cfa8be6c5e1592100d7ecd0ce68dee582d12bd194002e18934e55986200e34",
+    "sequence_group": [
+      3809
+    ],
+    "nonzero_shifts_checked": 3808,
+    "t_matrix_order": 13
+  },
+  "15292": {
+    "order": 15292,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 15292)",
+    "construction": "yamada",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/15292/certificate.json",
+    "certificate_sha256": "02324933ea798409c213847ca72ae76d859c0dec8943b8c7a8c3d03e2d6642e2",
+    "theorem": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
+    "field": 3821,
+    "skew_seed_order": 1912
+  },
+  "15460": {
+    "order": 15460,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 15460)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/15460/certificate.json",
+    "certificate_sha256": "3063c8dd7430f8ccc954595cd401b79c3b09318c5a6e7d52fe0f8c109c1bc5af",
+    "seed_order": 3092,
+    "field": 773,
+    "t": 5,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5,
+    "williamson_type_order": 193
+  },
+  "16244": {
+    "order": 16244,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 16244)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/16244/certificate.json",
+    "certificate_sha256": "756f48543e766ed4551ae68068ec916178e2761a8e69855c7e0aec5f80ff5ebf",
+    "sequence_group": [
+      4061
+    ],
+    "nonzero_shifts_checked": 4060,
+    "t_matrix_order": 31
+  },
+  "16300": {
+    "order": 16300,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 16300)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/16300/certificate.json",
+    "certificate_sha256": "446837343db1d9338869a53d364b168d3a01750c8f1a2fa3f93b2dc97374194c",
+    "sequence_group": [
+      5,
+      815
+    ],
+    "nonzero_shifts_checked": 4074,
+    "t_matrix_order": 5
+  },
+  "16892": {
+    "order": 16892,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 16892)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/16892/certificate.json",
+    "certificate_sha256": "a2a5aebcd0d9d68b0a7f8fa7d0f95d4847df46437f8cb6ea028217383fd53312",
+    "sequence_group": [
+      4223
+    ],
+    "nonzero_shifts_checked": 4222,
+    "t_matrix_order": 103
+  },
+  "17252": {
+    "order": 17252,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 17252)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/17252/certificate.json",
+    "certificate_sha256": "8df895ebaf3e80a7fdec924322e95485a2aae1c6347589b1330b2ab32e90f69b",
+    "sequence_group": [
+      4313
+    ],
+    "nonzero_shifts_checked": 4312,
+    "t_matrix_order": 19
+  },
+  "18292": {
+    "order": 18292,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 18292)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18292/certificate.json",
+    "certificate_sha256": "7d75d5928fa0f7544941a86f14fb66bea0cbc1688f11f93ba01411d8bf241019",
+    "seed_order": 1076,
+    "field": 269,
+    "t": 17,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 17,
+    "williamson_type_order": 67
+  },
+  "18724": {
+    "order": 18724,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 18724)",
+    "construction": "cooper-wallis",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18724/certificate.json",
+    "certificate_sha256": "1f169945b3c65727844d3d66a8bde12bc974664744ffad0ae91c04f2e621eb0b",
+    "t": 151,
+    "w": 31,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 151,
+    "williamson_type_order": 31
+  },
+  "18908": {
+    "order": 18908,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 18908)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18908/certificate.json",
+    "certificate_sha256": "20210aec98c265a65c8ff6d7f1d608f93061a963ccecc6d03e7a66dafdd0c550",
+    "seed_order": 116,
+    "field": 29,
+    "t": 163,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 163
+  },
+  "19284": {
+    "order": 19284,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 19284)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/19284/certificate.json",
+    "certificate_sha256": "084d90a84886d658b865e8be5d2c5437c3f62c266f0eab022769556c40c55436",
+    "sequence_group": [
+      4821
+    ],
+    "nonzero_shifts_checked": 4820,
+    "t_matrix_order": 3
+  },
+  "19924": {
+    "order": 19924,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 19924)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/19924/certificate.json",
+    "certificate_sha256": "edd8810dd14537cc9bf24d40bc89f8a7708617672c6845d9a0170b6ef12461e4",
+    "sequence_group": [
+      4981
+    ],
+    "nonzero_shifts_checked": 4980,
+    "t_matrix_order": 17
+  },
+  "19932": {
+    "order": 19932,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 19932)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/19932/certificate.json",
+    "certificate_sha256": "6909e2333d435b52cf60e925a12f2b572f68fda6ddca137b86e7798f1cf7e160",
+    "sequence_group": [
+      4983
+    ],
+    "nonzero_shifts_checked": 4982,
+    "t_matrix_order": 11
+  },
+  "20068": {
+    "order": 20068,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20068)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20068/certificate.json",
+    "certificate_sha256": "8ce5ca9e536018ad5505951a73da0db5722e99b9d2de8d48741bac1225d39aa3",
+    "sequence_group": [
+      5017
+    ],
+    "nonzero_shifts_checked": 5016,
+    "t_matrix_order": 29
+  },
+  "20116": {
+    "order": 20116,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20116)",
+    "construction": "cooper-wallis-bordered",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20116/certificate.json",
+    "certificate_sha256": "c204a2d53cda95a43348880b7595283a82197e9f53a41b2ad42d7634aeefe5be",
+    "t": 107,
+    "w": 47,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 107,
+    "williamson_type_order": 47
+  },
+  "20260": {
+    "order": 20260,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20260)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20260/certificate.json",
+    "certificate_sha256": "9728f0b6031c457a491cff554085c1b64b5cac9f7df63a4ab5669cd4ced898f2",
+    "sequence_group": [
+      5065
+    ],
+    "nonzero_shifts_checked": 5064,
+    "t_matrix_order": 5
+  },
+  "20436": {
+    "order": 20436,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20436)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20436/certificate.json",
+    "certificate_sha256": "5014c673060eae4b8d881277802d4bfc93ca8e01d5badb8a907527811e56c996",
+    "sequence_group": [
+      5109
+    ],
+    "nonzero_shifts_checked": 5108,
+    "t_matrix_order": 13
+  },
+  "20796": {
+    "order": 20796,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20796)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20796/certificate.json",
+    "certificate_sha256": "045bedb3dfdbdca86d3620c233511fdd85824f1f0c104c28e69139ee2b2dc642",
+    "seed_order": 6932,
+    "field": 1733,
+    "t": 3,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3,
+    "williamson_type_order": 433
+  },
+  "20884": {
+    "order": 20884,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 20884)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/20884/certificate.json",
+    "certificate_sha256": "72d08789ff658c2d9fa849c27392befbb2f4145cef32fe06c8e56d1225f78bd1",
+    "sequence_group": [
+      5221
+    ],
+    "nonzero_shifts_checked": 5220,
+    "t_matrix_order": 23
+  },
+  "21084": {
+    "order": 21084,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 21084)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/21084/certificate.json",
+    "certificate_sha256": "93f59019de84bb8b671a2af276039c294f8332da3077c91f40fa9c4eb0519e77",
+    "sequence_group": [
+      5271
+    ],
+    "nonzero_shifts_checked": 5270,
+    "t_matrix_order": 3
+  },
+  "21132": {
+    "order": 21132,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 21132)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/21132/certificate.json",
+    "certificate_sha256": "1b8554497316f760ffa19a6398d918991e19bb6fc95dcff7919820b6e4ce474d",
+    "sequence_group": [
+      5283
+    ],
+    "nonzero_shifts_checked": 5282,
+    "t_matrix_order": 9
+  },
+  "21644": {
+    "order": 21644,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 21644)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/21644/certificate.json",
+    "certificate_sha256": "8473d2b001e11e7ecc16d91895c8dafcc38ac04de78e926d0b089a7310ef07f1",
+    "seed_order": 3092,
+    "field": 773,
+    "t": 7,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 7,
+    "williamson_type_order": 193
+  },
+  "21732": {
+    "order": 21732,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 21732)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/21732/certificate.json",
+    "certificate_sha256": "6f67f5b16ae385666eec411166a67bdeb5f2cd2dc019edfa7512d379e2c24feb",
+    "sequence_group": [
+      5433
+    ],
+    "nonzero_shifts_checked": 5432,
+    "t_matrix_order": 3
+  },
+  "22180": {
+    "order": 22180,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 22180)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/22180/certificate.json",
+    "certificate_sha256": "598e1523b330dacea8c6e5d3c9ce682efae280f3614b42a6fb78f874a026e7f8",
+    "seed_order": 4436,
+    "field": 1109,
+    "t": 5,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5,
+    "williamson_type_order": 277
+  },
+  "22836": {
+    "order": 22836,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 22836)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/22836/certificate.json",
+    "certificate_sha256": "ca2cba6eb9c5a3c9f2849ce7363c0609f4641e7797de74bde1007c883be9b6c9",
+    "sequence_group": [
+      5709
+    ],
+    "nonzero_shifts_checked": 5708,
+    "t_matrix_order": 33
+  },
+  "23860": {
+    "order": 23860,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 23860)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/23860/certificate.json",
+    "certificate_sha256": "e960518a04d9cf5a0e5244017ad2158f1dd1b92d24bafec4f3b529e45f0c7406",
+    "seed_order": 4772,
+    "field": 1193,
+    "t": 5,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5,
+    "williamson_type_order": 298
+  },
+  "23916": {
+    "order": 23916,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 23916)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/23916/certificate.json",
+    "certificate_sha256": "3107023f51a619e72dff83fef80fa0ed9bcf799c8e825a8108e35f461c06bc2f",
+    "seed_order": 7972,
+    "field": 1993,
+    "t": 3,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3,
+    "williamson_type_order": 498
+  },
+  "24772": {
+    "order": 24772,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 24772)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/24772/certificate.json",
+    "certificate_sha256": "40c0f8be8cb196f3074f5dbe8663352b3c353472ef46c59778cbfbb088f43886",
+    "sequence_group": [
+      6193
+    ],
+    "nonzero_shifts_checked": 6192,
+    "t_matrix_order": 11
+  },
+  "24836": {
+    "order": 24836,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 24836)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/24836/certificate.json",
+    "certificate_sha256": "3fcdbcfe636ee8aeb0f84eed5c1ae7fc64f264411b8e065776d84b1cb9fdb775",
+    "sequence_group": [
+      6209
+    ],
+    "nonzero_shifts_checked": 6208,
+    "t_matrix_order": 7
+  },
+  "25364": {
+    "order": 25364,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 25364)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/25364/certificate.json",
+    "certificate_sha256": "ad039a7d06de4ba3cf791515ce28553fcf65c1edcc7bc8db4ddf693473cf4585",
+    "seed_order": 1492,
+    "field": 373,
+    "t": 17,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 17,
+    "williamson_type_order": 93
+  },
+  "25828": {
+    "order": 25828,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 25828)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/25828/certificate.json",
+    "certificate_sha256": "3ad4ae7ab56c8622949c2e107f3093bb6f035326d792b977ac940e116f8a2086",
+    "sequence_group": [
+      6457
+    ],
+    "nonzero_shifts_checked": 6456,
+    "t_matrix_order": 11
+  },
+  "25860": {
+    "order": 25860,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 25860)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/25860/certificate.json",
+    "certificate_sha256": "ab02b6fe7c8285367d1744208ad1c5432acbe747dec3b170fc4a7c71bf98369b",
+    "sequence_group": [
+      6465
+    ],
+    "nonzero_shifts_checked": 6464,
+    "t_matrix_order": 5
+  },
+  "25972": {
+    "order": 25972,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 25972)",
+    "construction": "cooper-wallis",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/25972/certificate.json",
+    "certificate_sha256": "6193319a470398b0606c066fcd0fca28f6357675a79dba35d6041b7fbcec9546",
+    "t": 151,
+    "w": 43,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 151,
+    "williamson_type_order": 43
+  },
+  "26044": {
+    "order": 26044,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 26044)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/26044/certificate.json",
+    "certificate_sha256": "3f03b46af2f071af0cc768dc48c54ed8cd4d298fa9fa98f4af72c2337aa86436",
+    "sequence_group": [
+      6511
+    ],
+    "nonzero_shifts_checked": 6510,
+    "t_matrix_order": 17
+  },
+  "26468": {
+    "order": 26468,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 26468)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/26468/certificate.json",
+    "certificate_sha256": "836c402376ee76b0215660315e8d21b58b8c88a04c646da824376c604ab27301",
+    "seed_order": 2036,
+    "field": 509,
+    "t": 13,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 13,
+    "williamson_type_order": 127
+  },
+  "27604": {
+    "order": 27604,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 27604)",
+    "construction": "cooper-wallis-near-williamson",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/27604/certificate.json",
+    "certificate_sha256": "03965143a6bfbc2db5800e716892713b3ed923c0bc6736ca9c92300eccf96062",
+    "t": 103,
+    "w": 67,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 103,
+    "williamson_type_order": 67
+  },
+  "28092": {
+    "order": 28092,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 28092)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28092/certificate.json",
+    "certificate_sha256": "e00de408deee359fad0d99bcd96eb8fc3b8073ce87ca0faf7e17b370a85f719e",
+    "seed_order": 9364,
+    "field": 2341,
+    "t": 3,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3
+  },
+  "28148": {
+    "order": 28148,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 28148)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28148/certificate.json",
+    "certificate_sha256": "9dc4f28678772e87e8feffe0758d9e52a70b8463a198cd7b65976d98337b7d76",
+    "sequence_group": [
+      7037
+    ],
+    "nonzero_shifts_checked": 7036,
+    "t_matrix_order": 31
+  },
+  "28372": {
+    "order": 28372,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 28372)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28372/certificate.json",
+    "certificate_sha256": "690d8267e5cc0ee2fd9a88688c7014732b28d11bcaceb0a8224fb404b952bea3",
+    "sequence_group": [
+      7093
+    ],
+    "nonzero_shifts_checked": 7092,
+    "t_matrix_order": 41
+  },
+  "28820": {
+    "order": 28820,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 28820)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28820/certificate.json",
+    "certificate_sha256": "0eb28d4275065c4105a5f04415349a1b28302b31e7fd63531325814784c5381b",
+    "sequence_group": [
+      7205
+    ],
+    "nonzero_shifts_checked": 7204,
+    "t_matrix_order": 55
+  },
+  "28932": {
+    "order": 28932,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 28932)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28932/certificate.json",
+    "certificate_sha256": "925f0a2b16c3985cc1cf5e8e499263426a5b5d662b74b2a3b9676685544ef07a",
+    "sequence_group": [
+      7233
+    ],
+    "nonzero_shifts_checked": 7232,
+    "t_matrix_order": 3
+  },
+  "29108": {
+    "order": 29108,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 29108)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/29108/certificate.json",
+    "certificate_sha256": "2d18e2447022e2aaf8cef41ffcbd0c456c77b5b1298fcbf41f9f35a84721e559",
+    "sequence_group": [
+      7277
+    ],
+    "nonzero_shifts_checked": 7276,
+    "t_matrix_order": 19
+  },
+  "29276": {
+    "order": 29276,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 29276)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/29276/certificate.json",
+    "certificate_sha256": "6a4b8017045161dd114e4a5037e954ec90a08ad926a8b1fc1bcd1f38dec92ab1",
+    "sequence_group": [
+      7319
+    ],
+    "nonzero_shifts_checked": 7318,
+    "t_matrix_order": 13
+  },
+  "30508": {
+    "order": 30508,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 30508)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/30508/certificate.json",
+    "certificate_sha256": "7674c7301d6c72a8aad6f0fd8f2fa22066d709f9f01638e572a77d8c7d57aa53",
+    "sequence_group": [
+      7627
+    ],
+    "nonzero_shifts_checked": 7626,
+    "t_matrix_order": 29
+  },
+  "30524": {
+    "order": 30524,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 30524)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/30524/certificate.json",
+    "certificate_sha256": "2702a50da949c67538dad9b4f6d882e5297e93886cd1ad9e72a99895b305f86e",
+    "sequence_group": [
+      7631
+    ],
+    "nonzero_shifts_checked": 7630,
+    "t_matrix_order": 13
+  },
+  "30548": {
+    "order": 30548,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 30548)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/30548/certificate.json",
+    "certificate_sha256": "96fc2648bab2c3b0ceb43d2311d023360731148aceaf6439c7f55cd5808bed28",
+    "sequence_group": [
+      7637
+    ],
+    "nonzero_shifts_checked": 7636,
+    "t_matrix_order": 7
+  },
+  "30916": {
+    "order": 30916,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 30916)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/30916/certificate.json",
+    "certificate_sha256": "b1556504d762eab162bcca117ca08e7a9881d654f2fd596dfde3052dddd0c8cc",
+    "sequence_group": [
+      7729
+    ],
+    "nonzero_shifts_checked": 7728,
+    "t_matrix_order": 59
+  },
+  "31956": {
+    "order": 31956,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 31956)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/31956/certificate.json",
+    "certificate_sha256": "168438efc54758899703e150992ac9534a7529f4a1b0a5c45954ec92a3736325",
+    "sequence_group": [
+      7989
+    ],
+    "nonzero_shifts_checked": 7988,
+    "t_matrix_order": 3
+  },
+  "32692": {
+    "order": 32692,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 32692)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/32692/certificate.json",
+    "certificate_sha256": "f33f81a0c24817d10746b8636c4c3d2272c6434c1f181431916bbf969536b775",
+    "sequence_group": [
+      8173
+    ],
+    "nonzero_shifts_checked": 8172,
+    "t_matrix_order": 11
+  },
+  "32748": {
+    "order": 32748,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 32748)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/32748/certificate.json",
+    "certificate_sha256": "9db51b89380834274ade4cc8fa86357996daba1403bedd0242052c3c4c16d74b",
+    "seed_order": 10916,
+    "field": 2729,
+    "t": 3,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 3,
+    "williamson_type_order": 682
+  },
+  "32756": {
+    "order": 32756,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 32756)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/32756/certificate.json",
+    "certificate_sha256": "f027dcb8de3dc1e538166120f60080813befb84f1c0a7c51b4680832c7b15589",
+    "sequence_group": [
+      8189
+    ],
+    "nonzero_shifts_checked": 8188,
+    "t_matrix_order": 19
+  },
+  "33068": {
+    "order": 33068,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 33068)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/33068/certificate.json",
+    "certificate_sha256": "ddc0692edad69f341cdbb5e52ab89ec05adc50382719409250a3c08ded296195",
+    "sequence_group": [
+      8267
+    ],
+    "nonzero_shifts_checked": 8266,
+    "t_matrix_order": 7
+  },
+  "34196": {
+    "order": 34196,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 34196)",
+    "construction": "cooper-wallis-bordered",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/34196/certificate.json",
+    "certificate_sha256": "1b17225d1c3fa22914c0db7af48ba85008ba4fa356c905ee47fcfc2323fc9ade",
+    "t": 103,
+    "w": 83,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 103,
+    "williamson_type_order": 83
+  },
+  "34612": {
+    "order": 34612,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 34612)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/34612/certificate.json",
+    "certificate_sha256": "a7a941f7a47847194c037b063341613da74977f8d2458f5d624f4fadad09d79e",
+    "seed_order": 2036,
+    "field": 509,
+    "t": 17,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 17,
+    "williamson_type_order": 127
+  },
+  "35484": {
+    "order": 35484,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 35484)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/35484/certificate.json",
+    "certificate_sha256": "106b266bb9ad92e09cad766194b3ec83de6e84861b6bdb96f262606f0b9fa013",
+    "sequence_group": [
+      8871
+    ],
+    "nonzero_shifts_checked": 8870,
+    "t_matrix_order": 3
+  },
+  "35636": {
+    "order": 35636,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 35636)",
+    "construction": "cooper-wallis-near-williamson",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/35636/certificate.json",
+    "certificate_sha256": "913a56d4898693460605918575a2d6fb1a07d94f9dfe2db62b781591818769bb",
+    "t": 151,
+    "w": 59,
+    "theorem": "https://arxiv.org/html/2610.27175v2#S2",
+    "t_matrix_order": 151,
+    "williamson_type_order": 59
+  },
+  "35756": {
+    "order": 35756,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 35756)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/35756/certificate.json",
+    "certificate_sha256": "299094a81ddebbb2e9386194fa3dd8f8d8dc58ca9792518a1a60f5765b3446f4",
+    "sequence_group": [
+      8939
+    ],
+    "nonzero_shifts_checked": 8938,
+    "t_matrix_order": 7
+  },
+  "36204": {
+    "order": 36204,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 36204)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/36204/certificate.json",
+    "certificate_sha256": "53462f537cb0e9e778b22db6abf265ca86d745a38055c1de48ec983ae45e0756",
+    "sequence_group": [
+      9051
+    ],
+    "nonzero_shifts_checked": 9050,
+    "t_matrix_order": 7
+  },
+  "36220": {
+    "order": 36220,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 36220)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/36220/certificate.json",
+    "certificate_sha256": "21605ffd4db13123c2252875dba666b3ec80ee8bc6c4e253a2d7e136368742e9",
+    "sequence_group": [
+      9055
+    ],
+    "nonzero_shifts_checked": 9054,
+    "t_matrix_order": 5
+  },
+  "36668": {
+    "order": 36668,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 36668)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/36668/certificate.json",
+    "certificate_sha256": "e64b563d9cdc920e93f59f3ebadd52812d78e65f17a4a1f37bedd722f702efc7",
+    "seed_order": 356,
+    "field": 89,
+    "t": 103,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 103
+  },
+  "36820": {
+    "order": 36820,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 36820)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/36820/certificate.json",
+    "certificate_sha256": "35926f6b2fcdb504ed9bda8f747e2168c862a399ddd3db644a21e0d5fab5f3ea",
+    "sequence_group": [
+      9205
+    ],
+    "nonzero_shifts_checked": 9204,
+    "t_matrix_order": 35
+  },
+  "37204": {
+    "order": 37204,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 37204)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/37204/certificate.json",
+    "certificate_sha256": "4c2074ee7b42522a9d05dc2af4207af51ca33132f21fd0fa20092a4ae052d99a",
+    "sequence_group": [
+      9301
+    ],
+    "nonzero_shifts_checked": 9300,
+    "t_matrix_order": 71
+  },
+  "37228": {
+    "order": 37228,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 37228)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/37228/certificate.json",
+    "certificate_sha256": "1d41a01a7f7b7493b1ea7cb06371216ca22d928a4ebd77238dc820aab8b656f6",
+    "sequence_group": [
+      9307
+    ],
+    "nonzero_shifts_checked": 9306,
+    "t_matrix_order": 41
+  },
+  "37300": {
+    "order": 37300,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 37300)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/37300/certificate.json",
+    "certificate_sha256": "fc61d45b61180b1547af2d361758cbdc4a52b9449d10409240624aa214663a79",
+    "sequence_group": [
+      5,
+      1865
+    ],
+    "nonzero_shifts_checked": 9324,
+    "t_matrix_order": 5
+  },
+  "38228": {
+    "order": 38228,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 38228)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/38228/certificate.json",
+    "certificate_sha256": "26670324aa1ebfbfe2086c43542600ce34510d63fc99ddb57e0c7f39a3584286",
+    "sequence_group": [
+      9557
+    ],
+    "nonzero_shifts_checked": 9556,
+    "t_matrix_order": 19
+  },
+  "38252": {
+    "order": 38252,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 38252)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/38252/certificate.json",
+    "certificate_sha256": "57d9e8f00ef4359c9598ebd0601047f2d72a85e6ac180a74710ac5ca687cc61f",
+    "sequence_group": [
+      9563
+    ],
+    "nonzero_shifts_checked": 9562,
+    "t_matrix_order": 73
+  },
+  "38292": {
+    "order": 38292,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 38292)",
+    "construction": "paley-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/38292/certificate.json",
+    "certificate_sha256": "e134ade99adada899538049b6d176e0a6b92ff1196dfbbd9857df1af4e041d97",
+    "sequence_group": [
+      9573
+    ],
+    "nonzero_shifts_checked": 9572,
+    "t_matrix_order": 3
+  },
+  "38660": {
+    "order": 38660,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 38660)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/38660/certificate.json",
+    "certificate_sha256": "37c1925d4405a0863441acce3a94d36a99154f94f380dda0b91400c316dcfa64",
+    "seed_order": 7732,
+    "field": 1933,
+    "t": 5,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5
+  },
+  "38684": {
+    "order": 38684,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 38684)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/38684/certificate.json",
+    "certificate_sha256": "042a29158cdee7a400762490c747f0671e0ee4093ef78c3d5f969eaea9d91c7d",
+    "seed_order": 2036,
+    "field": 509,
+    "t": 19,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 19,
+    "williamson_type_order": 127
+  },
+  "39348": {
+    "order": 39348,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 39348)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/39348/certificate.json",
+    "certificate_sha256": "9e175d5901dd9029907fbf193a63f1756c9f377313e4222d515d8fb5694b50df",
+    "seed_order": 4372,
+    "field": 1093,
+    "t": 9,
+    "seed_input": "negaperiodic Golay pair",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 9
+  },
+  "39860": {
+    "order": 39860,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 39860)",
+    "construction": "miyamoto-blocks",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/39860/certificate.json",
+    "certificate_sha256": "11be85238718042c9d1d54d668100e4b2e607f2d234485db6fae439a24ecb6b2",
+    "seed_order": 7972,
+    "field": 1993,
+    "t": 5,
+    "seed_input": "symmetric commuting Williamson-type inputs",
+    "theorem": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
+    "t_matrix_order": 5,
+    "williamson_type_order": 498
+  },
+  "40244": {
+    "order": 40244,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 40244)",
+    "construction": "miyamoto",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/40244/certificate.json",
+    "certificate_sha256": "4f85adb5a107e97f86735f20dd9493e565dbf5ba2344a294dc0f7f7a50ee4075",
+    "theorem": "https://doi.org/10.1016/0097-3165(91)90008-5",
+    "field": 10061,
+    "seed": {
+      "sequence_group": [
+        2515
+      ],
+      "nonzero_shifts_checked": 2514
+    }
+  },
+  "51580": {
+    "order": 51580,
+    "status": "verified_exact",
+    "source": "results/gsi_exact_replay.json (order 51580)",
+    "construction": "yamada",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "certificate_source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/51580/certificate.json",
+    "certificate_sha256": "c149e4e377ec75100620866c296611b2d704cac405c2d6ea3dff2120eb0909f7",
+    "theorem": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
+    "field": 12893,
+    "skew_seed_order": 6448
+  }
+}

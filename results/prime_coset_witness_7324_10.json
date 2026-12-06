@@ -1,0 +1,37 @@
+{
+  "order": 7324,
+  "modulus": 512,
+  "status": "FEASIBLE",
+  "group": [
+    1831
+  ],
+  "index": 10,
+  "masks": [
+    1024,
+    2034,
+    320,
+    1108
+  ],
+  "source": "results/prime_coset_exhaustive.json",
+  "full_matrix": {
+    "order": 7324,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "33d658e022a110a6516139fddd14fa38f2764a7a776de31903a87885e0e491f1",
+    "rows": {
+      "pairs_checked": 26816826,
+      "gcd": 2560,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 26816826,
+      "gcd": 2560,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "order": 64300,
+  "t_matrix_order": 5,
+  "fibre_group": [
+    5,
+    643
+  ],
+  "template_source": "results/product_fibre_templates_symmetric_small.json",
+  "status": "PROVED"
+}

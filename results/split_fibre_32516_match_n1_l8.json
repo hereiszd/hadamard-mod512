@@ -1,0 +1,20 @@
+{
+  "order": 32516,
+  "group": [
+    11,
+    739
+  ],
+  "modulus": 512,
+  "point": null,
+  "sector": [
+    1,
+    8
+  ],
+  "completed_buckets": 436,
+  "full_vector_checks": 2013004,
+  "distinct_signatures": 1126035,
+  "pivot": 2,
+  "total_buckets": 436,
+  "status": "INFEASIBLE",
+  "elapsed_seconds": 263.47280679999676
+}

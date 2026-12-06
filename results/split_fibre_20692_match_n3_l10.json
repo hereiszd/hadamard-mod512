@@ -1,0 +1,58 @@
+{
+  "order": 20692,
+  "group": [
+    7,
+    739
+  ],
+  "modulus": 512,
+  "point": null,
+  "sector": [
+    3,
+    10
+  ],
+  "distinct_signatures": 36832,
+  "pivot": 2,
+  "total_buckets": 926,
+  "completed_buckets": 325,
+  "full_vector_checks": 1,
+  "status": "PROVED",
+  "types": [
+    [
+      0,
+      0,
+      0,
+      15,
+      0,
+      15,
+      15
+    ],
+    [
+      0,
+      0,
+      0,
+      5,
+      0,
+      7,
+      15
+    ],
+    [
+      0,
+      7,
+      8,
+      8,
+      8,
+      2,
+      15
+    ],
+    [
+      0,
+      2,
+      8,
+      8,
+      8,
+      7,
+      8
+    ]
+  ],
+  "elapsed_seconds": 10.464704700003495
+}

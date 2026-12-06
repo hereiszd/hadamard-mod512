@@ -95,23 +95,27 @@ def admissible_masks(labels):
     return orbit_sizes, np.flatnonzero(weights % 128 == 0), weights
 
 
-def first_impossible_shift(signatures, rank, target, representatives):
+def first_impossible_shift(signatures, rank, target, representatives, target_parity=0):
     for column, shift in enumerate(representatives, 1):
         options = {(signature[0], signature[column]) for signature in signatures}
         totals = {(0, 0)}
         for _ in range(rank):
             totals = {(a ^ b, (x + y) % MODULUS) for a, x in totals for b, y in options}
-        if (0, target) not in totals:
+        if (target_parity, target) not in totals:
             return {
                 "shift_index": int(shift),
                 "single_word_parity_paf_options": sorted(options),
-                "attainable_paf_residues_with_even_parity": sorted(x for parity, x in totals if parity == 0),
+                "required_parity": target_parity,
+                ("attainable_paf_residues_with_even_parity" if target_parity == 0
+                 else "attainable_paf_residues_with_odd_parity"): sorted(
+                    x for parity, x in totals if parity == target_parity
+                ),
             }
     return None
 
 
-def complete_match(signatures, rank, target):
-    complement = lambda value: (value[0], *((target - x) % MODULUS for x in value[1:]))
+def complete_match(signatures, rank, target, target_parity=0):
+    complement = lambda value: (value[0] ^ target_parity, *((target - x) % MODULUS for x in value[1:]))
     if rank == 2:
         for value, mask in signatures.items():
             other = complement(value)
@@ -120,7 +124,7 @@ def complete_match(signatures, rank, target):
         return None, {"signature_keys": len(signatures)}
     count = len(signatures)
     if count * (count + 1) // 2 > 2_000_000:
-        return match_large_rank4(signatures, target)
+        return match_large_rank4(signatures, target, target_parity)
     pairs = {}
     entries = list(signatures.items())
     for i, ((parity1, *left), mask1) in enumerate(entries):

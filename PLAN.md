@@ -17,6 +17,6 @@
 
 ## 当前检查点
 
-2026-12-06（北京时间）。64 个余类中已有 16 个完整覆盖。当前有限归约含 4,629 个基例，最大基例为 221,644，仍有 2,236 个缺少模 512 见证。所有低于 2876 的正四倍数阶均已覆盖。最小的三个未决阶数为 2876、2956、3004。 [夜间检查点](OVERNIGHT_2026-12-06.md) · [归约总账](results/mod512_research_ledger.json) · [基例缺口表](results/gap_report.csv)
+2026-12-06（北京时间）。64 个余类中已有 29 个完整覆盖。当前有限归约含 4,089 个基例，最大基例为 221,644，其中 407 个缺少模 512 见证。最小的两个未决阶数为 2876、3004。 [日间检查点](DAY_2026-12-06.md) · [归约总账](results/mod512_research_ledger.json) · [基例缺口表](results/gap_report.csv)
 
-2876 阶继续按秩 4 的外层范数分层求解，并放开内层至少一条平方类轨道。2620 阶对照用于检查方程和从解到整矩阵的转换。普通矩阵复算优先处理接近完整覆盖的余类。每项回执登记群、种子、约束与实际搜索范围。 [秩 4 搜索记录](results/fibre_2876_free_sector0.json) · [2620 阶对照](results/fibre_2620_positive_control.json) · [基例缺口表](results/gap_report.csv)
+2876、3004 阶的局部替换块及陪集搜索保留各参数范围的回执。2956 阶由 $\mathbb F_{739}$ 的指数 18 陪集构造解决，补齐余类 396。14660 阶用 $\mathbb Z_5\times\mathbb F_{733}$ 的二次特征，补齐余类 324。 [2956 阶证书](results/prime_coset_witness_2956_18.json) · [14660 阶证书](results/split_fibre_14660_quadratic_q1.json) · [基例缺口表](results/gap_report.csv)

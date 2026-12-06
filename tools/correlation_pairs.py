@@ -38,22 +38,25 @@ def paired_chunks(blocks, encodings, lane_mask):
                 yield keys.ravel(), ids.ravel()
 
 
-def match_large_rank4(signatures, target):
+def match_large_rank4(signatures, target, target_parity=0, stop=None):
     """Use packed projections to reject pairs and check full vectors on hits."""
     entries = list(signatures.items())
     values = np.asarray([vec for vec, _ in entries], dtype=np.int16)
     # The sign-word PAF is 1 modulo 4 here. Divide the congruences by four.
-    if np.any(values[:, 1:] % 4 != 1) or target % 4:
+    targets = np.broadcast_to(np.asarray(target), (values.shape[1]-1,))
+    if np.any(values[:, 1:] % 4 != 1) or np.any(targets % 4):
         raise ValueError("unexpected autocorrelation congruence")
     parity = values[:, 0]
     normalized = (values[:, 1:] - 1) // 4
-    target = ((target - 4) // 4) % 128
+    targets = ((targets - 4) // 4) % 128
     best = None
     for coordinate in range(normalized.shape[1]):
+        if stop is not None and stop():
+            return None, {"interrupted": True}
         blocks, counts = pair_partitions(normalized[:, coordinate], parity)
         eligible = sum(
             size for (flag, value), size in counts.items()
-            if (flag, (target - value) % 128) in counts
+            if (flag ^ target_parity, (targets[coordinate] - value) % 128) in counts
         )
         if best is None or eligible < best[0]:
             best = eligible, coordinate, blocks, counts
@@ -72,11 +75,12 @@ def match_large_rank4(signatures, target):
     for lane, column in enumerate(projection_columns):
         encoding |= normalized[:, column].astype(np.uint64) << (8 * lane)
     lane_mask = np.uint64(sum(127 << (8 * lane) for lane in range(len(projection_columns))))
-    target_with_guard = np.uint64(sum((128 + target) << (8 * lane) for lane in range(len(projection_columns))))
+    target_with_guard = np.uint64(sum(int(128+targets[column]) << (8*lane)
+                                      for lane,column in enumerate(projection_columns)))
     visited = set()
     comparisons = 0
     for key in sorted(counts):
-        other = key[0], (target - key[1]) % 128
+        other = key[0] ^ target_parity, (targets[pivot] - key[1]) % 128
         if key in visited or other not in counts:
             continue
         visited.update((key, other))
@@ -87,6 +91,8 @@ def match_large_rank4(signatures, target):
         pair_ids = np.empty(counts[key], dtype=index_type)
         filled = 0
         for chunk_keys, chunk_ids in paired_chunks(blocks[key], encoding, lane_mask):
+            if stop is not None and stop():
+                return None, {"interrupted": True}
             end = filled + len(chunk_keys)
             keys[filled:end], pair_ids[filled:end] = chunk_keys, chunk_ids
             filled = end
@@ -96,6 +102,8 @@ def match_large_rank4(signatures, target):
         keys, pair_ids = keys[order], pair_ids[order]
         processed = 0
         for chunk_keys, chunk_ids in paired_chunks(blocks[other], encoding, lane_mask):
+            if stop is not None and stop():
+                return None, {"interrupted": True}
             wanted = (target_with_guard - chunk_keys) & lane_mask
             left = np.searchsorted(keys, wanted)
             right = np.searchsorted(keys, wanted, side="right")
@@ -104,7 +112,7 @@ def match_large_rank4(signatures, target):
                 a, b = np.divmod(pair_ids[left[i] : right[i]], len(entries))
                 c, d = divmod(int(chunk_ids[i]), len(entries))
                 totals = normalized[a] + normalized[b] + normalized[c] + normalized[d]
-                matches = np.flatnonzero(np.all(totals % 128 == target, axis=1))
+                matches = np.flatnonzero(np.all(totals % 128 == targets, axis=1))
                 comparisons += len(a)
                 if len(matches):
                     j = matches[0]

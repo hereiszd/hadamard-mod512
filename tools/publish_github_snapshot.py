@@ -7,6 +7,7 @@ import json
 import os
 import re
 import subprocess
+from time import sleep
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
@@ -149,10 +150,19 @@ def publish(repository, branch, initialize):
     if tree["sha"] != local_tree:
         raise ValueError("the GitHub tree differs from the local committed snapshot")
     message = git("log", "-1", "--format=%B").decode("utf-8").strip()
-    updated = api.call("/git/commits", "POST", {
+    commit = {
         "tree": local_tree, "parents": [remote_sha], "message": message,
         "author": author, "committer": author,
-    })
+    }
+    for attempt in range(5):
+        try:
+            updated = api.call("/git/commits", "POST", commit)
+            break
+        except RuntimeError as error:
+            # The tree can be returned before it is visible to the commit endpoint.
+            if "HTTP 422, Tree SHA does not exist" not in str(error) or attempt == 4:
+                raise
+            sleep(2**attempt)
     api.call("/git/refs/heads/" + branch, "PATCH", {"sha": updated["sha"], "force": False})
     if api.call(ref)["object"]["sha"] != updated["sha"]:
         raise RuntimeError("GitHub did not confirm the new branch head")

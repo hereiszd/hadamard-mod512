@@ -1,0 +1,20 @@
+{
+  "certificate": "results/split_fibre_14660_quadratic_q1.json",
+  "order": 14660,
+  "group": [
+    5,
+    733
+  ],
+  "modulus": 512,
+  "word_sums": [
+    731,
+    2199,
+    3,
+    1463
+  ],
+  "nonzero_shifts_checked": 3664,
+  "paf_histogram": {
+    "0": 2932,
+    "10240": 732
+  }
+}

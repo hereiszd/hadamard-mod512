@@ -1,0 +1,150 @@
+{
+  "t_matrices": {
+    "101": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T101.txt",
+      "sha256": "69fd83d31ebb19d0ea195c4f5a60bac2a3125c78fead3fbd556044865a4cf08f"
+    },
+    "103": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T103.txt",
+      "sha256": "e5849b8145e63a090c12f66162e12b0cd3bcdf1a758092bf5bf5eda34da4dc73"
+    },
+    "107": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T107.txt",
+      "sha256": "6f3fd8819c9f98f8377afb5017a8c224f4a61b4957f58d4ec7c237609a9c2ee3"
+    },
+    "109": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T109.txt",
+      "sha256": "ddae323391a3b5abebb6f920cba04eed76659b7557e40fd1e779ef580c3307eb"
+    },
+    "11": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T11.txt",
+      "sha256": "90fbbdd72a818f7b5edbbe34cdc727f89625c11965742a8669bed2d10a4d089a"
+    },
+    "113": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T113.txt",
+      "sha256": "bc9c92126b580cd45d4d85e3e744a7fbdc68724c94308055156f70308e3d06c8"
+    },
+    "131": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T131.txt",
+      "sha256": "264ff9a0c6956e96498a1d945eb5bd46f6139c74cf4390a3ea077e4e9e27375e"
+    },
+    "15": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T15.txt",
+      "sha256": "7804d7b81ca33ba8d0575d866a7860e8940f27e3dd8dafae94d018ee0c0f5be7"
+    },
+    "151": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T151.txt",
+      "sha256": "0f8a2fddba6d7c1990e1678107a7efb782b4c4d58a70447aca0d00f9b2e2ed7e"
+    },
+    "163": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T163.txt",
+      "sha256": "6e87dc0fdce49615b657c8aa9043a60e99bbfc19ac3f7af261e92c5db3713a73"
+    },
+    "17": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T17.txt",
+      "sha256": "a36b5c4b915dad10136c14bae554925ffdc6f7f591640e99c366212f0bfb7371"
+    },
+    "181": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T181.txt",
+      "sha256": "df28220b6a7dc00b1507a95f0d76b84f73b749b5c95d02e3c75d3efa52fd95fa"
+    },
+    "19": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T19.txt",
+      "sha256": "b82d969b86028adb35bf5cda6621000b5b41c30b9e64c020b76caeae4746bcf7"
+    },
+    "197": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T197.txt",
+      "sha256": "e539681034f7b0dd518560cd3667603911dae9847513ce2c16cd96ec412f4d2b"
+    },
+    "21": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T21.txt",
+      "sha256": "fdf70fc9c35a8284cfc9a530bb9017c82e20444c620ef13220238c2394c11034"
+    },
+    "23": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T23.txt",
+      "sha256": "40edeaad0f1aa0167345d7b128850cfe92df444eefc589c79f8cb4e1fe39acef"
+    },
+    "25": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T25.txt",
+      "sha256": "f92e316e371f12ba105d1b73848314627459376f7c8cf37d060290637ecb4a4d"
+    },
+    "29": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T29.txt",
+      "sha256": "7664e1c8893b3db64753d18e50812e5cdb2a1473ea18e145d419b27cd1761fc3"
+    },
+    "31": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T31.txt",
+      "sha256": "39f28463b8088fb03d18ca19e58a1927507dc34b14b41a6bbef94c6eadb71b77"
+    },
+    "33": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T33.txt",
+      "sha256": "2c5404ff8691dc070789189bb1b217f7a1ceb5c8a66c17ea3d1cb842f81bcfbb"
+    },
+    "35": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T35.txt",
+      "sha256": "f0ea61884b152ea576a4e6b486ff0b3d5849f0e048505d2d0aaa40cdae724ac1"
+    },
+    "37": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T37.txt",
+      "sha256": "4bbe68363f2f7807a90ca69bce03dc631fa24a072d0a15d9d636b589b4356a21"
+    },
+    "41": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T41.txt",
+      "sha256": "fa0f62f1fcf879762c9d565958e7cc68ae169c357f685cb83e16113e4513e722"
+    },
+    "43": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T43.txt",
+      "sha256": "bd95698831d2c96d94083488090c16d77a01cae7faeb3818822b32bf66f65f03"
+    },
+    "47": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T47.txt",
+      "sha256": "7ec7a7253d9e7a81fc18a28c6af548999b0f0149fa06e95e86d4616b8b60c674"
+    },
+    "49": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T49.txt",
+      "sha256": "8f9385198fe94c05e8de7ea00fed0a0d55172a5ef03df365ac01dff966735d2b"
+    },
+    "53": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T53.txt",
+      "sha256": "cae63ee03dc4099c9249e1ab5246097fe5e22cd321242bab45f2b4444a22251d"
+    },
+    "55": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T55.txt",
+      "sha256": "257d25a8335ae08f5c41224b30b69b6af3fb6e6ea04e16edbab8508f7f57df80"
+    },
+    "59": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T59.txt",
+      "sha256": "42a31c7ab01e0bedd3ecbeff8b05cd3d657fdc25111b54b5cced48c39c7f48ba"
+    },
+    "67": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T67.txt",
+      "sha256": "6cba26a10191f0c270e842425ebbd800309144f06d79185ca5df75eb3039cd80"
+    },
+    "71": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T71.txt",
+      "sha256": "0289512e5f86abad186cd3007f902a6e8c9932368f35fb8142d330a00b156cf6"
+    },
+    "73": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T73.txt",
+      "sha256": "a0fa43af33dd4d0ba9290d4d1c4128fad285f43c9650c70ff4f8707a95e8fd97"
+    },
+    "9": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T9.txt",
+      "sha256": "2009529d46eb318904e7ee21c6b556e048fcdcb05738aba3eb3dbb74677f6c88"
+    },
+    "97": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T97.txt",
+      "sha256": "9e4c554de0880964c9368b11a0ab614ee3603a2dc3d672c5ca62c577f8385bcf"
+    }
+  },
+  "skew": {
+    "2212": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/skew/2212/certificate.json",
+      "sha256": "34597450b0f1608f17fa2cfc3e08d3f09b720f4989a1132b4dd96655962581a6"
+    },
+    "980": {
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/skew/980/certificate.json",
+      "sha256": "edf7767aedff424abaf066f6180500d37448edc7448f34d48a3dd96bb8543abf"
+    }
+  }
+}

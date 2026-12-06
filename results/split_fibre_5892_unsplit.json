@@ -1,0 +1,16 @@
+{
+  "order": 5892,
+  "group": [
+    3,
+    491
+  ],
+  "modulus": 512,
+  "point": null,
+  "opposite_sector": null,
+  "status": "INFEASIBLE",
+  "seconds_limit": 480.0,
+  "elapsed_seconds": 0.0083047,
+  "random_seed": 5892,
+  "workers": 2,
+  "conflicts": 0
+}

@@ -1,0 +1,11 @@
+{
+  "64300": {
+    "amicable_fibre_evidence": "results/product_fibre_templates_symmetric_small.json (outer 5, inner 131 mod 512)",
+    "construction": "modular Cooper-Wallis product",
+    "prime_power_q": 643,
+    "proof_seed_order": 12860,
+    "source": "https://doi.org/10.1017/S0004972700045019",
+    "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10060/certificate.json",
+    "t_matrix_order": 5
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "certificate": "results/split_fibre_106956_match_n21_l0.json",
+  "order": 106956,
+  "group": [
+    9,
+    2971
+  ],
+  "modulus": 512,
+  "word_sums": [
+    2971,
+    5943,
+    3,
+    5
+  ],
+  "nonzero_shifts_checked": 26738,
+  "paf_histogram": {
+    "-29696": 2,
+    "-14848": 5940,
+    "0": 17826,
+    "44544": 2970
+  }
+}

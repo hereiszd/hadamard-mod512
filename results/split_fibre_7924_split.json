@@ -1,0 +1,17 @@
+{
+  "order": 7924,
+  "group": [
+    7,
+    283
+  ],
+  "modulus": 512,
+  "point": 1,
+  "backend": "coefficients",
+  "opposite_sector": null,
+  "status": "UNKNOWN",
+  "seconds_limit": 2400.0,
+  "elapsed_seconds": 935.8108972000001,
+  "random_seed": 7924,
+  "workers": 2,
+  "conflicts": 100141
+}

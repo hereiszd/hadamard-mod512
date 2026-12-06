@@ -4,18 +4,37 @@ import argparse
 import csv
 import json
 from collections import Counter, defaultdict
+from functools import cache
 from math import isqrt
 from pathlib import Path
 
 import numpy as np
+
+from fibre_correlations import amicable, check_split_template, check_unsplit_template
 
 MODULUS = 512
 RESIDUES = range(4, MODULUS, 8)
 YUM = Path("data/sources/yum")
 YUM_URL = "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/"
 PALEY_URL = "https://arxiv.org/html/2610.27175v2#S2"
+MIYAMOTO_URL = "https://doi.org/10.1016/0097-3165(91)90008-5"
+YAMADA_URL = "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827"
+SCARPIS_URL = "https://arxiv.org/abs/1601.00635"
+PALEY_BLOCKS_URL = "https://arxiv.org/html/2610.27175v2#S4"
+COOPER_WALLIS_URL = "https://doi.org/10.1017/S0004972700045019"
+TURYN_URL = "https://doi.org/10.1016/0097-3165(72)90095-7"
+SMALL_T_URL = "https://arxiv.org/pdf/1008.2043#page=4"
+WT_NEAR_URL = "https://arxiv.org/html/2605.08661v2#S2.SS3"
+T_SURVEY_URL = "https://arxiv.org/html/2610.27175v2#S4.T3"
+T_TOWERS_URL = "https://hexagonmath.org/pdf/2611.01070v3#page=13"
+T_JONES_URL = "https://github.com/JD-Jones-ASES/Hadamard-T/tree/4213419f9adb1aabf54934183cb2d8d87b8a07f8"
+MIYAMOTO_BLOCKS_URL = "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md"
+NEGAPERIODIC_GOLAY_URL = "https://arxiv.org/abs/1508.00640"
+SYMMETRIC_WT_PRODUCT_URL = "https://documents.uow.edu.au/~jennie/WEBPDF/139_1990.pdf"
+NEAR_WILLIAMSON_ORDERS = {*range(1,70,2),73,79,91,93,95,97,103,109,127,133,181}
 
 
+@cache
 def prime_power(n):
     """Return the prime and exponent when n is a positive power of a prime."""
     if n < 2:
@@ -156,19 +175,204 @@ def base_catalog(controls):
     return classical, published, catalog, controls
 
 
-def classify(order, catalog):
+def yang_t_matrices(limit):
+    """T sequences from Golay pairs, base sequences, and Yang multiplication."""
+    source = "https://arxiv.org/pdf/0912.5091#page=3"
+    golay = {1}
+    for factor in (2,10,26):
+        products = {n*factor for n in golay if n*factor<=limit}
+        while products:
+            golay.update(products)
+            products = {n*factor for n in products if n*factor<=limit}
+    base_lengths = {2*n+1:(n+1,n) for n in sorted(golay|set(range(1,41)))}
+    base_lengths.update({n+1:(n,1) for n in sorted(golay) if n%2 == 0})
+    yang_numbers = {2*n+1:n for n in sorted(golay|set(range(2,41,2)))}
+    matrices = {}
+    for length,pair in sorted(base_lengths.items()):
+        if length <= limit:
+            matrices[length] = {"source":source,"base_sequence_lengths":pair}
+        for multiplier,seed in sorted(yang_numbers.items()):
+            if length*multiplier > limit:
+                break
+            matrices.setdefault(length*multiplier,{
+                "source":source,"base_sequence_lengths":pair,"yang_number":multiplier,
+                "golay_seed_length" if seed in golay else "near_normal_seed_length":seed,
+            })
+    return matrices
+
+
+def ordinary_proofs(controls, skew_sources, conference_sources, t_inputs, williamson_inputs, miyamoto_blocks):
+    """Resolve ordinary existence by descending to exact witnesses or smaller orders."""
+    def skew_evidence(n):
+        seed = n
+        while seed % 4 == 0:
+            if seed in skew_sources:
+                return seed, skew_sources[seed]
+            if prime_power(seed-1):
+                return seed, PALEY_URL
+            seed //= 2
+        return None, None
+
+    @cache
+    def symmetric_wt(w):
+        if w in NEAR_WILLIAMSON_ORDERS:
+            return {"order":w, "source":WT_NEAR_URL}
+        q = 2*w-1
+        if q%4 == 1 and prime_power(q):
+            return {"order":w, "source":TURYN_URL, "prime_power_q":q}
+        if w <= 0 or w%2:
+            return None
+        half = w//2
+        for u in range(1,isqrt(half)+1):
+            if half%u == 0 and (left:=symmetric_wt(u)) and (right:=symmetric_wt(half//u)):
+                return {"order":w, "source":SYMMETRIC_WT_PRODUCT_URL, "corollary":25,
+                        "symmetric_wt_inputs":[left,right]}
+        return None
+
+    @cache
+    def miyamoto_block_seed(q):
+        if q in miyamoto_blocks:
+            return {"source":miyamoto_blocks[q]}
+        if q%4 != 1 or prime_power(q)!=(q,1):
+            return None
+        length = (q-1)//2
+        for proposition, p in ((6, length-1), (8, 2*length-1)):
+            if prime_power(p):
+                return {"source":NEGAPERIODIC_GOLAY_URL,"proposition":proposition,
+                        "prime_power":p,"pair_length":length}
+        wt = symmetric_wt(length//2)
+        if wt is not None:
+            return {"symmetric_williamson_type":wt}
+        return None
+
+    @cache
+    def williamson_type(w):
+        source = williamson_inputs.get(w)
+        if source is not None:
+            return {"order":w,"source":source}, []
+        q = 2*w-1
+        if q%4 == 1 and prime_power(q):
+            return {"order":w,"source":TURYN_URL,"prime_power_q":q}, []
+        if w%4 != 1 or not prime_power(w):
+            return None
+        theorem = "https://arxiv.org/pdf/1008.2043#page=3"
+        w_small = (w-1)//4
+        smaller = williamson_type(w_small)
+        if smaller is not None:
+            evidence, ordinary_inputs = smaller
+            return {"order":w,"source":theorem,"theorem":"Miyamoto, Theorem 2.5",
+                    "williamson_input":evidence}, ordinary_inputs
+        h = (w-1)//2
+        if proof(h):
+            return {"order":w,"source":theorem,"theorem":"Miyamoto, Theorem 2.5",
+                    "ordinary_input_order":h}, [h]
+        return None
+
+    @cache
+    def proof(n):
+        if n in (1, 2):
+            return {"construction": "sylvester", "source": PALEY_URL}
+        if n <= 0 or n % 4:
+            return None
+        local = controls.get(n)
+        if local is not None and local["status"] == "verified_exact":
+            return {"construction": "independent_exact_replay", "source": local["source"]}
+        for kind, q, residue in (("paley_I", n - 1, 3), ("paley_II", n//2 - 1, 1)):
+            if q % 4 == residue and prime_power(q):
+                return {"construction": kind, "source": PALEY_URL, "prime_power_q": q}
+        if n % 8 == 0 and proof(n//2):
+            return {"construction": "sylvester_doubling", "source": PALEY_URL,
+                    "ordinary_inputs": [n//2]}
+        if n % 16 == 0:
+            for left in range(4, isqrt(n) + 1, 4):
+                if n % (4*left) == 0 and proof(left) and proof(n//left):
+                    return {"construction": "kronecker", "source": PALEY_URL,
+                            "ordinary_inputs": [left, n//left]}
+        q = n//4
+        if q % 4 == 1 and prime_power(q) and proof(q-1):
+            return {"construction": "miyamoto", "source": MIYAMOTO_URL, "prime_power_q": q,
+                    "ordinary_inputs": [q-1]}
+        q -= 2
+        input_order = (q+3)//2
+        if q % 8 in (1, 5) and prime_power(q):
+            if q % 8 == 5:
+                kind = "yamada_skew"
+                seed, evidence = skew_evidence(input_order)
+            else:
+                kind = "yamada_conference"
+                seed = input_order
+                evidence = conference_sources.get(seed)
+                if evidence is None and prime_power(seed-1):
+                    evidence = PALEY_URL
+            if evidence is not None:
+                return {"construction": kind, "source": YAMADA_URL, "prime_power_q": q,
+                        "structured_input_order": input_order, "input_seed_order": seed,
+                        "input_evidence": evidence}
+        q = (isqrt(4*n + 1) - 1)//2
+        if n == q*(q+1) and q % 4 == 3 and prime_power(q):
+            return {"construction": "scarpis", "source": SCARPIS_URL, "prime_power_q": q,
+                    "ordinary_inputs": [q+1]}
+        if n % 8 == 4:
+            for t, t_source in t_inputs.items():
+                if n % (4*t):
+                    continue
+                w = n//(4*t)
+                if prime_power(4*w-1):
+                    return {"construction":"paley_block_product","source":PALEY_BLOCKS_URL,
+                            "prime_power_q":4*w-1, "t_matrix_order":t, "t_matrix_evidence":t_source}
+                block_seed = miyamoto_block_seed(w)
+                if block_seed is not None:
+                    return {"construction":"miyamoto_block_product", "source":MIYAMOTO_BLOCKS_URL,
+                            "seed_order":4*w, "seed_evidence":block_seed,
+                            "t_matrix_order":t, "t_matrix_evidence":t_source}
+                wt = williamson_type(w)
+                if wt is not None:
+                    wt_evidence, ordinary_inputs = wt
+                    result = {"construction":"cooper_wallis_product", "source":COOPER_WALLIS_URL,
+                              "t_matrix_order":t, "t_matrix_evidence":t_source,
+                              "williamson_type_order":w, "williamson_type_evidence":wt_evidence}
+                    if ordinary_inputs:
+                        result["ordinary_inputs"] = ordinary_inputs
+                    return result
+        return None
+
+    return proof
+
+
+def classify(order, catalog, exact_proof, progressions, progression_file, modular_product):
     classical, published, recipes, local = catalog
     if order in local:
         item = local[order]
         fields = ("status", "source", "construction", "rows_gcd", "columns_gcd", "matrix_sha256")
         return {key: item[key] for key in fields if key in item}
-    for kind, q in (("paley_I", order - 1), ("paley_II", order // 2 - 1)):
-        power = prime_power(q)
-        if power:
-            return {
-                "status": "proved_exact", "source": PALEY_URL,
-                "construction": kind, "prime_power_q": q,
+    proof = exact_proof(order)
+    if proof is not None:
+        fields = ("source", "construction", "prime_power_q")
+        return {"status": "proved_exact", **{k: proof[k] for k in fields if k in proof}}
+    for item in progressions.get(order % MODULUS, ()):
+        h, step = item["seed_order"], item["step"]
+        if order > h and (order-h) % step == 0:
+            record = {
+                "status": "proved_mod512_two_sided",
+                "source": progression_file.as_posix(),
+                "construction": f"weight-{item['weight']} marked progression",
+                "proof_seed_order": h, "proof_step": step,
             }
+            full = item.get("first_matrix")
+            if full is not None and full["order"] == order:
+                if not full["rows"]["mod512"] or not full["columns"]["mod512"]:
+                    raise ValueError(f"invalid first matrix in marked progression from {h}")
+                record.update(
+                    status="verified_mod512_two_sided",
+                    rows_gcd=full["rows"]["gcd"], columns_gcd=full["columns"]["gcd"],
+                    matrix_sha256=full["sha256_packed_rows"],
+                )
+            return record
+    product = modular_product(order)
+    if product is not None:
+        return {"status":"proved_mod512_two_sided",**{
+            k:product[k] for k in ("source","construction","prime_power_q","proof_seed_order") if k in product
+        }}
     if order in classical:
         return {"status": "reported_exact", "source": YUM_URL + "m256/reports/base_orders_status.csv"}
     if str(order) in recipes:
@@ -196,7 +400,142 @@ def base_orders(a, candidate):
     return range(a, candidate["T"], MODULUS)
 
 
+def marked_cover(a, records, file):
+    phases = defaultdict(dict)
+    for item in records:
+        step,seed = item["step"],item["seed_order"]
+        part = phases[step]
+        residue = seed % step
+        part[residue] = min(seed,part.get(residue,seed))
+    candidates = []
+    for step,values in phases.items():
+        if len(values) == step//MODULUS:
+            threshold = max(a,max(values.values())-step+MODULUS)
+            candidates.append({
+                "method": "marked_progression_cover", "T": threshold,
+                "base_count": (threshold-a)//MODULUS, "largest_base": threshold-MODULUS,
+                "period": step, "phase_seeds": dict(sorted(values.items())), "replay": file.as_posix(),
+            })
+    return min(candidates,key=lambda item:item["T"],default=None)
+
+
+def timed_search_results(output, controls):
+    patterns = {
+        "split_fibre": "split_fibre_*.json",
+        "paley_paired_cosets": "paley_two_coset_*.json",
+        "dyadic_inflation": "dyadic_p257_*.json",
+        "prime_coset": "prime_coset_witness_*.json",
+    }
+    reports = {}
+    for name, pattern in patterns.items():
+        rows = []
+        for path in sorted(output.glob(pattern)):
+            item = json.loads(path.read_text(encoding="utf-8"))
+            order, status = item["order"], item["status"]
+            modulus = item.get("modulus", MODULUS)
+            rows.append({"order":order, "status":status, "evidence":path.as_posix(),
+                         "modulus":modulus, "seconds":item.get("elapsed_seconds")})
+            if modulus != MODULUS or status not in ("OPTIMAL","FEASIBLE"):
+                continue
+            matrix = item["full_matrix"]
+            if matrix["order"] != order or not all(matrix[side]["mod512"] for side in ("rows","columns")):
+                raise ValueError(f"search witness failed its recorded Gram checks: {path}")
+            controls.setdefault(order, {
+                "status":"verified_mod512_two_sided", "source":path.as_posix(), "construction":name,
+                "rows_gcd":matrix["rows"]["gcd"], "columns_gcd":matrix["columns"]["gcd"],
+                "matrix_sha256":matrix["sha256_packed_rows"],
+            })
+        if rows:
+            reports[name] = rows
+    return reports
+
+
+def verified_product_templates(output):
+    templates, amicable_templates = defaultdict(dict),defaultdict(dict)
+    for table in sorted(output.glob("product_fibre_templates*.json")):
+        for case in json.loads(table.read_bytes()):
+            if case["status"] != "PROVED":
+                continue
+            p,q = case["outer"],case["inner_mod512"]
+            split = case.get("split_inner",False)
+            check = check_split_template if split else check_unsplit_template
+            if not check(p,q,case["types"],MODULUS):
+                raise ValueError(f"invalid finite product template for {p} x {q}")
+            source = f"{table.as_posix()} (outer {p}, inner {q} mod 512)"
+            templates[p].setdefault(q,source)
+            if amicable(p,q,case["types"],split,MODULUS):
+                amicable_templates[p].setdefault(q,source)
+    for path in sorted(output.glob("split_fibre_*.json")):
+        case = json.loads(path.read_bytes())
+        if (case["status"] not in ("OPTIMAL","FEASIBLE","PROVED") or case.get("modulus")!=MODULUS
+                or case.get("point") is not None or len(case["group"])!=2 or "seed_order" in case
+                or case.get("inner_orbit_index") is not None):
+            continue
+        p,inner = case["group"]
+        if case["order"]!=4*p*inner or not check_unsplit_template(p,inner,case["types"],MODULUS):
+            raise ValueError(f"invalid direct unsplit search certificate: {path}")
+        for q in range(inner%4,MODULUS,4):
+            if q not in templates[p] and check_unsplit_template(p,q,case["types"],MODULUS):
+                templates[p][q] = path.as_posix()
+    return templates,amicable_templates
+
+
+def verified_prime_cosets(output):
+    from search_2876 import coset_labels, words_for
+    from search_paley_two_rank4 import primitive_root
+
+    proofs = {}
+    for path in (output/"prime_coset_exhaustive.json",output/"prime_coset_sparse.json"):
+        if not path.exists():
+            continue
+        for case in json.loads(path.read_bytes()):
+            if case["status"] != "PROVED":
+                continue
+            order,q,index = (case[key] for key in ("order","prime","index"))
+            masks = case["masks"]
+            if (order!=4*q or prime_power(q)!=(q,1) or index<1 or (q-1)%index
+                    or case["modulus"]!=MODULUS or len(masks)!=4
+                    or any(mask<0 or mask%2 or mask>=1<<(index+1) for mask in masks)):
+                raise ValueError(f"invalid prime coset certificate at order {order}")
+            labels = coset_labels(q,primitive_root(q),index)
+            words = words_for(masks,labels)
+            reps = [int(np.flatnonzero(labels==k)[0]) for k in range(1,index+1)]
+            correlations = {int(np.sum(words*np.roll(words,s,axis=1))) for s in reps}
+            if sorted(correlations)!=case["off_zero_autocorrelations"] or any(c%MODULUS for c in correlations):
+                raise ValueError(f"prime coset correlation replay failed at order {order}")
+            proofs.setdefault(order,{"source":path.as_posix(),"prime_power_q":q,
+                                     "construction":f"Goethals-Seidel over GF({q}), coset index {index}"})
+    return proofs
+
+
+def modular_sequence_proofs(templates, amicable_templates, t_inputs, prime_cosets):
+    @cache
+    def proof(n):
+        if n in prime_cosets:
+            return prime_cosets[n]
+        for outer,phases in templates.items():
+            q,r = divmod(n,4*outer)
+            source = phases.get(q%MODULUS)
+            if r==0 and source and prime_power(q):
+                return {"source":source,"construction":f"quadratic fibres over Z/{outer} x GF({q})",
+                        "prime_power_q":q}
+        for t,t_source in t_inputs.items():
+            if n%(4*t):
+                continue
+            for outer,phases in amicable_templates.items():
+                q,r = divmod(n,4*t*outer)
+                source = phases.get(q%MODULUS)
+                if r==0 and source and prime_power(q):
+                    return {"source":COOPER_WALLIS_URL,"construction":"modular Cooper-Wallis product",
+                            "proof_seed_order":4*outer*q,"t_matrix_order":t,"t_matrix_evidence":t_source,
+                            "amicable_fibre_evidence":source,"prime_power_q":q}
+        return None
+    return proof
+
+
 def write_ledger(output, controls):
+    timed_reports = timed_search_results(output, controls)
+    product_templates, amicable_templates = verified_product_templates(output)
     evidence = base_catalog(controls)
     imported, coupling_count = verified_yum_candidates()
     skew_report = output / "skew_couplings.json"
@@ -246,16 +585,90 @@ def write_ledger(output, controls):
                 paired_count += 1
     rows = []
     bases = []
+    progression_file = output / "marked_progressions.json"
+    progressions = defaultdict(list)
+    if progression_file.exists():
+        for item in json.loads(progression_file.read_text(encoding="utf-8")):
+            h,w,s,a,u,v,step = (item[k] for k in (
+                "seed_order","weight","mark_size","residue","outer_core","inner_core","step"))
+            if (a not in RESIDUES or h < s or h % MODULUS != a or w+1 != s
+                    or u*v % MODULUS != 1 or step != s*(u*v-1) or step <= 0
+                    or (w*(v+1)-h) % MODULUS or len(item["cores"]) != 2):
+                raise ValueError(f"invalid marked progression from {h} with step {step}")
+            progressions[a].append(item)
     weight_three_count = 0
+    marked_cover_count = 0
     known_skew = {item["b"] - 1 for items in imported.values() for item in items if item["d"] == 1}
+    skew_sources = {
+        item["b"]: item["coupling"]["source"] for items in imported.values() for item in items
+        if item["d"] == 1
+    }
+    conference_sources = {
+        item["b"]: item["coupling"]["source"] for items in imported.values() for item in items
+        if item["coupling"]["certificate"] == "conference_matrix_replayed"
+    }
+    t_inputs, williamson_inputs, miyamoto_blocks = {}, {}, {}
+    exact_file = output/"gsi_exact_replay.json"
+    if exact_file.exists():
+        reports = json.loads(exact_file.read_text(encoding="utf-8"))
+        for _,case in sorted(reports.items(),key=lambda item:int(item[0])):
+            if case["status"] != "verified_exact":
+                continue
+            if "t_matrix_order" in case:
+                t_inputs.setdefault(case["t_matrix_order"],case["certificate_source"])
+            if "williamson_type_order" in case:
+                williamson_inputs.setdefault(case["williamson_type_order"],case["certificate_source"])
+            if case["construction"] == "miyamoto-blocks":
+                miyamoto_blocks.setdefault(case["field"],case["certificate_source"])
+    ingredient_file = output/"gsi_ingredients_replay.json"
+    if ingredient_file.exists():
+        ingredients = json.loads(ingredient_file.read_text(encoding="utf-8"))
+        for t, item in ingredients["t_matrices"].items():
+            t_inputs.setdefault(int(t),item["source"])
+        for n, item in ingredients["skew"].items():
+            skew_sources.setdefault(int(n),item["source"])
+    math74_file = output/"math74_ingredients_replay.json"
+    if math74_file.exists():
+        ingredients = json.loads(math74_file.read_bytes())
+        for key,destination in (("t_matrices",t_inputs),("williamson_type",williamson_inputs)):
+            for order,item in ingredients[key].items():
+                destination.setdefault(int(order),f"{item['source']} ({item['entry']})")
+    # Published existence theorems supply ingredients even when we have no local sequence copy.
+    for t in range(3,100,2):
+        if t != 97:
+            t_inputs.setdefault(t,SMALL_T_URL)
+    for n in range(2,47,2):
+        t_inputs.setdefault(3*n-1,T_SURVEY_URL)
+    for t in (97,109,197):
+        t_inputs.setdefault(t,T_SURVEY_URL)
+    for t in (101,113,131,181):
+        t_inputs.setdefault(t,T_JONES_URL)
+    for t in (127,631):
+        t_inputs.setdefault(t,T_TOWERS_URL)
+    for w in sorted(NEAR_WILLIAMSON_ORDERS):
+        williamson_inputs.setdefault(w,WT_NEAR_URL)
+    splice_options = {}
+    for a in RESIDUES:
+        if a == 4:
+            continue
+        candidates = {(item["b"],item["d"]):item for d in (1,2) for item in paley_candidates(a,d)}
+        candidates.update({(item["b"],item["d"]):item for item in imported[a]})
+        splice_options[a] = candidates
+    ingredient_limit = max(min(item["largest_base"] for item in candidates.values())
+                           for candidates in splice_options.values())//4
+    for order,item in yang_t_matrices(ingredient_limit).items():
+        t_inputs.setdefault(order,item)
+    exact_proof = ordinary_proofs(controls,skew_sources,conference_sources,
+                                 dict(sorted(t_inputs.items())),williamson_inputs,miyamoto_blocks)
+    prime_cosets = verified_prime_cosets(output)
+    modular_product = modular_sequence_proofs(product_templates,amicable_templates,t_inputs,prime_cosets)
     missing = {"unresolved", "witness_mod256"}
     replay_needed = {"reported_exact", "catalog_exact", "reported_mod512_row", "reported_mod512_two_sided"}
     for a in RESIDUES:
         if a == 4:
             rows.append({"residue": a, "direct": "J - 2I", "base_count": 0, "candidates": []})
             continue
-        candidates = {(item["b"], item["d"]): item for d in (1, 2) for item in paley_candidates(a, d)}
-        candidates.update({(item["b"], item["d"]): item for item in imported[a]})
+        candidates = splice_options[a]
         shortest_splice = min(item["step"] for item in candidates.values())
         weighted = weight_three_candidate(a, shortest_splice, known_skew)
         ordered = sorted(
@@ -264,16 +677,23 @@ def write_ledger(output, controls):
         if weighted is not None:
             ordered.insert(0, weighted)
             weight_three_count += 1
+        cover = marked_cover(a, progressions[a], progression_file)
+        if cover is not None and cover["T"] < ordered[0]["T"]:
+            ordered.insert(0,cover)
+            marked_cover_count += 1
         ordered = ordered[:5]
         # Each candidate needs a prefix of the same progression. A longer
         # prefix cannot have fewer missing bases.
         for item in ordered:
-            counts = Counter(classify(n, evidence)["status"] for n in base_orders(a, item))
+            counts = Counter(classify(n,evidence,exact_proof,progressions,progression_file,modular_product)["status"]
+                             for n in base_orders(a, item))
             item["base_status_counts"] = dict(counts)
             item["without_mod512_witness"] = sum(counts[key] for key in missing)
             item["pending_independent_replay"] = sum(counts[key] for key in replay_needed)
         selected = ordered[0]
-        class_bases = [{"order": n, "residue": a, **classify(n, evidence)} for n in base_orders(a, selected)]
+        class_bases = [{"order": n, "residue": a,
+                        **classify(n,evidence,exact_proof,progressions,progression_file,modular_product)}
+                       for n in base_orders(a, selected)]
         bases.extend(class_bases)
         rows.append({
             "residue": a,
@@ -295,6 +715,8 @@ def write_ledger(output, controls):
         "additional_conference_couplings_replayed": conference_count,
         "additional_paired_gs_couplings_replayed": paired_count,
         "residues_shortened_by_weight_three_mark": weight_three_count,
+        "verified_marked_progressions": sum(map(len, progressions.values())),
+        "residues_shortened_by_complete_marked_progressions": marked_cover_count,
         "candidate_domain": "published or replayed couplings, admissible Paley prime powers, and weight-three marked enlargements shorter than the first splice",
         "upstream_mod512_two_sided": sum(
             item["rows_gcd"] % 512 == item["columns_gcd"] % 512 == 0
@@ -345,12 +767,46 @@ def write_ledger(output, controls):
             "ordered_triples_in_scope": dyadic["ordered_triples_in_scope"],
             "passing_mod512_patch_paf": dyadic["passing_mod512_patch_paf"],
         }
+    theorem_bases = {base["order"] for base in bases if base["status"] == "proved_exact"
+                     and base["construction"] not in ("paley_I", "paley_II")}
+    if timed_reports:
+        ledger["timed_searches"] = timed_reports
+    if product_templates:
+        ledger["product_fibre_templates"] = {
+            "verified_inner_classes_by_outer":{p:len(cases) for p,cases in sorted(product_templates.items())},
+            "amicable_inner_classes_by_outer":{p:len(cases) for p,cases in sorted(amicable_templates.items())},
+            "evidence":[p.as_posix() for p in sorted(output.glob("product_fibre_templates*.json"))],
+        }
+    cw_proofs = {base["order"]:modular_product(base["order"]) for base in bases
+                 if base.get("construction")=="modular Cooper-Wallis product"}
+    if cw_proofs:
+        cw_file = output/"modular_cw_proofs.json"
+        cw_file.write_text(json.dumps(cw_proofs,indent=2,sort_keys=True)+"\n",encoding="utf-8")
+        ledger["modular_cw_proofs"] = {"base_count":len(cw_proofs),"evidence":cw_file.as_posix()}
+    proof_nodes = {}
+    remaining = set(theorem_bases)
+    while remaining:
+        n = remaining.pop()
+        if n not in proof_nodes:
+            node = exact_proof(n)
+            if node is None:
+                raise ValueError(f"missing ordinary proof at order {n}")
+            proof_nodes[n] = node
+            remaining.update(node.get("ordinary_inputs", ()))
+    proof_file = output / "ordinary_theorem_proofs.json"
+    ledger["ordinary_theorem_proofs"] = {
+        "evidence": proof_file.as_posix(),
+        "base_count": len(theorem_bases),
+        "base_constructions": dict(Counter(proof_nodes[n]["construction"] for n in theorem_bases)),
+    }
     output.mkdir(parents=True, exist_ok=True)
+    proof_file.write_text(json.dumps({"base_orders": sorted(theorem_bases), "orders": proof_nodes},
+                                      indent=2, sort_keys=True) + "\n", encoding="utf-8")
     (output / "mod512_research_ledger.json").write_text(
         json.dumps(ledger, indent=2) + "\n", encoding="utf-8"
     )
     fields = ("order", "residue", "status", "source", "construction", "prime_power_q",
-              "rows_gcd", "columns_gcd", "matrix_sha256")
+              "proof_seed_order", "proof_step", "rows_gcd", "columns_gcd", "matrix_sha256")
     with (output / "gap_report.csv").open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fields)
         writer.writeheader()
@@ -364,7 +820,7 @@ def main():
     args = parser.parse_args()
     controls = {}
     for name in (
-        "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json",
+        "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
         "small_exact_replay.json", "local_witnesses.json",
     ):
         verified = args.output / name

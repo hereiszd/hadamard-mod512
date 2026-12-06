@@ -1,0 +1,168 @@
+{
+  "order": 2572,
+  "seed_field": 5,
+  "group_order": 641,
+  "group": [
+    641
+  ],
+  "coset_indices": [
+    20
+  ],
+  "status": "OPTIMAL",
+  "elapsed_seconds": 0.0130194,
+  "conflicts": 0,
+  "branches": 0,
+  "seconds_limit": 40.0,
+  "workers": 1,
+  "random_seed": 2876,
+  "partition": true,
+  "coset_index": 20,
+  "negative_orbit_indicators": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "row_sums": [
+    641,
+    -639,
+    -639,
+    -639
+  ],
+  "corner": {
+    "field": 5,
+    "rows": [
+      0,
+      6,
+      1,
+      7
+    ],
+    "columns": [
+      0,
+      6,
+      7,
+      1
+    ],
+    "row_signs": [
+      1,
+      -1,
+      1,
+      1
+    ],
+    "column_signs": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  "full_matrix": {
+    "order": 2572,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "11a1dd85f8f2409635a10118b1267a47568dd02688a9c0d64211a85d85f07e70",
+    "rows": {
+      "pairs_checked": 3306306,
+      "gcd": 2560,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 3306306,
+      "gcd": 2560,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "size": 2,
+  "near_skew": true,
+  "examined": 64,
+  "consistent_parity": 0,
+  "balanced_candidates": 0,
+  "verified": {},
+  "status": "COMPLETE"
+}

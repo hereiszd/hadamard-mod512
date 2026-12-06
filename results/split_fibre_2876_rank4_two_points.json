@@ -1,0 +1,15 @@
+{
+  "order": 2876,
+  "rank": 4,
+  "seed_order": 828,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "status": "UNKNOWN",
+  "seconds_limit": 2400.0,
+  "elapsed_seconds": 2400.2019718,
+  "conflicts": 35731
+}

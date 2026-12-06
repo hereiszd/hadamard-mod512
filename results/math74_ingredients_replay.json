@@ -1,0 +1,844 @@
+{
+  "archive": {
+    "url": "https://www.math74.com/Hadamard/Data/Hadamard-Data.zip",
+    "sha256": "ed80c4a79c5f1639dc849dd609f3a9a8a7d98ec61c8eef7dfb8f24dfd3108098"
+  },
+  "files": {
+    "T-sequences.txt": {
+      "sha256": "9564a5d9beb8a44e129dc0ba3e17d1a3c9e4a352af4c0e8ee7bb99aebc438a6b",
+      "sets_verified": 91
+    },
+    "T-matrices.txt": {
+      "sha256": "e146b1e072feb4d5462adda00390d3d95e4c3f74ba43872c15ee6232d14447bf",
+      "sets_verified": 5
+    },
+    "Williamson.txt": {
+      "sha256": "5088ac3712ba02c2a12d275f81a13609ab423a69bbd5428829b5e5a4ed37ae67",
+      "sets_verified": 102
+    },
+    "Williamson-type.txt": {
+      "sha256": "91ae83d83c6e45e5ac32b005382c128af55b5dd31db848b291c06f6312ea49d5",
+      "sets_verified": 6
+    }
+  },
+  "t_matrices": {
+    "1": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(1)"
+    },
+    "3": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(3)"
+    },
+    "5": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(5)"
+    },
+    "7": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(7)"
+    },
+    "9": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(9)"
+    },
+    "11": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(11)"
+    },
+    "13": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(13)"
+    },
+    "15": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(15)"
+    },
+    "17": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(17)"
+    },
+    "19": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(19)"
+    },
+    "21": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(21)"
+    },
+    "23": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(23)"
+    },
+    "25": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(25)"
+    },
+    "27": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(27)"
+    },
+    "29": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(29)"
+    },
+    "31": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(31)"
+    },
+    "33": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(33)"
+    },
+    "35": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(35)"
+    },
+    "37": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(37)"
+    },
+    "39": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(39)"
+    },
+    "41": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(41)"
+    },
+    "43": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(43)"
+    },
+    "45": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(45)"
+    },
+    "47": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(47)"
+    },
+    "49": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(49)"
+    },
+    "51": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(51)"
+    },
+    "53": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(53)"
+    },
+    "55": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(55)"
+    },
+    "57": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(57)"
+    },
+    "59": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(59)"
+    },
+    "61": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(61)"
+    },
+    "63": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(63)"
+    },
+    "65": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(65)"
+    },
+    "67": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(67)"
+    },
+    "69": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(69)"
+    },
+    "71": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(71)"
+    },
+    "73": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(73)"
+    },
+    "75": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(75)"
+    },
+    "77": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(77)"
+    },
+    "79": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(79)"
+    },
+    "81": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(81)"
+    },
+    "83": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(83)"
+    },
+    "85": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(85)"
+    },
+    "87": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(87)"
+    },
+    "89": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(89)"
+    },
+    "91": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(91)"
+    },
+    "93": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(93)"
+    },
+    "95": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(95)"
+    },
+    "99": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(99)"
+    },
+    "101": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(101)"
+    },
+    "105": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(105)"
+    },
+    "107": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(107)"
+    },
+    "111": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(111)"
+    },
+    "113": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(113)"
+    },
+    "115": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(115)"
+    },
+    "117": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(117)"
+    },
+    "119": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(119)"
+    },
+    "123": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(123)"
+    },
+    "125": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(125)"
+    },
+    "129": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(129)"
+    },
+    "131": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(131)"
+    },
+    "133": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(133)"
+    },
+    "135": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(135)"
+    },
+    "137": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(137)"
+    },
+    "141": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(141)"
+    },
+    "143": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(143)"
+    },
+    "145": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(145)"
+    },
+    "147": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(147)"
+    },
+    "153": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(153)"
+    },
+    "155": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(155)"
+    },
+    "159": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(159)"
+    },
+    "161": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(161)"
+    },
+    "165": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(165)"
+    },
+    "169": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(169)"
+    },
+    "171": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(171)"
+    },
+    "175": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(175)"
+    },
+    "177": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(177)"
+    },
+    "183": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(183)"
+    },
+    "185": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(185)"
+    },
+    "189": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(189)"
+    },
+    "195": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(195)"
+    },
+    "209": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(209)"
+    },
+    "257": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(257)"
+    },
+    "401": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(401)"
+    },
+    "513": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(513)"
+    },
+    "641": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(641)"
+    },
+    "1281": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(1281)"
+    },
+    "1353": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(1353)"
+    },
+    "1601": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(1601)"
+    },
+    "2049": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(2049)"
+    },
+    "2081": {
+      "source": "https://www.math74.com/Hadamard/Data/T-sequences.txt",
+      "entry": "T(2081)"
+    },
+    "103": {
+      "source": "https://www.math74.com/Hadamard/Data/T-matrices.txt",
+      "entry": "TM(103)"
+    },
+    "151": {
+      "source": "https://www.math74.com/Hadamard/Data/T-matrices.txt",
+      "entry": "TM(151)"
+    },
+    "163": {
+      "source": "https://www.math74.com/Hadamard/Data/T-matrices.txt",
+      "entry": "TM(163)"
+    },
+    "463": {
+      "source": "https://www.math74.com/Hadamard/Data/T-matrices.txt",
+      "entry": "TM(463)"
+    },
+    "631": {
+      "source": "https://www.math74.com/Hadamard/Data/T-matrices.txt",
+      "entry": "TM(631)"
+    }
+  },
+  "williamson_type": {
+    "1": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(1)"
+    },
+    "3": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(3)"
+    },
+    "5": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(5)"
+    },
+    "7": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(7)"
+    },
+    "9": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(9)"
+    },
+    "11": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(11)"
+    },
+    "13": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(13)"
+    },
+    "15": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(15)"
+    },
+    "17": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(17)"
+    },
+    "19": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(19)"
+    },
+    "21": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(21)"
+    },
+    "23": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(23)"
+    },
+    "25": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(25)"
+    },
+    "27": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(27)"
+    },
+    "29": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(29)"
+    },
+    "31": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(31)"
+    },
+    "33": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(33)"
+    },
+    "37": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(37)"
+    },
+    "39": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(39)"
+    },
+    "41": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(41)"
+    },
+    "43": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(43)"
+    },
+    "45": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(45)"
+    },
+    "49": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(49)"
+    },
+    "51": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(51)"
+    },
+    "55": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(55)"
+    },
+    "57": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(57)"
+    },
+    "61": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(61)"
+    },
+    "63": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(63)"
+    },
+    "69": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(69)"
+    },
+    "75": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(75)"
+    },
+    "79": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(79)"
+    },
+    "85": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(85)"
+    },
+    "87": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(87)"
+    },
+    "91": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(91)"
+    },
+    "97": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(97)"
+    },
+    "99": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(99)"
+    },
+    "115": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(115)"
+    },
+    "117": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(117)"
+    },
+    "121": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(121)"
+    },
+    "129": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(129)"
+    },
+    "135": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(135)"
+    },
+    "139": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(139)"
+    },
+    "141": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(141)"
+    },
+    "145": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(145)"
+    },
+    "147": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(147)"
+    },
+    "157": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(157)"
+    },
+    "159": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(159)"
+    },
+    "169": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(169)"
+    },
+    "175": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(175)"
+    },
+    "177": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(177)"
+    },
+    "181": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(181)"
+    },
+    "187": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(187)"
+    },
+    "195": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(195)"
+    },
+    "199": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(199)"
+    },
+    "205": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(205)"
+    },
+    "225": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(225)"
+    },
+    "229": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(229)"
+    },
+    "231": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(231)"
+    },
+    "255": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(255)"
+    },
+    "261": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(261)"
+    },
+    "265": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(265)"
+    },
+    "285": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(285)"
+    },
+    "289": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(289)"
+    },
+    "297": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(297)"
+    },
+    "301": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(301)"
+    },
+    "307": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(307)"
+    },
+    "309": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(309)"
+    },
+    "313": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(313)"
+    },
+    "327": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(327)"
+    },
+    "331": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(331)"
+    },
+    "337": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(337)"
+    },
+    "339": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(339)"
+    },
+    "355": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(355)"
+    },
+    "365": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(365)"
+    },
+    "367": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(367)"
+    },
+    "379": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(379)"
+    },
+    "381": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(381)"
+    },
+    "405": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(405)"
+    },
+    "415": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(415)"
+    },
+    "441": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(441)"
+    },
+    "469": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(469)"
+    },
+    "481": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(481)"
+    },
+    "499": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(499)"
+    },
+    "505": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(505)"
+    },
+    "531": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(531)"
+    },
+    "549": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(549)"
+    },
+    "559": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(559)"
+    },
+    "591": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(591)"
+    },
+    "615": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(615)"
+    },
+    "619": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(619)"
+    },
+    "645": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(645)"
+    },
+    "649": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(649)"
+    },
+    "651": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(651)"
+    },
+    "661": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(661)"
+    },
+    "717": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(717)"
+    },
+    "727": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(727)"
+    },
+    "741": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(741)"
+    },
+    "745": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(745)"
+    },
+    "801": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(801)"
+    },
+    "805": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(805)"
+    },
+    "807": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(807)"
+    },
+    "811": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson.txt",
+      "entry": "W(811)"
+    },
+    "35": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(35)"
+    },
+    "59": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(59)"
+    },
+    "65": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(65)"
+    },
+    "67": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(67)"
+    },
+    "93": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(93)"
+    },
+    "127": {
+      "source": "https://www.math74.com/Hadamard/Data/Williamson-type.txt",
+      "entry": "WT(127)"
+    }
+  }
+}

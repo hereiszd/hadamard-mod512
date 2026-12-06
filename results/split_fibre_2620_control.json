@@ -1,0 +1,138 @@
+{
+  "order": 2620,
+  "seed_order": 572,
+  "types": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      15,
+      15,
+      15,
+      15,
+      0,
+      15,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      15,
+      15,
+      0,
+      5,
+      15
+    ],
+    [
+      0,
+      0,
+      15,
+      15,
+      15,
+      15,
+      0,
+      15,
+      0,
+      15,
+      0,
+      0,
+      0,
+      0,
+      15,
+      15,
+      0,
+      5,
+      15
+    ],
+    [
+      14,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15
+    ]
+  ],
+  "status": "OPTIMAL",
+  "row_sums": [
+    513,
+    1,
+    1,
+    -511
+  ],
+  "seed_corner": {
+    "input_columns_zero_based": [
+      7,
+      4,
+      5,
+      11
+    ],
+    "leading_row_signs": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "leading_column_signs_after_row0_normalization": [
+      1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "full_matrix": {
+    "order": 2620,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "51455d989353336c693c96868ed0ea67c12f20961dca30ecdb77e0ff1b84b8ce",
+    "rows": {
+      "pairs_checked": 3430890,
+      "gcd": 512,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 3430890,
+      "gcd": 512,
+      "max_abs_off_diagonal": 2560,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

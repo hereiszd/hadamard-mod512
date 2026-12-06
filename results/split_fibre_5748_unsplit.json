@@ -1,0 +1,17 @@
+{
+  "order": 5748,
+  "group": [
+    3,
+    479
+  ],
+  "modulus": 512,
+  "point": null,
+  "backend": "coefficients",
+  "opposite_sector": null,
+  "status": "INFEASIBLE",
+  "seconds_limit": 500.0,
+  "elapsed_seconds": 0.0033956000000000004,
+  "random_seed": 5748,
+  "workers": 2,
+  "conflicts": 0
+}

@@ -1,0 +1,20 @@
+{
+  "certificate": "results/split_fibre_54572_match_n18_l4.json",
+  "order": 54572,
+  "group": [
+    7,
+    1949
+  ],
+  "modulus": 512,
+  "word_sums": [
+    -1947,
+    1,
+    5,
+    5845
+  ],
+  "nonzero_shifts_checked": 13642,
+  "paf_histogram": {
+    "0": 11694,
+    "19456": 1948
+  }
+}

@@ -1,0 +1,2560 @@
+[
+  {
+    "outer": 7,
+    "inner_mod512": 3,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 390,
+    "pairs_checked": 76245,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        0,
+        8,
+        8,
+        0,
+        7
+      ],
+      [
+        2,
+        5,
+        13,
+        10,
+        10,
+        13,
+        5
+      ],
+      [
+        2,
+        13,
+        7,
+        5,
+        5,
+        7,
+        13
+      ],
+      [
+        2,
+        15,
+        7,
+        0,
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 7,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1073,
+    "pairs_checked": 576201,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        5,
+        10,
+        10,
+        5,
+        7
+      ],
+      [
+        2,
+        10,
+        5,
+        5,
+        5,
+        5,
+        10
+      ],
+      [
+        2,
+        13,
+        2,
+        7,
+        7,
+        2,
+        13
+      ],
+      [
+        7,
+        10,
+        8,
+        2,
+        2,
+        8,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 11,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        10,
+        10,
+        13,
+        13,
+        10,
+        10
+      ],
+      [
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        2
+      ],
+      [
+        7,
+        2,
+        5,
+        2,
+        2,
+        5,
+        2
+      ],
+      [
+        0,
+        10,
+        13,
+        10,
+        10,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 15,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        2,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        2,
+        2,
+        5,
+        10,
+        10,
+        5,
+        2
+      ],
+      [
+        2,
+        13,
+        10,
+        2,
+        2,
+        10,
+        13
+      ],
+      [
+        7,
+        10,
+        5,
+        5,
+        5,
+        5,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 19,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 23,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 27,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 31,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        0,
+        8,
+        8,
+        0,
+        7
+      ],
+      [
+        7,
+        2,
+        13,
+        7,
+        7,
+        13,
+        2
+      ],
+      [
+        2,
+        8,
+        5,
+        15,
+        15,
+        5,
+        8
+      ],
+      [
+        2,
+        2,
+        0,
+        15,
+        15,
+        0,
+        2
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 35,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 39,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        15,
+        10,
+        7,
+        7,
+        10,
+        15
+      ],
+      [
+        2,
+        5,
+        15,
+        10,
+        10,
+        15,
+        5
+      ],
+      [
+        2,
+        8,
+        10,
+        15,
+        15,
+        10,
+        8
+      ],
+      [
+        7,
+        10,
+        0,
+        13,
+        13,
+        0,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 43,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 47,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 51,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 55,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 59,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 63,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 67,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 71,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 75,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 79,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 83,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 87,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        15,
+        8,
+        15,
+        15,
+        8,
+        15
+      ],
+      [
+        2,
+        2,
+        13,
+        15,
+        15,
+        13,
+        2
+      ],
+      [
+        7,
+        10,
+        0,
+        8,
+        8,
+        0,
+        10
+      ],
+      [
+        0,
+        15,
+        10,
+        0,
+        0,
+        10,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 91,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 95,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 99,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 103,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 107,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        5,
+        10,
+        10,
+        5,
+        7
+      ],
+      [
+        7,
+        2,
+        13,
+        5,
+        5,
+        13,
+        2
+      ],
+      [
+        2,
+        5,
+        0,
+        13,
+        13,
+        0,
+        5
+      ],
+      [
+        0,
+        8,
+        7,
+        10,
+        10,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 111,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        0,
+        5,
+        5,
+        0,
+        10
+      ],
+      [
+        2,
+        13,
+        0,
+        2,
+        2,
+        0,
+        13
+      ],
+      [
+        2,
+        15,
+        10,
+        0,
+        0,
+        10,
+        15
+      ],
+      [
+        7,
+        0,
+        2,
+        15,
+        15,
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 115,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        0,
+        0,
+        15,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        7,
+        15,
+        15,
+        7,
+        10
+      ],
+      [
+        2,
+        5,
+        0,
+        10,
+        10,
+        0,
+        5
+      ],
+      [
+        7,
+        0,
+        15,
+        2,
+        2,
+        15,
+        0
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 119,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 123,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 127,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 131,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 135,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 139,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 143,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 147,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 151,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        10,
+        5,
+        7,
+        7,
+        5,
+        10
+      ],
+      [
+        0,
+        2,
+        13,
+        8,
+        8,
+        13,
+        2
+      ],
+      [
+        7,
+        7,
+        8,
+        2,
+        2,
+        8,
+        7
+      ],
+      [
+        2,
+        7,
+        8,
+        2,
+        2,
+        8,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 155,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 159,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        2,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        2,
+        5,
+        8,
+        13,
+        13,
+        8,
+        5
+      ],
+      [
+        7,
+        7,
+        8,
+        2,
+        2,
+        8,
+        7
+      ],
+      [
+        2,
+        7,
+        10,
+        5,
+        5,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 163,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 167,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 171,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1073,
+    "pairs_checked": 576201,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        15,
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        7,
+        0,
+        0,
+        15,
+        15,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        15,
+        15,
+        15,
+        0
+      ],
+      [
+        7,
+        15,
+        15,
+        0,
+        0,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 175,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 179,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 183,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 187,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 191,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 195,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 199,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        0,
+        7,
+        7,
+        0,
+        8
+      ],
+      [
+        2,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        7,
+        0,
+        15,
+        15,
+        15,
+        15,
+        0
+      ],
+      [
+        2,
+        7,
+        15,
+        0,
+        0,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 203,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1081,
+    "pairs_checked": 584821,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        2,
+        7,
+        7,
+        2,
+        8
+      ],
+      [
+        7,
+        0,
+        8,
+        10,
+        10,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        2,
+        7,
+        10,
+        5,
+        5,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 207,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        0,
+        5,
+        5,
+        0,
+        10
+      ],
+      [
+        2,
+        2,
+        0,
+        15,
+        15,
+        0,
+        2
+      ],
+      [
+        2,
+        10,
+        5,
+        2,
+        2,
+        5,
+        10
+      ],
+      [
+        7,
+        10,
+        13,
+        0,
+        0,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 211,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 215,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 219,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1081,
+    "pairs_checked": 584821,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 223,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        10,
+        5,
+        8,
+        8,
+        5,
+        10
+      ],
+      [
+        0,
+        10,
+        13,
+        7,
+        7,
+        13,
+        10
+      ],
+      [
+        7,
+        0,
+        8,
+        10,
+        10,
+        8,
+        0
+      ],
+      [
+        2,
+        8,
+        15,
+        10,
+        10,
+        15,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 227,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 231,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        13,
+        0,
+        2,
+        2,
+        0,
+        13
+      ],
+      [
+        0,
+        2,
+        15,
+        7,
+        7,
+        15,
+        2
+      ],
+      [
+        7,
+        7,
+        8,
+        10,
+        10,
+        8,
+        7
+      ],
+      [
+        2,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 235,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 239,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 243,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 247,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 251,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 255,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 259,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        0,
+        8,
+        8,
+        0,
+        7
+      ],
+      [
+        2,
+        8,
+        10,
+        7,
+        7,
+        10,
+        8
+      ],
+      [
+        7,
+        8,
+        2,
+        7,
+        7,
+        2,
+        8
+      ],
+      [
+        2,
+        15,
+        7,
+        0,
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 263,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 267,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 271,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        2,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        2,
+        2,
+        5,
+        10,
+        10,
+        5,
+        2
+      ],
+      [
+        2,
+        13,
+        10,
+        2,
+        2,
+        10,
+        13
+      ],
+      [
+        7,
+        10,
+        5,
+        5,
+        5,
+        5,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 275,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 279,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 283,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 287,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        13,
+        8,
+        15,
+        15,
+        8,
+        13
+      ],
+      [
+        2,
+        7,
+        8,
+        10,
+        10,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        0,
+        15,
+        15,
+        0,
+        8
+      ],
+      [
+        7,
+        10,
+        15,
+        5,
+        5,
+        15,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 291,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 295,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1081,
+    "pairs_checked": 584821,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        7,
+        15,
+        15,
+        7,
+        10
+      ],
+      [
+        2,
+        13,
+        15,
+        8,
+        8,
+        15,
+        13
+      ],
+      [
+        7,
+        0,
+        10,
+        13,
+        13,
+        10,
+        0
+      ],
+      [
+        2,
+        15,
+        13,
+        5,
+        5,
+        13,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 299,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 303,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 307,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 311,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1081,
+    "pairs_checked": 584821,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 315,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 319,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 323,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 327,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 331,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 335,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 339,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 343,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1073,
+    "pairs_checked": 576201,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        15,
+        8,
+        15,
+        15,
+        8,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        10,
+        10,
+        15,
+        0
+      ],
+      [
+        7,
+        10,
+        0,
+        8,
+        8,
+        0,
+        10
+      ],
+      [
+        2,
+        13,
+        15,
+        2,
+        2,
+        15,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 347,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 351,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 355,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 359,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 363,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        5,
+        10,
+        10,
+        5,
+        7
+      ],
+      [
+        0,
+        8,
+        7,
+        10,
+        10,
+        7,
+        8
+      ],
+      [
+        7,
+        2,
+        13,
+        5,
+        5,
+        13,
+        2
+      ],
+      [
+        2,
+        5,
+        0,
+        13,
+        13,
+        0,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 367,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        13,
+        0,
+        2,
+        2,
+        0,
+        13
+      ],
+      [
+        0,
+        10,
+        0,
+        5,
+        5,
+        0,
+        10
+      ],
+      [
+        2,
+        15,
+        10,
+        0,
+        0,
+        10,
+        15
+      ],
+      [
+        7,
+        0,
+        2,
+        15,
+        15,
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 371,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        7,
+        15,
+        15,
+        7,
+        10
+      ],
+      [
+        2,
+        5,
+        0,
+        10,
+        10,
+        0,
+        5
+      ],
+      [
+        2,
+        0,
+        0,
+        15,
+        15,
+        0,
+        0
+      ],
+      [
+        7,
+        0,
+        15,
+        2,
+        2,
+        15,
+        0
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 375,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 379,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 383,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 387,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 391,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 395,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 399,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 403,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 407,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        8,
+        8,
+        7,
+        5
+      ],
+      [
+        7,
+        2,
+        7,
+        8,
+        8,
+        7,
+        2
+      ],
+      [
+        0,
+        8,
+        2,
+        13,
+        13,
+        2,
+        8
+      ],
+      [
+        2,
+        7,
+        13,
+        5,
+        5,
+        13,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 411,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 415,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        8,
+        5,
+        5,
+        8,
+        10
+      ],
+      [
+        2,
+        10,
+        7,
+        8,
+        8,
+        7,
+        10
+      ],
+      [
+        2,
+        2,
+        13,
+        10,
+        10,
+        13,
+        2
+      ],
+      [
+        7,
+        10,
+        13,
+        8,
+        8,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 419,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 423,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 427,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 431,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 435,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 439,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 443,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 447,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 451,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 455,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        0,
+        7,
+        7,
+        0,
+        8
+      ],
+      [
+        2,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        7,
+        0,
+        15,
+        15,
+        15,
+        15,
+        0
+      ],
+      [
+        2,
+        7,
+        15,
+        0,
+        0,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 459,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        2,
+        7,
+        7,
+        2,
+        8
+      ],
+      [
+        7,
+        0,
+        8,
+        10,
+        10,
+        8,
+        0
+      ],
+      [
+        2,
+        7,
+        8,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        2,
+        7,
+        10,
+        5,
+        5,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 463,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        15,
+        13,
+        13,
+        15,
+        10
+      ],
+      [
+        2,
+        13,
+        10,
+        2,
+        2,
+        10,
+        13
+      ],
+      [
+        7,
+        15,
+        2,
+        13,
+        13,
+        2,
+        15
+      ],
+      [
+        2,
+        0,
+        15,
+        10,
+        10,
+        15,
+        0
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 467,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 471,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 475,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 479,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        10,
+        7,
+        13,
+        13,
+        7,
+        10
+      ],
+      [
+        2,
+        15,
+        13,
+        8,
+        8,
+        13,
+        15
+      ],
+      [
+        2,
+        5,
+        8,
+        13,
+        13,
+        8,
+        5
+      ],
+      [
+        7,
+        8,
+        10,
+        0,
+        0,
+        10,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 483,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 487,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        7,
+        8,
+        8,
+        7,
+        7
+      ],
+      [
+        2,
+        2,
+        13,
+        0,
+        0,
+        13,
+        2
+      ],
+      [
+        7,
+        10,
+        7,
+        8,
+        8,
+        7,
+        10
+      ],
+      [
+        0,
+        7,
+        2,
+        15,
+        15,
+        2,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 491,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 495,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1082,
+    "pairs_checked": 585903,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 499,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 503,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1079,
+    "pairs_checked": 582660,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 507,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 1073,
+    "pairs_checked": 576201,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 7,
+    "inner_mod512": 511,
+    "scope": "reflection",
+    "word_count": 4096,
+    "distinct_word_signatures": 866,
+    "pairs_checked": 375411,
+    "status": "EXCLUDED"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "order": 9716,
+  "group": [
+    7,
+    347
+  ],
+  "modulus": 512,
+  "point": null,
+  "opposite_sector": null,
+  "status": "UNKNOWN",
+  "seconds_limit": 1800.0,
+  "elapsed_seconds": 1800.128613,
+  "random_seed": 9716,
+  "workers": 2,
+  "conflicts": 196943
+}

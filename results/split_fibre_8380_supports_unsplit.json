@@ -1,0 +1,17 @@
+{
+  "order": 8380,
+  "group": [
+    5,
+    419
+  ],
+  "modulus": 512,
+  "point": null,
+  "backend": "supports",
+  "opposite_sector": null,
+  "status": "UNKNOWN",
+  "seconds_limit": 1200.0,
+  "elapsed_seconds": 1200.0093002,
+  "random_seed": 8380,
+  "workers": 1,
+  "conflicts": 191671
+}

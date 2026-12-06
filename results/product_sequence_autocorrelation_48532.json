@@ -1,0 +1,20 @@
+{
+  "certificate": "results/split_fibre_48532_match_n5_l1.json",
+  "order": 48532,
+  "group": [
+    11,
+    1103
+  ],
+  "modulus": 512,
+  "word_sums": [
+    1103,
+    5513,
+    3311,
+    2207
+  ],
+  "nonzero_shifts_checked": 12132,
+  "paf_histogram": {
+    "0": 11030,
+    "43008": 1102
+  }
+}

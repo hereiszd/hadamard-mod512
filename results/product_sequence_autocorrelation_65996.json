@@ -1,0 +1,20 @@
+{
+  "certificate": "results/split_fibre_65996_match_n8_l7.json",
+  "order": 65996,
+  "group": [
+    7,
+    2357
+  ],
+  "modulus": 512,
+  "word_sums": [
+    7071,
+    7069,
+    -2353,
+    -2353
+  ],
+  "nonzero_shifts_checked": 16498,
+  "paf_histogram": {
+    "0": 14142,
+    "47104": 2356
+  }
+}

@@ -1,0 +1,5038 @@
+[
+  {
+    "outer": 3,
+    "inner_mod512": 1,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 41,
+    "pairs_checked": 861,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 5,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 58,
+    "pairs_checked": 1711,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        8,
+        8
+      ],
+      [
+        5,
+        5,
+        10
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        13,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 9,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        5
+      ],
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        5,
+        7,
+        10
+      ],
+      [
+        2,
+        2,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 13,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 17,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 21,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 25,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 29,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 33,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 37,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 41,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 45,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 49,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 53,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ],
+      [
+        0,
+        0,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 57,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 61,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 65,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 69,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 73,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 77,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 81,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 85,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 89,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 93,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 97,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 101,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 105,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        8,
+        8
+      ],
+      [
+        5,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 109,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 113,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 117,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 121,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 125,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 129,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 58,
+    "pairs_checked": 1711,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 133,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        5,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 137,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 141,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 145,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 149,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 153,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 157,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 161,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 165,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 169,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 173,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        10,
+        13
+      ],
+      [
+        0,
+        10,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 177,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 181,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 185,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 189,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 193,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 197,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 201,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 205,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        5,
+        15
+      ],
+      [
+        0,
+        2,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 209,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 213,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 217,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 221,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 225,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 229,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 233,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 237,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 241,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 245,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 249,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 253,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 257,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 51,
+    "pairs_checked": 1326,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        2,
+        10
+      ],
+      [
+        0,
+        2,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 261,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        8,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        2,
+        7,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 265,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        5
+      ],
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        5,
+        7,
+        10
+      ],
+      [
+        2,
+        2,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 269,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 273,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 277,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 281,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 285,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 289,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 293,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 297,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 301,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 305,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 309,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        2,
+        8
+      ],
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ],
+      [
+        0,
+        0,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 313,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 317,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 321,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 325,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 329,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 333,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 337,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 341,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 345,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        8
+      ],
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        10,
+        13
+      ],
+      [
+        0,
+        10,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 349,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 353,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 357,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 361,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        8,
+        8
+      ],
+      [
+        5,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 365,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 369,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 373,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 377,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 381,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 385,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 58,
+    "pairs_checked": 1711,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 389,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        13
+      ],
+      [
+        5,
+        5,
+        8
+      ],
+      [
+        2,
+        5,
+        7
+      ],
+      [
+        0,
+        2,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 393,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 397,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 401,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 405,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 409,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 413,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 417,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 421,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 425,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 429,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 433,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 437,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 441,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 445,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 449,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 453,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 457,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 461,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        5,
+        15
+      ],
+      [
+        0,
+        2,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 465,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 469,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 473,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7
+      ],
+      [
+        0,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 477,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 481,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 485,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 489,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 493,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 497,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 501,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 505,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 59,
+    "pairs_checked": 1770,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 3,
+    "inner_mod512": 509,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 512,
+    "distinct_word_signatures": 58,
+    "pairs_checked": 1711,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 1,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 712,
+    "pairs_checked": 253828,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        5,
+        2,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 5,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1687,
+    "pairs_checked": 1423828,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        5,
+        8,
+        10
+      ],
+      [
+        2,
+        2,
+        7,
+        2,
+        13
+      ],
+      [
+        2,
+        7,
+        10,
+        5,
+        13
+      ],
+      [
+        0,
+        5,
+        7,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 9,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        0,
+        2,
+        2,
+        13,
+        2
+      ],
+      [
+        0,
+        10,
+        5,
+        10,
+        10
+      ],
+      [
+        2,
+        2,
+        10,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 13,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        2,
+        10
+      ],
+      [
+        2,
+        5,
+        2,
+        10,
+        13
+      ],
+      [
+        2,
+        2,
+        8,
+        5,
+        10
+      ],
+      [
+        2,
+        5,
+        5,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 17,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 21,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 25,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 29,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        2,
+        15
+      ],
+      [
+        0,
+        0,
+        7,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 33,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 37,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        2,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        15
+      ],
+      [
+        0,
+        2,
+        15,
+        5,
+        15
+      ],
+      [
+        0,
+        0,
+        2,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 41,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 45,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        0,
+        8,
+        10
+      ],
+      [
+        0,
+        7,
+        2,
+        13,
+        7
+      ],
+      [
+        0,
+        0,
+        2,
+        2,
+        15
+      ],
+      [
+        0,
+        8,
+        10,
+        7,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 49,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 53,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        2,
+        8,
+        0,
+        13
+      ],
+      [
+        0,
+        2,
+        5,
+        0,
+        15
+      ],
+      [
+        2,
+        2,
+        5,
+        10,
+        10
+      ],
+      [
+        0,
+        0,
+        5,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 57,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        5,
+        15,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        2,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 61,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        8,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        7,
+        8,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 65,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 69,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 73,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 77,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 81,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 85,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 89,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        8,
+        7,
+        13,
+        13
+      ],
+      [
+        0,
+        8,
+        13,
+        8,
+        10
+      ],
+      [
+        0,
+        5,
+        8,
+        5,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 93,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 97,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 101,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 105,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        5,
+        2,
+        10
+      ],
+      [
+        0,
+        5,
+        13,
+        2,
+        7
+      ],
+      [
+        0,
+        5,
+        15,
+        7,
+        13
+      ],
+      [
+        0,
+        0,
+        5,
+        8,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 109,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 113,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        5,
+        7,
+        8
+      ],
+      [
+        0,
+        2,
+        7,
+        7,
+        15
+      ],
+      [
+        5,
+        8,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        2,
+        0,
+        8,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 117,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        8,
+        0,
+        8
+      ],
+      [
+        0,
+        7,
+        8,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 121,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 125,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 129,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1686,
+    "pairs_checked": 1422141,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        15,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 133,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        0,
+        13,
+        2,
+        2,
+        13
+      ],
+      [
+        2,
+        5,
+        7,
+        10,
+        5
+      ],
+      [
+        0,
+        5,
+        13,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 137,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 141,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 145,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        2,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        8,
+        8,
+        15
+      ],
+      [
+        0,
+        7,
+        7,
+        5,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 149,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        5,
+        7,
+        5,
+        8,
+        8
+      ],
+      [
+        0,
+        7,
+        8,
+        7,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        15
+      ],
+      [
+        0,
+        8,
+        13,
+        8,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 153,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 157,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        7,
+        2,
+        8
+      ],
+      [
+        0,
+        5,
+        0,
+        10,
+        13
+      ],
+      [
+        2,
+        2,
+        8,
+        5,
+        8
+      ],
+      [
+        0,
+        5,
+        15,
+        5,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 161,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 165,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 169,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 173,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        7,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        7,
+        2,
+        13
+      ],
+      [
+        0,
+        2,
+        8,
+        10,
+        2
+      ],
+      [
+        0,
+        0,
+        10,
+        7,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 177,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        8,
+        8
+      ],
+      [
+        2,
+        2,
+        7,
+        13,
+        7
+      ],
+      [
+        2,
+        5,
+        5,
+        5,
+        13
+      ],
+      [
+        2,
+        7,
+        10,
+        5,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 181,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        8,
+        8,
+        0,
+        15
+      ],
+      [
+        0,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        0,
+        0,
+        7,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 185,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        2,
+        8,
+        0,
+        5
+      ],
+      [
+        0,
+        8,
+        7,
+        2,
+        15
+      ],
+      [
+        0,
+        5,
+        7,
+        7,
+        15
+      ],
+      [
+        0,
+        2,
+        15,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 189,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 193,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 197,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 201,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        0,
+        7,
+        5,
+        15
+      ],
+      [
+        0,
+        7,
+        0,
+        7,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 205,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 209,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        5,
+        2,
+        10
+      ],
+      [
+        2,
+        8,
+        7,
+        10,
+        10
+      ],
+      [
+        2,
+        5,
+        8,
+        7,
+        7
+      ],
+      [
+        0,
+        2,
+        13,
+        8,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 213,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 217,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        5,
+        8,
+        10
+      ],
+      [
+        0,
+        2,
+        7,
+        8,
+        2
+      ],
+      [
+        2,
+        7,
+        7,
+        13,
+        7
+      ],
+      [
+        0,
+        8,
+        10,
+        7,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 221,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        10,
+        7,
+        13
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        10
+      ],
+      [
+        0,
+        5,
+        0,
+        7,
+        15
+      ],
+      [
+        0,
+        0,
+        13,
+        8,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 225,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 229,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        2,
+        0,
+        7,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        8,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 233,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        8,
+        8,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 237,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 241,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 245,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 249,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 253,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 257,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1310,
+    "pairs_checked": 858705,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        5,
+        7,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        13,
+        13,
+        0,
+        15
+      ],
+      [
+        0,
+        2,
+        10,
+        15,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 261,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        5,
+        8,
+        10
+      ],
+      [
+        0,
+        8,
+        7,
+        10,
+        13
+      ],
+      [
+        2,
+        2,
+        7,
+        2,
+        13
+      ],
+      [
+        2,
+        5,
+        5,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 265,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        0,
+        2,
+        2,
+        13,
+        2
+      ],
+      [
+        0,
+        10,
+        5,
+        10,
+        10
+      ],
+      [
+        2,
+        2,
+        10,
+        13,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 269,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        2,
+        10
+      ],
+      [
+        2,
+        5,
+        2,
+        10,
+        13
+      ],
+      [
+        2,
+        2,
+        8,
+        5,
+        10
+      ],
+      [
+        2,
+        5,
+        5,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 273,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 277,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 281,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 285,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        10
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        2,
+        15
+      ],
+      [
+        0,
+        0,
+        7,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 289,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 293,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        2,
+        15,
+        5
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        13,
+        15
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 297,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 301,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        7,
+        2,
+        8
+      ],
+      [
+        0,
+        2,
+        2,
+        8,
+        7
+      ],
+      [
+        0,
+        0,
+        8,
+        13,
+        10
+      ],
+      [
+        0,
+        5,
+        15,
+        5,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 305,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 309,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        5,
+        5,
+        13
+      ],
+      [
+        0,
+        5,
+        2,
+        2,
+        13
+      ],
+      [
+        0,
+        2,
+        5,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        15,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 313,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        5,
+        15,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        2,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 317,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        7,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        8,
+        7,
+        8
+      ],
+      [
+        2,
+        7,
+        7,
+        8,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 321,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 325,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 329,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 333,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 337,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 341,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 345,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        7,
+        7,
+        2,
+        13
+      ],
+      [
+        2,
+        7,
+        10,
+        10,
+        8
+      ],
+      [
+        2,
+        7,
+        10,
+        7,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 349,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 353,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 357,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 361,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        8,
+        0,
+        13
+      ],
+      [
+        0,
+        5,
+        7,
+        2,
+        10
+      ],
+      [
+        0,
+        5,
+        2,
+        7,
+        13
+      ],
+      [
+        0,
+        2,
+        8,
+        15,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 365,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 369,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        7,
+        5,
+        8
+      ],
+      [
+        2,
+        8,
+        5,
+        8,
+        8
+      ],
+      [
+        0,
+        2,
+        7,
+        7,
+        15
+      ],
+      [
+        0,
+        7,
+        8,
+        13,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 373,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        5,
+        7,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        7,
+        8,
+        0,
+        8
+      ],
+      [
+        0,
+        7,
+        8,
+        15,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 377,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 381,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 385,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1686,
+    "pairs_checked": 1422141,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        15,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 389,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        5,
+        2,
+        10
+      ],
+      [
+        0,
+        13,
+        2,
+        2,
+        13
+      ],
+      [
+        2,
+        5,
+        7,
+        10,
+        5
+      ],
+      [
+        0,
+        5,
+        13,
+        13,
+        5
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 393,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 397,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 401,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        2,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        8,
+        8,
+        15
+      ],
+      [
+        0,
+        7,
+        7,
+        5,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 405,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        2,
+        8,
+        0,
+        7
+      ],
+      [
+        0,
+        2,
+        10,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        8,
+        13,
+        10
+      ],
+      [
+        0,
+        7,
+        15,
+        5,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 409,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 413,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        2,
+        10
+      ],
+      [
+        0,
+        8,
+        2,
+        5,
+        10
+      ],
+      [
+        0,
+        0,
+        7,
+        8,
+        13
+      ],
+      [
+        0,
+        5,
+        13,
+        7,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 417,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 421,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 425,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 429,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        5,
+        2,
+        8
+      ],
+      [
+        0,
+        0,
+        2,
+        10,
+        7
+      ],
+      [
+        0,
+        5,
+        15,
+        5,
+        15
+      ],
+      [
+        0,
+        2,
+        8,
+        13,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 433,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        2,
+        5,
+        7,
+        8,
+        8
+      ],
+      [
+        2,
+        2,
+        10,
+        7,
+        13
+      ],
+      [
+        2,
+        5,
+        5,
+        13,
+        5
+      ],
+      [
+        2,
+        7,
+        5,
+        10,
+        7
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 437,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        8,
+        8,
+        0,
+        15
+      ],
+      [
+        0,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        0,
+        0,
+        7,
+        15,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 441,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        5,
+        7,
+        5,
+        8
+      ],
+      [
+        0,
+        0,
+        7,
+        2,
+        15
+      ],
+      [
+        0,
+        0,
+        5,
+        8,
+        15
+      ],
+      [
+        0,
+        8,
+        2,
+        8,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 445,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 449,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 453,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 457,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        8,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        0,
+        7,
+        5,
+        15
+      ],
+      [
+        0,
+        7,
+        0,
+        7,
+        15
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        13
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 461,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        8
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 465,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        7,
+        2,
+        8
+      ],
+      [
+        2,
+        2,
+        10,
+        10,
+        13
+      ],
+      [
+        2,
+        5,
+        7,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        5,
+        8,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 469,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 473,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        2,
+        5,
+        10,
+        2
+      ],
+      [
+        2,
+        8,
+        7,
+        8,
+        10
+      ],
+      [
+        0,
+        8,
+        13,
+        8,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 477,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        7,
+        10
+      ],
+      [
+        0,
+        2,
+        15,
+        5,
+        15
+      ],
+      [
+        0,
+        2,
+        8,
+        15,
+        8
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 481,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 485,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        0,
+        7,
+        7,
+        8
+      ],
+      [
+        0,
+        2,
+        0,
+        7,
+        15
+      ],
+      [
+        0,
+        0,
+        15,
+        8,
+        15
+      ],
+      [
+        0,
+        0,
+        8,
+        0,
+        10
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 489,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "PROVED",
+    "types": [
+      [
+        0,
+        7,
+        7,
+        0,
+        8
+      ],
+      [
+        0,
+        7,
+        7,
+        8,
+        7
+      ],
+      [
+        0,
+        8,
+        7,
+        8,
+        8
+      ],
+      [
+        0,
+        0,
+        8,
+        8,
+        15
+      ]
+    ]
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 493,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 497,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 501,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 505,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1726,
+    "pairs_checked": 1490401,
+    "status": "EXCLUDED"
+  },
+  {
+    "outer": 5,
+    "inner_mod512": 509,
+    "scope": "free",
+    "split_inner": false,
+    "word_count": 32768,
+    "distinct_word_signatures": 1694,
+    "pairs_checked": 1435665,
+    "status": "EXCLUDED"
+  }
+]

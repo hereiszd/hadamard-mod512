@@ -1,0 +1,18 @@
+{
+  "order": 36212,
+  "group": [
+    11,
+    823
+  ],
+  "modulus": 512,
+  "point": null,
+  "sector": [
+    11,
+    3
+  ],
+  "completed_buckets": 0,
+  "full_vector_checks": 0,
+  "status": "UNKNOWN",
+  "setup_interrupted": true,
+  "elapsed_seconds": 1753.8626112000056
+}

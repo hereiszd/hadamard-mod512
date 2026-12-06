@@ -6,6 +6,7 @@ import json
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from hashlib import sha256
 from pathlib import Path
+from tempfile import NamedTemporaryFile
 from urllib.error import URLError
 from urllib.request import Request, urlopen
 
@@ -19,6 +20,7 @@ def fetch(order, directory):
     url = f"{MATH74}/{(order - 1) // 1000:02d}/{basename}"
     path = directory / basename
     if not path.exists():
+        directory.mkdir(parents=True, exist_ok=True)
         request = Request(url, headers={"User-Agent": "mod512-hadamard-research/1.0"})
         for attempt in range(3):
             try:
@@ -26,9 +28,18 @@ def fetch(order, directory):
                     image = response.read()
                 if not image.startswith(b"\x89PNG\r\n\x1a\n"):
                     raise ValueError(f"expected a PNG for order {order}")
-                temporary = path.with_suffix(".tmp")
-                temporary.write_bytes(image)
-                temporary.replace(path)
+                with NamedTemporaryFile(dir=directory,prefix=f"{basename}.",suffix=".tmp",delete=False) as stream:
+                    temporary = Path(stream.name)
+                    try:
+                        stream.write(image)
+                    except OSError:
+                        stream.close()
+                        temporary.unlink(missing_ok=True)
+                        raise
+                try:
+                    temporary.replace(path)
+                finally:
+                    temporary.unlink(missing_ok=True)
                 break
             except (URLError, OSError, ValueError):
                 if attempt == 2:

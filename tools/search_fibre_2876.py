@@ -9,7 +9,10 @@ from pathlib import Path
 import numpy as np
 from ortools.sat.python import cp_model
 
-from build_controls import F4, check_matrix, gos_array, inflate, paley_skew_prime, prescribed_corner
+from build_controls import F2, F4, check_matrix, gos_array, inflate, paley_skew_prime, prescribed_corner, read_math74_matrix
+from reduction import prime_power
+from replay_small_exact import fetch
+from replay_weight_three import checked_core
 from search_2876 import group_tables, square_f27
 
 OUTER = 19
@@ -27,12 +30,12 @@ def correlation_terms(left, right):
     return INNER * u * s + u * e + d * s - v * w, d * e + INNER * v * w, d * w - v * e
 
 
-def congruence(model, expr, residue, bound, name):
-    residue %= MODULUS
-    lo = (-bound - residue + MODULUS - 1) // MODULUS
-    hi = (bound - residue) // MODULUS
+def congruence(model, expr, residue, bound, name, modulus=MODULUS):
+    residue %= modulus
+    lo = (-bound - residue + modulus - 1) // modulus
+    hi = (bound - residue) // modulus
     quotient = model.new_int_var(lo, hi, name)
-    model.add(expr == residue + MODULUS * quotient)
+    model.add(expr == residue + modulus * quotient)
     return quotient
 
 
@@ -142,20 +145,43 @@ def expand(types):
 
 
 def verify_solution(types, order, s):
-    words = expand(types)
+    return verify_words(expand(types), order, s)
+
+
+def verify_words(words, order, s):
     p = OUTER * INNER
+    rank = len(words)
+    if rank not in (2,4) or order != s+rank*(p-1):
+        raise ValueError("unexpected inflation dimensions")
     plus, inversion = group_tables((OUTER, 3, 3, 3))
     correlations = (words[:, None, :] * words[:, plus]).sum(axis=(0, 2))
     sums = words.sum(axis=1)
-    if (correlations[0] != 4 * p or np.any((correlations[1:] - (4 - s)) % MODULUS)
+    if (correlations[0] != rank*p or np.any((correlations[1:] - (rank-s)) % MODULUS)
             or np.any(sums % 256 != 1) or int(np.count_nonzero(sums % 512 == 257)) % 2):
         raise ValueError("original sign-array verification failed")
-    seed, corner = prescribed_corner(paley_skew_prime(s - 1), F4)
+    if prime_power(s-1)==(s-1,1):
+        seed = paley_skew_prime(s-1)
+        source = f"Paley I over GF({s-1})"
+    elif s==28:
+        core,_ = checked_core(27)
+        seed = np.ones((s,s),dtype=np.int8)
+        seed[1:,0] = -1
+        seed[1:,1:] = core + np.eye(s-1,dtype=np.int8)
+        source = "Paley I over GF(27)"
+    else:
+        directory = Path("data/sources/math74")
+        directory.mkdir(parents=True,exist_ok=True)
+        image,source = fetch(s,directory)
+        seed,_ = read_math74_matrix(image,s)
+    gram = check_matrix(seed)
+    if any(gram[k]["gcd"] for k in ("rows","columns")):
+        raise ValueError("the input seed failed its exact Gram check")
+    seed, corner = prescribed_corner(seed,F2 if rank==2 else F4)
     patch = gos_array(words, plus[inversion], inversion)
-    report = check_matrix(inflate(seed, patch, p, 4))
+    report = check_matrix(inflate(seed, patch, p, rank))
     if report["order"] != order or not report["rows"]["mod512"] or not report["columns"]["mod512"]:
         raise ValueError("full two-sided matrix verification failed")
-    return {"row_sums": sums.tolist(), "seed_corner": corner, "full_matrix": report}
+    return {"row_sums":sums.tolist(),"seed_corner":corner,"seed_source":source,"full_matrix":report}
 
 
 def main():

@@ -1,0 +1,73 @@
+{
+  "order": 3076,
+  "seed_field": 257,
+  "group_order": 641,
+  "coset_index": 20,
+  "status": "OPTIMAL",
+  "elapsed_seconds": 0.0307853,
+  "conflicts": 0,
+  "branches": 0,
+  "seconds_limit": 40.0,
+  "workers": 4,
+  "random_seed": 2876,
+  "witness_masks": [
+    0,
+    0,
+    0,
+    2097150
+  ],
+  "row_sums": [
+    641,
+    641,
+    641,
+    -639
+  ],
+  "corner": {
+    "field": 257,
+    "rows": [
+      0,
+      258,
+      1,
+      259
+    ],
+    "columns": [
+      0,
+      258,
+      259,
+      1
+    ],
+    "row_signs": [
+      1,
+      -1,
+      1,
+      1
+    ],
+    "column_signs": [
+      1,
+      1,
+      -1,
+      -1
+    ]
+  },
+  "full_matrix": {
+    "order": 3076,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "90d0b14682c788be70f9fbd49d571092d03b99d1f1907ebf54514f5007676bbd",
+    "rows": {
+      "pairs_checked": 4729350,
+      "gcd": 512,
+      "max_abs_off_diagonal": 3072,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 4729350,
+      "gcd": 512,
+      "max_abs_off_diagonal": 3072,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

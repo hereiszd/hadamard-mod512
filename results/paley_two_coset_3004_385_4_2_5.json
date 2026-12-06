@@ -1,0 +1,23 @@
+{
+  "order": 3004,
+  "seed_field": 733,
+  "group_order": 385,
+  "group": [
+    5,
+    7,
+    11
+  ],
+  "coset_indices": [
+    4,
+    2,
+    5
+  ],
+  "status": "UNKNOWN",
+  "elapsed_seconds": 2300.5660134,
+  "conflicts": 44696,
+  "branches": 246419,
+  "seconds_limit": 2300.0,
+  "workers": 2,
+  "random_seed": 20261207,
+  "partition": false
+}

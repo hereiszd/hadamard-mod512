@@ -1,0 +1,97 @@
+{
+  "order": 4676,
+  "group": [
+    7,
+    167
+  ],
+  "modulus": 256,
+  "point": 1,
+  "opposite_sector": null,
+  "status": "OPTIMAL",
+  "seconds_limit": 30.0,
+  "elapsed_seconds": 0.0202997,
+  "random_seed": 4676,
+  "workers": 2,
+  "conflicts": 0,
+  "types": [
+    [
+      0,
+      0,
+      10,
+      0,
+      10,
+      10,
+      2
+    ],
+    [
+      0,
+      10,
+      10,
+      13,
+      10,
+      13,
+      13
+    ],
+    [
+      2,
+      8,
+      8,
+      7,
+      8,
+      7,
+      7
+    ],
+    [
+      5,
+      5,
+      10,
+      5,
+      10,
+      10,
+      7
+    ]
+  ],
+  "word_sums": [
+    499,
+    161,
+    1,
+    -165
+  ],
+  "paf_histogram": {
+    "1792": 166,
+    "0": 1002
+  },
+  "full_matrix": {
+    "order": 4676,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "9e2c03b7ee4e7c6f4a210244d09bdecc91b2e62ea8a5df59578cd77fe2be3d55",
+    "rows": {
+      "pairs_checked": 10930150,
+      "gcd": 1792,
+      "max_abs_off_diagonal": 1792,
+      "mod512": false,
+      "bad_pairs_mod512": 388108,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 1792
+      }
+    },
+    "columns": {
+      "pairs_checked": 10930150,
+      "gcd": 1792,
+      "max_abs_off_diagonal": 1792,
+      "mod512": false,
+      "bad_pairs_mod512": 388108,
+      "first_failure_mod512": {
+        "indices_zero_based": [
+          0,
+          1
+        ],
+        "dot": 1792
+      }
+    }
+  }
+}
