@@ -1,0 +1,18 @@
+{
+  "order": 11652,
+  "group": [
+    3,
+    971
+  ],
+  "modulus": 512,
+  "point": null,
+  "backend": "supports",
+  "inner_orbit_index": 5,
+  "opposite_sector": null,
+  "status": "UNKNOWN",
+  "seconds_limit": 1200.0,
+  "elapsed_seconds": 1200.0229561,
+  "random_seed": 20261207,
+  "workers": 2,
+  "conflicts": 358958
+}

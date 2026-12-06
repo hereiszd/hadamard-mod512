@@ -1,0 +1,397 @@
+[
+  {
+    "residue": 172,
+    "single_blocks": 4,
+    "double_blocks": 0,
+    "threshold": 684,
+    "modulus": 512,
+    "status": "OPTIMAL",
+    "seconds_limit": 8,
+    "workers": 1,
+    "seed": 0,
+    "elapsed_seconds": 0.00386,
+    "conflicts": 0,
+    "coupling": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        0,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        -1,
+        0
+      ]
+    ],
+    "input": "results/small_exact_replay.json (order 172)",
+    "full_matrix": {
+      "order": 684,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "e00a041ae3faafe2c30c139e07893c31dffe1ccb4d1365cd2c43a7ed5c392de0",
+      "rows": {
+        "pairs_checked": 233586,
+        "gcd": 512,
+        "max_abs_off_diagonal": 512,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 233586,
+        "gcd": 512,
+        "max_abs_off_diagonal": 512,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "residue": 412,
+    "single_blocks": 0,
+    "double_blocks": 6,
+    "threshold": 2460,
+    "modulus": 512,
+    "status": "OPTIMAL",
+    "seconds_limit": 8,
+    "workers": 1,
+    "seed": 0,
+    "elapsed_seconds": 0.11485,
+    "conflicts": 52,
+    "coupling": [
+      [
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "input": "results/small_exact_replay.json (order 412)",
+    "full_matrix": {
+      "order": 2460,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "7a9d080180af93dacb4ade9fb2b960da913ce68f0742933b2316be3bd5c2be9b",
+      "rows": {
+        "pairs_checked": 3024570,
+        "gcd": 2048,
+        "max_abs_off_diagonal": 2048,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 3024570,
+        "gcd": 2048,
+        "max_abs_off_diagonal": 2048,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "residue": 4,
+    "single_blocks": 6,
+    "double_blocks": 1,
+    "threshold": 20,
+    "modulus": 16,
+    "status": "OPTIMAL",
+    "seconds_limit": 8,
+    "workers": 1,
+    "seed": 0,
+    "elapsed_seconds": 0.04733,
+    "conflicts": 0,
+    "coupling": [
+      [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        -1,
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1,
+        0,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        0,
+        -1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ]
+    ],
+    "input": "Paley I with q=3",
+    "full_matrix": {
+      "order": 20,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "9a2fcba8f910d31348f68b8f96db2d089fe271a9fa6cb7236ba881ca949d2f4e",
+      "rows": {
+        "pairs_checked": 190,
+        "gcd": 16,
+        "max_abs_off_diagonal": 16,
+        "mod512": false,
+        "bad_pairs_mod512": 90,
+        "first_failure_mod512": {
+          "indices_zero_based": [
+            0,
+            1
+          ],
+          "dot": 16
+        }
+      },
+      "columns": {
+        "pairs_checked": 190,
+        "gcd": 16,
+        "max_abs_off_diagonal": 16,
+        "mod512": false,
+        "bad_pairs_mod512": 90,
+        "first_failure_mod512": {
+          "indices_zero_based": [
+            0,
+            1
+          ],
+          "dot": 16
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "residue": 428,
+    "single_blocks": 6,
+    "double_blocks": 1,
+    "threshold": 2988,
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "obstruction": "cross_corner_term"
+  },
+  {
+    "residue": 148,
+    "single_blocks": 4,
+    "double_blocks": 4,
+    "threshold": 1172,
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "obstruction": "weighted_real_orthogonality"
+  },
+  {
+    "residue": 300,
+    "single_blocks": 10,
+    "double_blocks": 3,
+    "threshold": 3884,
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "obstruction": "weighted_real_orthogonality"
+  },
+  {
+    "residue": 188,
+    "single_blocks": 4,
+    "double_blocks": 8,
+    "threshold": 2236,
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "obstruction": "weighted_real_orthogonality"
+  },
+  {
+    "residue": 212,
+    "single_blocks": 16,
+    "double_blocks": 2,
+    "threshold": 3796,
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "obstruction": "weighted_real_orthogonality"
+  }
+]

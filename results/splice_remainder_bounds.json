@@ -1,0 +1,1288 @@
+[
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 4,
+    "double_blocks": 0,
+    "free_order": 80,
+    "corner_coordinates": 4,
+    "overlap_options": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 8
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 3,
+    "double_blocks": 1,
+    "free_order": 81,
+    "corner_coordinates": 5,
+    "overlap_options": [
+      [
+        -3,
+        0,
+        -79
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        3,
+        0,
+        79
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 16
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 2,
+    "double_blocks": 2,
+    "free_order": 82,
+    "corner_coordinates": 6,
+    "overlap_options": [
+      [
+        -2,
+        -1,
+        -80
+      ],
+      [
+        -2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        1,
+        80
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 32
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 1,
+    "double_blocks": 3,
+    "free_order": 83,
+    "corner_coordinates": 7,
+    "overlap_options": [
+      [
+        -1,
+        -2,
+        -81
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        2,
+        81
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 64
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 0,
+    "double_blocks": 4,
+    "free_order": 84,
+    "corner_coordinates": 8,
+    "overlap_options": [
+      [
+        0,
+        -3,
+        -82
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        82
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "weighted_mark_rank",
+    "off_diagonal_divisor": 3,
+    "maximum_free_rows": 8
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 9,
+    "double_blocks": 0,
+    "free_order": 41,
+    "corner_coordinates": 9,
+    "overlap_options": [
+      [
+        -5,
+        0,
+        39
+      ],
+      [
+        5,
+        0,
+        -39
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "weighted_mark_rank",
+    "off_diagonal_divisor": 5,
+    "maximum_free_rows": 9
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 8,
+    "double_blocks": 1,
+    "free_order": 42,
+    "corner_coordinates": 10,
+    "overlap_options": [
+      [
+        -8,
+        0,
+        -40
+      ],
+      [
+        -6,
+        1,
+        40
+      ],
+      [
+        -4,
+        -1,
+        38
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        1,
+        -38
+      ],
+      [
+        6,
+        -1,
+        -40
+      ],
+      [
+        8,
+        0,
+        40
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 20,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 7,
+    "double_blocks": 2,
+    "free_order": 43,
+    "corner_coordinates": 11,
+    "overlap_options": [
+      [
+        -7,
+        -1,
+        -41
+      ],
+      [
+        -7,
+        2,
+        41
+      ],
+      [
+        -5,
+        0,
+        39
+      ],
+      [
+        -3,
+        -2,
+        37
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        3,
+        2,
+        -37
+      ],
+      [
+        5,
+        0,
+        -39
+      ],
+      [
+        7,
+        -2,
+        -41
+      ],
+      [
+        7,
+        1,
+        41
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 22,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 6,
+    "double_blocks": 3,
+    "free_order": 44,
+    "corner_coordinates": 12,
+    "overlap_options": [
+      [
+        -6,
+        -2,
+        -42
+      ],
+      [
+        -6,
+        1,
+        40
+      ],
+      [
+        -4,
+        -1,
+        38
+      ],
+      [
+        -2,
+        -3,
+        36
+      ],
+      [
+        -2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        3,
+        -36
+      ],
+      [
+        4,
+        1,
+        -38
+      ],
+      [
+        6,
+        -1,
+        -40
+      ],
+      [
+        6,
+        2,
+        42
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 24,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 5,
+    "double_blocks": 4,
+    "free_order": 45,
+    "corner_coordinates": 13,
+    "overlap_options": [
+      [
+        -5,
+        -3,
+        -43
+      ],
+      [
+        -5,
+        0,
+        39
+      ],
+      [
+        -3,
+        -2,
+        37
+      ],
+      [
+        -3,
+        3,
+        3
+      ],
+      [
+        -1,
+        -4,
+        35
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        4,
+        -35
+      ],
+      [
+        3,
+        -3,
+        -3
+      ],
+      [
+        3,
+        2,
+        -37
+      ],
+      [
+        5,
+        0,
+        -39
+      ],
+      [
+        5,
+        3,
+        43
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 26,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 4,
+    "double_blocks": 5,
+    "free_order": 46,
+    "corner_coordinates": 14,
+    "overlap_options": [
+      [
+        -4,
+        -4,
+        -44
+      ],
+      [
+        -4,
+        -1,
+        38
+      ],
+      [
+        -4,
+        4,
+        4
+      ],
+      [
+        -2,
+        -3,
+        36
+      ],
+      [
+        -2,
+        2,
+        2
+      ],
+      [
+        0,
+        -5,
+        34
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        -34
+      ],
+      [
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        3,
+        -36
+      ],
+      [
+        4,
+        -4,
+        -4
+      ],
+      [
+        4,
+        1,
+        -38
+      ],
+      [
+        4,
+        4,
+        44
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 28,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 3,
+    "double_blocks": 6,
+    "free_order": 47,
+    "corner_coordinates": 15,
+    "overlap_options": [
+      [
+        -3,
+        -5,
+        -45
+      ],
+      [
+        -3,
+        -2,
+        37
+      ],
+      [
+        -3,
+        3,
+        3
+      ],
+      [
+        -1,
+        -4,
+        35
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        6,
+        -33
+      ],
+      [
+        1,
+        -6,
+        33
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        4,
+        -35
+      ],
+      [
+        3,
+        -3,
+        -3
+      ],
+      [
+        3,
+        2,
+        -37
+      ],
+      [
+        3,
+        5,
+        45
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 30,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 2,
+    "double_blocks": 7,
+    "free_order": 48,
+    "corner_coordinates": 16,
+    "overlap_options": [
+      [
+        -2,
+        -6,
+        -46
+      ],
+      [
+        -2,
+        -3,
+        36
+      ],
+      [
+        -2,
+        2,
+        2
+      ],
+      [
+        -2,
+        7,
+        -32
+      ],
+      [
+        0,
+        -5,
+        34
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        -34
+      ],
+      [
+        2,
+        -7,
+        32
+      ],
+      [
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        3,
+        -36
+      ],
+      [
+        2,
+        6,
+        46
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 32,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 1,
+    "double_blocks": 8,
+    "free_order": 49,
+    "corner_coordinates": 17,
+    "overlap_options": [
+      [
+        -1,
+        -7,
+        -47
+      ],
+      [
+        -1,
+        -4,
+        35
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        6,
+        -33
+      ],
+      [
+        1,
+        -6,
+        33
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        4,
+        -35
+      ],
+      [
+        1,
+        7,
+        47
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 34,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 2876,
+    "residue": 316,
+    "single_blocks": 0,
+    "double_blocks": 9,
+    "free_order": 50,
+    "corner_coordinates": 18,
+    "overlap_options": [
+      [
+        0,
+        -8,
+        -48
+      ],
+      [
+        0,
+        -5,
+        34
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        -34
+      ],
+      [
+        0,
+        8,
+        48
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "clustered_mark_rank",
+    "maximum_free_rows": 36,
+    "near_distance": 8,
+    "rank_prime": 13
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 2,
+    "double_blocks": 0,
+    "free_order": 70,
+    "corner_coordinates": 2,
+    "overlap_options": [
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 2
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 1,
+    "double_blocks": 1,
+    "free_order": 71,
+    "corner_coordinates": 3,
+    "overlap_options": [
+      [
+        -1,
+        0,
+        -69
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        69
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 4
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 0,
+    "double_blocks": 2,
+    "free_order": 72,
+    "corner_coordinates": 4,
+    "overlap_options": [
+      [
+        0,
+        -1,
+        -70
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        70
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 8
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 3,
+    "double_blocks": 0,
+    "free_order": 139,
+    "corner_coordinates": 3,
+    "overlap_options": [
+      [
+        -1,
+        0,
+        -69
+      ],
+      [
+        1,
+        0,
+        69
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 4
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 2,
+    "double_blocks": 1,
+    "free_order": 140,
+    "corner_coordinates": 4,
+    "overlap_options": [
+      [
+        -2,
+        0,
+        -138
+      ],
+      [
+        -2,
+        1,
+        -68
+      ],
+      [
+        0,
+        -1,
+        -70
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        70
+      ],
+      [
+        2,
+        -1,
+        68
+      ],
+      [
+        2,
+        0,
+        138
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 8
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 1,
+    "double_blocks": 2,
+    "free_order": 141,
+    "corner_coordinates": 5,
+    "overlap_options": [
+      [
+        -1,
+        -1,
+        -139
+      ],
+      [
+        -1,
+        0,
+        -69
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        2,
+        71
+      ],
+      [
+        1,
+        -2,
+        -71
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        69
+      ],
+      [
+        1,
+        1,
+        139
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 16
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 0,
+    "double_blocks": 3,
+    "free_order": 142,
+    "corner_coordinates": 6,
+    "overlap_options": [
+      [
+        0,
+        -2,
+        -140
+      ],
+      [
+        0,
+        -1,
+        -70
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        70
+      ],
+      [
+        0,
+        2,
+        140
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 32
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 4,
+    "double_blocks": 0,
+    "free_order": 208,
+    "corner_coordinates": 4,
+    "overlap_options": [
+      [
+        -2,
+        0,
+        -138
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        138
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 8
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 3,
+    "double_blocks": 1,
+    "free_order": 209,
+    "corner_coordinates": 5,
+    "overlap_options": [
+      [
+        -3,
+        0,
+        -207
+      ],
+      [
+        -3,
+        1,
+        -137
+      ],
+      [
+        -1,
+        -1,
+        -139
+      ],
+      [
+        -1,
+        0,
+        -69
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        69
+      ],
+      [
+        1,
+        1,
+        139
+      ],
+      [
+        3,
+        -1,
+        137
+      ],
+      [
+        3,
+        0,
+        207
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 16
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 2,
+    "double_blocks": 2,
+    "free_order": 210,
+    "corner_coordinates": 6,
+    "overlap_options": [
+      [
+        -2,
+        -1,
+        -208
+      ],
+      [
+        -2,
+        0,
+        -138
+      ],
+      [
+        -2,
+        1,
+        -68
+      ],
+      [
+        -2,
+        2,
+        2
+      ],
+      [
+        0,
+        -2,
+        -140
+      ],
+      [
+        0,
+        -1,
+        -70
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        70
+      ],
+      [
+        0,
+        2,
+        140
+      ],
+      [
+        2,
+        -2,
+        -2
+      ],
+      [
+        2,
+        -1,
+        68
+      ],
+      [
+        2,
+        0,
+        138
+      ],
+      [
+        2,
+        1,
+        208
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 32
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 1,
+    "double_blocks": 3,
+    "free_order": 211,
+    "corner_coordinates": 7,
+    "overlap_options": [
+      [
+        -1,
+        -2,
+        -209
+      ],
+      [
+        -1,
+        -1,
+        -139
+      ],
+      [
+        -1,
+        0,
+        -69
+      ],
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        2,
+        71
+      ],
+      [
+        -1,
+        3,
+        141
+      ],
+      [
+        1,
+        -3,
+        -141
+      ],
+      [
+        1,
+        -2,
+        -71
+      ],
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        1,
+        0,
+        69
+      ],
+      [
+        1,
+        1,
+        139
+      ],
+      [
+        1,
+        2,
+        209
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 64
+  },
+  {
+    "order": 3004,
+    "residue": 444,
+    "single_blocks": 0,
+    "double_blocks": 4,
+    "free_order": 212,
+    "corner_coordinates": 8,
+    "overlap_options": [
+      [
+        0,
+        -3,
+        -210
+      ],
+      [
+        0,
+        -2,
+        -140
+      ],
+      [
+        0,
+        -1,
+        -70
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        70
+      ],
+      [
+        0,
+        2,
+        140
+      ],
+      [
+        0,
+        3,
+        210
+      ]
+    ],
+    "status": "EXCLUDED",
+    "obstruction": "projective_sign_count",
+    "maximum_free_rows": 128
+  }
+]

@@ -136,7 +136,8 @@ def model_for(outer, inner, split, modulus, sector):
     return model,types
 
 
-def support_model(outer, inner, split, modulus, sector, orbit_index=None):
+def support_model(outer, inner, split, modulus, sector, orbit_index=None,
+                  support_profile=None, constant_correlation=None):
     """Use negative-sign supports and one Boolean intersection variable per coordinate pair."""
     model = cp_model.CpModel()
     if orbit_index is None:
@@ -150,7 +151,7 @@ def support_model(outer, inner, split, modulus, sector, orbit_index=None):
     for shift in range(inner):
         matrix = np.bincount(classes*labels+np.roll(labels,-shift),minlength=classes**2)
         transitions.setdefault(tuple(matrix),shift)
-    types, sizes, squares, opposite, pairs = [], [], [], [], []
+    types, sizes, squares, opposite, pairs, sign_rows = [], [], [], [], [], []
     for w in range(RANK):
         signs = [model.new_bool_var(f"neg_{w}_{x}_{j}") for x in range(outer) for j in range(classes)]
         digits = []
@@ -170,12 +171,19 @@ def support_model(outer, inner, split, modulus, sector, orbit_index=None):
             digits.append(index)
         model.add(signs[0]==0)
         model.add_min_equality(digits[0],digits)
-        if types:
+        if types and (support_profile is None or support_profile[w-1] == support_profile[w]):
             model.add(types[-1][0]<=digits[0])
         types.append(digits)
-        size = sum(int(populations[k%classes])*s for k,s in enumerate(signs))
+        sign_rows.append(signs)
+        if support_profile is None:
+            size = sum(int(populations[k%classes])*s for k,s in enumerate(signs))
+            square = add_square(model,[group_order,-2*size],group_order,f"sum_{w}")
+        else:
+            model.add(sum(signs[1:]) == support_profile[w])
+            size = support_profile[w] * int(populations[1])
+            square = (group_order - 2 * size)**2
         sizes.append(size)
-        squares.append(add_square(model,[group_order,-2*size],group_order,f"sum_{w}"))
+        squares.append(square)
         intersections = {(i,i):v for i,v in enumerate(signs)}
         for i in range(len(signs)):
             for j in range(i+1,len(signs)):
@@ -187,6 +195,13 @@ def support_model(outer, inner, split, modulus, sector, orbit_index=None):
         pairs.append(intersections)
     if orbit_index is None:
         restrict_sector(model,opposite,opposite_sectors(outer,inner,split,modulus),sector)
+    if support_profile is not None:
+        active = next((i for i, size in enumerate(support_profile) if 0 < size < orbit_index), None)
+        if active is not None:
+            model.add(sign_rows[active][1] == 1)
+        if (inner - 1) // orbit_index % 2 == 0:
+            for column in zip(*(row[1:] for row in sign_rows), strict=True):
+                model.add_bool_xor(column)
     total_size = sum(sizes)
     congruence(model,sum(squares),RANK*group_order,RANK*group_order**2,"word_sum_squares",2*modulus)
     for s in range(outer//2+1):
@@ -202,7 +217,10 @@ def support_model(outer, inner, split, modulus, sector, orbit_index=None):
                         weights[min(i,j),max(i,j)] += value
             overlap = sum(count*table[key] for table in pairs for key,count in weights.items())
             model.add(overlap<=total_size)
-            congruence(model,overlap-total_size,-group_order,RANK*group_order,f"paf_{s}_{t}",modulus//4)
+            if constant_correlation is None:
+                congruence(model,overlap-total_size,-group_order,RANK*group_order,f"paf_{s}_{t}",modulus//4)
+            else:
+                model.add(4 * (group_order - total_size + overlap) == constant_correlation)
     return model,types
 
 
@@ -259,6 +277,10 @@ def main():
     parser.add_argument("--unsplit",action="store_true")
     parser.add_argument("--backend",choices=("coefficients","supports"),default="coefficients")
     parser.add_argument("--inner-index",type=int)
+    parser.add_argument("--support-profile", type=int, nargs=4,
+                        help="fix the negative coset counts in a prime-field search")
+    parser.add_argument("--constant-correlation", type=int,
+                        help="fix the combined correlation at all nonzero shifts")
     parser.add_argument("--sector",type=int)
     parser.add_argument("--seconds",type=float,default=300)
     parser.add_argument("--workers",type=int,default=2)
@@ -303,13 +325,22 @@ def main():
     if args.control and (outer,inner)!=(7,167):
         parser.error("the published control uses --outer 7 --inner 167")
     max_index = 32 if outer==1 else 16
+    if outer == 1 and args.support_profile is not None:
+        max_index = 60
     if args.inner_index is not None and (
         not 1<=args.inner_index<=max_index or (inner-1)%args.inner_index or args.sector is not None or args.control
     ):
-        parser.error(f"select a divisor of the multiplicative order up to {max_index} for an unconditioned search")
+        parser.error(f"select a divisor of the multiplicative order up to {max_index}")
+    support_profile = sorted(args.support_profile) if args.support_profile is not None else None
+    if support_profile is not None and (outer != 1 or args.inner_index is None or
+                                        any(not 0 <= level <= args.inner_index for level in support_profile)):
+        parser.error("four fixed negative coset counts require a valid prime-field index")
+    if args.constant_correlation is not None and (support_profile is None or args.constant_correlation % modulus):
+        parser.error("a fixed correlation requires a support profile and a multiple of the modulus")
     backend = "supports" if args.inner_index is not None else args.backend
     if backend=="supports":
-        model,types = support_model(outer,inner,not args.unsplit,modulus,args.sector,args.inner_index)
+        model,types = support_model(outer,inner,not args.unsplit,modulus,args.sector,args.inner_index,
+                                    support_profile,args.constant_correlation)
     else:
         model,types = model_for(outer,inner,not args.unsplit,modulus,args.sector)
     if args.control:
@@ -345,9 +376,16 @@ def main():
               "opposite_sector":args.sector,"status":solver.status_name(status),
               "seconds_limit":args.seconds,"elapsed_seconds":solver.wall_time,
               "random_seed":args.random_seed,"workers":args.workers,"conflicts":solver.num_conflicts}
+    if support_profile is not None:
+        result["support_profile"] = support_profile
+    if args.constant_correlation is not None:
+        result["constant_correlation"] = args.constant_correlation
     if status in (cp_model.FEASIBLE,cp_model.OPTIMAL):
         lines = [[solver.value(v) for v in line] for line in types]
-        result.update(types=lines,**verify(sign_words(lines,inner,args.inner_index),(outer,inner),modulus,args.packed))
+        verified = verify(sign_words(lines,inner,args.inner_index),(outer,inner),modulus,args.packed)
+        if args.constant_correlation is not None and set(verified["paf_histogram"]) != {args.constant_correlation}:
+            raise ValueError("the direct correlation check disagrees with the fixed correlation")
+        result.update(types=lines,**verified)
     if args.control and status!=cp_model.OPTIMAL:
         raise ValueError("the published mod-256 positive control did not pass")
     temporary = args.output.with_suffix(".tmp")

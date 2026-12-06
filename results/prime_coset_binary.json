@@ -1,0 +1,77 @@
+[
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 25,
+    "modulus": 512,
+    "support_profile": [
+      14,
+      16,
+      22,
+      23
+    ],
+    "method": "binary_cyclotomic",
+    "search_order": [
+      22,
+      23,
+      14,
+      16
+    ],
+    "frobenius_shift": 16,
+    "pairs_checked": 21260,
+    "xor_buckets_checked": 2126,
+    "binary_candidates": 216,
+    "next_mask": 1082402,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 25,
+    "modulus": 512,
+    "support_profile": [
+      4,
+      8,
+      9,
+      14
+    ],
+    "method": "binary_cyclotomic",
+    "search_order": [
+      4,
+      8,
+      9,
+      14
+    ],
+    "frobenius_shift": 16,
+    "pairs_checked": 547279830,
+    "xor_buckets_checked": 389617,
+    "binary_candidates": 21134744,
+    "next_mask": 5592406,
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 25,
+    "modulus": 512,
+    "support_profile": [
+      5,
+      6,
+      10,
+      14
+    ],
+    "method": "binary_cyclotomic",
+    "search_order": [
+      5,
+      6,
+      10,
+      14
+    ],
+    "frobenius_shift": 16,
+    "pairs_checked": 376382040,
+    "xor_buckets_checked": 281462,
+    "binary_candidates": 23293337,
+    "next_mask": 5548630,
+    "status": "EXCLUDED"
+  }
+]

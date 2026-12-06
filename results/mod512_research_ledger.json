@@ -9915,6 +9915,20 @@
         "seconds": 79.64959760000056
       },
       {
+        "order": 11652,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_11652_inner10.json",
+        "modulus": 512,
+        "seconds": 1200.0322599
+      },
+      {
+        "order": 11652,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_11652_inner5.json",
+        "modulus": 512,
+        "seconds": 1200.0229561
+      },
+      {
         "order": 13748,
         "status": "INFEASIBLE",
         "evidence": "results/split_fibre_13748_match_n4_l1.json",
@@ -9948,6 +9962,13 @@
         "evidence": "results/split_fibre_15796_match_n4_l5.json",
         "modulus": 512,
         "seconds": 1751.3843514999899
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner6.json",
+        "modulus": 512,
+        "seconds": 1500.0211570000001
       },
       {
         "order": 184268,
@@ -10032,6 +10053,20 @@
         "evidence": "results/split_fibre_2876_free_w4_sector2.json",
         "modulus": 512,
         "seconds": 2600.8055175
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_free_w4_sector3.json",
+        "modulus": 512,
+        "seconds": 1440.1761031
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/split_fibre_2876_free_w4_sector4.json",
+        "modulus": 512,
+        "seconds": 0.3602959
       },
       {
         "order": 2876,
@@ -10197,9 +10232,86 @@
       {
         "order": 3004,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner25_14_16_22_23.json",
+        "modulus": 512,
+        "seconds": 1200.0285066000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner25_4_8_9_14.json",
+        "modulus": 512,
+        "seconds": 1360.0362152
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_3004_inner30.json",
         "modulus": 512,
         "seconds": 2700.032376
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_0_11_20_29.json",
+        "modulus": 512,
+        "seconds": 950.0202154000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_11_11_24_29.json",
+        "modulus": 512,
+        "seconds": 64.006642
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_11_11_24_29_dec06_batch1.json",
+        "modulus": 512,
+        "seconds": 1084.641811
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_1_10_19_30.json",
+        "modulus": 512,
+        "seconds": 1000.2307241000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_5_23_23_24.json",
+        "modulus": 512,
+        "seconds": 1200.0512849000002
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_6_6_6_7.json",
+        "modulus": 512,
+        "seconds": 1320.0511305
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner30_7_7_9_27.json",
+        "modulus": 512,
+        "seconds": 1100.0383429
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner50_1_8_44_47.json",
+        "modulus": 512,
+        "seconds": 1100.0239348
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_inner50_3_6_42_49.json",
+        "modulus": 512,
+        "seconds": 1220.0321545000002
       },
       {
         "order": 3004,
@@ -10228,6 +10340,13 @@
         "evidence": "results/split_fibre_31444_match_n2_l3.json",
         "modulus": 512,
         "seconds": 2.259485799993854
+      },
+      {
+        "order": 32516,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_32516_inner3.json",
+        "modulus": 512,
+        "seconds": 1250.0259163
       },
       {
         "order": 32516,
@@ -10706,6 +10825,13 @@
         "evidence": "results/paley_two_coset_3004_385_2_3_2.json",
         "modulus": 512,
         "seconds": 1500.0284161000002
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/paley_two_coset_3004_385_2_3_5.json",
+        "modulus": 512,
+        "seconds": 1650.0607728
       },
       {
         "order": 3004,

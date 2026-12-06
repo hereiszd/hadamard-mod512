@@ -1,0 +1,25 @@
+{
+  "order": 3004,
+  "group": [
+    1,
+    751
+  ],
+  "modulus": 512,
+  "point": null,
+  "backend": "supports",
+  "inner_orbit_index": 30,
+  "opposite_sector": null,
+  "status": "UNKNOWN",
+  "seconds_limit": 950.0,
+  "elapsed_seconds": 950.0202154000001,
+  "random_seed": 20261207,
+  "workers": 1,
+  "conflicts": 59749,
+  "support_profile": [
+    0,
+    11,
+    20,
+    29
+  ],
+  "constant_correlation": 1536
+}
