@@ -1,0 +1,80 @@
+{
+  "order": 4348,
+  "seed_conference_order": 126,
+  "inflation_points": 129,
+  "repeated_vertices": 16,
+  "coefficient_amplitude": 1000,
+  "quotient": {
+    "quotient_order": 43,
+    "full_negative_words": 0,
+    "near_subgroup_order": 3,
+    "diagonal_overlap": 706,
+    "off_diagonal_overlaps": [
+      291,
+      483
+    ],
+    "high_unordered_shifts": 9,
+    "tested": 293930,
+    "survivors": 0,
+    "negative_forms_by_frequency": {
+      "3": 14000,
+      "14": 13995,
+      "9": 14000,
+      "4": 14000,
+      "11": 13995,
+      "21": 13995,
+      "16": 13995,
+      "17": 13995,
+      "10": 14000,
+      "15": 13995,
+      "5": 14000,
+      "6": 13995,
+      "7": 13995,
+      "18": 13995,
+      "12": 13995,
+      "13": 13995,
+      "19": 13995,
+      "20": 13995,
+      "8": 13995,
+      "2": 14000,
+      "1": 14000
+    }
+  },
+  "trivial_subgroup": [
+    {
+      "group_order": 129,
+      "full_negative_words": 0,
+      "near_subgroup_order": 1,
+      "diagonal_overlap": 256,
+      "off_diagonal_overlaps": [
+        97,
+        161
+      ],
+      "high_unordered_shifts": 29,
+      "integer_form_count": 64,
+      "status": "INFEASIBLE",
+      "seconds_limit": 350,
+      "elapsed_seconds": 32.1259652,
+      "random_seed": 20261207,
+      "branches": 60941
+    },
+    {
+      "group_order": 129,
+      "full_negative_words": 1,
+      "near_subgroup_order": 1,
+      "diagonal_overlap": 256,
+      "off_diagonal_overlaps": [
+        98,
+        162
+      ],
+      "high_unordered_shifts": 28,
+      "integer_form_count": 64,
+      "status": "INFEASIBLE",
+      "seconds_limit": 350,
+      "elapsed_seconds": 11.262209400000001,
+      "random_seed": 20261208,
+      "branches": 30101
+    }
+  ],
+  "status": "EXCLUDED"
+}

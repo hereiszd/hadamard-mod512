@@ -325,6 +325,8 @@ def main():
     if args.control and (outer,inner)!=(7,167):
         parser.error("the published control uses --outer 7 --inner 167")
     max_index = 32 if outer==1 else 16
+    if outer == 3:
+        max_index = 49
     if outer == 1 and args.support_profile is not None:
         max_index = 60
     if args.inner_index is not None and (
@@ -380,8 +382,14 @@ def main():
         result["support_profile"] = support_profile
     if args.constant_correlation is not None:
         result["constant_correlation"] = args.constant_correlation
+    candidate = None
     if status in (cp_model.FEASIBLE,cp_model.OPTIMAL):
         lines = [[solver.value(v) for v in line] for line in types]
+        # Keep the orbit assignment recoverable if the full Gram replay is interrupted.
+        candidate = args.output.with_name(args.output.name + ".candidate")
+        candidate_temp = candidate.with_name(candidate.name + ".tmp")
+        candidate_temp.write_text(json.dumps({**result, "types": lines}, indent=2) + "\n", encoding="utf-8")
+        candidate_temp.replace(candidate)
         verified = verify(sign_words(lines,inner,args.inner_index),(outer,inner),modulus,args.packed)
         if args.constant_correlation is not None and set(verified["paf_histogram"]) != {args.constant_correlation}:
             raise ValueError("the direct correlation check disagrees with the fixed correlation")
@@ -391,6 +399,8 @@ def main():
     temporary = args.output.with_suffix(".tmp")
     temporary.write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
     temporary.replace(args.output)
+    if candidate is not None:
+        candidate.unlink(missing_ok=True)
     print(json.dumps({k:v for k,v in result.items() if k not in ("types","full_matrix")}))
 
 

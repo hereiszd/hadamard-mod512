@@ -1,0 +1,444 @@
+[
+  {
+    "order": 13604,
+    "patch": {
+      "p": 257,
+      "group": [
+        257
+      ],
+      "field_orders": [
+        257
+      ],
+      "index": null,
+      "coset_indices": [
+        4
+      ],
+      "masks": [
+        6,
+        6,
+        6,
+        6,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "seed_order": 5412,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/05/Hadamard_5412.png",
+        "matrix_sha256": "46d8588dcf4dea2ba2ff6ae3700912202f9f69651c974dfd9586ec6eda319d67"
+      }
+    },
+    "corner": {
+      "rows": [
+        1092,
+        2714,
+        4454,
+        3994,
+        4442,
+        5316,
+        2997,
+        5191,
+        1724,
+        4531,
+        1185,
+        4865,
+        2312,
+        3222,
+        726,
+        2471,
+        5238,
+        536,
+        5248,
+        2625,
+        1377,
+        4874,
+        5118,
+        3010,
+        5109,
+        3238,
+        5357,
+        4490,
+        1902,
+        2651,
+        2170,
+        3072
+      ],
+      "columns": [
+        1222,
+        3429,
+        4520,
+        2236,
+        2219,
+        2523,
+        2453,
+        3049,
+        3893,
+        1547,
+        2346,
+        3936,
+        690,
+        783,
+        911,
+        4855,
+        1519,
+        808,
+        2934,
+        146,
+        3399,
+        2090,
+        972,
+        3690,
+        868,
+        2135,
+        4903,
+        1354,
+        5320,
+        255,
+        952,
+        4756
+      ],
+      "column_signs": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "constrained_positions": 544,
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "conference_patch": {
+          "shift_count": 257,
+          "diagonal_block_count": 8,
+          "off_diagonal_block_count": 28,
+          "octonion_coefficient_identity_exact": true,
+          "patch_nonzero_shift_mod256": 120,
+          "conference_orthogonal_complement_gram_mod256": 145
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "conference_patch": {
+          "shift_count": 257,
+          "diagonal_block_count": 8,
+          "off_diagonal_block_count": 28,
+          "octonion_coefficient_identity_exact": true,
+          "patch_nonzero_shift_mod256": 120,
+          "conference_orthogonal_complement_gram_mod256": 145
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      }
+    },
+    "full_matrix": {
+      "order": 13604,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "aaa1c5a2a31f435f6db5889b29b04a86084fc25ee58310a5571a0d2374263623",
+      "rows": {
+        "pairs_checked": 92527606,
+        "gcd": 512,
+        "max_abs_off_diagonal": 9728,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 92527606,
+        "gcd": 512,
+        "max_abs_off_diagonal": 9728,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "order": 25044,
+    "seed_order": 468,
+    "seed": {
+      "paley_seed": [
+        "I",
+        467
+      ]
+    },
+    "patch": {
+      "coset_indices": [
+        2,
+        2
+      ],
+      "field_orders": [
+        7,
+        439
+      ],
+      "group": [
+        7,
+        439
+      ],
+      "index": null,
+      "masks": [
+        58,
+        154,
+        154,
+        154
+      ],
+      "p": 3073,
+      "factor_replay": true
+    },
+    "corner": {
+      "rows": [
+        18,
+        79,
+        172,
+        17,
+        460,
+        357,
+        220,
+        202
+      ],
+      "columns": [
+        16,
+        30,
+        8,
+        13,
+        51,
+        1,
+        19,
+        33
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "impulse_pair": true,
+    "structured_gram": {
+      "modulus": 512,
+      "constrained_positions": 40,
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 467,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "goethals_seidel_patch": {
+          "shift_count": 3073,
+          "diagonal_block_count": 4,
+          "off_diagonal_block_count": 6,
+          "patch_nonzero_shift_mod512": 52
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 467,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "goethals_seidel_patch": {
+          "shift_count": 3073,
+          "diagonal_block_count": 4,
+          "off_diagonal_block_count": 6,
+          "patch_nonzero_shift_mod512": 52
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      }
+    },
+    "literal_goethals_seidel_patch": {
+      "rows": {
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 52
+      },
+      "columns": {
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 52
+      }
+    }
+  },
+  {
+    "order": 32244,
+    "seed_order": 3572,
+    "seed": {
+      "paley_seed": [
+        "I",
+        3571
+      ]
+    },
+    "patch": {
+      "coset_indices": [
+        2,
+        2
+      ],
+      "field_orders": [
+        11,
+        163
+      ],
+      "group": [
+        11,
+        163
+      ],
+      "index": null,
+      "masks": [
+        58,
+        58,
+        58,
+        154
+      ],
+      "p": 1793,
+      "factor_replay": true
+    },
+    "corner": {
+      "rows": [
+        417,
+        364,
+        3570,
+        785,
+        3141,
+        721,
+        3017,
+        2202,
+        3398,
+        3501,
+        1396,
+        2460,
+        1514,
+        2010,
+        2850,
+        1665
+      ],
+      "columns": [
+        4,
+        178,
+        50,
+        233,
+        79,
+        500,
+        151,
+        487,
+        0,
+        46,
+        376,
+        27,
+        116,
+        246,
+        112,
+        316
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "constrained_positions": 144,
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 3571,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "conference_patch": {
+          "shift_count": 1793,
+          "diagonal_block_count": 4,
+          "off_diagonal_block_count": 6,
+          "patch_nonzero_shift_mod256": 12,
+          "conference_orthogonal_complement_gram_mod256": 249
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 3571,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "conference_patch": {
+          "shift_count": 1793,
+          "diagonal_block_count": 4,
+          "off_diagonal_block_count": 6,
+          "patch_nonzero_shift_mod256": 12,
+          "conference_orthogonal_complement_gram_mod256": 249
+        },
+        "constant_coordinate_gram_mod512": true,
+        "mod512": true
+      }
+    },
+    "literal_conference_patch": {
+      "rows": {
+        "shift_count": 1793,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod256": 12,
+        "conference_orthogonal_complement_gram_mod256": 249
+      },
+      "columns": {
+        "shift_count": 1793,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod256": 12,
+        "conference_orthogonal_complement_gram_mod256": 249
+      }
+    }
+  }
+]

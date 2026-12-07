@@ -1,0 +1,21 @@
+{
+  "order": 5892,
+  "seed_order": 1284,
+  "modulus": 512,
+  "rank": 4,
+  "model": "paley",
+  "group": [
+    1153
+  ],
+  "coset_indices": [
+    16
+  ],
+  "seed_field": 641,
+  "seconds_limit": 900,
+  "random_seed": 202617073,
+  "workers": 2,
+  "elapsed_seconds": 0.09076930000000001,
+  "status": "INFEASIBLE",
+  "conflicts": 0,
+  "branches": 0
+}

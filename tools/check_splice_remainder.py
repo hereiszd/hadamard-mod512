@@ -31,9 +31,11 @@ def check_case(order, singles, doubles, free):
         return {**record, "status": "UNKNOWN"}
     if not options:
         return {**record, "status": "EXCLUDED", "obstruction": "no_free_row_overlap"}
-    if free > 2**(dimension - 1) and not any((x, y) == (singles, doubles) for x, y, _ in options):
+    projective_tags = 2**(dimension - 1)
+    equal_tag_overlaps = [z for x, y, z in options if (x, y) == (singles, doubles)]
+    if free > projective_tags and not equal_tag_overlaps:
         return {**record, "status": "EXCLUDED", "obstruction": "projective_sign_count",
-                "maximum_free_rows": 2**(dimension - 1)}
+                "maximum_free_rows": projective_tags}
 
     mark_norm = singles + doubles
     divisor = gcd(*(x + y for x, y, _ in options))
@@ -50,6 +52,15 @@ def check_case(order, singles, doubles, free):
                 and all(x == 0 and free - abs(z) > 4 * radius for x, z in far)):
             return {**record, "status": "EXCLUDED", "obstruction": "clustered_mark_rank",
                     "maximum_free_rows": 2 * dimension, "near_distance": radius, "rank_prime": prime}
+    if equal_tag_overlaps and max(equal_tag_overlaps) < 0:
+        upper = max(equal_tag_overlaps)
+        # Within one projective tag, orient rows alike on the tag. The
+        # squared norm of the sum of their free portions is nonnegative.
+        per_tag = 1 + free // -upper
+        if free > projective_tags * per_tag:
+            return {**record, "status": "EXCLUDED", "obstruction": "projective_tag_multiplicity",
+                    "maximum_free_rows": projective_tags * per_tag, "maximum_rows_per_tag": per_tag,
+                    "maximum_equal_tag_free_overlap": upper}
     return {**record, "status": "UNKNOWN"}
 
 
@@ -63,11 +74,26 @@ def frontier_cases():
                 yield order, singles, doubles, free
 
 
+def all_feasible_cases():
+    for order in (2876, 3004):
+        residue = order % MODULUS
+        for count in range(1, order // (residue - 2) + 1):
+            for doubles in range(count + 1):
+                singles = count - doubles
+                available = order - singles * (residue - 1) - doubles * (residue - 2)
+                first = available % MODULUS or MODULUS
+                for free in range(first, available + 1, MODULUS):
+                    yield order, singles, doubles, free
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--all-feasible", action="store_true",
+                        help="check every arithmetically possible positive free order at both targets")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    reports = [check_case(*case) for case in frontier_cases()]
+    cases = all_feasible_cases() if args.all_feasible else frontier_cases()
+    reports = [check_case(*case) for case in cases]
     args.output.write_text(json.dumps(reports, indent=2) + "\n", encoding="utf-8", newline="\n")
     counts = {status: sum(case["status"] == status for case in reports) for status in ("EXCLUDED", "UNKNOWN")}
     print(json.dumps(counts))

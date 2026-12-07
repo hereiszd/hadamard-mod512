@@ -116,14 +116,15 @@ def seed_rows(n, info, rows):
 
 @cache
 def weighing_mark(w):
-    if w == 9:
-        # GF(9) = GF(3)[i] with i^2 = -1, encoding a + 3b*i.
-        plus, neg = group_tables((3, 3))
+    if w in (9, 25):
+        # Encode a+b*i in F_p[i]. The nonsquare is -1 for p=3 and 2 for p=5.
+        p, delta = (3, -1) if w == 9 else (5, 2)
+        plus, neg = group_tables((p, p))
         char = np.full(w, -1, dtype=np.int8)
         char[0] = 0
         for x in range(1, w):
-            a, b = x % 3, x // 3
-            char[(a*a-b*b) % 3 + 3*((2*a*b) % 3)] = 1
+            a, b = x % p, x // p
+            char[(a*a+delta*b*b) % p + p*((2*a*b) % p)] = 1
         mark = np.ones((w+1,w+1), dtype=np.int8)
         mark[0, 0] = 0
         mark[1:, 1:] = char[plus[neg]]
@@ -192,6 +193,84 @@ def verify(case):
     if not np.array_equal(block[keep], mark[keep]):
         raise ValueError("the claimed mark does not embed")
     return [core_evidence(u),core_evidence(v)]
+
+
+def paley_seed_grams(kind, q):
+    """Verify the character identities used by the two Paley Gram products."""
+    expected_residue = 3 if kind == "I" else 1
+    if kind not in ("I", "II") or q % 4 != expected_residue or prime_power(q) != (q, 1):
+        raise ValueError("invalid prime-field Paley seed")
+    chi = prime_character(q).astype(np.int32)
+    if chi[0] or np.any(np.abs(chi[1:]) != 1) or chi.sum():
+        raise ValueError("invalid quadratic character values")
+    orientation = -1 if kind == "I" else 1
+    if not np.array_equal(chi[-np.arange(q) % q], orientation * chi):
+        raise ValueError("incorrect Paley conference symmetry")
+    result = {}
+    for side, shift in (("rows", 1), ("columns", -1)):
+        # Multiplication by a nonzero field element reduces all nonzero
+        # differences to one of these translates, with squared character 1.
+        if chi @ chi != q-1 or chi @ np.roll(chi, shift) != -1:
+            raise ValueError(f"the Paley character did not give the {side} Gram")
+        result[side] = {"seed_paley_type": kind, "seed_field": q,
+                        "seed_character_correlation": -1, "seed_gram_exact": True}
+    return result
+
+
+def verify_structured_gram(case, orders):
+    """Check both Gram identities for a progression with a replayed exact seed."""
+    h, w, u, v, step = [case[key] for key in ("seed_order", "weight", "outer_core", "inner_core", "step")]
+    orders = sorted(set(orders))
+    if not orders or step <= 0 or any(n <= h or (n-h) % step for n in orders):
+        raise ValueError("requested orders are not in the marked progression")
+    if verify(case) != case["cores"]:
+        raise ValueError("the stored skew cores or seed mark did not replay")
+    if "paley_seed" in case:
+        exact = paley_seed_grams(*case["paley_seed"])
+    else:
+        seed = raster_receipts().get(str(h), {})
+        if (case.get("matrix_seed", {}).get("kind") != "math74"
+                or seed.get("status") != "verified_exact" or seed.get("pairs_checked") != h*(h-1)//2
+                or any(seed[f"{side}_gcd"] for side in ("rows", "columns"))):
+            raise ValueError("the seed lacks a verified pair-by-pair Gram receipt")
+        exact = {side: {"seed_pairs_checked": seed["pairs_checked"]} for side in ("rows", "columns")}
+    mark = weighing_mark(w).astype(np.int32)
+    p = u*v
+    if p % MODULUS != 1:
+        raise ValueError("the expansion cannot retain the mark and seed congruence")
+    mark_identity = np.eye(len(mark), dtype=np.int32)
+    result = {"method": "integer block Gram replay", "orders": orders, "seed_order": h}
+    patch = lexicographic_patch(u, v).astype(np.int32) if p <= 513 else None
+    if patch is not None:
+        if np.any(patch.diagonal() != 1):
+            raise ValueError("the sign patch does not retain the mark")
+        identity = np.eye(p, dtype=np.int64)
+    else:
+        cores = (checked_core(u)[0], checked_core(v)[0])
+    for side, weight, axis in (("rows", mark, 1), ("columns", mark.T, 0)):
+        if not np.array_equal(weight @ weight.T, w * mark_identity):
+            raise ValueError(f"the distinct marked {side} groups do not cancel")
+        # The unchanged repeated entries contribute hJ inside a marked group.
+        # Each marked cell replaces pJ with the Gram of its sign patch.
+        details = {"mod512": True, **exact[side], "patch_line_sum": 1, "mark_gram_diagonal": w,
+                   "within_group_gram_entries_checked": p*p}
+        if patch is not None:
+            block = patch if axis == 1 else patch.T
+            if np.any((block.sum(axis=1) - p) % MODULUS):
+                raise ValueError(f"the {side} block border failed")
+            inside = h + w * (block @ block.T - p)
+            if np.any((inside - h * identity) % MODULUS):
+                raise ValueError(f"the {side} Gram failed inside a marked group")
+        else:
+            if any(np.any(core.sum(axis=axis)) for core in cores):
+                raise ValueError(f"the {side} core sums do not give line sum one")
+            # For both sides, the checked skew cores give the Gram
+            # (v+1)I + (p-1)(I_u tensor J_v) - vJ. Check the two off-diagonal classes.
+            if any((h + w*(entry - p)) % MODULUS for entry in (p-1-v, -v)):
+                raise ValueError(f"the {side} Gram failed in an off-diagonal class")
+            details["patch_gram_entry_classes"] = {"diagonal": p, "same_outer": p-1-v, "distinct_outer": -v}
+        result[side] = details
+    return result
 
 
 def full_first_matrix(case):
@@ -341,6 +420,9 @@ def main():
         for case in records:
             if verify(case) != case["cores"]:
                 raise ValueError("regular core hashes changed")
+            if saved := case.get("structured_gram"):
+                if verify_structured_gram(case, saved["orders"]) != saved:
+                    raise ValueError("the recorded structured Gram checks changed")
             if args.full and "first_matrix" in case and full_first_matrix(case) != case["first_matrix"]:
                 raise ValueError("full expansion hash changed")
         print("verified progressions:",len(records))

@@ -1,0 +1,34 @@
+{
+  "order": 3004,
+  "prime": 751,
+  "index": 30,
+  "modulus": 512,
+  "support_profile": [
+    12,
+    13,
+    30,
+    30
+  ],
+  "active_levels": [
+    13,
+    12
+  ],
+  "fixed_levels": [
+    30,
+    30
+  ],
+  "constant_correlation": 1536,
+  "required_combined_overlap": 260,
+  "shift_classes": 15,
+  "expected_necklaces": [
+    3991995,
+    2883289
+  ],
+  "necklaces_checked": [
+    3991995,
+    2883289
+  ],
+  "signature_comparisons": 43249335,
+  "status": "EXCLUDED",
+  "distinct_left_signatures": 3991995
+}

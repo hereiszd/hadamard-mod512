@@ -13,13 +13,14 @@ INPUTS = Path("data/sources")
 MODULUS = 512
 PROVED = {"proved_exact","verified_exact","verified_mod512_two_sided","proved_mod512_two_sided"}
 MISSING = {"unresolved","witness_mod256"}
+PROGRESSION_COVERS = {"marked_progression_cover", "conference_progression_cover", "direct_inflation_cover"}
 
 
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def check_rows(ledger, bases, marks):
+def check_rows(ledger, bases, marks, covers):
     by_residue={row["residue"]:row for row in ledger["rows"]}
     assert list(by_residue)==list(range(4,512,8))
     assert len(bases)==ledger["base_count"]
@@ -32,12 +33,18 @@ def check_rows(ledger, bases, marks):
     for a,row in list(by_residue.items())[1:]:
         r=row["selected"]
         method=r["method"]
-        if method=="marked_progression_cover":
+        if method in PROGRESSION_COVERS:
             period=r["period"]
             phase_seeds={int(k):v for k,v in r["phase_seeds"].items()}
             expected={n%period for n in range(a,a+period,512)}
             assert set(phase_seeds)==expected
-            assert all(h%period==p and (h,period) in marks for p,h in phase_seeds.items())
+            assert all(h%period==p for p,h in phase_seeds.items())
+            if method=="marked_progression_cover":
+                assert all((h,period) in marks for h in phase_seeds.values())
+            else:
+                certificate = covers[method][a]
+                assert certificate["period"]==period
+                assert certificate["certificate"]["phase_seeds"]==r["phase_seeds"]
             assert r["T"]==max(a,max(phase_seeds.values())-period+512)
         else:
             assert r["T"]==a+r["step"] and r["step"]>0 and r["step"]%512==0
@@ -59,7 +66,7 @@ def check_rows(ledger, bases, marks):
             if a==4:
                 continue
             r=by_residue[a]["selected"]
-            if r["method"]=="marked_progression_cover" and n>=r["T"]:
+            if r["method"] in PROGRESSION_COVERS and n>=r["T"]:
                 start=r["phase_seeds"][str(n%r["period"])]
                 assert n>=start and (n-start)%r["period"]==0
                 continue
@@ -83,7 +90,49 @@ def check_sources():
     return total,fetchable
 
 
+def check_conference_patches(bases):
+    from replay_conference_patches import RECEIPT, replay
+
+    if not RECEIPT.exists():
+        return 0
+    cases = read_json(RECEIPT)
+    assert len({case["order"] for case in cases}) == len(cases)
+    for case in cases:
+        assert replay(case) == case["structured_gram"], case["order"]
+        if case["order"] in bases:
+            assert bases[case["order"]]["status"] in PROVED
+    return len(cases)
+
+
+def check_progressions(path, replay):
+    if not path.exists():
+        return {}
+    cases = read_json(path)
+    records = {case["residue"]: case for case in cases}
+    assert len(records) == len(cases)
+    for case in cases:
+        assert replay(case) == case["certificate"], case["residue"]
+    return records
+
+
+def check_direct_inflations(bases, path, replay):
+    if not path.exists():
+        return 0
+    cases = read_json(path)
+    assert len({case["order"] for case in cases}) == len(cases)
+    for case in cases:
+        assert replay(case) == case["structured_gram"], case["order"]
+        if case["order"] in bases:
+            assert bases[case["order"]]["status"] in PROVED
+    return len(cases)
+
+
 def main():
+    from replay_conference_progressions import RECEIPT as conference_path, replay as conference_replay
+    from replay_direct_progressions import RECEIPT as direct_path, replay as direct_replay
+    from replay_direct_inflations import RECEIPT as inflation_path, replay as inflation_replay
+    from replay_realified_inflations import RECEIPT as realified_path, replay as realified_replay
+
     ledger=read_json(RESULTS/"mod512_research_ledger.json")
     with (RESULTS/"gap_report.csv").open(encoding="utf-8",newline="") as stream:
         records=list(csv.DictReader(stream))
@@ -91,7 +140,13 @@ def main():
     assert list(bases)==sorted(bases) and len(records)==len(bases)
     mark_file=RESULTS/"marked_progressions.json"
     marks={(case["seed_order"],case["step"]) for case in read_json(mark_file)} if mark_file.exists() else set()
-    closed,minimum=check_rows(ledger,bases,marks)
+    conferences=check_progressions(conference_path, conference_replay)
+    direct=check_progressions(direct_path, direct_replay)
+    closed,minimum=check_rows(ledger,bases,marks,{"conference_progression_cover":conferences,
+                                               "direct_inflation_cover":direct})
+    conference_count=check_conference_patches(bases)
+    direct_count=check_direct_inflations(bases,inflation_path,inflation_replay)
+    realified_count=check_direct_inflations(bases,realified_path,realified_replay)
     for path in (*Path(".").glob("*.md"), INPUTS/"README.md"):
         for target in re.findall(r"\]\(([^()]+)\)",path.read_text(encoding="utf-8")):
             if not target.startswith(("http://","https://","#")):
@@ -101,6 +156,11 @@ def main():
         "finite_bases":len(bases),"without_witness":ledger["without_mod512_witness_count"],
         "complete_residues":closed, "smallest_gap":minimum,
         "source_hashes_checked":checked,"optional_rasters_available_by_download":downloadable,
+        "replicated_conference_witnesses":conference_count,
+        "direct_inflation_witnesses":direct_count,
+        "realified_inflation_witnesses":realified_count,
+        "conference_progressions":len(conferences),
+        "direct_inflation_progressions":len(direct),
     }))
 
 

@@ -1,0 +1,23 @@
+{
+  "order": 8396,
+  "seed_order": 6348,
+  "modulus": 512,
+  "rank": 4,
+  "model": "split",
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "split_words": 4,
+  "outer_symmetry": "reflection",
+  "outer_norm_sector": null,
+  "seconds_limit": 850,
+  "random_seed": 202622111,
+  "workers": 2,
+  "elapsed_seconds": 850.0603774000001,
+  "status": "UNKNOWN",
+  "conflicts": 264131,
+  "branches": 1589819
+}

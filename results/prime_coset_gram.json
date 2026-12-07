@@ -20212,5 +20212,3928 @@
     ],
     "eligible_unordered_pairs": 446730447,
     "full_vector_comparisons": 0
+  },
+  {
+    "order": 50332,
+    "prime": 12583,
+    "index": 18,
+    "orbit_size": 699,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 33,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 4,
+    "profiles_after_pruning": [
+      [
+        0,
+        2,
+        4,
+        16
+      ],
+      [
+        0,
+        2,
+        15,
+        15
+      ],
+      [
+        0,
+        3,
+        4,
+        16
+      ],
+      [
+        0,
+        3,
+        15,
+        15
+      ],
+      [
+        0,
+        6,
+        12,
+        17
+      ],
+      [
+        0,
+        12,
+        12,
+        14
+      ],
+      [
+        0,
+        12,
+        13,
+        18
+      ],
+      [
+        1,
+        1,
+        14,
+        16
+      ],
+      [
+        1,
+        2,
+        5,
+        16
+      ],
+      [
+        1,
+        3,
+        5,
+        16
+      ],
+      [
+        1,
+        4,
+        14,
+        16
+      ],
+      [
+        1,
+        14,
+        15,
+        15
+      ],
+      [
+        2,
+        4,
+        5,
+        16
+      ],
+      [
+        2,
+        5,
+        15,
+        15
+      ],
+      [
+        2,
+        14,
+        14,
+        16
+      ],
+      [
+        2,
+        16,
+        16,
+        17
+      ],
+      [
+        3,
+        4,
+        5,
+        16
+      ],
+      [
+        3,
+        5,
+        15,
+        15
+      ],
+      [
+        3,
+        14,
+        14,
+        16
+      ],
+      [
+        4,
+        4,
+        14,
+        16
+      ],
+      [
+        4,
+        14,
+        15,
+        15
+      ],
+      [
+        5,
+        6,
+        12,
+        17
+      ],
+      [
+        5,
+        12,
+        12,
+        14
+      ],
+      [
+        5,
+        12,
+        13,
+        18
+      ],
+      [
+        6,
+        6,
+        16,
+        18
+      ],
+      [
+        12,
+        12,
+        13,
+        15
+      ],
+      [
+        12,
+        14,
+        18,
+        18
+      ],
+      [
+        13,
+        18,
+        18,
+        18
+      ],
+      [
+        15,
+        16,
+        16,
+        16
+      ]
+    ],
+    "status": "UNKNOWN",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 1814317032,
+    "probe_coefficients": [
+      21367335156,
+      -286760018,
+      -53188992040,
+      72976429012,
+      106326319358,
+      -47676845444,
+      27480347074,
+      -117212534806,
+      -11599615324
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          2,
+          4,
+          16
+        ],
+        "minimum_overlap": 818,
+        "width": 1,
+        "diagonal": 4775,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          0,
+          2,
+          15,
+          15
+        ],
+        "minimum_overlap": 819,
+        "width": 1,
+        "diagonal": 4775,
+        "status": "INFEASIBLE",
+        "mass_numerator": 447360,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          0,
+          3,
+          4,
+          16
+        ],
+        "minimum_overlap": 1005,
+        "width": 1,
+        "diagonal": 5287,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1521024,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          0,
+          3,
+          15,
+          15
+        ],
+        "minimum_overlap": 1006,
+        "width": 1,
+        "diagonal": 5287,
+        "status": "INFEASIBLE",
+        "mass": 3
+      },
+      {
+        "profile": [
+          0,
+          6,
+          12,
+          17
+        ],
+        "minimum_overlap": 2778,
+        "width": 1,
+        "diagonal": 6311,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          0,
+          12,
+          12,
+          14
+        ],
+        "minimum_overlap": 3212,
+        "width": 3,
+        "diagonal": 7975,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2594688,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          0,
+          12,
+          13,
+          18
+        ],
+        "minimum_overlap": 2277,
+        "width": 1,
+        "diagonal": 5415,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1163136,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          1,
+          1,
+          14,
+          16
+        ],
+        "minimum_overlap": 819,
+        "width": 1,
+        "diagonal": 4775,
+        "status": "INFEASIBLE",
+        "mass_numerator": 447360,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          1,
+          2,
+          5,
+          16
+        ],
+        "minimum_overlap": 1192,
+        "width": 2,
+        "diagonal": 5799,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 27648
+      },
+      {
+        "profile": [
+          1,
+          3,
+          5,
+          16
+        ],
+        "minimum_overlap": 1379,
+        "width": 2,
+        "diagonal": 6311,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1699968,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          1,
+          4,
+          14,
+          16
+        ],
+        "minimum_overlap": 1380,
+        "width": 1,
+        "diagonal": 6311,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          1,
+          14,
+          15,
+          15
+        ],
+        "minimum_overlap": 1253,
+        "width": 2,
+        "diagonal": 6439,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1342080,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          2,
+          4,
+          5,
+          16
+        ],
+        "minimum_overlap": 1753,
+        "width": 2,
+        "diagonal": 7335,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1878912,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          2,
+          5,
+          15,
+          15
+        ],
+        "minimum_overlap": 1754,
+        "width": 1,
+        "diagonal": 7335,
+        "status": "INFEASIBLE",
+        "mass": 5
+      },
+      {
+        "profile": [
+          2,
+          14,
+          14,
+          16
+        ],
+        "minimum_overlap": 1440,
+        "width": 2,
+        "diagonal": 6951,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          2,
+          16,
+          16,
+          17
+        ],
+        "minimum_overlap": 505,
+        "width": 0,
+        "diagonal": 4391,
+        "status": "OPTIMAL",
+        "mass": 0,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 32768
+      },
+      {
+        "profile": [
+          3,
+          4,
+          5,
+          16
+        ],
+        "minimum_overlap": 1940,
+        "width": 2,
+        "diagonal": 7847,
+        "status": "INFEASIBLE",
+        "mass": 11
+      },
+      {
+        "profile": [
+          3,
+          5,
+          15,
+          15
+        ],
+        "minimum_overlap": 1941,
+        "width": 2,
+        "diagonal": 7847,
+        "status": "INFEASIBLE",
+        "mass_numerator": 984192,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          3,
+          14,
+          14,
+          16
+        ],
+        "minimum_overlap": 1627,
+        "width": 2,
+        "diagonal": 7463,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1521024,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          4,
+          4,
+          14,
+          16
+        ],
+        "minimum_overlap": 1813,
+        "width": 3,
+        "diagonal": 7975,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2594688,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          4,
+          14,
+          15,
+          15
+        ],
+        "minimum_overlap": 1814,
+        "width": 2,
+        "diagonal": 7975,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          5,
+          6,
+          12,
+          17
+        ],
+        "minimum_overlap": 3585,
+        "width": 3,
+        "diagonal": 8999,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2773632,
+        "mass_divisor": 178944
+      },
+      {
+        "profile": [
+          5,
+          12,
+          12,
+          14
+        ],
+        "minimum_overlap": 4147,
+        "width": 4,
+        "diagonal": 10535,
+        "status": "OPTIMAL",
+        "mass": 17
+      },
+      {
+        "profile": [
+          5,
+          12,
+          13,
+          18
+        ],
+        "minimum_overlap": 3212,
+        "width": 2,
+        "diagonal": 7975,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          6,
+          6,
+          16,
+          18
+        ],
+        "minimum_overlap": 2837,
+        "width": 2,
+        "diagonal": 6951,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          12,
+          12,
+          13,
+          15
+        ],
+        "minimum_overlap": 3961,
+        "width": 3,
+        "diagonal": 10023,
+        "status": "OPTIMAL",
+        "mass": 11
+      },
+      {
+        "profile": [
+          12,
+          14,
+          18,
+          18
+        ],
+        "minimum_overlap": 1963,
+        "width": 1,
+        "diagonal": 5031,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          13,
+          18,
+          18,
+          18
+        ],
+        "minimum_overlap": 900,
+        "width": 1,
+        "diagonal": 2599,
+        "status": "INFEASIBLE",
+        "mass": 5
+      },
+      {
+        "profile": [
+          15,
+          16,
+          16,
+          16
+        ],
+        "minimum_overlap": 752,
+        "width": 1,
+        "diagonal": 5543,
+        "status": "INFEASIBLE",
+        "mass_numerator": 805248,
+        "mass_divisor": 178944
+      }
+    ],
+    "distinct_signatures": 21577,
+    "interrupted": true
+  },
+  {
+    "order": 51628,
+    "prime": 12907,
+    "index": 18,
+    "orbit_size": 717,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 43,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 7,
+    "profiles_after_pruning": [
+      [
+        0,
+        1,
+        12,
+        12
+      ],
+      [
+        0,
+        2,
+        12,
+        16
+      ],
+      [
+        0,
+        4,
+        5,
+        15
+      ],
+      [
+        0,
+        4,
+        15,
+        18
+      ],
+      [
+        1,
+        2,
+        5,
+        12
+      ],
+      [
+        1,
+        2,
+        6,
+        15
+      ],
+      [
+        1,
+        2,
+        12,
+        18
+      ],
+      [
+        1,
+        3,
+        6,
+        6
+      ],
+      [
+        1,
+        3,
+        6,
+        17
+      ],
+      [
+        1,
+        4,
+        4,
+        16
+      ],
+      [
+        1,
+        12,
+        13,
+        13
+      ],
+      [
+        2,
+        2,
+        4,
+        14
+      ],
+      [
+        2,
+        2,
+        5,
+        16
+      ],
+      [
+        2,
+        12,
+        15,
+        15
+      ],
+      [
+        2,
+        13,
+        13,
+        16
+      ],
+      [
+        2,
+        14,
+        14,
+        15
+      ],
+      [
+        3,
+        3,
+        4,
+        5
+      ],
+      [
+        3,
+        3,
+        4,
+        18
+      ],
+      [
+        3,
+        5,
+        12,
+        12
+      ],
+      [
+        3,
+        6,
+        12,
+        15
+      ],
+      [
+        3,
+        6,
+        14,
+        14
+      ],
+      [
+        3,
+        12,
+        12,
+        18
+      ],
+      [
+        3,
+        12,
+        15,
+        17
+      ],
+      [
+        3,
+        13,
+        16,
+        16
+      ],
+      [
+        3,
+        14,
+        14,
+        17
+      ],
+      [
+        4,
+        4,
+        12,
+        13
+      ],
+      [
+        5,
+        5,
+        6,
+        12
+      ],
+      [
+        5,
+        5,
+        12,
+        17
+      ],
+      [
+        5,
+        6,
+        6,
+        15
+      ],
+      [
+        5,
+        6,
+        12,
+        18
+      ],
+      [
+        5,
+        6,
+        15,
+        17
+      ],
+      [
+        5,
+        12,
+        17,
+        18
+      ],
+      [
+        5,
+        15,
+        17,
+        17
+      ],
+      [
+        6,
+        6,
+        15,
+        18
+      ],
+      [
+        6,
+        12,
+        18,
+        18
+      ],
+      [
+        6,
+        15,
+        17,
+        18
+      ]
+    ],
+    "status": "UNKNOWN",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 1724989928,
+    "probe_coefficients": [
+      -75102191678,
+      8957224482,
+      -37655205512,
+      25601856564,
+      55411877444,
+      104677987838,
+      -55714513310,
+      -80372538160,
+      52470512404
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          1,
+          12,
+          12
+        ],
+        "minimum_overlap": 2816,
+        "width": 2,
+        "diagonal": 6507,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1193088,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          0,
+          2,
+          12,
+          16
+        ],
+        "minimum_overlap": 1689,
+        "width": 1,
+        "diagonal": 5483,
+        "status": "INFEASIBLE",
+        "mass_numerator": 825984,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          0,
+          4,
+          5,
+          15
+        ],
+        "minimum_overlap": 1842,
+        "width": 2,
+        "diagonal": 6763,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1927296,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          0,
+          4,
+          15,
+          18
+        ],
+        "minimum_overlap": 946,
+        "width": 1,
+        "diagonal": 4075,
+        "status": "INFEASIBLE",
+        "mass_numerator": 642432,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          2,
+          5,
+          12
+        ],
+        "minimum_overlap": 2508,
+        "width": 2,
+        "diagonal": 7531,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1560192,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          2,
+          6,
+          15
+        ],
+        "minimum_overlap": 1970,
+        "width": 1,
+        "diagonal": 6635,
+        "status": "INFEASIBLE",
+        "mass_numerator": 275328,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          2,
+          12,
+          18
+        ],
+        "minimum_overlap": 1612,
+        "width": 1,
+        "diagonal": 4843,
+        "status": "INFEASIBLE",
+        "mass_numerator": 275328,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          3,
+          6,
+          6
+        ],
+        "minimum_overlap": 3173,
+        "width": 2,
+        "diagonal": 8299,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1193088,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          3,
+          6,
+          17
+        ],
+        "minimum_overlap": 1765,
+        "width": 1,
+        "diagonal": 6123,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1376640,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          4,
+          4,
+          16
+        ],
+        "minimum_overlap": 1381,
+        "width": 1,
+        "diagonal": 6507,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1193088,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          1,
+          12,
+          13,
+          13
+        ],
+        "minimum_overlap": 3381,
+        "width": 2,
+        "diagonal": 8811,
+        "status": "OPTIMAL",
+        "mass": 6
+      },
+      {
+        "profile": [
+          2,
+          2,
+          4,
+          14
+        ],
+        "minimum_overlap": 1458,
+        "width": 2,
+        "diagonal": 7147,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1743744,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          2,
+          2,
+          5,
+          16
+        ],
+        "minimum_overlap": 1381,
+        "width": 1,
+        "diagonal": 6507,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1193088,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          2,
+          12,
+          15,
+          15
+        ],
+        "minimum_overlap": 2254,
+        "width": 1,
+        "diagonal": 7787,
+        "status": "OPTIMAL",
+        "mass": 4
+      },
+      {
+        "profile": [
+          2,
+          13,
+          13,
+          16
+        ],
+        "minimum_overlap": 2254,
+        "width": 2,
+        "diagonal": 7787,
+        "status": "OPTIMAL",
+        "mass": 4
+      },
+      {
+        "profile": [
+          2,
+          14,
+          14,
+          15
+        ],
+        "minimum_overlap": 1665,
+        "width": 2,
+        "diagonal": 7659,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 21504
+      },
+      {
+        "profile": [
+          3,
+          3,
+          4,
+          5
+        ],
+        "minimum_overlap": 2200,
+        "width": 2,
+        "diagonal": 8555,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1927296,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          3,
+          3,
+          4,
+          18
+        ],
+        "minimum_overlap": 1304,
+        "width": 1,
+        "diagonal": 5867,
+        "status": "INFEASIBLE",
+        "mass_numerator": 642432,
+        "mass_divisor": 183552
+      },
+      {
+        "profile": [
+          3,
+          5,
+          12,
+          12
+        ],
+        "minimum_overlap": 3995,
+        "width": 4,
+        "diagonal": 10347,
+        "status": "OPTIMAL",
+        "mass": 16
+      },
+      {
+        "profile": [
+          3,
+          6,
+          12,
+          15
+        ],
+        "minimum_overlap": 3457,
+        "width": 3,
+        "diagonal": 9451,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          3,
+          6,
+          14,
+          14
+        ],
+        "minimum_overlap": 2868,
+        "width": 3,
+        "diagonal": 9323,
+        "status": "OPTIMAL",
+        "mass": 14
+      },
+      {
+        "profile": [
+          3,
+          12,
+          12,
+          18
+        ],
+        "minimum_overlap": 3099,
+        "width": 2,
+        "diagonal": 7659,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 21504
+      },
+      {
+        "profile": [
+          3,
+          12,
+          15,
+          17
+        ],
+        "minimum_overlap": 2049,
+        "width": 2,
+        "diagonal": 7275,
+        "status": "OPTIMAL",
+        "mass": 10
+      },
+      {
+        "profile": [
+          3,
+          13,
+          16,
+          16
+        ],
+        "minimum_overlap": 1588,
+        "width": 1,
+        "diagonal": 7019,
+        "status": "INFEASIBLE",
+        "mass": 6
+      },
+      {
+        "profile": [
+          3,
+          14,
+          14,
+          17
+        ],
+        "minimum_overlap": 1588,
+        "width": 1,
+        "diagonal": 7019,
+        "status": "INFEASIBLE",
+        "mass": 6
+      },
+      {
+        "profile": [
+          4,
+          4,
+          12,
+          13
+        ],
+        "minimum_overlap": 3534,
+        "width": 3,
+        "diagonal": 10091,
+        "status": "OPTIMAL",
+        "mass": 12
+      },
+      {
+        "profile": [
+          5,
+          5,
+          6,
+          12
+        ],
+        "minimum_overlap": 4660,
+        "width": 4,
+        "diagonal": 11115,
+        "status": "OPTIMAL",
+        "mass": 14
+      },
+      {
+        "profile": [
+          5,
+          5,
+          12,
+          17
+        ],
+        "minimum_overlap": 3380,
+        "width": 2,
+        "diagonal": 8811,
+        "status": "OPTIMAL",
+        "mass": 6
+      },
+      {
+        "profile": [
+          5,
+          6,
+          6,
+          15
+        ],
+        "minimum_overlap": 3994,
+        "width": 4,
+        "diagonal": 10347,
+        "status": "OPTIMAL",
+        "mass": 16
+      },
+      {
+        "profile": [
+          5,
+          6,
+          12,
+          18
+        ],
+        "minimum_overlap": 3764,
+        "width": 2,
+        "diagonal": 8427,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          5,
+          6,
+          15,
+          17
+        ],
+        "minimum_overlap": 2714,
+        "width": 2,
+        "diagonal": 8043,
+        "status": "OPTIMAL",
+        "mass": 8
+      },
+      {
+        "profile": [
+          5,
+          12,
+          17,
+          18
+        ],
+        "minimum_overlap": 2356,
+        "width": 2,
+        "diagonal": 6251,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          5,
+          15,
+          17,
+          17
+        ],
+        "minimum_overlap": 1434,
+        "width": 1,
+        "diagonal": 5739,
+        "status": "OPTIMAL",
+        "mass": 0,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 28672
+      },
+      {
+        "profile": [
+          6,
+          6,
+          15,
+          18
+        ],
+        "minimum_overlap": 3098,
+        "width": 2,
+        "diagonal": 7659,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 21504
+      },
+      {
+        "profile": [
+          6,
+          12,
+          18,
+          18
+        ],
+        "minimum_overlap": 2740,
+        "width": 2,
+        "diagonal": 5867,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 28672
+      },
+      {
+        "profile": [
+          6,
+          15,
+          17,
+          18
+        ],
+        "minimum_overlap": 1818,
+        "width": 1,
+        "diagonal": 5355,
+        "status": "INFEASIBLE",
+        "mass": 1
+      }
+    ],
+    "distinct_signatures": 31309,
+    "interrupted": true
+  },
+  {
+    "order": 63436,
+    "prime": 15859,
+    "index": 18,
+    "orbit_size": 881,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 39,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 7,
+    "profiles_after_pruning": [
+      [
+        0,
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        1,
+        6,
+        14
+      ],
+      [
+        0,
+        2,
+        5,
+        13
+      ],
+      [
+        0,
+        5,
+        6,
+        17
+      ],
+      [
+        0,
+        5,
+        6,
+        18
+      ],
+      [
+        0,
+        5,
+        16,
+        16
+      ],
+      [
+        0,
+        12,
+        16,
+        17
+      ],
+      [
+        0,
+        12,
+        16,
+        18
+      ],
+      [
+        0,
+        13,
+        14,
+        17
+      ],
+      [
+        0,
+        13,
+        14,
+        18
+      ],
+      [
+        0,
+        13,
+        15,
+        15
+      ],
+      [
+        1,
+        1,
+        12,
+        13
+      ],
+      [
+        1,
+        2,
+        3,
+        17
+      ],
+      [
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        3,
+        3,
+        12
+      ],
+      [
+        1,
+        4,
+        14,
+        17
+      ],
+      [
+        1,
+        4,
+        14,
+        18
+      ],
+      [
+        1,
+        4,
+        15,
+        15
+      ],
+      [
+        1,
+        12,
+        12,
+        15
+      ],
+      [
+        2,
+        3,
+        6,
+        14
+      ],
+      [
+        3,
+        4,
+        4,
+        13
+      ],
+      [
+        4,
+        5,
+        17,
+        17
+      ],
+      [
+        4,
+        5,
+        17,
+        18
+      ],
+      [
+        4,
+        5,
+        18,
+        18
+      ],
+      [
+        4,
+        6,
+        6,
+        13
+      ],
+      [
+        4,
+        6,
+        14,
+        14
+      ],
+      [
+        4,
+        13,
+        15,
+        16
+      ],
+      [
+        5,
+        5,
+        13,
+        15
+      ],
+      [
+        5,
+        6,
+        12,
+        13
+      ],
+      [
+        5,
+        12,
+        14,
+        14
+      ],
+      [
+        12,
+        12,
+        13,
+        16
+      ],
+      [
+        12,
+        13,
+        13,
+        14
+      ]
+    ],
+    "status": "UNKNOWN",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 1145058872,
+    "probe_coefficients": [
+      -46213627382,
+      -12047774470,
+      45829362856,
+      -581917202,
+      -3706914044,
+      29127944350,
+      81556458014,
+      -79689976976,
+      -15418614018
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          0,
+          3,
+          5
+        ],
+        "minimum_overlap": 1557,
+        "width": 1,
+        "diagonal": 5491,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1691520,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          0,
+          1,
+          6,
+          14
+        ],
+        "minimum_overlap": 2537,
+        "width": 1,
+        "diagonal": 7155,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          0,
+          2,
+          5,
+          13
+        ],
+        "minimum_overlap": 2522,
+        "width": 2,
+        "diagonal": 8051,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1917056,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          0,
+          5,
+          6,
+          17
+        ],
+        "minimum_overlap": 2906,
+        "width": 2,
+        "diagonal": 7667,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          0,
+          5,
+          6,
+          18
+        ],
+        "minimum_overlap": 2921,
+        "width": 1,
+        "diagonal": 6771,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1014912,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          0,
+          5,
+          16,
+          16
+        ],
+        "minimum_overlap": 1544,
+        "width": 1,
+        "diagonal": 6387,
+        "status": "INFEASIBLE",
+        "mass": 5
+      },
+      {
+        "profile": [
+          0,
+          12,
+          16,
+          17
+        ],
+        "minimum_overlap": 1929,
+        "width": 1,
+        "diagonal": 6003,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1240448,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          0,
+          12,
+          16,
+          18
+        ],
+        "minimum_overlap": 1944,
+        "width": 1,
+        "diagonal": 5107,
+        "status": "INFEASIBLE",
+        "mass": 1
+      },
+      {
+        "profile": [
+          0,
+          13,
+          14,
+          17
+        ],
+        "minimum_overlap": 1914,
+        "width": 2,
+        "diagonal": 6899,
+        "status": "INFEASIBLE",
+        "mass": 10
+      },
+      {
+        "profile": [
+          0,
+          13,
+          14,
+          18
+        ],
+        "minimum_overlap": 1929,
+        "width": 1,
+        "diagonal": 6003,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1240448,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          0,
+          13,
+          15,
+          15
+        ],
+        "minimum_overlap": 2027,
+        "width": 1,
+        "diagonal": 7667,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1240448,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          1,
+          1,
+          12,
+          13
+        ],
+        "minimum_overlap": 2892,
+        "width": 2,
+        "diagonal": 8563,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3044736,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          1,
+          2,
+          3,
+          17
+        ],
+        "minimum_overlap": 677,
+        "width": 1,
+        "diagonal": 5491,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "minimum_overlap": 2137,
+        "width": 2,
+        "diagonal": 8435,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          1,
+          3,
+          3,
+          12
+        ],
+        "minimum_overlap": 2507,
+        "width": 2,
+        "diagonal": 8947,
+        "status": "OPTIMAL",
+        "mass": 13
+      },
+      {
+        "profile": [
+          1,
+          4,
+          14,
+          17
+        ],
+        "minimum_overlap": 1529,
+        "width": 2,
+        "diagonal": 7283,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2142592,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          1,
+          4,
+          14,
+          18
+        ],
+        "minimum_overlap": 1544,
+        "width": 1,
+        "diagonal": 6387,
+        "status": "INFEASIBLE",
+        "mass": 5
+      },
+      {
+        "profile": [
+          1,
+          4,
+          15,
+          15
+        ],
+        "minimum_overlap": 1642,
+        "width": 1,
+        "diagonal": 8051,
+        "status": "INFEASIBLE",
+        "mass": 5
+      },
+      {
+        "profile": [
+          1,
+          12,
+          12,
+          15
+        ],
+        "minimum_overlap": 3872,
+        "width": 2,
+        "diagonal": 10227,
+        "status": "OPTIMAL",
+        "mass": 10
+      },
+      {
+        "profile": [
+          2,
+          3,
+          6,
+          14
+        ],
+        "minimum_overlap": 2989,
+        "width": 3,
+        "diagonal": 10227,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3044736,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          3,
+          4,
+          4,
+          13
+        ],
+        "minimum_overlap": 3102,
+        "width": 2,
+        "diagonal": 10995,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          4,
+          5,
+          17,
+          17
+        ],
+        "minimum_overlap": 2026,
+        "width": 1,
+        "diagonal": 7667,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1240448,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          4,
+          5,
+          17,
+          18
+        ],
+        "minimum_overlap": 1913,
+        "width": 2,
+        "diagonal": 6899,
+        "status": "INFEASIBLE",
+        "mass": 10
+      },
+      {
+        "profile": [
+          4,
+          5,
+          18,
+          18
+        ],
+        "minimum_overlap": 1928,
+        "width": 1,
+        "diagonal": 6003,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1240448,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          4,
+          6,
+          6,
+          13
+        ],
+        "minimum_overlap": 5203,
+        "width": 5,
+        "diagonal": 13299,
+        "status": "OPTIMAL",
+        "mass": 23
+      },
+      {
+        "profile": [
+          4,
+          6,
+          14,
+          14
+        ],
+        "minimum_overlap": 3841,
+        "width": 4,
+        "diagonal": 12019,
+        "status": "OPTIMAL",
+        "mass": 19
+      },
+      {
+        "profile": [
+          4,
+          13,
+          15,
+          16
+        ],
+        "minimum_overlap": 2494,
+        "width": 2,
+        "diagonal": 9843,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2368128,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          5,
+          5,
+          13,
+          15
+        ],
+        "minimum_overlap": 3841,
+        "width": 4,
+        "diagonal": 12019,
+        "status": "OPTIMAL",
+        "mass": 19
+      },
+      {
+        "profile": [
+          5,
+          6,
+          12,
+          13
+        ],
+        "minimum_overlap": 5701,
+        "width": 4,
+        "diagonal": 13683,
+        "status": "OPTIMAL",
+        "mass": 19
+      },
+      {
+        "profile": [
+          5,
+          12,
+          14,
+          14
+        ],
+        "minimum_overlap": 4339,
+        "width": 3,
+        "diagonal": 12403,
+        "status": "OPTIMAL",
+        "mass": 15
+      },
+      {
+        "profile": [
+          12,
+          12,
+          13,
+          16
+        ],
+        "minimum_overlap": 4724,
+        "width": 4,
+        "diagonal": 12019,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3495808,
+        "mass_divisor": 225536
+      },
+      {
+        "profile": [
+          12,
+          13,
+          13,
+          14
+        ],
+        "minimum_overlap": 4709,
+        "width": 4,
+        "diagonal": 12915,
+        "status": "OPTIMAL",
+        "mass": 20
+      }
+    ],
+    "distinct_signatures": 31147,
+    "interrupted": true
+  },
+  {
+    "order": 68044,
+    "prime": 17011,
+    "index": 18,
+    "orbit_size": 945,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 37,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 4,
+    "profiles_after_pruning": [
+      [
+        0,
+        0,
+        1,
+        12
+      ],
+      [
+        0,
+        0,
+        3,
+        5
+      ],
+      [
+        0,
+        2,
+        3,
+        12
+      ],
+      [
+        0,
+        2,
+        5,
+        13
+      ],
+      [
+        0,
+        3,
+        14,
+        16
+      ],
+      [
+        0,
+        5,
+        6,
+        17
+      ],
+      [
+        0,
+        12,
+        16,
+        18
+      ],
+      [
+        0,
+        13,
+        14,
+        17
+      ],
+      [
+        1,
+        2,
+        3,
+        18
+      ],
+      [
+        1,
+        2,
+        4,
+        5
+      ],
+      [
+        1,
+        4,
+        14,
+        17
+      ],
+      [
+        1,
+        12,
+        12,
+        15
+      ],
+      [
+        2,
+        2,
+        2,
+        16
+      ],
+      [
+        2,
+        2,
+        12,
+        13
+      ],
+      [
+        2,
+        5,
+        6,
+        16
+      ],
+      [
+        2,
+        5,
+        15,
+        17
+      ],
+      [
+        2,
+        6,
+        12,
+        17
+      ],
+      [
+        2,
+        13,
+        14,
+        16
+      ],
+      [
+        3,
+        4,
+        4,
+        13
+      ],
+      [
+        3,
+        5,
+        12,
+        15
+      ],
+      [
+        3,
+        6,
+        12,
+        12
+      ],
+      [
+        3,
+        17,
+        17,
+        17
+      ],
+      [
+        4,
+        5,
+        17,
+        18
+      ],
+      [
+        4,
+        6,
+        14,
+        14
+      ],
+      [
+        4,
+        13,
+        15,
+        16
+      ],
+      [
+        5,
+        5,
+        13,
+        15
+      ],
+      [
+        5,
+        6,
+        12,
+        13
+      ],
+      [
+        6,
+        6,
+        6,
+        15
+      ],
+      [
+        6,
+        14,
+        16,
+        17
+      ],
+      [
+        12,
+        13,
+        13,
+        14
+      ],
+      [
+        14,
+        15,
+        17,
+        17
+      ],
+      [
+        14,
+        15,
+        18,
+        18
+      ],
+      [
+        15,
+        15,
+        15,
+        18
+      ]
+    ],
+    "status": "UNKNOWN",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 994862160,
+    "probe_coefficients": [
+      -15560412604,
+      -50446049474,
+      -10565320952,
+      -22878658260,
+      35427063794,
+      -9389118082,
+      -22775620960,
+      98346748488,
+      -3153494110
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          0,
+          1,
+          12
+        ],
+        "minimum_overlap": 1893,
+        "width": 1,
+        "diagonal": 4723,
+        "status": "INFEASIBLE",
+        "mass_numerator": 846720,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          0,
+          0,
+          3,
+          5
+        ],
+        "minimum_overlap": 1685,
+        "width": 2,
+        "diagonal": 5875,
+        "status": "INFEASIBLE",
+        "mass": 7
+      },
+      {
+        "profile": [
+          0,
+          2,
+          3,
+          12
+        ],
+        "minimum_overlap": 2473,
+        "width": 2,
+        "diagonal": 7923,
+        "status": "INFEASIBLE",
+        "mass": 7
+      },
+      {
+        "profile": [
+          0,
+          2,
+          5,
+          13
+        ],
+        "minimum_overlap": 2778,
+        "width": 2,
+        "diagonal": 8563,
+        "status": "OPTIMAL",
+        "mass": 4
+      },
+      {
+        "profile": [
+          0,
+          3,
+          14,
+          16
+        ],
+        "minimum_overlap": 1480,
+        "width": 2,
+        "diagonal": 7027,
+        "status": "INFEASIBLE",
+        "mass": 3
+      },
+      {
+        "profile": [
+          0,
+          5,
+          6,
+          17
+        ],
+        "minimum_overlap": 3162,
+        "width": 2,
+        "diagonal": 8179,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1572480,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          0,
+          12,
+          16,
+          18
+        ],
+        "minimum_overlap": 2072,
+        "width": 1,
+        "diagonal": 5491,
+        "status": "INFEASIBLE",
+        "mass": 2
+      },
+      {
+        "profile": [
+          0,
+          13,
+          14,
+          17
+        ],
+        "minimum_overlap": 2170,
+        "width": 1,
+        "diagonal": 7283,
+        "status": "INFEASIBLE",
+        "mass_numerator": 604800,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          1,
+          2,
+          3,
+          18
+        ],
+        "minimum_overlap": 692,
+        "width": 1,
+        "diagonal": 4979,
+        "status": "INFEASIBLE",
+        "mass": 3
+      },
+      {
+        "profile": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "minimum_overlap": 2393,
+        "width": 2,
+        "diagonal": 8947,
+        "status": "INFEASIBLE",
+        "mass_numerator": 362880,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          1,
+          4,
+          14,
+          17
+        ],
+        "minimum_overlap": 1785,
+        "width": 1,
+        "diagonal": 7667,
+        "status": "OPTIMAL",
+        "mass": 0,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 37376
+      },
+      {
+        "profile": [
+          1,
+          12,
+          12,
+          15
+        ],
+        "minimum_overlap": 4128,
+        "width": 4,
+        "diagonal": 10995,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3024000,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          2,
+          2,
+          2,
+          16
+        ],
+        "minimum_overlap": 790,
+        "width": 1,
+        "diagonal": 6771,
+        "status": "INFEASIBLE",
+        "mass_numerator": 846720,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          2,
+          2,
+          12,
+          13
+        ],
+        "minimum_overlap": 3566,
+        "width": 3,
+        "diagonal": 10611,
+        "status": "OPTIMAL",
+        "mass": 4
+      },
+      {
+        "profile": [
+          2,
+          5,
+          6,
+          16
+        ],
+        "minimum_overlap": 3565,
+        "width": 3,
+        "diagonal": 10611,
+        "status": "OPTIMAL",
+        "mass": 4
+      },
+      {
+        "profile": [
+          2,
+          5,
+          15,
+          17
+        ],
+        "minimum_overlap": 1962,
+        "width": 2,
+        "diagonal": 8435,
+        "status": "INFEASIBLE",
+        "mass": 6
+      },
+      {
+        "profile": [
+          2,
+          6,
+          12,
+          17
+        ],
+        "minimum_overlap": 3950,
+        "width": 3,
+        "diagonal": 10227,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1572480,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          2,
+          13,
+          14,
+          16
+        ],
+        "minimum_overlap": 2445,
+        "width": 3,
+        "diagonal": 9843,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 29184
+      },
+      {
+        "profile": [
+          3,
+          4,
+          4,
+          13
+        ],
+        "minimum_overlap": 3358,
+        "width": 3,
+        "diagonal": 11763,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1814400,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          3,
+          5,
+          12,
+          15
+        ],
+        "minimum_overlap": 4048,
+        "width": 3,
+        "diagonal": 12019,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          3,
+          6,
+          12,
+          12
+        ],
+        "minimum_overlap": 5908,
+        "width": 5,
+        "diagonal": 13939,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3991680,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          3,
+          17,
+          17,
+          17
+        ],
+        "minimum_overlap": 566,
+        "width": 1,
+        "diagonal": 5107,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1088640,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          4,
+          5,
+          17,
+          18
+        ],
+        "minimum_overlap": 2169,
+        "width": 1,
+        "diagonal": 7283,
+        "status": "INFEASIBLE",
+        "mass_numerator": 604800,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          4,
+          6,
+          14,
+          14
+        ],
+        "minimum_overlap": 4225,
+        "width": 4,
+        "diagonal": 12787,
+        "status": "OPTIMAL",
+        "mass": 13
+      },
+      {
+        "profile": [
+          4,
+          13,
+          15,
+          16
+        ],
+        "minimum_overlap": 2750,
+        "width": 3,
+        "diagonal": 10483,
+        "status": "OPTIMAL",
+        "mass": 6
+      },
+      {
+        "profile": [
+          5,
+          5,
+          13,
+          15
+        ],
+        "minimum_overlap": 4225,
+        "width": 4,
+        "diagonal": 12787,
+        "status": "OPTIMAL",
+        "mass": 13
+      },
+      {
+        "profile": [
+          5,
+          6,
+          12,
+          13
+        ],
+        "minimum_overlap": 6213,
+        "width": 5,
+        "diagonal": 14579,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3265920,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          6,
+          6,
+          6,
+          15
+        ],
+        "minimum_overlap": 5907,
+        "width": 5,
+        "diagonal": 13939,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3991680,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          6,
+          14,
+          16,
+          17
+        ],
+        "minimum_overlap": 2957,
+        "width": 2,
+        "diagonal": 9331,
+        "status": "INFEASIBLE",
+        "mass_numerator": 604800,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          12,
+          13,
+          13,
+          14
+        ],
+        "minimum_overlap": 5221,
+        "width": 4,
+        "diagonal": 13683,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2298240,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          14,
+          15,
+          17,
+          17
+        ],
+        "minimum_overlap": 1354,
+        "width": 2,
+        "diagonal": 7155,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1088640,
+        "mass_divisor": 241920
+      },
+      {
+        "profile": [
+          14,
+          15,
+          18,
+          18
+        ],
+        "minimum_overlap": 1256,
+        "width": 1,
+        "diagonal": 5363,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          15,
+          15,
+          15,
+          18
+        ],
+        "minimum_overlap": 1354,
+        "width": 2,
+        "diagonal": 7155,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1088640,
+        "mass_divisor": 241920
+      }
+    ],
+    "distinct_signatures": 31309,
+    "interrupted": true
+  },
+  {
+    "order": 73516,
+    "prime": 18379,
+    "index": 18,
+    "orbit_size": 1021,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 35,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 3,
+    "profiles_after_pruning": [
+      [
+        0,
+        0,
+        3,
+        13
+      ],
+      [
+        0,
+        0,
+        12,
+        18
+      ],
+      [
+        0,
+        1,
+        3,
+        3
+      ],
+      [
+        0,
+        1,
+        6,
+        13
+      ],
+      [
+        0,
+        3,
+        5,
+        15
+      ],
+      [
+        0,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        12,
+        12,
+        17
+      ],
+      [
+        0,
+        14,
+        16,
+        16
+      ],
+      [
+        1,
+        1,
+        1,
+        4
+      ],
+      [
+        1,
+        1,
+        2,
+        15
+      ],
+      [
+        1,
+        1,
+        3,
+        6
+      ],
+      [
+        1,
+        2,
+        2,
+        12
+      ],
+      [
+        1,
+        5,
+        6,
+        15
+      ],
+      [
+        1,
+        12,
+        14,
+        17
+      ],
+      [
+        2,
+        3,
+        5,
+        14
+      ],
+      [
+        2,
+        3,
+        13,
+        17
+      ],
+      [
+        2,
+        5,
+        6,
+        12
+      ],
+      [
+        2,
+        12,
+        17,
+        18
+      ],
+      [
+        3,
+        4,
+        4,
+        18
+      ],
+      [
+        3,
+        4,
+        14,
+        15
+      ],
+      [
+        3,
+        12,
+        14,
+        16
+      ],
+      [
+        3,
+        15,
+        16,
+        18
+      ],
+      [
+        4,
+        4,
+        16,
+        17
+      ],
+      [
+        4,
+        5,
+        5,
+        14
+      ],
+      [
+        4,
+        5,
+        13,
+        17
+      ],
+      [
+        4,
+        6,
+        12,
+        15
+      ],
+      [
+        4,
+        6,
+        17,
+        17
+      ],
+      [
+        5,
+        5,
+        16,
+        18
+      ],
+      [
+        6,
+        12,
+        12,
+        16
+      ],
+      [
+        6,
+        15,
+        15,
+        15
+      ],
+      [
+        13,
+        14,
+        14,
+        16
+      ],
+      [
+        15,
+        16,
+        16,
+        17
+      ]
+    ],
+    "status": "UNKNOWN",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 849297072,
+    "probe_coefficients": [
+      -22210627982,
+      10942824400,
+      49596642718,
+      -19646067812,
+      383620362,
+      65397214330,
+      -30272499514,
+      913794264,
+      -55954197838
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          0,
+          3,
+          13
+        ],
+        "minimum_overlap": 1822,
+        "width": 1,
+        "diagonal": 6347,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1960320,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          0,
+          0,
+          12,
+          18
+        ],
+        "minimum_overlap": 1957,
+        "width": 1,
+        "diagonal": 4171,
+        "status": "INFEASIBLE",
+        "mass": 6
+      },
+      {
+        "profile": [
+          0,
+          1,
+          3,
+          3
+        ],
+        "minimum_overlap": 1056,
+        "width": 1,
+        "diagonal": 6091,
+        "status": "INFEASIBLE",
+        "mass_numerator": 392064,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          0,
+          1,
+          6,
+          13
+        ],
+        "minimum_overlap": 3346,
+        "width": 2,
+        "diagonal": 8907,
+        "status": "OPTIMAL",
+        "mass": 12
+      },
+      {
+        "profile": [
+          0,
+          3,
+          5,
+          15
+        ],
+        "minimum_overlap": 2325,
+        "width": 2,
+        "diagonal": 8907,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          0,
+          5,
+          5,
+          5
+        ],
+        "minimum_overlap": 4104,
+        "width": 3,
+        "diagonal": 11211,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2744448,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          0,
+          12,
+          12,
+          17
+        ],
+        "minimum_overlap": 3985,
+        "width": 2,
+        "diagonal": 9291,
+        "status": "OPTIMAL",
+        "mass": 11
+      },
+      {
+        "profile": [
+          0,
+          14,
+          16,
+          16
+        ],
+        "minimum_overlap": 1312,
+        "width": 1,
+        "diagonal": 6859,
+        "status": "INFEASIBLE",
+        "mass_numerator": 914816,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          1,
+          1,
+          1,
+          4
+        ],
+        "minimum_overlap": 1056,
+        "width": 1,
+        "diagonal": 6091,
+        "status": "INFEASIBLE",
+        "mass_numerator": 392064,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          1,
+          1,
+          2,
+          15
+        ],
+        "minimum_overlap": 801,
+        "width": 1,
+        "diagonal": 6347,
+        "status": "INFEASIBLE",
+        "mass_numerator": 914816,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          1,
+          1,
+          3,
+          6
+        ],
+        "minimum_overlap": 2580,
+        "width": 2,
+        "diagonal": 8651,
+        "status": "OPTIMAL",
+        "mass": 6
+      },
+      {
+        "profile": [
+          1,
+          2,
+          2,
+          12
+        ],
+        "minimum_overlap": 2453,
+        "width": 2,
+        "diagonal": 8779,
+        "status": "INFEASIBLE",
+        "mass": 7
+      },
+      {
+        "profile": [
+          1,
+          5,
+          6,
+          15
+        ],
+        "minimum_overlap": 3849,
+        "width": 3,
+        "diagonal": 11467,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3267200,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          1,
+          12,
+          14,
+          17
+        ],
+        "minimum_overlap": 2964,
+        "width": 2,
+        "diagonal": 9291,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          2,
+          3,
+          5,
+          14
+        ],
+        "minimum_overlap": 2828,
+        "width": 3,
+        "diagonal": 11467,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4312704,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          2,
+          3,
+          13,
+          17
+        ],
+        "minimum_overlap": 2070,
+        "width": 2,
+        "diagonal": 9163,
+        "status": "OPTIMAL",
+        "mass": 10
+      },
+      {
+        "profile": [
+          2,
+          5,
+          6,
+          12
+        ],
+        "minimum_overlap": 5501,
+        "width": 3,
+        "diagonal": 13899,
+        "status": "OPTIMAL",
+        "mass": 16
+      },
+      {
+        "profile": [
+          2,
+          12,
+          17,
+          18
+        ],
+        "minimum_overlap": 2205,
+        "width": 1,
+        "diagonal": 6987,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2221696,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          3,
+          4,
+          4,
+          18
+        ],
+        "minimum_overlap": 2197,
+        "width": 2,
+        "diagonal": 9035,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          3,
+          4,
+          14,
+          15
+        ],
+        "minimum_overlap": 2701,
+        "width": 3,
+        "diagonal": 11595,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2483072,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          3,
+          12,
+          14,
+          16
+        ],
+        "minimum_overlap": 3467,
+        "width": 3,
+        "diagonal": 11851,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4051328,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          3,
+          15,
+          16,
+          18
+        ],
+        "minimum_overlap": 1184,
+        "width": 1,
+        "diagonal": 6987,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1176192,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          4,
+          4,
+          16,
+          17
+        ],
+        "minimum_overlap": 1942,
+        "width": 2,
+        "diagonal": 9291,
+        "status": "OPTIMAL",
+        "mass": 11
+      },
+      {
+        "profile": [
+          4,
+          5,
+          5,
+          14
+        ],
+        "minimum_overlap": 4352,
+        "width": 4,
+        "diagonal": 14027,
+        "status": "OPTIMAL",
+        "mass": 21
+      },
+      {
+        "profile": [
+          4,
+          5,
+          13,
+          17
+        ],
+        "minimum_overlap": 3594,
+        "width": 3,
+        "diagonal": 11723,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3789952,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          4,
+          6,
+          12,
+          15
+        ],
+        "minimum_overlap": 5246,
+        "width": 4,
+        "diagonal": 14155,
+        "status": "OPTIMAL",
+        "mass": 18,
+        "nonconstant_status": "OPTIMAL"
+      },
+      {
+        "profile": [
+          4,
+          6,
+          17,
+          17
+        ],
+        "minimum_overlap": 2963,
+        "width": 2,
+        "diagonal": 9291,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          5,
+          5,
+          16,
+          18
+        ],
+        "minimum_overlap": 2963,
+        "width": 2,
+        "diagonal": 9291,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          6,
+          12,
+          12,
+          16
+        ],
+        "minimum_overlap": 6140,
+        "width": 3,
+        "diagonal": 14283,
+        "status": "OPTIMAL",
+        "mass": 15
+      },
+      {
+        "profile": [
+          6,
+          15,
+          15,
+          15
+        ],
+        "minimum_overlap": 3467,
+        "width": 2,
+        "diagonal": 11851,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1960320,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          13,
+          14,
+          14,
+          16
+        ],
+        "minimum_overlap": 3212,
+        "width": 4,
+        "diagonal": 12107,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4574080,
+        "mass_divisor": 261376
+      },
+      {
+        "profile": [
+          15,
+          16,
+          16,
+          17
+        ],
+        "minimum_overlap": 929,
+        "width": 1,
+        "diagonal": 7243,
+        "status": "INFEASIBLE",
+        "mass_numerator": 1698944,
+        "mass_divisor": 261376
+      }
+    ],
+    "distinct_signatures": 31310,
+    "interrupted": true
+  },
+  {
+    "order": 79852,
+    "prime": 19963,
+    "index": 18,
+    "orbit_size": 1109,
+    "modulus": 512,
+    "normalized_word_count": 62360,
+    "sum_profiles": 2380,
+    "eligible_sum_profiles": 28,
+    "minority_coset_limit": 6,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 1,
+    "profiles_after_pruning": [
+      [
+        0,
+        0,
+        0,
+        14
+      ],
+      [
+        0,
+        0,
+        14,
+        15
+      ],
+      [
+        0,
+        1,
+        6,
+        18
+      ],
+      [
+        0,
+        1,
+        15,
+        15
+      ],
+      [
+        0,
+        4,
+        4,
+        6
+      ],
+      [
+        0,
+        6,
+        14,
+        18
+      ],
+      [
+        0,
+        14,
+        15,
+        15
+      ],
+      [
+        1,
+        5,
+        16,
+        17
+      ],
+      [
+        1,
+        6,
+        15,
+        18
+      ],
+      [
+        1,
+        15,
+        15,
+        15
+      ],
+      [
+        2,
+        2,
+        3,
+        6
+      ],
+      [
+        2,
+        2,
+        6,
+        12
+      ],
+      [
+        2,
+        3,
+        3,
+        4
+      ],
+      [
+        2,
+        3,
+        4,
+        12
+      ],
+      [
+        2,
+        3,
+        6,
+        13
+      ],
+      [
+        2,
+        4,
+        12,
+        12
+      ],
+      [
+        2,
+        6,
+        12,
+        13
+      ],
+      [
+        3,
+        3,
+        4,
+        13
+      ],
+      [
+        3,
+        4,
+        12,
+        13
+      ],
+      [
+        3,
+        6,
+        13,
+        13
+      ],
+      [
+        4,
+        4,
+        6,
+        15
+      ],
+      [
+        4,
+        12,
+        12,
+        13
+      ],
+      [
+        5,
+        6,
+        6,
+        16
+      ],
+      [
+        5,
+        14,
+        16,
+        17
+      ],
+      [
+        6,
+        12,
+        13,
+        13
+      ],
+      [
+        6,
+        14,
+        15,
+        18
+      ],
+      [
+        14,
+        15,
+        15,
+        15
+      ]
+    ],
+    "status": "EXCLUDED",
+    "method": "integer_overlap_gram",
+    "probe_norm_squared": 722307896,
+    "probe_coefficients": [
+      19936199120,
+      -12443548246,
+      -47657009500,
+      -4384147654,
+      -36396725164,
+      54636379562,
+      -970489498,
+      -16317876716,
+      42874910200
+    ],
+    "gram_cases": [
+      {
+        "profile": [
+          0,
+          0,
+          0,
+          14
+        ],
+        "minimum_overlap": 986,
+        "width": 0,
+        "diagonal": 3451,
+        "status": "OPTIMAL",
+        "mass": 0,
+        "nonconstant_status": "INFEASIBLE",
+        "constant_correlation": 66048
+      },
+      {
+        "profile": [
+          0,
+          0,
+          14,
+          15
+        ],
+        "minimum_overlap": 1498,
+        "width": 1,
+        "diagonal": 6267,
+        "status": "INFEASIBLE",
+        "mass": 3
+      },
+      {
+        "profile": [
+          0,
+          1,
+          6,
+          18
+        ],
+        "minimum_overlap": 2265,
+        "width": 1,
+        "diagonal": 5499,
+        "status": "INFEASIBLE",
+        "mass": 1
+      },
+      {
+        "profile": [
+          0,
+          1,
+          15,
+          15
+        ],
+        "minimum_overlap": 1114,
+        "width": 1,
+        "diagonal": 6651,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          0,
+          4,
+          4,
+          6
+        ],
+        "minimum_overlap": 4011,
+        "width": 3,
+        "diagonal": 11515,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3548800,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          0,
+          6,
+          14,
+          18
+        ],
+        "minimum_overlap": 3033,
+        "width": 2,
+        "diagonal": 8059,
+        "status": "INFEASIBLE",
+        "mass": 12
+      },
+      {
+        "profile": [
+          0,
+          14,
+          15,
+          15
+        ],
+        "minimum_overlap": 2010,
+        "width": 2,
+        "diagonal": 9083,
+        "status": "OPTIMAL",
+        "mass": 6
+      },
+      {
+        "profile": [
+          1,
+          5,
+          16,
+          17
+        ],
+        "minimum_overlap": 1796,
+        "width": 1,
+        "diagonal": 8187,
+        "status": "INFEASIBLE",
+        "mass": 8
+      },
+      {
+        "profile": [
+          1,
+          6,
+          15,
+          18
+        ],
+        "minimum_overlap": 2777,
+        "width": 1,
+        "diagonal": 8315,
+        "status": "INFEASIBLE",
+        "mass": 4
+      },
+      {
+        "profile": [
+          1,
+          15,
+          15,
+          15
+        ],
+        "minimum_overlap": 1626,
+        "width": 2,
+        "diagonal": 9467,
+        "status": "OPTIMAL",
+        "mass": 7
+      },
+      {
+        "profile": [
+          2,
+          2,
+          3,
+          6
+        ],
+        "minimum_overlap": 3158,
+        "width": 2,
+        "diagonal": 11259,
+        "status": "INFEASIBLE",
+        "mass_numerator": 2129280,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          2,
+          6,
+          12
+        ],
+        "minimum_overlap": 4694,
+        "width": 3,
+        "diagonal": 13051,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4684416,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          3,
+          3,
+          4
+        ],
+        "minimum_overlap": 2177,
+        "width": 3,
+        "diagonal": 11131,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3264896,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          3,
+          4,
+          12
+        ],
+        "minimum_overlap": 3841,
+        "width": 3,
+        "diagonal": 12795,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3264896,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          3,
+          6,
+          13
+        ],
+        "minimum_overlap": 4310,
+        "width": 4,
+        "diagonal": 13435,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4968320,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          4,
+          12,
+          12
+        ],
+        "minimum_overlap": 5377,
+        "width": 4,
+        "diagonal": 14587,
+        "status": "INFEASIBLE",
+        "mass_numerator": 5820032,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          2,
+          6,
+          12,
+          13
+        ],
+        "minimum_overlap": 5974,
+        "width": 4,
+        "diagonal": 15099,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4968320,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          3,
+          3,
+          4,
+          13
+        ],
+        "minimum_overlap": 3457,
+        "width": 3,
+        "diagonal": 13179,
+        "status": "INFEASIBLE",
+        "mass_numerator": 3548800,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          3,
+          4,
+          12,
+          13
+        ],
+        "minimum_overlap": 4993,
+        "width": 5,
+        "diagonal": 14971,
+        "status": "INFEASIBLE",
+        "mass_numerator": 6103936,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          3,
+          6,
+          13,
+          13
+        ],
+        "minimum_overlap": 5590,
+        "width": 4,
+        "diagonal": 15483,
+        "status": "INFEASIBLE",
+        "mass_numerator": 5252224,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          4,
+          4,
+          6,
+          15
+        ],
+        "minimum_overlap": 4523,
+        "width": 4,
+        "diagonal": 14331,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4400512,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          4,
+          12,
+          12,
+          13
+        ],
+        "minimum_overlap": 6657,
+        "width": 5,
+        "diagonal": 16635,
+        "status": "INFEASIBLE",
+        "mass_numerator": 6103936,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          5,
+          6,
+          6,
+          16
+        ],
+        "minimum_overlap": 5973,
+        "width": 4,
+        "diagonal": 15099,
+        "status": "INFEASIBLE",
+        "mass_numerator": 4968320,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          5,
+          14,
+          16,
+          17
+        ],
+        "minimum_overlap": 2692,
+        "width": 2,
+        "diagonal": 10619,
+        "status": "OPTIMAL",
+        "mass": 10
+      },
+      {
+        "profile": [
+          6,
+          12,
+          13,
+          13
+        ],
+        "minimum_overlap": 7126,
+        "width": 6,
+        "diagonal": 17275,
+        "status": "INFEASIBLE",
+        "mass_numerator": 7807360,
+        "mass_divisor": 283904
+      },
+      {
+        "profile": [
+          6,
+          14,
+          15,
+          18
+        ],
+        "minimum_overlap": 3545,
+        "width": 3,
+        "diagonal": 10875,
+        "status": "OPTIMAL",
+        "mass": 15
+      },
+      {
+        "profile": [
+          14,
+          15,
+          15,
+          15
+        ],
+        "minimum_overlap": 2522,
+        "width": 3,
+        "diagonal": 11899,
+        "status": "OPTIMAL",
+        "mass": 9,
+        "nonconstant_status": "OPTIMAL"
+      }
+    ],
+    "distinct_signatures": 15665,
+    "pivot_coordinate": 0,
+    "projection_columns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "eligible_unordered_pairs": 110431949,
+    "full_vector_comparisons": 0
   }
 ]

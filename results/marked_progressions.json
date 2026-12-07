@@ -46640,5 +46640,2927 @@
         "sha256_int8": "22087477ddfe933da899162243af6cee172126821b0921c8df41f8bba8d24031"
       }
     ]
+  },
+  {
+    "residue": 252,
+    "weight": 9,
+    "mark_size": 10,
+    "seed_order": 764,
+    "step": 5120,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        248,
+        639,
+        134,
+        295,
+        97,
+        433,
+        704,
+        91,
+        431,
+        424
+      ],
+      "columns": [
+        395,
+        689,
+        158,
+        184,
+        76,
+        719,
+        604,
+        531,
+        210,
+        315
+      ],
+      "row_signs": [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "attempts_used": 2
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/00/Hadamard_0764.png",
+      "matrix_sha256": "ee8a8b69ddfec7156cf150d6826ff21153d1b11058407e966fb242117121e1fe"
+    },
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "first_matrix": {
+      "order": 5884,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "ea493bc469ec38e0db7027a67303b7a71602a762c910d29f07d905aff10a53dd",
+      "rows": {
+        "pairs_checked": 17307786,
+        "gcd": 512,
+        "max_abs_off_diagonal": 5632,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 17307786,
+        "gcd": 512,
+        "max_abs_off_diagonal": 5632,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "residue": 260,
+    "weight": 13,
+    "mark_size": 14,
+    "seed_order": 3844,
+    "step": 7168,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        1598,
+        2080,
+        673,
+        300,
+        3580,
+        3834,
+        2367,
+        1803,
+        1348,
+        1133,
+        3318,
+        1834,
+        2151,
+        2864
+      ],
+      "columns": [
+        3145,
+        810,
+        822,
+        2978,
+        2403,
+        2492,
+        16,
+        3835,
+        2616,
+        2059,
+        2947,
+        812,
+        1540,
+        962
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 644
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/03/Hadamard_3844.png",
+      "matrix_sha256": "d52d50fcf8f99ccba4726f6b54d87591365943b447a58579fafd66831e28fe84"
+    },
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        32516
+      ],
+      "seed_order": 3844,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 7386246,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 7386246,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 364,
+    "weight": 13,
+    "mark_size": 14,
+    "seed_order": 4972,
+    "step": 7168,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        3057,
+        3024,
+        2638,
+        4884,
+        2514,
+        1470,
+        382,
+        1932,
+        2002,
+        1245,
+        989,
+        2836,
+        2231,
+        396
+      ],
+      "columns": [
+        4345,
+        5,
+        180,
+        1399,
+        199,
+        2386,
+        2765,
+        1202,
+        1302,
+        1258,
+        3517,
+        2149,
+        687,
+        637
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "attempts_used": 83
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/04/Hadamard_4972.png",
+      "matrix_sha256": "1aa23fb195fc94dd02ef52c0955601bd39653e8d38021949d7166c51f6f1a7db"
+    },
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        26476,
+        33644
+      ],
+      "seed_order": 4972,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 12357906,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 12357906,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 220,
+    "weight": 11,
+    "mark_size": 12,
+    "seed_order": 1244,
+    "step": 6144,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        916,
+        200,
+        1061,
+        54,
+        351,
+        161,
+        959,
+        953,
+        1172,
+        1171,
+        167,
+        655
+      ],
+      "columns": [
+        697,
+        362,
+        109,
+        583,
+        802,
+        727,
+        744,
+        784,
+        640,
+        221,
+        428,
+        680
+      ],
+      "row_signs": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "attempts_used": 12
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/01/Hadamard_1244.png",
+      "matrix_sha256": "7b2e58b1c3ea42726afdb1dc3d2ed70e820bfaaf071682aaa1b8c3f0e4074a1e"
+    },
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        7388,
+        19676
+      ],
+      "seed_order": 1244,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 773146,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 11,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 773146,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 11,
+        "within_group_gram_entries_checked": 263169
+      }
+    },
+    "first_matrix": {
+      "order": 7388,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "e5592846925857c2596bf7d0494f98e2898a29f20a861e678416be8bf3c22b45",
+      "rows": {
+        "pairs_checked": 27287578,
+        "gcd": 512,
+        "max_abs_off_diagonal": 7168,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 27287578,
+        "gcd": 512,
+        "max_abs_off_diagonal": 7168,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "residue": 364,
+    "weight": 13,
+    "mark_size": 14,
+    "seed_order": 8556,
+    "step": 7168,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        4787,
+        6613,
+        7789,
+        3046,
+        8127,
+        4510,
+        2404,
+        2575,
+        8208,
+        1151,
+        5360,
+        186,
+        4056,
+        6471
+      ],
+      "columns": [
+        2931,
+        847,
+        4384,
+        1306,
+        4594,
+        336,
+        4186,
+        4650,
+        5818,
+        5455,
+        3253,
+        4808,
+        862,
+        2426
+      ],
+      "row_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "attempts_used": 6
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/08/Hadamard_8556.png",
+      "matrix_sha256": "9c577542a86b8f5aa4a10bbe0bd6fa02b7a74447c3bcd6ee9768928fb4d96b6e"
+    },
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        15724
+      ],
+      "seed_order": 8556,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 36598290,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 36598290,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 220,
+    "weight": 11,
+    "mark_size": 12,
+    "seed_order": 732,
+    "step": 6144,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        164,
+        604,
+        615,
+        28,
+        239,
+        643,
+        154,
+        240,
+        620,
+        555,
+        583,
+        34
+      ],
+      "columns": [
+        422,
+        118,
+        185,
+        392,
+        260,
+        387,
+        188,
+        667,
+        402,
+        88,
+        31,
+        443
+      ],
+      "row_signs": [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 3162
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/00/Hadamard_0732.png",
+      "matrix_sha256": "69e8e7b8b25df34aa7a835e5ce9867e8c150ddacd6859b84487afc1d3295c6d9"
+    },
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        6876
+      ],
+      "seed_order": 732,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 267546,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 11,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 267546,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 11,
+        "within_group_gram_entries_checked": 263169
+      }
+    },
+    "first_matrix": {
+      "order": 6876,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "3abfcb5997eb18b4e88053bf150d967083913bad6aec12c26e134d0fc3db3c76",
+      "rows": {
+        "pairs_checked": 23636250,
+        "gcd": 512,
+        "max_abs_off_diagonal": 6656,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 23636250,
+        "gcd": 512,
+        "max_abs_off_diagonal": 6656,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "residue": 188,
+    "weight": 13,
+    "seed_order": 1212,
+    "mark_size": 14,
+    "step": 7168,
+    "outer_core": 3,
+    "inner_core": 171,
+    "mark": {
+      "rows": [
+        698,
+        557,
+        245,
+        92,
+        583,
+        253,
+        827,
+        646,
+        274,
+        1052,
+        1014,
+        1181,
+        585,
+        424
+      ],
+      "columns": [
+        387,
+        6,
+        318,
+        783,
+        60,
+        922,
+        546,
+        68,
+        64,
+        799,
+        421,
+        108,
+        1185,
+        328
+      ],
+      "row_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "attempts_used": 1
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/01/Hadamard_1212.png",
+      "matrix_sha256": "30de4ca58c152040706cc40ada0693293671131148b5c4eea8ee1fcf475667a8"
+    },
+    "cores": [
+      {
+        "order": 3,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "05b3011ca6d74a1821fba08c8568929fe5d1c47edd8d02219adc7105c8314a72"
+      },
+      {
+        "order": 171,
+        "source": "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/couplings.json",
+        "sha256_int8": "d25dd56556ce2883cd8a9a1ba4aae342f74ea4a9974d8c4458435163586528bc"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        8380
+      ],
+      "seed_order": 1212,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 733866,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 733866,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 13,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 476,
+    "weight": 17,
+    "seed_order": 13276,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        1020,
+        9950,
+        4737,
+        877,
+        12443,
+        12951,
+        9455,
+        7075,
+        1136,
+        12048,
+        10387,
+        7960,
+        13242,
+        362,
+        8617,
+        10747,
+        5282,
+        8175
+      ],
+      "columns": [
+        15,
+        6953,
+        1015,
+        5236,
+        4925,
+        448,
+        9533,
+        3135,
+        8582,
+        7059,
+        8591,
+        2638,
+        9182,
+        4089,
+        9575,
+        6182,
+        926,
+        4062
+      ],
+      "row_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "II",
+      6637
+    ],
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        22492,
+        31708
+      ],
+      "seed_order": 13276,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 6637,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 6637,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 476,
+    "weight": 17,
+    "seed_order": 10204,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        4577,
+        2533,
+        575,
+        770,
+        8382,
+        4910,
+        8106,
+        3182,
+        9569,
+        851,
+        7609,
+        4610,
+        8006,
+        6467,
+        686,
+        6480,
+        10014,
+        7952
+      ],
+      "columns": [
+        7765,
+        213,
+        8262,
+        1062,
+        9851,
+        3459,
+        6020,
+        2120,
+        6556,
+        820,
+        2981,
+        1840,
+        1509,
+        807,
+        9879,
+        6845,
+        347,
+        8260
+      ],
+      "row_signs": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "II",
+      5101
+    ],
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        28636,
+        37852
+      ],
+      "seed_order": 10204,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 5101,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 5101,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 476,
+    "weight": 17,
+    "seed_order": 5596,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        3217,
+        1859,
+        5536,
+        4828,
+        2042,
+        944,
+        3944,
+        1048,
+        2381,
+        5223,
+        858,
+        227,
+        3118,
+        2946,
+        4689,
+        2092,
+        4189,
+        982
+      ],
+      "columns": [
+        877,
+        3358,
+        222,
+        2306,
+        195,
+        1053,
+        409,
+        678,
+        5171,
+        1414,
+        5430,
+        2773,
+        869,
+        5153,
+        4576,
+        2586,
+        2944,
+        2744
+      ],
+      "row_signs": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "attempts_used": 3
+    },
+    "paley_seed": [
+      "II",
+      2797
+    ],
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        24028,
+        33244
+      ],
+      "seed_order": 5596,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 2797,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 2797,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 380,
+    "weight": 19,
+    "seed_order": 20348,
+    "mark_size": 20,
+    "step": 10240,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        16976,
+        10600,
+        10546,
+        5820,
+        12700,
+        16211,
+        10386,
+        12887,
+        8750,
+        14489,
+        870,
+        6865,
+        6457,
+        5446,
+        3976,
+        19915,
+        14901,
+        4117,
+        11330,
+        5475
+      ],
+      "columns": [
+        10257,
+        18182,
+        5159,
+        239,
+        2513,
+        7958,
+        716,
+        18402,
+        5067,
+        1816,
+        11377,
+        18075,
+        2303,
+        15485,
+        7352,
+        10808,
+        7481,
+        12375,
+        15251,
+        17610
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1
+      ],
+      "attempts_used": 13
+    },
+    "paley_seed": [
+      "I",
+      20347
+    ],
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        30588,
+        51068
+      ],
+      "seed_order": 20348,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 20347,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 20347,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 340,
+    "weight": 17,
+    "seed_order": 34644,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        23581,
+        13131,
+        16675,
+        30176,
+        26754,
+        16050,
+        32871,
+        14172,
+        10975,
+        12889,
+        8508,
+        26118,
+        3300,
+        17454,
+        30300,
+        10251,
+        16836,
+        15192
+      ],
+      "columns": [
+        19900,
+        233,
+        3129,
+        5516,
+        1898,
+        19257,
+        18036,
+        10900,
+        621,
+        29504,
+        14614,
+        31445,
+        1289,
+        12482,
+        2,
+        11099,
+        26753,
+        6816
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "II",
+      17321
+    ],
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        62292
+      ],
+      "seed_order": 34644,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 17321,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 17321,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 340,
+    "weight": 17,
+    "seed_order": 33620,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        25153,
+        13583,
+        10218,
+        19589,
+        29307,
+        28780,
+        13531,
+        20079,
+        23842,
+        19314,
+        14572,
+        5080,
+        24200,
+        24422,
+        29541,
+        14151,
+        25898,
+        29658
+      ],
+      "columns": [
+        18538,
+        27988,
+        21151,
+        2797,
+        2598,
+        10798,
+        4390,
+        33403,
+        8780,
+        377,
+        7741,
+        22251,
+        14694,
+        11269,
+        13444,
+        15178,
+        3931,
+        12483
+      ],
+      "row_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "I",
+      33619
+    ],
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        42836
+      ],
+      "seed_order": 33620,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 33619,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 33619,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 340,
+    "weight": 17,
+    "seed_order": 9556,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        1373,
+        6577,
+        8055,
+        1289,
+        9018,
+        64,
+        920,
+        3471,
+        1428,
+        1370,
+        5334,
+        63,
+        8348,
+        6943,
+        5970,
+        6055,
+        4891,
+        7145
+      ],
+      "columns": [
+        7863,
+        8598,
+        3900,
+        1206,
+        876,
+        853,
+        8502,
+        204,
+        5254,
+        8467,
+        602,
+        3642,
+        5717,
+        3815,
+        1639,
+        6633,
+        2951,
+        992
+      ],
+      "row_signs": [
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/09/Hadamard_9556.png",
+      "matrix_sha256": "eb046b8885846c98d65507743d8301c2e9bc5a88162fc7ef87d1ed5d80224c70"
+    },
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        64852
+      ],
+      "seed_order": 9556,
+      "rows": {
+        "mod512": true,
+        "seed_pairs_checked": 45653790,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_pairs_checked": 45653790,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 340,
+    "weight": 17,
+    "seed_order": 5460,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        2772,
+        2908,
+        3574,
+        4987,
+        2682,
+        1602,
+        5381,
+        4525,
+        1623,
+        391,
+        2906,
+        503,
+        5208,
+        3385,
+        4047,
+        1348,
+        1867,
+        2664
+      ],
+      "columns": [
+        1255,
+        701,
+        1466,
+        4296,
+        4533,
+        2150,
+        4681,
+        537,
+        471,
+        650,
+        2013,
+        5380,
+        139,
+        3457,
+        1912,
+        627,
+        5044,
+        93
+      ],
+      "row_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "II",
+      2729
+    ],
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        14676
+      ],
+      "seed_order": 5460,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 2729,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 2729,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 476,
+    "weight": 17,
+    "seed_order": 20444,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        2132,
+        12685,
+        19043,
+        13833,
+        5911,
+        8044,
+        4868,
+        16894,
+        12223,
+        16982,
+        15287,
+        8805,
+        6424,
+        15669,
+        12917,
+        1484,
+        17579,
+        15205
+      ],
+      "columns": [
+        8748,
+        17503,
+        5234,
+        5179,
+        51,
+        2857,
+        3742,
+        8730,
+        6312,
+        16810,
+        12329,
+        5309,
+        915,
+        1935,
+        5237,
+        1963,
+        12729,
+        10552
+      ],
+      "row_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "I",
+      20443
+    ],
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        38876
+      ],
+      "seed_order": 20444,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 20443,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 20443,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 476,
+    "weight": 17,
+    "seed_order": 6620,
+    "mark_size": 18,
+    "step": 9216,
+    "outer_core": 19,
+    "inner_core": 27,
+    "mark": {
+      "rows": [
+        5834,
+        5893,
+        5081,
+        1862,
+        4075,
+        2602,
+        190,
+        4023,
+        1361,
+        3121,
+        3010,
+        6337,
+        2153,
+        4657,
+        2566,
+        6522,
+        5339,
+        5072
+      ],
+      "columns": [
+        3130,
+        4409,
+        3048,
+        4506,
+        5417,
+        6063,
+        1468,
+        3361,
+        3653,
+        2498,
+        2448,
+        6439,
+        1189,
+        2689,
+        443,
+        1642,
+        4307,
+        3127
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "attempts_used": 2
+    },
+    "paley_seed": [
+      "I",
+      6619
+    ],
+    "cores": [
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      },
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        25052
+      ],
+      "seed_order": 6620,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 6619,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 6619,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 17,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 380,
+    "weight": 19,
+    "seed_order": 11644,
+    "mark_size": 20,
+    "step": 10240,
+    "outer_core": 27,
+    "inner_core": 19,
+    "mark": {
+      "rows": [
+        2540,
+        3849,
+        7037,
+        2498,
+        8427,
+        6586,
+        6999,
+        8918,
+        228,
+        4470,
+        9202,
+        5927,
+        1524,
+        6702,
+        3580,
+        9888,
+        9527,
+        389,
+        5827,
+        4408
+      ],
+      "columns": [
+        5276,
+        3100,
+        16,
+        7212,
+        5610,
+        4276,
+        4071,
+        2703,
+        8105,
+        1885,
+        4282,
+        7654,
+        3741,
+        670,
+        992,
+        5849,
+        8618,
+        1751,
+        2694,
+        9385
+      ],
+      "row_signs": [
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "attempts_used": 97
+    },
+    "paley_seed": [
+      "II",
+      5821
+    ],
+    "cores": [
+      {
+        "order": 27,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "2ae546f0c27607ef4bf9ccd3fd47b0e984e73b25c397d5ce95bede3e6203fda4"
+      },
+      {
+        "order": 19,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "9319fd8ffff12e737a4a01e4f1d41f956ec458390db1cef039abb45a4e6f971b"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        21884
+      ],
+      "seed_order": 11644,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 5821,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 263169
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 5821,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 263169
+      }
+    }
+  },
+  {
+    "residue": 460,
+    "weight": 19,
+    "seed_order": 57804,
+    "mark_size": 20,
+    "step": 112640,
+    "outer_core": 43,
+    "inner_core": 131,
+    "mark": {
+      "rows": [
+        52669,
+        26341,
+        43499,
+        46321,
+        8516,
+        52918,
+        4197,
+        27225,
+        21797,
+        44783,
+        6790,
+        38579,
+        35570,
+        20972,
+        13876,
+        37930,
+        3723,
+        52241,
+        25700,
+        40636
+      ],
+      "columns": [
+        37297,
+        32150,
+        4365,
+        41212,
+        1697,
+        6142,
+        12576,
+        957,
+        20562,
+        21358,
+        33426,
+        4581,
+        54953,
+        28426,
+        40073,
+        22298,
+        16700,
+        31370,
+        21992,
+        12278
+      ],
+      "row_signs": [
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "I",
+      57803
+    ],
+    "cores": [
+      {
+        "order": 43,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "f4837e0a6b3b6ee7a77d85d0fadaab1098037f0462337c04ab1632742154c0ad"
+      },
+      {
+        "order": 131,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "207053a730debe5a11e4ba802dc14bc9bb9c2a5e6680a0af3c817b513190aaef"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        170444
+      ],
+      "seed_order": 57804,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 57803,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 57803,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      }
+    }
+  },
+  {
+    "residue": 460,
+    "weight": 19,
+    "seed_order": 56268,
+    "mark_size": 20,
+    "step": 112640,
+    "outer_core": 43,
+    "inner_core": 131,
+    "mark": {
+      "rows": [
+        42468,
+        13064,
+        47589,
+        13179,
+        12730,
+        47287,
+        22014,
+        42292,
+        44843,
+        31976,
+        24948,
+        17286,
+        24062,
+        11295,
+        26575,
+        7530,
+        28527,
+        31524,
+        46450,
+        28602
+      ],
+      "columns": [
+        33526,
+        20142,
+        16784,
+        15914,
+        45397,
+        151,
+        1089,
+        28636,
+        37512,
+        15120,
+        3486,
+        34263,
+        50341,
+        48828,
+        11465,
+        20261,
+        9618,
+        45685,
+        7643,
+        10990
+      ],
+      "row_signs": [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1
+      ],
+      "attempts_used": 1
+    },
+    "paley_seed": [
+      "I",
+      56267
+    ],
+    "cores": [
+      {
+        "order": 43,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "f4837e0a6b3b6ee7a77d85d0fadaab1098037f0462337c04ab1632742154c0ad"
+      },
+      {
+        "order": 131,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "207053a730debe5a11e4ba802dc14bc9bb9c2a5e6680a0af3c817b513190aaef"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        168908
+      ],
+      "seed_order": 56268,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 56267,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "I",
+        "seed_field": 56267,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      }
+    }
+  },
+  {
+    "residue": 460,
+    "weight": 19,
+    "seed_order": 30156,
+    "mark_size": 20,
+    "step": 112640,
+    "outer_core": 43,
+    "inner_core": 131,
+    "mark": {
+      "rows": [
+        29261,
+        3611,
+        29622,
+        8414,
+        30086,
+        30132,
+        11169,
+        9929,
+        22942,
+        23511,
+        21229,
+        19744,
+        9885,
+        12474,
+        18169,
+        18825,
+        24415,
+        25411,
+        12501,
+        7208
+      ],
+      "columns": [
+        2068,
+        25174,
+        16688,
+        5968,
+        23626,
+        15411,
+        12676,
+        14944,
+        23275,
+        27099,
+        5870,
+        11545,
+        22718,
+        18302,
+        5054,
+        14473,
+        482,
+        13463,
+        10633,
+        913
+      ],
+      "row_signs": [
+        1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "attempts_used": 4
+    },
+    "paley_seed": [
+      "II",
+      15077
+    ],
+    "cores": [
+      {
+        "order": 43,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "f4837e0a6b3b6ee7a77d85d0fadaab1098037f0462337c04ab1632742154c0ad"
+      },
+      {
+        "order": 131,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "207053a730debe5a11e4ba802dc14bc9bb9c2a5e6680a0af3c817b513190aaef"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        142796
+      ],
+      "seed_order": 30156,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 15077,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 15077,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      }
+    }
+  },
+  {
+    "residue": 460,
+    "weight": 19,
+    "seed_order": 17868,
+    "mark_size": 20,
+    "step": 112640,
+    "outer_core": 43,
+    "inner_core": 131,
+    "mark": {
+      "rows": [
+        4320,
+        16576,
+        17529,
+        2946,
+        9732,
+        12565,
+        580,
+        13047,
+        5636,
+        17446,
+        12690,
+        7117,
+        6437,
+        16101,
+        9918,
+        12636,
+        7054,
+        9817,
+        2783,
+        3051
+      ],
+      "columns": [
+        12850,
+        14026,
+        3178,
+        6422,
+        13144,
+        12365,
+        7642,
+        8129,
+        10450,
+        6176,
+        6302,
+        11184,
+        14236,
+        15197,
+        9272,
+        11943,
+        8573,
+        12067,
+        5284,
+        17746
+      ],
+      "row_signs": [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "attempts_used": 145
+    },
+    "paley_seed": [
+      "II",
+      8933
+    ],
+    "cores": [
+      {
+        "order": 43,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "f4837e0a6b3b6ee7a77d85d0fadaab1098037f0462337c04ab1632742154c0ad"
+      },
+      {
+        "order": 131,
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "sha256_int8": "207053a730debe5a11e4ba802dc14bc9bb9c2a5e6680a0af3c817b513190aaef"
+      }
+    ],
+    "structured_gram": {
+      "method": "integer block Gram replay",
+      "orders": [
+        130508
+      ],
+      "seed_order": 17868,
+      "rows": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 8933,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      },
+      "columns": {
+        "mod512": true,
+        "seed_paley_type": "II",
+        "seed_field": 8933,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "patch_line_sum": 1,
+        "mark_gram_diagonal": 19,
+        "within_group_gram_entries_checked": 31730689,
+        "patch_gram_entry_classes": {
+          "diagonal": 5633,
+          "same_outer": 5501,
+          "distinct_outer": -131
+        }
+      }
+    }
   }
 ]

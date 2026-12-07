@@ -1,0 +1,147 @@
+[
+  {
+    "core_order": 1629,
+    "group": [
+      3,
+      3,
+      181
+    ],
+    "modulus": 256,
+    "status": "EXCLUDED_BY_DOUBLING",
+    "element_order": 3,
+    "odd_doubling_exponent": 1,
+    "resulting_sign": -1
+  },
+  {
+    "core_order": 1629,
+    "group": [
+      9,
+      181
+    ],
+    "modulus": 256,
+    "status": "EXCLUDED_BY_DOUBLING",
+    "element_order": 3,
+    "odd_doubling_exponent": 1,
+    "resulting_sign": -1
+  },
+  {
+    "core_order": 1829,
+    "group": [
+      31,
+      59
+    ],
+    "modulus": 256,
+    "status": "EXCLUDED_BY_DOUBLING",
+    "element_order": 31,
+    "odd_doubling_exponent": 5,
+    "resulting_sign": 1
+  },
+  {
+    "core_order": 441,
+    "group": [
+      3,
+      3,
+      7,
+      7
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 44,
+    "status": "NOT_ENUMERATED"
+  },
+  {
+    "core_order": 441,
+    "group": [
+      3,
+      3,
+      49
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 14,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 16384,
+    "row_sum_compatible_masks": 128
+  },
+  {
+    "core_order": 441,
+    "group": [
+      9,
+      7,
+      7
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 42,
+    "status": "NOT_ENUMERATED"
+  },
+  {
+    "core_order": 441,
+    "group": [
+      9,
+      49
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 12,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 4096,
+    "row_sum_compatible_masks": 26
+  },
+  {
+    "core_order": 1977,
+    "group": [
+      3,
+      659
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 4,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 16,
+    "row_sum_compatible_masks": 0
+  },
+  {
+    "core_order": 2489,
+    "group": [
+      19,
+      131
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 4,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 16,
+    "row_sum_compatible_masks": 0
+  },
+  {
+    "core_order": 4537,
+    "group": [
+      13,
+      349
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 14,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 16384,
+    "row_sum_compatible_masks": 26
+  },
+  {
+    "core_order": 8121,
+    "group": [
+      3,
+      2707
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 4,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 16,
+    "row_sum_compatible_masks": 0
+  },
+  {
+    "core_order": 10681,
+    "group": [
+      11,
+      971
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 16,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 65536,
+    "row_sum_compatible_masks": 100
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "residue": 148,
+  "single_blocks": 6,
+  "double_blocks": 9,
+  "threshold": 2196,
+  "modulus": 512,
+  "status": "UNKNOWN",
+  "seconds_limit": 334.0,
+  "workers": 3,
+  "seed": 20261208,
+  "elapsed_seconds": 334.17831,
+  "conflicts": 96906
+}

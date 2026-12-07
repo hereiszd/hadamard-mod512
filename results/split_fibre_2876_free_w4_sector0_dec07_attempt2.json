@@ -1,0 +1,22 @@
+{
+  "order": 2876,
+  "seed_order": 828,
+  "rank": 4,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "point": 1,
+  "split_words": 4,
+  "outer_symmetry": "free",
+  "outer_norm_sector": 0,
+  "seconds_limit": 2209.0,
+  "random_seed": 202614172,
+  "workers": 2,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 2209.1807986000003,
+  "branches": 557486,
+  "conflicts": 112668
+}

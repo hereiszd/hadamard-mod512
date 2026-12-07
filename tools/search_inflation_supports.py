@@ -34,18 +34,19 @@ def data():
 def model_for(order,rank,labels,shifts):
     model = cp_model.CpModel()
     seed = order-rank*(P-1)
+    classes = int(labels.max()) + 1
     populations = np.bincount(labels)
     words,weights,pairs = [],[],[]
     for r in range(rank):
-        word = [model.new_bool_var(f"word_{r}_{x}_{j}") for x in range(OUTER) for j in range(CLASSES)]
+        word = [model.new_bool_var(f"word_{r}_{x}_{j}") for x in range(OUTER) for j in range(classes)]
         words.append(word)
         k = model.new_int_var(0,P//128,f"support_size_{r}")
-        model.add(sum(int(populations[i%CLASSES])*v for i,v in enumerate(word))==128*k)
+        model.add(sum(int(populations[i%classes])*v for i,v in enumerate(word))==128*k)
         weights.append(k)
         sequence = []
         for x in range(OUTER):
-            index = model.new_int_var(0,(1<<CLASSES)-1,f"fibre_type_{r}_{x}")
-            model.add(index==sum((1<<j)*word[x*CLASSES+j] for j in range(CLASSES)))
+            index = model.new_int_var(0,(1<<classes)-1,f"fibre_type_{r}_{x}")
+            model.add(index==sum((1<<j)*word[x*classes+j] for j in range(classes)))
             sequence.append(index)
         model.add_min_equality(sequence[0],sequence)
         both = {(i,i):v for i,v in enumerate(word)}
@@ -66,17 +67,17 @@ def model_for(order,rank,labels,shifts):
                 continue
             coefficients = Counter()
             for x in range(OUTER):
-                for a,b in product(range(CLASSES),repeat=2):
-                    if counts[CLASSES*a+b]:
-                        i,j = CLASSES*x+a,CLASSES*((x+s)%OUTER)+b
-                        coefficients[min(i,j),max(i,j)] += int(counts[CLASSES*a+b])
+                for a,b in product(range(classes),repeat=2):
+                    if counts[classes*a+b]:
+                        i,j = classes*x+a,classes*((x+s)%OUTER)+b
+                        coefficients[min(i,j),max(i,j)] += int(counts[classes*a+b])
             overlap = sum(c*p[key] for p in pairs for key,c in coefficients.items())
             congruence(model,overlap,target,rank*P,f"overlap_{s}_{t}",128)
     return model,words,seed
 
 
 def expand(support,labels):
-    negatives = np.asarray(support,dtype=np.int8).reshape(-1,OUTER,CLASSES)
+    negatives = np.asarray(support,dtype=np.int8).reshape(-1,OUTER,int(labels.max())+1)
     return (1-2*negatives[:,:,labels]).reshape(len(negatives),P)
 
 

@@ -460,5 +460,449 @@
     "half_rank_signatures": 1192,
     "complementary_half_rank_signatures": 0,
     "status": "EXCLUDED"
+  },
+  {
+    "order": 2876,
+    "seed_order": 1852,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 49,
+    "marginal_class_sizes": [
+      1,
+      12,
+      13,
+      1
+    ],
+    "one_word_marginals": 1233,
+    "one_word_signatures": 1187,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED"
+  },
+  {
+    "order": 2956,
+    "seed_order": 1932,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 29,
+    "marginal_class_sizes": [
+      1,
+      12,
+      13,
+      1
+    ],
+    "one_word_marginals": 1233,
+    "one_word_signatures": 1187,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "seed_order": 1980,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 17,
+    "marginal_class_sizes": [
+      1,
+      12,
+      13,
+      1
+    ],
+    "one_word_marginals": 1233,
+    "one_word_signatures": 1187,
+    "complementary_signatures": 2,
+    "compatible_support_size_pairs": [
+      [
+        0,
+        256
+      ]
+    ],
+    "constant_partner_obstructions": [
+      {
+        "support_size": 256,
+        "overlap_options": [
+          17,
+          145
+        ],
+        "overlaps_after_triangle_bound": [
+          145
+        ],
+        "nonzero_overlap_sum": 65280
+      }
+    ],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED"
+  },
+  {
+    "order": 4348,
+    "seed_order": 3324,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 65,
+    "marginal_class_sizes": [
+      1,
+      12,
+      13,
+      1
+    ],
+    "one_word_marginals": 1233,
+    "one_word_signatures": 1187,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "seed_order": 4868,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 63,
+    "marginal_class_sizes": [
+      1,
+      12,
+      13,
+      1
+    ],
+    "one_word_marginals": 1233,
+    "one_word_signatures": 1187,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED"
+  },
+  {
+    "order": 2876,
+    "seed_order": 1852,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1,
+      2
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 49,
+    "marginal_class_sizes": [
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "one_word_marginals": 10724,
+    "one_word_signatures": 4967,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED",
+    "forcing_shift_indices": [
+      1,
+      3,
+      11
+    ],
+    "max_local_overlap_gap": 3,
+    "allowed_local_types": 12,
+    "marginal_balance": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "marginal_balance_range": [
+      0,
+      19
+    ]
+  },
+  {
+    "order": 2956,
+    "seed_order": 1932,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1,
+      2
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 29,
+    "marginal_class_sizes": [
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "one_word_marginals": 10724,
+    "one_word_signatures": 4967,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED",
+    "forcing_shift_indices": [
+      1,
+      3,
+      11
+    ],
+    "max_local_overlap_gap": 3,
+    "allowed_local_types": 12,
+    "marginal_balance": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "marginal_balance_range": [
+      0,
+      19
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1980,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1,
+      2
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 17,
+    "marginal_class_sizes": [
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "one_word_marginals": 10724,
+    "one_word_signatures": 4967,
+    "complementary_signatures": 2,
+    "compatible_support_size_pairs": [
+      [
+        0,
+        256
+      ]
+    ],
+    "constant_partner_obstructions": [
+      {
+        "support_size": 256,
+        "overlap_options": [
+          17,
+          145
+        ],
+        "overlaps_after_triangle_bound": [
+          145
+        ],
+        "nonzero_overlap_sum": 65280
+      }
+    ],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED",
+    "forcing_shift_indices": [
+      1,
+      3,
+      11
+    ],
+    "max_local_overlap_gap": 3,
+    "allowed_local_types": 12,
+    "marginal_balance": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "marginal_balance_range": [
+      0,
+      19
+    ]
+  },
+  {
+    "order": 4348,
+    "seed_order": 3324,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1,
+      2
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 65,
+    "marginal_class_sizes": [
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "one_word_marginals": 10724,
+    "one_word_signatures": 4967,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED",
+    "forcing_shift_indices": [
+      1,
+      3,
+      11
+    ],
+    "max_local_overlap_gap": 3,
+    "allowed_local_types": 12,
+    "marginal_balance": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "marginal_balance_range": [
+      0,
+      19
+    ]
+  },
+  {
+    "order": 5892,
+    "seed_order": 4868,
+    "rank": 2,
+    "outer_size": 19,
+    "quadratic_fibre_field_size": 27,
+    "distinguished_inner_points": [
+      1,
+      2
+    ],
+    "inner_shift_indices": [
+      1,
+      3,
+      9
+    ],
+    "autocorrelation_difference_mod128": 63,
+    "marginal_class_sizes": [
+      1,
+      12,
+      12,
+      1,
+      1
+    ],
+    "one_word_marginals": 10724,
+    "one_word_signatures": 4967,
+    "complementary_signatures": 0,
+    "compatible_support_size_pairs": [],
+    "constant_partner_obstructions": [],
+    "total_support_quotient_mod2": 0,
+    "status": "EXCLUDED",
+    "row_gram": "EXCLUDED",
+    "column_gram": "EXCLUDED",
+    "forcing_shift_indices": [
+      1,
+      3,
+      11
+    ],
+    "max_local_overlap_gap": 3,
+    "allowed_local_types": 12,
+    "marginal_balance": [
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    "marginal_balance_range": [
+      0,
+      19
+    ]
   }
 ]

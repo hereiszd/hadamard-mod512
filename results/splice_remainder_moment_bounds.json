@@ -1,0 +1,1354 @@
+[
+  {
+    "order": 2876,
+    "single_blocks": 3,
+    "double_blocks": 2,
+    "free_order": 279,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          1,
+          1
+        ],
+        "weight": 4759
+      },
+      {
+        "degree": [
+          0,
+          4,
+          0
+        ],
+        "weight": 916324
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 6471
+      },
+      {
+        "degree": [
+          1,
+          3,
+          2
+        ],
+        "weight": 32
+      },
+      {
+        "degree": [
+          2,
+          3,
+          1
+        ],
+        "weight": 7071
+      },
+      {
+        "degree": [
+          3,
+          0,
+          3
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          3,
+          1,
+          0
+        ],
+        "weight": 270908
+      },
+      {
+        "degree": [
+          3,
+          2,
+          1
+        ],
+        "weight": 1847
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 1000000
+      }
+    ],
+    "diagonal": 24844010049,
+    "largest_pair_coefficient": -4092438,
+    "pairs": 38781,
+    "bound": -133864828029
+  },
+  {
+    "order": 2876,
+    "single_blocks": 2,
+    "double_blocks": 3,
+    "free_order": 280,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 24
+      },
+      {
+        "degree": [
+          0,
+          4,
+          2
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          0,
+          6,
+          0
+        ],
+        "weight": 10000
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 16
+      },
+      {
+        "degree": [
+          1,
+          4,
+          1
+        ],
+        "weight": 78
+      },
+      {
+        "degree": [
+          2,
+          0,
+          0
+        ],
+        "weight": 2232
+      },
+      {
+        "degree": [
+          2,
+          2,
+          0
+        ],
+        "weight": 1253
+      },
+      {
+        "degree": [
+          2,
+          3,
+          1
+        ],
+        "weight": 14
+      },
+      {
+        "degree": [
+          2,
+          4,
+          0
+        ],
+        "weight": 4569
+      }
+    ],
+    "diagonal": 472601360,
+    "largest_pair_coefficient": -27584,
+    "pairs": 39060,
+    "bound": -604829680
+  },
+  {
+    "order": 2876,
+    "single_blocks": 6,
+    "double_blocks": 1,
+    "free_order": 160,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 256
+      },
+      {
+        "degree": [
+          2,
+          1,
+          1
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          3,
+          1,
+          0
+        ],
+        "weight": 47
+      }
+    ],
+    "diagonal": 1109760,
+    "largest_pair_coefficient": -248,
+    "pairs": 12720,
+    "bound": -2044800
+  },
+  {
+    "order": 2876,
+    "single_blocks": 5,
+    "double_blocks": 2,
+    "free_order": 161,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          0,
+          4,
+          0
+        ],
+        "weight": 512
+      },
+      {
+        "degree": [
+          1,
+          0,
+          1
+        ],
+        "weight": 2
+      },
+      {
+        "degree": [
+          2,
+          2,
+          0
+        ],
+        "weight": 30
+      },
+      {
+        "degree": [
+          2,
+          3,
+          1
+        ],
+        "weight": 2
+      },
+      {
+        "degree": [
+          3,
+          0,
+          1
+        ],
+        "weight": 2
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 335
+      },
+      {
+        "degree": [
+          5,
+          0,
+          1
+        ],
+        "weight": 22
+      }
+    ],
+    "diagonal": 6054888,
+    "largest_pair_coefficient": -1324,
+    "pairs": 12880,
+    "bound": -10998232
+  },
+  {
+    "order": 2876,
+    "single_blocks": 4,
+    "double_blocks": 3,
+    "free_order": 162,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          6,
+          0
+        ],
+        "weight": 1000
+      },
+      {
+        "degree": [
+          1,
+          0,
+          1
+        ],
+        "weight": 3
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          1,
+          4,
+          1
+        ],
+        "weight": 3
+      },
+      {
+        "degree": [
+          2,
+          2,
+          0
+        ],
+        "weight": 41
+      },
+      {
+        "degree": [
+          2,
+          4,
+          0
+        ],
+        "weight": 429
+      },
+      {
+        "degree": [
+          3,
+          0,
+          1
+        ],
+        "weight": 3
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 8
+      },
+      {
+        "degree": [
+          4,
+          0,
+          0
+        ],
+        "weight": 899
+      },
+      {
+        "degree": [
+          4,
+          1,
+          1
+        ],
+        "weight": 15
+      },
+      {
+        "degree": [
+          4,
+          2,
+          0
+        ],
+        "weight": 134
+      }
+    ],
+    "diagonal": 16879914,
+    "largest_pair_coefficient": -3902,
+    "pairs": 13041,
+    "bound": -34006068
+  },
+  {
+    "order": 2876,
+    "single_blocks": 1,
+    "double_blocks": 4,
+    "free_order": 281,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 11304
+      },
+      {
+        "degree": [
+          0,
+          4,
+          0
+        ],
+        "weight": 760916
+      },
+      {
+        "degree": [
+          0,
+          5,
+          1
+        ],
+        "weight": 29482
+      },
+      {
+        "degree": [
+          0,
+          6,
+          2
+        ],
+        "weight": 151
+      },
+      {
+        "degree": [
+          0,
+          8,
+          0
+        ],
+        "weight": 10000000
+      },
+      {
+        "degree": [
+          1,
+          2,
+          3
+        ],
+        "weight": 4
+      },
+      {
+        "degree": [
+          1,
+          4,
+          1
+        ],
+        "weight": 20090
+      },
+      {
+        "degree": [
+          1,
+          5,
+          0
+        ],
+        "weight": 1421477
+      },
+      {
+        "degree": [
+          1,
+          6,
+          1
+        ],
+        "weight": 34707
+      }
+    ],
+    "diagonal": 570153289184,
+    "largest_pair_coefficient": -34201320,
+    "pairs": 39340,
+    "bound": -775326639616
+  },
+  {
+    "order": 2876,
+    "single_blocks": 0,
+    "double_blocks": 5,
+    "free_order": 282,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          3,
+          3
+        ],
+        "weight": 2
+      },
+      {
+        "degree": [
+          0,
+          5,
+          1
+        ],
+        "weight": 20318
+      },
+      {
+        "degree": [
+          0,
+          6,
+          0
+        ],
+        "weight": 1305702
+      },
+      {
+        "degree": [
+          0,
+          7,
+          1
+        ],
+        "weight": 33556
+      },
+      {
+        "degree": [
+          0,
+          8,
+          2
+        ],
+        "weight": 203
+      },
+      {
+        "degree": [
+          0,
+          10,
+          0
+        ],
+        "weight": 10000000
+      }
+    ],
+    "diagonal": 1159882651254,
+    "largest_pair_coefficient": -45940622,
+    "pairs": 39621,
+    "bound": -660330733008
+  },
+  {
+    "order": 2876,
+    "single_blocks": 3,
+    "double_blocks": 4,
+    "free_order": 163,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 9
+      },
+      {
+        "degree": [
+          0,
+          8,
+          0
+        ],
+        "weight": 256
+      },
+      {
+        "degree": [
+          1,
+          5,
+          0
+        ],
+        "weight": 6
+      },
+      {
+        "degree": [
+          2,
+          6,
+          0
+        ],
+        "weight": 75
+      },
+      {
+        "degree": [
+          2,
+          7,
+          1
+        ],
+        "weight": 4
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 71
+      }
+    ],
+    "diagonal": 4472720,
+    "largest_pair_coefficient": -1216,
+    "pairs": 13203,
+    "bound": -11582128
+  },
+  {
+    "order": 2876,
+    "single_blocks": 2,
+    "double_blocks": 5,
+    "free_order": 164,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          10,
+          0
+        ],
+        "weight": 256
+      },
+      {
+        "degree": [
+          1,
+          7,
+          0
+        ],
+        "weight": 4
+      },
+      {
+        "degree": [
+          1,
+          8,
+          1
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          2,
+          8,
+          0
+        ],
+        "weight": 32
+      }
+    ],
+    "diagonal": 2856224,
+    "largest_pair_coefficient": -320,
+    "pairs": 13366,
+    "bound": -1420896
+  },
+  {
+    "order": 2876,
+    "single_blocks": 1,
+    "double_blocks": 6,
+    "free_order": 165,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          9,
+          1
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          0,
+          12,
+          0
+        ],
+        "weight": 256
+      },
+      {
+        "degree": [
+          1,
+          5,
+          0
+        ],
+        "weight": 25
+      },
+      {
+        "degree": [
+          1,
+          9,
+          0
+        ],
+        "weight": 82
+      },
+      {
+        "degree": [
+          1,
+          10,
+          1
+        ],
+        "weight": 2
+      }
+    ],
+    "diagonal": 15869040,
+    "largest_pair_coefficient": -1768,
+    "pairs": 13530,
+    "bound": -8052000
+  },
+  {
+    "order": 2876,
+    "single_blocks": 0,
+    "double_blocks": 7,
+    "free_order": 166,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 141
+      },
+      {
+        "degree": [
+          0,
+          6,
+          0
+        ],
+        "weight": 82
+      },
+      {
+        "degree": [
+          0,
+          10,
+          0
+        ],
+        "weight": 256
+      },
+      {
+        "degree": [
+          0,
+          11,
+          1
+        ],
+        "weight": 10
+      }
+    ],
+    "diagonal": 185849118,
+    "largest_pair_coefficient": -18466,
+    "pairs": 13695,
+    "bound": -67042752
+  },
+  {
+    "order": 3004,
+    "single_blocks": 1,
+    "double_blocks": 4,
+    "free_order": 281,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 655837761466
+      },
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 2668538475
+      },
+      {
+        "degree": [
+          0,
+          4,
+          2
+        ],
+        "weight": 17739755
+      },
+      {
+        "degree": [
+          0,
+          5,
+          5
+        ],
+        "weight": 128
+      },
+      {
+        "degree": [
+          0,
+          8,
+          0
+        ],
+        "weight": 139282944547
+      },
+      {
+        "degree": [
+          1,
+          1,
+          0
+        ],
+        "weight": 1000000000000
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 4669992772
+      },
+      {
+        "degree": [
+          1,
+          3,
+          2
+        ],
+        "weight": 16750242
+      },
+      {
+        "degree": [
+          1,
+          4,
+          3
+        ],
+        "weight": 232480
+      },
+      {
+        "degree": [
+          1,
+          5,
+          6
+        ],
+        "weight": 4
+      }
+    ],
+    "diagonal": 139559991497249203,
+    "largest_pair_coefficient": -6217029856186,
+    "pairs": 39340,
+    "bound": -105017963045108037
+  },
+  {
+    "order": 3004,
+    "single_blocks": 0,
+    "double_blocks": 5,
+    "free_order": 282,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 500000000000
+      },
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 2643029718
+      },
+      {
+        "degree": [
+          0,
+          4,
+          2
+        ],
+        "weight": 14546406
+      },
+      {
+        "degree": [
+          0,
+          5,
+          3
+        ],
+        "weight": 161975
+      },
+      {
+        "degree": [
+          0,
+          6,
+          4
+        ],
+        "weight": 3563
+      },
+      {
+        "degree": [
+          0,
+          7,
+          5
+        ],
+        "weight": 57
+      },
+      {
+        "degree": [
+          0,
+          10,
+          0
+        ],
+        "weight": 149194845403
+      }
+    ],
+    "diagonal": 190392141315250686,
+    "largest_pair_coefficient": -5226335508182,
+    "pairs": 39621,
+    "bound": -16680497854428336
+  },
+  {
+    "order": 3004,
+    "single_blocks": 4,
+    "double_blocks": 2,
+    "free_order": 348,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 5001719190017
+      },
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 62341271522
+      },
+      {
+        "degree": [
+          0,
+          4,
+          2
+        ],
+        "weight": 571749808
+      },
+      {
+        "degree": [
+          1,
+          1,
+          0
+        ],
+        "weight": 7836651340276
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 41858901419
+      },
+      {
+        "degree": [
+          1,
+          3,
+          2
+        ],
+        "weight": 121918963
+      },
+      {
+        "degree": [
+          1,
+          4,
+          1
+        ],
+        "weight": 21138223679
+      },
+      {
+        "degree": [
+          2,
+          0,
+          0
+        ],
+        "weight": 10000000000000
+      },
+      {
+        "degree": [
+          2,
+          1,
+          1
+        ],
+        "weight": 63622621294
+      },
+      {
+        "degree": [
+          2,
+          2,
+          2
+        ],
+        "weight": 209272468
+      },
+      {
+        "degree": [
+          2,
+          3,
+          1
+        ],
+        "weight": 11157825425
+      },
+      {
+        "degree": [
+          2,
+          4,
+          0
+        ],
+        "weight": 2840540410036
+      },
+      {
+        "degree": [
+          3,
+          0,
+          1
+        ],
+        "weight": 84648111900
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 402564718653
+      },
+      {
+        "degree": [
+          3,
+          3,
+          6
+        ],
+        "weight": 3
+      },
+      {
+        "degree": [
+          4,
+          2,
+          0
+        ],
+        "weight": 1569449692693
+      },
+      {
+        "degree": [
+          4,
+          2,
+          4
+        ],
+        "weight": 114376
+      },
+      {
+        "degree": [
+          4,
+          3,
+          5
+        ],
+        "weight": 3277
+      }
+    ],
+    "diagonal": 1089549196832149584,
+    "largest_pair_coefficient": -72414736877632,
+    "pairs": 60378,
+    "bound": -3282707786365515312
+  },
+  {
+    "order": 3004,
+    "single_blocks": 3,
+    "double_blocks": 3,
+    "free_order": 349,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 360100000008
+      },
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 628461243
+      },
+      {
+        "degree": [
+          0,
+          4,
+          0
+        ],
+        "weight": 50672915184
+      },
+      {
+        "degree": [
+          0,
+          5,
+          1
+        ],
+        "weight": 5675624487
+      },
+      {
+        "degree": [
+          1,
+          1,
+          0
+        ],
+        "weight": 1000000000000
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 6716293170
+      },
+      {
+        "degree": [
+          1,
+          3,
+          2
+        ],
+        "weight": 25274108
+      },
+      {
+        "degree": [
+          1,
+          4,
+          1
+        ],
+        "weight": 436830200
+      },
+      {
+        "degree": [
+          1,
+          4,
+          3
+        ],
+        "weight": 136671
+      },
+      {
+        "degree": [
+          2,
+          1,
+          1
+        ],
+        "weight": 2613699868
+      },
+      {
+        "degree": [
+          2,
+          2,
+          2
+        ],
+        "weight": 4589819
+      },
+      {
+        "degree": [
+          2,
+          3,
+          3
+        ],
+        "weight": 132325
+      },
+      {
+        "degree": [
+          2,
+          4,
+          6
+        ],
+        "weight": 1
+      },
+      {
+        "degree": [
+          2,
+          6,
+          0
+        ],
+        "weight": 340467511799
+      },
+      {
+        "degree": [
+          3,
+          0,
+          1
+        ],
+        "weight": 31390955596
+      },
+      {
+        "degree": [
+          3,
+          1,
+          2
+        ],
+        "weight": 51696669
+      },
+      {
+        "degree": [
+          3,
+          3,
+          0
+        ],
+        "weight": 315627850546
+      },
+      {
+        "degree": [
+          3,
+          4,
+          5
+        ],
+        "weight": 167
+      }
+    ],
+    "diagonal": 217458296812202736,
+    "largest_pair_coefficient": -6111753226156,
+    "pairs": 60726,
+    "bound": -153684029599346520
+  },
+  {
+    "order": 3004,
+    "single_blocks": 2,
+    "double_blocks": 4,
+    "free_order": 350,
+    "multipliers": [
+      {
+        "degree": [
+          0,
+          2,
+          0
+        ],
+        "weight": 7526352717955
+      },
+      {
+        "degree": [
+          0,
+          3,
+          1
+        ],
+        "weight": 52043589508
+      },
+      {
+        "degree": [
+          0,
+          5,
+          5
+        ],
+        "weight": 283
+      },
+      {
+        "degree": [
+          0,
+          6,
+          0
+        ],
+        "weight": 2120898415785
+      },
+      {
+        "degree": [
+          0,
+          6,
+          6
+        ],
+        "weight": 6
+      },
+      {
+        "degree": [
+          0,
+          7,
+          1
+        ],
+        "weight": 41150579279
+      },
+      {
+        "degree": [
+          1,
+          1,
+          0
+        ],
+        "weight": 10000000000000
+      },
+      {
+        "degree": [
+          1,
+          2,
+          1
+        ],
+        "weight": 59936100187
+      },
+      {
+        "degree": [
+          1,
+          3,
+          2
+        ],
+        "weight": 309780324
+      },
+      {
+        "degree": [
+          1,
+          4,
+          3
+        ],
+        "weight": 4163884
+      },
+      {
+        "degree": [
+          1,
+          5,
+          6
+        ],
+        "weight": 15
+      },
+      {
+        "degree": [
+          1,
+          7,
+          0
+        ],
+        "weight": 340211492228
+      },
+      {
+        "degree": [
+          2,
+          0,
+          0
+        ],
+        "weight": 2066373186697
+      },
+      {
+        "degree": [
+          2,
+          1,
+          1
+        ],
+        "weight": 201234477425
+      },
+      {
+        "degree": [
+          2,
+          2,
+          2
+        ],
+        "weight": 56457394
+      },
+      {
+        "degree": [
+          2,
+          4,
+          0
+        ],
+        "weight": 2643850814388
+      },
+      {
+        "degree": [
+          2,
+          5,
+          5
+        ],
+        "weight": 1125
+      },
+      {
+        "degree": [
+          2,
+          8,
+          0
+        ],
+        "weight": 5940081620511
+      }
+    ],
+    "diagonal": 6202121314016773600,
+    "largest_pair_coefficient": -116227941714636,
+    "pairs": 61075,
+    "bound": -896500226204620100
+  }
+]

@@ -1,0 +1,8771 @@
+[
+  {
+    "order": 5708,
+    "seed_order": 3660,
+    "p": 513,
+    "index": 2,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      154
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        3659
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        15,
+        16,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        513,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 3659,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 513,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 440,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 3659,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 513,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 440,
+        "mod512": true
+      }
+    },
+    "full_matrix": {
+      "order": 5708,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "e57d1314dc5433ca00e43de4b907b11f61aabb5fa25e403b4a6a745a5f0c9cbf",
+      "rows": {
+        "pairs_checked": 16287778,
+        "gcd": 512,
+        "max_abs_off_diagonal": 5120,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 16287778,
+        "gcd": 512,
+        "max_abs_off_diagonal": 5120,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "order": 6236,
+    "seed_order": 92,
+    "p": 1537,
+    "group": [
+      29,
+      53
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      4
+    ],
+    "masks": [
+      6743,
+      6543,
+      12716,
+      7366
+    ],
+    "overlap_mod128": 105,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/00/Hadamard_0092.png",
+        "matrix_sha256": "d8eae9d4fe5937400efd03b347960aa3e76e1107d66ec4a48ffc584ae1df72e5"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        9,
+        24
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      }
+    },
+    "full_matrix": {
+      "order": 6236,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "5da43495953738265f16996665e79b0d5a80ffc374ea1a11407d27c573c14f1a",
+      "rows": {
+        "pairs_checked": 19440730,
+        "gcd": 1536,
+        "max_abs_off_diagonal": 6144,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 19440730,
+        "gcd": 1536,
+        "max_abs_off_diagonal": 6144,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 8348,
+    "seed_order": 156,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/00/Hadamard_0156.png",
+        "matrix_sha256": "88e4f6fd09182dab165118a6c86e2712abfa9739e74ec0cb4a67776fae77e044"
+      }
+    },
+    "corner": {
+      "rows": [
+        10,
+        36,
+        102,
+        54,
+        75,
+        33,
+        1,
+        109
+      ],
+      "columns": [
+        84,
+        71,
+        101,
+        109,
+        1,
+        89,
+        87,
+        146
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 10684,
+    "seed_order": 4540,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        2269
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        0,
+        3
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 2269,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 2269,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 10844,
+    "seed_order": 4700,
+    "p": 1537,
+    "group": [
+      29,
+      53
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      4
+    ],
+    "masks": [
+      6743,
+      6543,
+      12716,
+      7366
+    ],
+    "overlap_mod128": 105,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/04/Hadamard_4700.png",
+        "matrix_sha256": "1f2d79fe9a0fcbab0fc3f73972f61368e08caa3e3961f4da6b9fcf29d7b268f2"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        15,
+        9,
+        1
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 11356,
+    "seed_order": 5212,
+    "p": 1537,
+    "group": [
+      29,
+      53
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      4
+    ],
+    "masks": [
+      6743,
+      6543,
+      12716,
+      7366
+    ],
+    "overlap_mod128": 105,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/05/Hadamard_5212.png",
+        "matrix_sha256": "36b16619460e427890544efcfa10d7db190efa07e9af07f0eb8cd53bd65b5d01"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        24,
+        1,
+        3,
+        4
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 424,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 11852,
+    "seed_order": 9804,
+    "p": 513,
+    "index": 2,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      154
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        9803
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        513,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 9803,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 513,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 440,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 9803,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 513,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 440,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 12668,
+    "seed_order": 380,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 33,
+    "seed": {
+      "paley_seed": [
+        "I",
+        379
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 379,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 379,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 12692,
+    "seed_order": 2452,
+    "p": 2561,
+    "group": [
+      13,
+      197
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 27,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/02/Hadamard_2452.png",
+        "matrix_sha256": "c2df88debfcd904e8d3994330cebcece8bfcebf83c97490848088207be57504a"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        17,
+        1,
+        9,
+        7
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -2559,
+        -2559
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 112,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 112,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      29,
+      53
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 13036,
+    "seed_order": 748,
+    "p": 1537,
+    "masks": [
+      58,
+      154,
+      154,
+      356,
+      356,
+      452,
+      510,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "II",
+        373
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        0,
+        106,
+        37,
+        186,
+        39,
+        162,
+        20,
+        26
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1535,
+        -1535
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 373,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 373,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      29,
+      53
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 14156,
+    "seed_order": 1868,
+    "p": 1537,
+    "masks": [
+      58,
+      58,
+      58,
+      452,
+      452,
+      452,
+      510,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        1867
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        241,
+        224,
+        166,
+        51,
+        27,
+        424,
+        387,
+        86
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1535,
+        -1535
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 1867,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 188,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 1867,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 188,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 14492,
+    "seed_order": 6300,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        6299
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        82,
+        54,
+        131,
+        597,
+        228,
+        157,
+        115,
+        49
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 6299,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 6299,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      29,
+      53
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 14572,
+    "seed_order": 2284,
+    "p": 1537,
+    "masks": [
+      58,
+      154,
+      154,
+      356,
+      356,
+      452,
+      510,
+      510
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/02/Hadamard_2284.png",
+        "matrix_sha256": "7f54a197b4a4c76ad5b3e91a344cec9e812da8c4e90d379c9b999ebb4de126e2"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        15,
+        8,
+        323,
+        6,
+        250,
+        200,
+        85,
+        84
+      ],
+      "column_signs": [
+        1,
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1535,
+        -1535
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 16252,
+    "seed_order": 3964,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 33,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/03/Hadamard_3964.png",
+        "matrix_sha256": "d3a5f6d11dd401dde81c37c8ba54b30137f4ac00e7090faf00885aaaa6a52361"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        1,
+        2,
+        0,
+        5
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 16876,
+    "seed_order": 492,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        491
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 491,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 491,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      29,
+      53
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 17132,
+    "seed_order": 4844,
+    "p": 1537,
+    "masks": [
+      58,
+      154,
+      154,
+      356,
+      356,
+      452,
+      510,
+      510
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/04/Hadamard_4844.png",
+        "matrix_sha256": "a4e78dc5290b486841fd0818641144e0b0ea4ed5b79af7d84e98a95785b7167b"
+      }
+    },
+    "corner": {
+      "rows": [
+        3790,
+        3846,
+        2399,
+        522,
+        4023,
+        2210,
+        2175,
+        2038
+      ],
+      "columns": [
+        27,
+        97,
+        24,
+        180,
+        93,
+        15,
+        75,
+        17
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1535,
+        -1535
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 1537,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 284,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 17564,
+    "seed_order": 9372,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        9371
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        314,
+        264,
+        93,
+        294,
+        102,
+        57,
+        48,
+        49
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 9371,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 9371,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 18076,
+    "seed_order": 9884,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        9883
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        534,
+        228,
+        77,
+        83,
+        239,
+        397,
+        32,
+        101
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 9883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 9883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 18412,
+    "seed_order": 2028,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        2027
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        15,
+        7,
+        10,
+        21
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 2027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 2027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 18812,
+    "seed_order": 6524,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 33,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/06/Hadamard_6524.png",
+        "matrix_sha256": "110c392a4d9fccc1bcd317f6d9f065b3230001caf5b5ac31617060ab453e2064"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        4,
+        5,
+        934,
+        938
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 136,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 18892,
+    "seed_order": 6604,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "overlap_mod128": 13,
+    "seed": {
+      "paley_seed": [
+        "II",
+        3301
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        19,
+        21,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 3301,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 3301,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 19372,
+    "seed_order": 940,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/00/Hadamard_0940.png",
+        "matrix_sha256": "4c97b69727fe28bc5b8b05c83674339b1f34622dcb29726985700afadc2448b9"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        1,
+        9,
+        3
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 20396,
+    "seed_order": 1964,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/01/Hadamard_1964.png",
+        "matrix_sha256": "1e6362b1a4060045002309708a859f6bf420561285971c5b4912fb9d5f1d6d86"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        12,
+        17,
+        5
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "order": 20428,
+    "seed_order": 8140,
+    "seed": {
+      "group_gs": "data/sources/yum/classical_gs/8140.json",
+      "sha256": "f4f0438ad69c19acdb563c0184193f5e851b8e722cf732db3257fe83293f454d"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        16,
+        5,
+        10,
+        2
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 2034,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 2034,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      13,
+      197
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 20764,
+    "seed_order": 284,
+    "p": 2561,
+    "masks": [
+      0,
+      0,
+      0,
+      58,
+      58,
+      452,
+      452,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        283
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        96,
+        57,
+        35,
+        59,
+        26,
+        40,
+        32,
+        82
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        2561,
+        2561,
+        2561,
+        1,
+        1,
+        1,
+        1,
+        -2559
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 283,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 236,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 283,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 236,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 20924,
+    "seed_order": 14780,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        14779
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 14779,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 14779,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 21932,
+    "seed_order": 3500,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "I",
+        3499
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 3499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 3499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 22452,
+    "seed_order": 4020,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 19,
+    "seed": {
+      "paley_seed": [
+        "I",
+        4019
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 4019,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 4019,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 22460,
+    "seed_order": 4028,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      154
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        4027
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        16,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 4027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 4027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 22972,
+    "seed_order": 4540,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      154
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        2269
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        15,
+        16,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 2269,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 2269,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      13,
+      197
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 23468,
+    "seed_order": 2988,
+    "p": 2561,
+    "masks": [
+      0,
+      0,
+      0,
+      58,
+      154,
+      356,
+      452,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "II",
+        1493
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        0,
+        39,
+        16,
+        33,
+        134,
+        160,
+        360,
+        20
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        2561,
+        2561,
+        2561,
+        1,
+        1,
+        1,
+        1,
+        -2559
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 1493,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 1493,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      13,
+      197
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 23844,
+    "seed_order": 3364,
+    "p": 2561,
+    "masks": [
+      0,
+      58,
+      58,
+      452,
+      452,
+      510,
+      510,
+      510
+    ],
+    "seed": {
+      "paley_extension": 1681
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        0,
+        159,
+        531,
+        188,
+        211,
+        495,
+        115,
+        98
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        2561,
+        1,
+        1,
+        1,
+        1,
+        -2559,
+        -2559,
+        -2559
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 1681,
+        "seed_field_polynomial": [
+          3,
+          0,
+          1
+        ],
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 228,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 1681,
+        "seed_field_polynomial": [
+          3,
+          0,
+          1
+        ],
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 228,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 25532,
+    "seed_order": 19388,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        19387
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 19387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 19387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 27596,
+    "seed_order": 15308,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "overlap_mod128": 13,
+    "seed": {
+      "paley_seed": [
+        "I",
+        15307
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 15307,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 15307,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 27628,
+    "seed_order": 11244,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        11243
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        28,
+        7,
+        10,
+        14
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 11243,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 11243,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      13,
+      197
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 27932,
+    "seed_order": 7452,
+    "p": 2561,
+    "masks": [
+      0,
+      0,
+      0,
+      58,
+      58,
+      452,
+      452,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        7451
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        107,
+        69,
+        252,
+        14,
+        731,
+        464,
+        19,
+        20
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        2561,
+        2561,
+        2561,
+        1,
+        1,
+        1,
+        1,
+        -2559
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 7451,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 236,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 7451,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 236,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 28076,
+    "seed_order": 9644,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "I",
+        9643
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 9643,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 9643,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      13,
+      197
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 28452,
+    "seed_order": 7972,
+    "p": 2561,
+    "masks": [
+      0,
+      58,
+      58,
+      452,
+      452,
+      510,
+      510,
+      510
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/07/Hadamard_7972.png",
+        "matrix_sha256": "9e5e971682c78cd98a397601d197e1875f21cf2d3c1884ff3139ae0d3d0854a5"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        131,
+        84,
+        227,
+        97,
+        155,
+        81,
+        337,
+        74
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        2561,
+        1,
+        1,
+        1,
+        1,
+        -2559,
+        -2559,
+        -2559
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 228,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 2561,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 228,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      510
+    ],
+    "order": 28532,
+    "seed_order": 16244,
+    "seed": {
+      "group_gs": "data/sources/gsi/16244.json",
+      "sha256": "756f48543e766ed4551ae68068ec916178e2761a8e69855c7e0aec5f80ff5ebf"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        11,
+        10,
+        4
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 4060,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 4060,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 28596,
+    "seed_order": 10164,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 19,
+    "seed": {
+      "paley_seed": [
+        "I",
+        10163
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 10163,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 10163,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 29996,
+    "seed_order": 17708,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      58,
+      510
+    ],
+    "overlap_mod128": 53,
+    "seed": {
+      "paley_seed": [
+        "I",
+        17707
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 17707,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 17707,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 30364,
+    "seed_order": 22172,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        22171
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        526,
+        110,
+        213,
+        16,
+        430,
+        415,
+        193,
+        35
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 22171,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 22171,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 31676,
+    "seed_order": 19388,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        19387
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        16,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        3073,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 19387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 19387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 32684,
+    "seed_order": 14252,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "I",
+        14251
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 14251,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 14251,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 33052,
+    "seed_order": 4380,
+    "p": 7169,
+    "group": [
+      67,
+      107
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      154
+    ],
+    "overlap_mod128": 57,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/04/Hadamard_4380.png",
+        "matrix_sha256": "ba3a97163e4d378affd97d5dcef3ffb936e42c69408120d401377c418c162015"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        4,
+        1,
+        0,
+        1101
+      ],
+      "column_signs": [
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        7169,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 7169,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 232,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 7169,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 232,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      510
+    ],
+    "order": 33652,
+    "seed_order": 9076,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/09/Hadamard_9076.png",
+        "matrix_sha256": "9938b485e18db0e0fa49cef826bfcf9d25926eda755a6b0ecabb32dee02bc670"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        18,
+        1,
+        11,
+        29
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 33724,
+    "seed_order": 27580,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        13789
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        0,
+        3
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 33772,
+    "seed_order": 17388,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        17387
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 17387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 17387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 33788,
+    "seed_order": 1020,
+    "p": 4097,
+    "masks": [
+      510,
+      510,
+      510,
+      510,
+      510,
+      510,
+      58,
+      452
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        1019
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        466,
+        54,
+        235,
+        38,
+        45,
+        35,
+        218,
+        197
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 1019,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 12,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 1019,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 12,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 35276,
+    "seed_order": 2508,
+    "p": 4097,
+    "masks": [
+      0,
+      0,
+      0,
+      510,
+      58,
+      58,
+      452,
+      452
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/02/Hadamard_2508.png",
+        "matrix_sha256": "d9d02e6873ada54407cf5d78e05e38a38bd8204b38a7b34a0045999f7f2805ba"
+      }
+    },
+    "corner": {
+      "rows": [
+        1647,
+        233,
+        2348,
+        1573,
+        689,
+        2486,
+        1709,
+        773
+      ],
+      "columns": [
+        339,
+        86,
+        14,
+        164,
+        68,
+        32,
+        314,
+        523
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4097,
+        4097,
+        4097,
+        -4095,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 60,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 60,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "order": 36812,
+    "seed_order": 12236,
+    "seed": {
+      "group_gs": "data/sources/yum/classical_gs/12236.json",
+      "sha256": "2857e418041d2511fed6b57ddce5845721040621dfa642ba731df8e2bcd34810"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        21,
+        2,
+        7
+      ],
+      "column_signs": [
+        1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 3058,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 3058,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 37148,
+    "seed_order": 8476,
+    "p": 7169,
+    "group": [
+      67,
+      107
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      154
+    ],
+    "overlap_mod128": 57,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/08/Hadamard_8476.png",
+        "matrix_sha256": "d85e4117add8b504e114014e1d4601d0c850697b8dec0e1bdfc482798f386f2f"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        10,
+        0,
+        8,
+        5
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        7169,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 7169,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 232,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 7169,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 232,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 37292,
+    "seed_order": 18860,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "I",
+        18859
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 18859,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 18859,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      58,
+      510
+    ],
+    "order": 38188,
+    "seed_order": 1324,
+    "seed": {
+      "paley_seed": [
+        "II",
+        661
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 3,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 661,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 661,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 38356,
+    "seed_order": 5588,
+    "p": 4097,
+    "masks": [
+      0,
+      510,
+      510,
+      510,
+      58,
+      58,
+      452,
+      452
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/05/Hadamard_5588.png",
+        "matrix_sha256": "03cddb3467bcd128b7e427ce51bd152e6d7aeb6d0592cde98c1fb6710ef32043"
+      }
+    },
+    "corner": {
+      "rows": [
+        2717,
+        1913,
+        4984,
+        1105,
+        2292,
+        4112,
+        4250,
+        2611
+      ],
+      "columns": [
+        5,
+        43,
+        221,
+        278,
+        65,
+        234,
+        26,
+        14
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4097,
+        -4095,
+        -4095,
+        -4095,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 52,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 52,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "order": 38828,
+    "seed_order": 1964,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/01/Hadamard_1964.png",
+        "matrix_sha256": "1e6362b1a4060045002309708a859f6bf420561285971c5b4912fb9d5f1d6d86"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        12,
+        17,
+        5
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 39356,
+    "seed_order": 33212,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        33211
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 33211,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 33211,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "order": 39404,
+    "seed_order": 6636,
+    "seed": {
+      "group_gs": "data/sources/yum/classical_gs/6636.json",
+      "sha256": "0987887891455bb427bab9b3a2741f0e6e4cf6630cb058b7331507b6dc4142f6"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        2,
+        9,
+        10,
+        7
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1658,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1658,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 39868,
+    "seed_order": 27580,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        13789
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        3073,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "order": 40364,
+    "seed_order": 3500,
+    "seed": {
+      "paley_seed": [
+        "I",
+        3499
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 3499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 3499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 40444,
+    "seed_order": 7676,
+    "p": 4097,
+    "masks": [
+      510,
+      510,
+      510,
+      510,
+      510,
+      510,
+      58,
+      452
+    ],
+    "seed": {
+      "group_gs": "data/sources/yum/classical_gs/7676.json",
+      "sha256": "1c329583352a8e5c0f64efd946d629486764a8a146da2b23676287d7a7fffe43"
+    },
+    "corner": {
+      "rows": [
+        5697,
+        2990,
+        7278,
+        1163,
+        6823,
+        1600,
+        3405,
+        2667
+      ],
+      "columns": [
+        120,
+        307,
+        170,
+        60,
+        199,
+        84,
+        19,
+        314
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        -4095,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1918,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 12,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1918,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 12,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 40892,
+    "seed_order": 34748,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        34747
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 34747,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 34747,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 41404,
+    "seed_order": 29116,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        14557
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        3073,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 14557,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 14557,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 41428,
+    "seed_order": 8660,
+    "p": 4097,
+    "masks": [
+      0,
+      510,
+      510,
+      510,
+      58,
+      58,
+      452,
+      452
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/08/Hadamard_8660.png",
+        "matrix_sha256": "f2ddbc0cd3a40875aaee5baa278a9c529b2d303e24ebdd44bf091b017f56ff91"
+      }
+    },
+    "corner": {
+      "rows": [
+        6304,
+        5464,
+        2548,
+        6392,
+        511,
+        7885,
+        2026,
+        6894
+      ],
+      "columns": [
+        99,
+        103,
+        13,
+        136,
+        123,
+        184,
+        172,
+        49
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4097,
+        -4095,
+        -4095,
+        -4095,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 52,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 52,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      17,
+      241
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 41900,
+    "seed_order": 9132,
+    "p": 4097,
+    "masks": [
+      0,
+      0,
+      58,
+      58,
+      58,
+      452,
+      452,
+      452
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/09/Hadamard_9132.png",
+        "matrix_sha256": "d12762809bce9cf4e1674c921f10c2f8bf08e42959ff4444157e1dae7587ec63"
+      }
+    },
+    "corner": {
+      "rows": [
+        5254,
+        6277,
+        2888,
+        3658,
+        4368,
+        950,
+        294,
+        8228
+      ],
+      "columns": [
+        6,
+        835,
+        869,
+        802,
+        1051,
+        67,
+        81,
+        190
+      ],
+      "column_signs": [
+        1,
+        1,
+        -1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4097,
+        4097,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 42428,
+    "seed_order": 30140,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        30139
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        3073,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 30139,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 30139,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 42652,
+    "seed_order": 1692,
+    "p": 5121,
+    "group": [
+      3,
+      3,
+      569
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      154,
+      154,
+      356,
+      356,
+      452
+    ],
+    "overlap_residue": 89,
+    "field_orders": [
+      9,
+      569
+    ],
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/01/Hadamard_1692.png",
+        "matrix_sha256": "eda9a595fed9ca1c910fecabef413cf4bd6054217f9a4a169260aa5d05e5ecb3"
+      }
+    },
+    "corner": {
+      "rows": [
+        1235,
+        147,
+        285,
+        473,
+        763,
+        1443,
+        3,
+        907
+      ],
+      "columns": [
+        0,
+        154,
+        93,
+        136,
+        183,
+        92,
+        56,
+        85
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        1,
+        -1,
+        1,
+        -1,
+        1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        5121,
+        5121,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 5121,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 5121,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 42932,
+    "seed_order": 24500,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      510
+    ],
+    "overlap_mod128": 19,
+    "seed": {
+      "paley_seed": [
+        "I",
+        24499
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 24499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 24499,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "order": 43436,
+    "seed_order": 6572,
+    "seed": {
+      "paley_seed": [
+        "I",
+        6571
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 6571,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 6571,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": 2,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "order": 43676,
+    "seed_order": 35484,
+    "p": 1025,
+    "masks": [
+      0,
+      0,
+      154,
+      154,
+      154,
+      356,
+      356,
+      356
+    ],
+    "seed": {
+      "group_gs": "data/sources/gsi/35484.json",
+      "sha256": "106b266bb9ad92e09cad766194b3ec83de6e84861b6bdb96f262606f0b9fa013"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        92,
+        64,
+        150,
+        44,
+        152,
+        383,
+        131,
+        130
+      ],
+      "column_signs": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        1,
+        -1,
+        1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1025,
+        1025,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 8870,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 8870,
+        "shift_count": 1025,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 43948,
+    "seed_order": 25516,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "II",
+        12757
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        10,
+        18
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 12757,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 12757,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      58,
+      58,
+      510
+    ],
+    "order": 44332,
+    "seed_order": 7468,
+    "seed": {
+      "paley_seed": [
+        "II",
+        3733
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 3,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 3733,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 3733,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 216,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 44476,
+    "seed_order": 2492,
+    "p": 20993,
+    "group": [
+      7,
+      2999
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "matrix_seed": {
+        "kind": "math74",
+        "source": "https://www.math74.com/Hadamard/02/Hadamard_2492.png",
+        "matrix_sha256": "32dd8386cce587d9bdae40519cd61cfc05bd1282d35d131e6a98682c212ead4e"
+      }
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -20991
+      ],
+      "rows": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 20993,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_exact_gcd": 0,
+        "seed_gram_exact": true,
+        "shift_count": 20993,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 11009,
+    "group": [
+      101,
+      109
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      154,
+      356,
+      510,
+      510
+    ],
+    "order": 44756,
+    "seed_order": 724,
+    "seed": {
+      "paley_extension": 361
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        27,
+        29,
+        19
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -11007,
+        -11007
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 361,
+        "seed_field_polynomial": [
+          1,
+          0,
+          1
+        ],
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 11009,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 304,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 361,
+        "seed_field_polynomial": [
+          1,
+          0,
+          1
+        ],
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 11009,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 304,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 46012,
+    "seed_order": 27580,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      154
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "II",
+        13789
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 13789,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 48044,
+    "seed_order": 29612,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "overlap_mod128": 21,
+    "seed": {
+      "paley_seed": [
+        "I",
+        29611
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 29611,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 29611,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 50036,
+    "seed_order": 37748,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      58,
+      510
+    ],
+    "overlap_mod128": 35,
+    "seed": {
+      "paley_seed": [
+        "I",
+        37747
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        3073,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 37747,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 37747,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 144,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 50108,
+    "seed_order": 43964,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        43963
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1
+      ],
+      "columns": [
+        1,
+        0
+      ],
+      "column_signs": [
+        1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 43963,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 43963,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 2,
+        "off_diagonal_block_count": 1,
+        "patch_nonzero_shift_mod512": 70,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 50668,
+    "seed_order": 34284,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        34283
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        10,
+        16
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 34283,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 34283,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 50844,
+    "seed_order": 9884,
+    "p": 5121,
+    "group": [
+      3,
+      3,
+      569
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      0,
+      58,
+      154,
+      154,
+      356,
+      356,
+      452
+    ],
+    "overlap_residue": 89,
+    "field_orders": [
+      9,
+      569
+    ],
+    "seed": {
+      "paley_seed": [
+        "I",
+        9883
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        534,
+        228,
+        77,
+        83,
+        239,
+        397,
+        32,
+        101
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        5121,
+        5121,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 9883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 5121,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 9883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 5121,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 364,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "index": null,
+    "group": [
+      5,
+      1229
+    ],
+    "coset_indices": [
+      2,
+      2
+    ],
+    "order": 51628,
+    "seed_order": 2476,
+    "p": 6145,
+    "masks": [
+      0,
+      0,
+      0,
+      58,
+      154,
+      356,
+      452,
+      510
+    ],
+    "seed": {
+      "paley_seed": [
+        "II",
+        1237
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "columns": [
+        0,
+        54,
+        10,
+        258,
+        12,
+        46,
+        466,
+        69
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        6145,
+        6145,
+        6145,
+        1,
+        1,
+        1,
+        1,
+        -6143
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 1237,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 6145,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 1237,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 6145,
+        "diagonal_block_count": 8,
+        "off_diagonal_block_count": 28,
+        "octonion_coefficient_identity_exact": true,
+        "patch_nonzero_shift_mod512": 92,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 51644,
+    "seed_order": 33212,
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      154
+    ],
+    "overlap_mod128": 17,
+    "seed": {
+      "paley_seed": [
+        "I",
+        33211
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        1
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 33211,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 33211,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 72,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 52172,
+    "seed_order": 39884,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "overlap_mod128": 13,
+    "seed": {
+      "paley_seed": [
+        "I",
+        39883
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 39883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 39883,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "order": 52652,
+    "seed_order": 15788,
+    "seed": {
+      "paley_seed": [
+        "I",
+        15787
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 15787,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 15787,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      510,
+      510
+    ],
+    "order": 53164,
+    "seed_order": 16300,
+    "seed": {
+      "group_gs": "data/sources/gsi/16300.json",
+      "sha256": "446837343db1d9338869a53d364b168d3a01750c8f1a2fa3f93b2dc97374194c"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        24,
+        3,
+        2,
+        5
+      ],
+      "column_signs": [
+        1,
+        -1,
+        1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        -4607,
+        -4607
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 4074,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 4074,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 88,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "order": 54764,
+    "seed_order": 5612,
+    "seed": {
+      "group_gs": "data/sources/yum/classical_gs/5612.json",
+      "sha256": "6da660aeaa5d1994dc85ffaf7be2b383da789263e0dd6bb519ee47accbe81b11"
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        1,
+        6,
+        7,
+        4
+      ],
+      "column_signs": [
+        -1,
+        1,
+        1,
+        -1
+      ]
+    },
+    "repetitions": 3,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1402,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_gram_exact": true,
+        "seed_gs_shifts": 1402,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 55276,
+    "seed_order": 38892,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        38891
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        15,
+        16,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 38891,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 38891,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 58316,
+    "seed_order": 46028,
+    "p": 3073,
+    "group": [
+      7,
+      439
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      154,
+      154,
+      510
+    ],
+    "overlap_mod128": 13,
+    "seed": {
+      "paley_seed": [
+        "I",
+        46027
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        17,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        1,
+        -3071
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 46027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 46027,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 56,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 59372,
+    "seed_order": 42988,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        21493
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        10,
+        18
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 21493,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 21493,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 60908,
+    "seed_order": 1516,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        757
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 757,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 757,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 65236,
+    "seed_order": 21204,
+    "p": 11009,
+    "group": [
+      101,
+      109
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      154,
+      356,
+      510,
+      510
+    ],
+    "overlap_mod128": 75,
+    "seed": {
+      "paley_seed": [
+        "II",
+        10601
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        9,
+        18
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -11007,
+        -11007
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 10601,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 11009,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 304,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 10601,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 11009,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 304,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 68588,
+    "seed_order": 9196,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        4597
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        10,
+        14
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 4597,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 4597,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 71660,
+    "seed_order": 12268,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        6133
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 6133,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 6133,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "p": 4609,
+    "group": [
+      11,
+      419
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      510
+    ],
+    "order": 72116,
+    "seed_order": 35252,
+    "seed": {
+      "paley_seed": [
+        "I",
+        35251
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        7,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "repetitions": 2,
+    "shifts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        4609,
+        1,
+        1,
+        -4607
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 35251,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 35251,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4609,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 80,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 72172,
+    "seed_order": 55788,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        55787
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        10,
+        18
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 55787,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 55787,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 73708,
+    "seed_order": 57324,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        28661
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 28661,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 28661,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 75244,
+    "seed_order": 58860,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        29429
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 29429,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 29429,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 79852,
+    "seed_order": 63468,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        63467
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 63467,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 63467,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 80876,
+    "seed_order": 12268,
+    "p": 17153,
+    "group": [
+      17,
+      1009
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        6133
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -17151,
+        -17151
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 6133,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 6133,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 82924,
+    "seed_order": 23532,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        23531
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 23531,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 23531,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 85996,
+    "seed_order": 17388,
+    "p": 17153,
+    "group": [
+      17,
+      1009
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        17387
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        7,
+        8,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -17151,
+        -17151
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 17387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 17387,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 90092,
+    "seed_order": 30700,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        15349
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        8,
+        10,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 15349,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 15349,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 90604,
+    "seed_order": 74220,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        74219
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        6,
+        15,
+        16,
+        9
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 74219,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 74219,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 92652,
+    "seed_order": 24044,
+    "p": 17153,
+    "group": [
+      17,
+      1009
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "I",
+        24043
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        12,
+        4,
+        5,
+        6
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -17151,
+        -17151
+      ],
+      "rows": {
+        "seed_paley_type": "I",
+        "seed_field": 24043,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "I",
+        "seed_field": 24043,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 93164,
+    "seed_order": 24556,
+    "p": 17153,
+    "group": [
+      17,
+      1009
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        12277
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        10,
+        16
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -17151,
+        -17151
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 12277,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 12277,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 17153,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 94700,
+    "seed_order": 78316,
+    "p": 4097,
+    "group": [
+      17,
+      241
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      452,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        39157
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        7,
+        10,
+        18
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        1,
+        -4095,
+        -4095
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 39157,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 39157,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 4097,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  },
+  {
+    "order": 95212,
+    "seed_order": 35820,
+    "p": 14849,
+    "group": [
+      31,
+      479
+    ],
+    "index": null,
+    "coset_indices": [
+      2,
+      2
+    ],
+    "masks": [
+      58,
+      510,
+      510,
+      510
+    ],
+    "overlap_mod128": 5,
+    "seed": {
+      "paley_seed": [
+        "II",
+        17909
+      ]
+    },
+    "corner": {
+      "rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "columns": [
+        0,
+        4,
+        5,
+        11
+      ],
+      "column_signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "structured_gram": {
+      "modulus": 512,
+      "word_sums": [
+        1,
+        -14847,
+        -14847,
+        -14847
+      ],
+      "rows": {
+        "seed_paley_type": "II",
+        "seed_field": 17909,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      },
+      "columns": {
+        "seed_paley_type": "II",
+        "seed_field": 17909,
+        "seed_character_correlation": -1,
+        "seed_gram_exact": true,
+        "shift_count": 14849,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 24,
+        "mod512": true
+      }
+    }
+  }
+]

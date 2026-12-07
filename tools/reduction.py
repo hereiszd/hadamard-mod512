@@ -343,7 +343,8 @@ def classify(order, catalog, exact_proof, progressions, progression_file, modula
     classical, published, recipes, local = catalog
     if order in local:
         item = local[order]
-        fields = ("status", "source", "construction", "rows_gcd", "columns_gcd", "matrix_sha256")
+        fields = ("status", "source", "construction", "prime_power_q", "proof_seed_order",
+                  "rows_gcd", "columns_gcd", "matrix_sha256")
         return {key: item[key] for key in fields if key in item}
     proof = exact_proof(order)
     if proof is not None:
@@ -533,9 +534,64 @@ def modular_sequence_proofs(templates, amicable_templates, t_inputs, prime_coset
     return proof
 
 
+def progression_covers(path, method):
+    if not path.exists():
+        return {}
+    covers = {}
+    for case in json.loads(path.read_bytes()):
+        a, period, certificate = case["residue"], case["period"], case["certificate"]
+        threshold = certificate["T"]
+        covers[a] = {"method": method, "T": threshold, "base_count": (threshold-a)//MODULUS,
+                     "largest_base": threshold-MODULUS, "period": period, "phase_seeds": certificate["phase_seeds"],
+                     "replay": path.as_posix()}
+    return covers
+
+
 def write_ledger(output, controls):
     timed_reports = timed_search_results(output, controls)
     product_templates, amicable_templates = verified_product_templates(output)
+    conference_patches = output / "conference_patches.json"
+    if conference_patches.exists():
+        for case in json.loads(conference_patches.read_bytes()):
+            order = case["order"]
+            gram = case["structured_gram"]
+            if gram["modulus"] != MODULUS or not all(gram[side]["mod512"] for side in ("rows", "columns")):
+                raise ValueError(f"invalid replicated conference Gram for order {order}")
+            proof = {"status": "proved_mod512_two_sided", "source": conference_patches.as_posix(),
+                     "construction": "replicated Paley conference", "prime_power_q": case["q"],
+                     "proof_seed_order": 2 * (case["q"] + 1)}
+            if full := case.get("full_matrix"):
+                if full["order"] != order or not all(full[side]["mod512"] for side in ("rows", "columns")):
+                    raise ValueError(f"invalid full replicated conference Gram for order {order}")
+                proof.update(status="verified_mod512_two_sided", rows_gcd=full["rows"]["gcd"],
+                             columns_gcd=full["columns"]["gcd"], matrix_sha256=full["sha256_packed_rows"])
+            controls.setdefault(order, proof)
+    for filename in ("direct_inflation_witnesses.json", "realified_inflation_witnesses.json"):
+        direct_inflations = output / filename
+        if not direct_inflations.exists():
+            continue
+        for case in json.loads(direct_inflations.read_bytes()):
+            order, gram = case["order"], case["structured_gram"]
+            if gram["modulus"] != MODULUS or not all(gram[k]["mod512"] for k in ("rows", "columns")):
+                raise ValueError(f"invalid direct inflation Gram for order {order}")
+            if case.get("impulse_pair"):
+                construction = "Goethals–Seidel patch with paired signed impulses"
+            elif "patch" in case:
+                construction = "realified conference patch on a Hadamard seed"
+            elif len(case["masks"]) == 8:
+                construction = "direct octonion inflation"
+            else:
+                construction = "factored Goethals–Seidel inflation" if "coset_indices" in case else "Goethals–Seidel inflation"
+            proof = {"status": "proved_mod512_two_sided", "source": direct_inflations.as_posix(),
+                     "construction": construction, "proof_seed_order": case["seed_order"]}
+            if full := case.get("full_matrix"):
+                if full["order"] != order or not all(full[k]["mod512"] for k in ("rows", "columns")):
+                    raise ValueError(f"invalid full direct inflation Gram for order {order}")
+                proof.update(status="verified_mod512_two_sided", rows_gcd=full["rows"]["gcd"],
+                             columns_gcd=full["columns"]["gcd"], matrix_sha256=full["sha256_packed_rows"])
+            controls.setdefault(order, proof)
+    conference_covers = progression_covers(output / "conference_progressions.json", "conference_progression_cover")
+    direct_covers = progression_covers(output / "direct_inflation_progressions.json", "direct_inflation_cover")
     evidence = base_catalog(controls)
     imported, coupling_count = verified_yum_candidates()
     skew_report = output / "skew_couplings.json"
@@ -661,7 +717,16 @@ def write_ledger(output, controls):
     exact_proof = ordinary_proofs(controls,skew_sources,conference_sources,
                                  dict(sorted(t_inputs.items())),williamson_inputs,miyamoto_blocks)
     prime_cosets = verified_prime_cosets(output)
-    modular_product = modular_sequence_proofs(product_templates,amicable_templates,t_inputs,prime_cosets)
+    sequence_product = modular_sequence_proofs(product_templates,amicable_templates,t_inputs,prime_cosets)
+
+    def modular_product(n):
+        for group, name in ((conference_covers, "reusable Paley conference corners"),
+                            (direct_covers, "reusable Goethals–Seidel corners")):
+            cover = group.get(n % MODULUS)
+            if cover and n >= cover["phase_seeds"][str(n % cover["period"])]:
+                return {"source": cover["replay"], "construction": name}
+        return sequence_product(n)
+
     missing = {"unresolved", "witness_mod256"}
     replay_needed = {"reported_exact", "catalog_exact", "reported_mod512_row", "reported_mod512_two_sided"}
     for a in RESIDUES:
@@ -680,7 +745,10 @@ def write_ledger(output, controls):
         cover = marked_cover(a, progressions[a], progression_file)
         if cover is not None and cover["T"] < ordered[0]["T"]:
             ordered.insert(0,cover)
-            marked_cover_count += 1
+        for group in (conference_covers, direct_covers):
+            cover = group.get(a)
+            if cover is not None and cover["T"] < ordered[0]["T"]:
+                ordered.insert(0,cover)
         ordered = ordered[:5]
         # Each candidate needs a prefix of the same progression. A longer
         # prefix cannot have fewer missing bases.
@@ -691,6 +759,8 @@ def write_ledger(output, controls):
             item["without_mod512_witness"] = sum(counts[key] for key in missing)
             item["pending_independent_replay"] = sum(counts[key] for key in replay_needed)
         selected = ordered[0]
+        if selected["method"] == "marked_progression_cover":
+            marked_cover_count += 1
         class_bases = [{"order": n, "residue": a,
                         **classify(n,evidence,exact_proof,progressions,progression_file,modular_product)}
                        for n in base_orders(a, selected)]
@@ -717,6 +787,12 @@ def write_ledger(output, controls):
         "residues_shortened_by_weight_three_mark": weight_three_count,
         "verified_marked_progressions": sum(map(len, progressions.values())),
         "residues_shortened_by_complete_marked_progressions": marked_cover_count,
+        "residues_shortened_by_conference_progressions": sum(
+            row.get("selected", {}).get("method") == "conference_progression_cover" for row in rows
+        ),
+        "residues_shortened_by_direct_progressions": sum(
+            row.get("selected", {}).get("method") == "direct_inflation_cover" for row in rows
+        ),
         "candidate_domain": "published or replayed couplings, admissible Paley prime powers, and weight-three marked enlargements shorter than the first splice",
         "upstream_mod512_two_sided": sum(
             item["rows_gcd"] % 512 == item["columns_gcd"] % 512 == 0

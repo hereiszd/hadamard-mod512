@@ -1,0 +1,155 @@
+[
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 30,
+    "modulus": 512,
+    "support_profile": [
+      0,
+      1,
+      13,
+      21
+    ],
+    "active_levels": [
+      21,
+      13
+    ],
+    "fixed_levels": [
+      0,
+      1
+    ],
+    "constant_correlation": 1536,
+    "shift_classes": 15,
+    "expected_necklaces": [
+      476913,
+      3991995
+    ],
+    "necklaces_checked": [
+      476913,
+      3991995
+    ],
+    "signature_comparisons": 59879925,
+    "status": "EXCLUDED",
+    "anchor_mask": 2,
+    "required_overlap_by_shift": [
+      508,
+      508,
+      506,
+      507,
+      507,
+      507,
+      507,
+      507,
+      508,
+      508,
+      508,
+      507,
+      506,
+      507,
+      507
+    ],
+    "distinct_left_signatures": 7153575
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 30,
+    "modulus": 512,
+    "support_profile": [
+      1,
+      10,
+      19,
+      30
+    ],
+    "active_levels": [
+      10,
+      19
+    ],
+    "fixed_levels": [
+      30,
+      1
+    ],
+    "constant_correlation": 1536,
+    "shift_classes": 15,
+    "expected_necklaces": [
+      1001603,
+      1820910
+    ],
+    "necklaces_checked": [
+      1001603,
+      1820910
+    ],
+    "signature_comparisons": 27313650,
+    "status": "EXCLUDED",
+    "anchor_mask": 2,
+    "required_overlap_by_shift": [
+      384,
+      384,
+      382,
+      383,
+      383,
+      383,
+      383,
+      383,
+      384,
+      384,
+      384,
+      383,
+      382,
+      383,
+      383
+    ],
+    "distinct_left_signatures": 15024009
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "index": 30,
+    "modulus": 512,
+    "support_profile": [
+      0,
+      11,
+      20,
+      29
+    ],
+    "active_levels": [
+      20,
+      11
+    ],
+    "fixed_levels": [
+      0,
+      29
+    ],
+    "constant_correlation": 1536,
+    "shift_classes": 15,
+    "expected_necklaces": [
+      1001603,
+      1820910
+    ],
+    "necklaces_checked": [
+      1001603,
+      1820910
+    ],
+    "signature_comparisons": 27313650,
+    "status": "EXCLUDED",
+    "anchor_mask": 2147483644,
+    "required_overlap_by_shift": [
+      433,
+      434,
+      432,
+      433,
+      433,
+      433,
+      433,
+      433,
+      434,
+      434,
+      434,
+      433,
+      432,
+      433,
+      433
+    ],
+    "distinct_left_signatures": 15024009
+  }
+]

@@ -1,0 +1,7026 @@
+[
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      3
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      18,
+      234,
+      234
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      384,
+      384
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 252,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      40,
+      12,
+      480,
+      12,
+      480
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      41,
+      42,
+      205,
+      206
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      18,
+      234,
+      234
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      384,
+      384
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      40,
+      12,
+      480,
+      12,
+      480
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      41,
+      42,
+      205,
+      206
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 1788,
+    "group_order": 1281,
+    "group": [
+      3,
+      7,
+      61
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 892,
+    "signatures": 150,
+    "shift_representatives": [
+      1,
+      61,
+      62,
+      183,
+      184,
+      427,
+      428,
+      488,
+      489,
+      610,
+      611,
+      854,
+      855,
+      915,
+      916,
+      1037,
+      1038
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          173
+        ],
+        [
+          0,
+          177
+        ],
+        [
+          0,
+          181
+        ],
+        [
+          0,
+          185
+        ],
+        [
+          0,
+          197
+        ],
+        [
+          0,
+          201
+        ],
+        [
+          0,
+          205
+        ],
+        [
+          0,
+          209
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          213
+        ],
+        [
+          1,
+          225
+        ],
+        [
+          1,
+          229
+        ],
+        [
+          1,
+          233
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        346,
+        350,
+        354,
+        358,
+        362,
+        366,
+        370,
+        374,
+        378,
+        382,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      3
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      18,
+      234,
+      234
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      384,
+      384
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1796,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      40,
+      12,
+      480,
+      12,
+      480
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      41,
+      42,
+      205,
+      206
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 772,
+    "group_order": 1281,
+    "group": [
+      3,
+      7,
+      61
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 892,
+    "signatures": 150,
+    "shift_representatives": [
+      1,
+      61,
+      62,
+      183,
+      184,
+      427,
+      428,
+      488,
+      489,
+      610,
+      611,
+      854,
+      855,
+      915,
+      916,
+      1037,
+      1038
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 61,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          0,
+          273
+        ],
+        [
+          0,
+          277
+        ],
+        [
+          0,
+          281
+        ],
+        [
+          1,
+          265
+        ],
+        [
+          1,
+          269
+        ],
+        [
+          1,
+          273
+        ],
+        [
+          1,
+          277
+        ],
+        [
+          1,
+          281
+        ],
+        [
+          1,
+          285
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164,
+        280,
+        284,
+        288,
+        292,
+        296,
+        300,
+        304,
+        308,
+        312,
+        316,
+        320,
+        324,
+        328,
+        332,
+        336,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400,
+        404,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 5380,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      3
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      18,
+      234,
+      234
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      384,
+      384
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 4,
+    "signatures": 4,
+    "shift_representatives": [
+      1,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      40,
+      12,
+      480,
+      12,
+      480
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      41,
+      42,
+      205,
+      206
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3332,
+    "group_order": 1281,
+    "group": [
+      3,
+      7,
+      61
+    ],
+    "index": 1,
+    "orbit_sizes": [
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180,
+      1,
+      60,
+      3,
+      180,
+      3,
+      180
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 892,
+    "signatures": 150,
+    "shift_representatives": [
+      1,
+      61,
+      62,
+      183,
+      184,
+      427,
+      428,
+      488,
+      489,
+      610,
+      611,
+      854,
+      855,
+      915,
+      916,
+      1037,
+      1038
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          173
+        ],
+        [
+          0,
+          177
+        ],
+        [
+          0,
+          181
+        ],
+        [
+          0,
+          185
+        ],
+        [
+          0,
+          197
+        ],
+        [
+          0,
+          201
+        ],
+        [
+          0,
+          205
+        ],
+        [
+          0,
+          209
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          213
+        ],
+        [
+          1,
+          225
+        ],
+        [
+          1,
+          229
+        ],
+        [
+          1,
+          233
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        346,
+        350,
+        354,
+        358,
+        362,
+        366,
+        370,
+        374,
+        378,
+        382,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 26,
+    "signatures": 11,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        116,
+        188,
+        196,
+        212,
+        216,
+        260,
+        268,
+        276,
+        284,
+        288,
+        292,
+        296,
+        308,
+        312,
+        316,
+        332,
+        340,
+        348,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        404,
+        408,
+        412,
+        416,
+        420,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      256,
+      256,
+      256
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      4,
+      2
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 36
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 252,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      20,
+      20,
+      12,
+      240,
+      240,
+      12,
+      240,
+      240
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 26,
+    "signatures": 26,
+    "shift_representatives": [
+      1,
+      3,
+      41,
+      42,
+      44,
+      205,
+      206,
+      208
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 42,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          469
+        ],
+        [
+          0,
+          473
+        ],
+        [
+          0,
+          477
+        ],
+        [
+          0,
+          481
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          489
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          497
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 26,
+    "signatures": 11,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        314,
+        386,
+        394,
+        410,
+        414,
+        458,
+        466,
+        474,
+        482,
+        486,
+        490,
+        494,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      256,
+      256,
+      256
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      4,
+      2
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          0,
+          105
+        ],
+        [
+          0,
+          109
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        122,
+        126,
+        130,
+        142,
+        146,
+        150,
+        162,
+        166,
+        170,
+        174,
+        186,
+        190,
+        194,
+        210,
+        214,
+        218,
+        314,
+        318,
+        322,
+        334,
+        338,
+        342,
+        358,
+        362,
+        366,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      20,
+      20,
+      12,
+      240,
+      240,
+      12,
+      240,
+      240
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 26,
+    "signatures": 26,
+    "shift_representatives": [
+      1,
+      3,
+      41,
+      42,
+      44,
+      205,
+      206,
+      208
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          373
+        ],
+        [
+          0,
+          377
+        ],
+        [
+          0,
+          437
+        ],
+        [
+          0,
+          441
+        ],
+        [
+          0,
+          469
+        ],
+        [
+          0,
+          473
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          489
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        18,
+        22,
+        26,
+        42,
+        46,
+        50,
+        234,
+        238,
+        242,
+        298,
+        302,
+        306,
+        330,
+        334,
+        338,
+        346,
+        350,
+        354,
+        362,
+        366,
+        370,
+        374,
+        378,
+        394,
+        398,
+        402,
+        410,
+        414,
+        418,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        458,
+        462,
+        466,
+        470,
+        474,
+        482,
+        486,
+        490,
+        494,
+        498,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 26,
+    "signatures": 11,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        116,
+        188,
+        196,
+        212,
+        216,
+        260,
+        268,
+        276,
+        284,
+        288,
+        292,
+        296,
+        308,
+        312,
+        316,
+        332,
+        340,
+        348,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        404,
+        408,
+        412,
+        416,
+        420,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      256,
+      256,
+      256
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      4,
+      2
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 36
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1796,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      20,
+      20,
+      12,
+      240,
+      240,
+      12,
+      240,
+      240
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 26,
+    "signatures": 26,
+    "shift_representatives": [
+      1,
+      3,
+      41,
+      42,
+      44,
+      205,
+      206,
+      208
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 42,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          469
+        ],
+        [
+          0,
+          473
+        ],
+        [
+          0,
+          477
+        ],
+        [
+          0,
+          481
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          489
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          497
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 5380,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        10,
+        14,
+        18,
+        26,
+        30,
+        34,
+        474,
+        478,
+        482,
+        490,
+        494,
+        498,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      9,
+      117,
+      117,
+      9,
+      117,
+      117
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 26,
+    "signatures": 11,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          493
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        314,
+        386,
+        394,
+        410,
+        414,
+        458,
+        466,
+        474,
+        482,
+        486,
+        490,
+        494,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      256,
+      256,
+      256
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      4,
+      2
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          0,
+          81
+        ],
+        [
+          0,
+          85
+        ],
+        [
+          0,
+          105
+        ],
+        [
+          0,
+          109
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        122,
+        126,
+        130,
+        142,
+        146,
+        150,
+        162,
+        166,
+        170,
+        174,
+        186,
+        190,
+        194,
+        210,
+        214,
+        218,
+        314,
+        318,
+        322,
+        334,
+        338,
+        342,
+        358,
+        362,
+        366,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 2,
+    "orbit_sizes": [
+      1,
+      20,
+      20,
+      12,
+      240,
+      240,
+      12,
+      240,
+      240
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 26,
+    "signatures": 26,
+    "shift_representatives": [
+      1,
+      3,
+      41,
+      42,
+      44,
+      205,
+      206,
+      208
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          21
+        ],
+        [
+          0,
+          25
+        ],
+        [
+          0,
+          373
+        ],
+        [
+          0,
+          377
+        ],
+        [
+          0,
+          437
+        ],
+        [
+          0,
+          441
+        ],
+        [
+          0,
+          469
+        ],
+        [
+          0,
+          473
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          489
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        18,
+        22,
+        26,
+        42,
+        46,
+        50,
+        234,
+        238,
+        242,
+        298,
+        302,
+        306,
+        330,
+        334,
+        338,
+        346,
+        350,
+        354,
+        362,
+        366,
+        370,
+        374,
+        378,
+        394,
+        398,
+        402,
+        410,
+        414,
+        418,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        458,
+        462,
+        466,
+        470,
+        474,
+        482,
+        486,
+        490,
+        494,
+        498,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          489
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          505
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164,
+        168,
+        172,
+        180,
+        184,
+        188,
+        192,
+        196,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      192,
+      192,
+      192,
+      192
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 252,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      10,
+      10,
+      10,
+      10,
+      12,
+      120,
+      120,
+      120,
+      120,
+      12,
+      120,
+      120,
+      120,
+      120
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 954,
+    "signatures": 954,
+    "shift_representatives": [
+      1,
+      6,
+      2,
+      3,
+      41,
+      42,
+      47,
+      43,
+      44,
+      205,
+      206,
+      211,
+      207,
+      208
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 455118
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      192,
+      192,
+      192,
+      192
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      10,
+      10,
+      10,
+      10,
+      12,
+      120,
+      120,
+      120,
+      120,
+      12,
+      120,
+      120,
+      120,
+      120
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 954,
+    "signatures": 954,
+    "shift_representatives": [
+      1,
+      6,
+      2,
+      3,
+      41,
+      42,
+      47,
+      43,
+      44,
+      205,
+      206,
+      211,
+      207,
+      208
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 41,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          37
+        ],
+        [
+          0,
+          41
+        ],
+        [
+          0,
+          325
+        ],
+        [
+          0,
+          329
+        ],
+        [
+          0,
+          357
+        ],
+        [
+          0,
+          361
+        ],
+        [
+          0,
+          389
+        ],
+        [
+          0,
+          393
+        ],
+        [
+          0,
+          397
+        ],
+        [
+          0,
+          401
+        ],
+        [
+          0,
+          405
+        ],
+        [
+          0,
+          409
+        ],
+        [
+          0,
+          429
+        ],
+        [
+          0,
+          433
+        ],
+        [
+          0,
+          437
+        ],
+        [
+          0,
+          441
+        ],
+        [
+          0,
+          469
+        ],
+        [
+          0,
+          473
+        ],
+        [
+          0,
+          477
+        ],
+        [
+          0,
+          481
+        ],
+        [
+          0,
+          485
+        ],
+        [
+          0,
+          489
+        ],
+        [
+          0,
+          509
+        ],
+        [
+          1,
+          181
+        ],
+        [
+          1,
+          185
+        ],
+        [
+          1,
+          189
+        ],
+        [
+          1,
+          193
+        ],
+        [
+          1,
+          221
+        ],
+        [
+          1,
+          225
+        ],
+        [
+          1,
+          229
+        ],
+        [
+          1,
+          233
+        ],
+        [
+          1,
+          261
+        ],
+        [
+          1,
+          265
+        ],
+        [
+          1,
+          301
+        ],
+        [
+          1,
+          305
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        74,
+        78,
+        82,
+        90,
+        94,
+        98,
+        138,
+        142,
+        146,
+        170,
+        174,
+        178,
+        202,
+        206,
+        210,
+        214,
+        218,
+        222,
+        226,
+        234,
+        238,
+        242,
+        246,
+        250,
+        254,
+        258,
+        266,
+        270,
+        274,
+        278,
+        282,
+        286,
+        290,
+        294,
+        298,
+        302,
+        306,
+        310,
+        314,
+        318,
+        322,
+        326,
+        330,
+        334,
+        338,
+        346,
+        350,
+        354,
+        358,
+        362,
+        366,
+        370,
+        374,
+        378,
+        382,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        422,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        470,
+        474,
+        478,
+        482,
+        486,
+        490,
+        494,
+        498,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          489
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          505
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164,
+        168,
+        172,
+        180,
+        184,
+        188,
+        192,
+        196,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      192,
+      192,
+      192,
+      192
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1796,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      10,
+      10,
+      10,
+      10,
+      12,
+      120,
+      120,
+      120,
+      120,
+      12,
+      120,
+      120,
+      120,
+      120
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 954,
+    "signatures": 954,
+    "shift_representatives": [
+      1,
+      6,
+      2,
+      3,
+      41,
+      42,
+      47,
+      43,
+      44,
+      205,
+      206,
+      211,
+      207,
+      208
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 455118
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 5380,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          489
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          505
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        90,
+        94,
+        98,
+        458,
+        462,
+        466,
+        470,
+        474,
+        478,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 513,
+    "group": [
+      19,
+      3,
+      3,
+      3
+    ],
+    "index": 3,
+    "orbit_sizes": [
+      1,
+      13,
+      13,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78,
+      6,
+      78,
+      78
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 2,
+    "signatures": 2,
+    "shift_representatives": [
+      1,
+      2,
+      27,
+      28,
+      29,
+      54,
+      55,
+      56,
+      108,
+      109,
+      110
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      192,
+      192,
+      192,
+      192
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 8,
+    "signatures": 8,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 4,
+    "orbit_sizes": [
+      1,
+      10,
+      10,
+      10,
+      10,
+      12,
+      120,
+      120,
+      120,
+      120,
+      12,
+      120,
+      120,
+      120,
+      120
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 954,
+    "signatures": 954,
+    "shift_representatives": [
+      1,
+      6,
+      2,
+      3,
+      41,
+      42,
+      47,
+      43,
+      44,
+      205,
+      206,
+      211,
+      207,
+      208
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 954
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 3324,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5,
+      15,
+      45,
+      13,
+      37,
+      23,
+      19,
+      25,
+      43
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 893044,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 6,
+    "orbit_sizes": [
+      1,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 64,
+    "signatures": 64,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 2079
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 252,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 5,
+    "orbit_sizes": [
+      1,
+      8,
+      8,
+      8,
+      8,
+      8,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 3232,
+    "signatures": 3232,
+    "shift_representatives": [
+      1,
+      2,
+      4,
+      8,
+      7,
+      41,
+      42,
+      43,
+      45,
+      49,
+      48,
+      205,
+      206,
+      207,
+      209,
+      213,
+      212
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 41,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          29
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          0,
+          189
+        ],
+        [
+          0,
+          193
+        ],
+        [
+          0,
+          221
+        ],
+        [
+          0,
+          225
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          0,
+          285
+        ],
+        [
+          0,
+          289
+        ],
+        [
+          0,
+          317
+        ],
+        [
+          0,
+          321
+        ],
+        [
+          0,
+          349
+        ],
+        [
+          0,
+          353
+        ],
+        [
+          0,
+          381
+        ],
+        [
+          0,
+          385
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          417
+        ],
+        [
+          0,
+          445
+        ],
+        [
+          0,
+          449
+        ],
+        [
+          0,
+          477
+        ],
+        [
+          0,
+          481
+        ],
+        [
+          0,
+          509
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          1,
+          93
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          125
+        ],
+        [
+          1,
+          129
+        ],
+        [
+          1,
+          157
+        ],
+        [
+          1,
+          161
+        ],
+        [
+          1,
+          189
+        ],
+        [
+          1,
+          193
+        ],
+        [
+          1,
+          221
+        ],
+        [
+          1,
+          225
+        ],
+        [
+          1,
+          253
+        ],
+        [
+          1,
+          257
+        ],
+        [
+          1,
+          285
+        ],
+        [
+          1,
+          289
+        ],
+        [
+          1,
+          317
+        ],
+        [
+          1,
+          321
+        ],
+        [
+          1,
+          445
+        ],
+        [
+          1,
+          449
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        20,
+        24,
+        28,
+        32,
+        36,
+        52,
+        56,
+        60,
+        64,
+        68,
+        84,
+        88,
+        92,
+        96,
+        100,
+        116,
+        120,
+        124,
+        128,
+        132,
+        148,
+        152,
+        156,
+        160,
+        164,
+        180,
+        184,
+        188,
+        192,
+        196,
+        212,
+        216,
+        220,
+        224,
+        228,
+        244,
+        248,
+        252,
+        256,
+        260,
+        276,
+        280,
+        284,
+        288,
+        292,
+        308,
+        312,
+        316,
+        320,
+        324,
+        340,
+        344,
+        348,
+        352,
+        356,
+        372,
+        376,
+        380,
+        384,
+        388,
+        404,
+        408,
+        412,
+        416,
+        420,
+        436,
+        440,
+        444,
+        448,
+        452,
+        468,
+        472,
+        476,
+        480,
+        484,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 6,
+    "orbit_sizes": [
+      1,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 64,
+    "signatures": 64,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 64
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2300,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 5,
+    "orbit_sizes": [
+      1,
+      8,
+      8,
+      8,
+      8,
+      8,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 3232,
+    "signatures": 3232,
+    "shift_representatives": [
+      1,
+      2,
+      4,
+      8,
+      7,
+      41,
+      42,
+      43,
+      45,
+      49,
+      48,
+      205,
+      206,
+      207,
+      209,
+      213,
+      212
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 41,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          29
+        ],
+        [
+          0,
+          33
+        ],
+        [
+          0,
+          61
+        ],
+        [
+          0,
+          65
+        ],
+        [
+          0,
+          189
+        ],
+        [
+          0,
+          193
+        ],
+        [
+          0,
+          221
+        ],
+        [
+          0,
+          225
+        ],
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          0,
+          285
+        ],
+        [
+          0,
+          289
+        ],
+        [
+          0,
+          317
+        ],
+        [
+          0,
+          321
+        ],
+        [
+          0,
+          349
+        ],
+        [
+          0,
+          353
+        ],
+        [
+          0,
+          381
+        ],
+        [
+          0,
+          385
+        ],
+        [
+          0,
+          413
+        ],
+        [
+          0,
+          417
+        ],
+        [
+          0,
+          445
+        ],
+        [
+          0,
+          449
+        ],
+        [
+          0,
+          477
+        ],
+        [
+          0,
+          481
+        ],
+        [
+          0,
+          509
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          1,
+          93
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          125
+        ],
+        [
+          1,
+          129
+        ],
+        [
+          1,
+          157
+        ],
+        [
+          1,
+          161
+        ],
+        [
+          1,
+          189
+        ],
+        [
+          1,
+          193
+        ],
+        [
+          1,
+          221
+        ],
+        [
+          1,
+          225
+        ],
+        [
+          1,
+          253
+        ],
+        [
+          1,
+          257
+        ],
+        [
+          1,
+          285
+        ],
+        [
+          1,
+          289
+        ],
+        [
+          1,
+          317
+        ],
+        [
+          1,
+          321
+        ],
+        [
+          1,
+          445
+        ],
+        [
+          1,
+          449
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        26,
+        30,
+        34,
+        58,
+        62,
+        66,
+        90,
+        94,
+        98,
+        122,
+        126,
+        130,
+        154,
+        158,
+        162,
+        186,
+        190,
+        194,
+        218,
+        222,
+        226,
+        250,
+        254,
+        258,
+        282,
+        286,
+        290,
+        314,
+        318,
+        322,
+        346,
+        350,
+        354,
+        378,
+        382,
+        386,
+        410,
+        414,
+        418,
+        442,
+        446,
+        450,
+        474,
+        478,
+        482,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 4868,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5,
+      15,
+      45,
+      13,
+      37,
+      23,
+      19,
+      25,
+      43
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 1565571,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 6,
+    "orbit_sizes": [
+      1,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 64,
+    "signatures": 64,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 2079
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1796,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 5,
+    "orbit_sizes": [
+      1,
+      8,
+      8,
+      8,
+      8,
+      8,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 3232,
+    "signatures": 3232,
+    "shift_representatives": [
+      1,
+      2,
+      4,
+      8,
+      7,
+      41,
+      42,
+      43,
+      45,
+      49,
+      48,
+      205,
+      206,
+      207,
+      209,
+      213,
+      212
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 5,
+      "projection_columns": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "eligible_unordered_pairs": 3917992,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 5380,
+    "group_order": 257,
+    "group": [
+      257
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      3,
+      9,
+      27,
+      11,
+      7,
+      21,
+      5,
+      15,
+      45,
+      13,
+      37,
+      23,
+      19,
+      25,
+      43
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          29
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          41
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          65
+        ],
+        [
+          1,
+          69
+        ],
+        [
+          1,
+          73
+        ],
+        [
+          1,
+          77
+        ],
+        [
+          1,
+          81
+        ],
+        [
+          1,
+          93
+        ],
+        [
+          1,
+          97
+        ],
+        [
+          1,
+          445
+        ],
+        [
+          1,
+          449
+        ],
+        [
+          1,
+          453
+        ],
+        [
+          1,
+          457
+        ],
+        [
+          1,
+          461
+        ],
+        [
+          1,
+          465
+        ],
+        [
+          1,
+          469
+        ],
+        [
+          1,
+          473
+        ],
+        [
+          1,
+          477
+        ],
+        [
+          1,
+          481
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          489
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          505
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        126,
+        130,
+        134,
+        138,
+        142,
+        146,
+        150,
+        154,
+        158,
+        162,
+        166,
+        170,
+        174,
+        178,
+        186,
+        190,
+        194,
+        378,
+        382,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        422,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        470,
+        474,
+        478,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 6,
+    "orbit_sizes": [
+      1,
+      128,
+      128,
+      128,
+      128,
+      128,
+      128
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 64,
+    "signatures": 64,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 64
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 3844,
+    "group_order": 1025,
+    "group": [
+      5,
+      5,
+      41
+    ],
+    "index": 5,
+    "orbit_sizes": [
+      1,
+      8,
+      8,
+      8,
+      8,
+      8,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96,
+      12,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 3232,
+    "signatures": 3232,
+    "shift_representatives": [
+      1,
+      2,
+      4,
+      8,
+      7,
+      41,
+      42,
+      43,
+      45,
+      49,
+      48,
+      205,
+      206,
+      207,
+      209,
+      213,
+      212
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 3232
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      7,
+      4,
+      26,
+      2,
+      13
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "distinct_pair_keys": 2627
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      7,
+      4,
+      26,
+      2,
+      13
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          449
+        ],
+        [
+          1,
+          453
+        ],
+        [
+          1,
+          457
+        ],
+        [
+          1,
+          461
+        ],
+        [
+          1,
+          465
+        ],
+        [
+          1,
+          469
+        ],
+        [
+          1,
+          473
+        ],
+        [
+          1,
+          477
+        ],
+        [
+          1,
+          481
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        422,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        470,
+        474,
+        478,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      7,
+      4,
+      26,
+      2,
+      13
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          449
+        ],
+        [
+          1,
+          453
+        ],
+        [
+          1,
+          457
+        ],
+        [
+          1,
+          461
+        ],
+        [
+          1,
+          465
+        ],
+        [
+          1,
+          469
+        ],
+        [
+          1,
+          473
+        ],
+        [
+          1,
+          477
+        ],
+        [
+          1,
+          481
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        36,
+        40,
+        44,
+        48,
+        52,
+        56,
+        60,
+        64,
+        68,
+        72,
+        76,
+        80,
+        84,
+        88,
+        92,
+        96,
+        100,
+        104,
+        108,
+        112,
+        116,
+        120,
+        124,
+        128,
+        132,
+        136,
+        140,
+        144,
+        148,
+        152,
+        156,
+        160,
+        164,
+        168,
+        172,
+        176,
+        180,
+        184,
+        188,
+        192,
+        196,
+        200,
+        204,
+        208,
+        212,
+        216,
+        220,
+        224,
+        228,
+        232,
+        236,
+        240,
+        244,
+        260,
+        264,
+        268,
+        272,
+        276,
+        280,
+        284,
+        288,
+        292,
+        296,
+        300,
+        304,
+        308,
+        312,
+        316,
+        320,
+        324,
+        328,
+        332,
+        336,
+        340,
+        344,
+        348,
+        352,
+        356,
+        360,
+        364,
+        368,
+        372,
+        376,
+        380,
+        384,
+        388,
+        392,
+        396,
+        400,
+        404,
+        408,
+        412,
+        416,
+        420,
+        424,
+        428,
+        432,
+        436,
+        440,
+        444,
+        448,
+        452,
+        456,
+        460,
+        464,
+        468,
+        472,
+        476,
+        480,
+        484,
+        488,
+        492,
+        496,
+        500,
+        504,
+        508
+      ]
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 8,
+    "orbit_sizes": [
+      1,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96,
+      96
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 72,
+    "signatures": 72,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      7,
+      4,
+      26,
+      2,
+      13
+    ],
+    "status": "EXCLUDED",
+    "single_shift": {
+      "shift_index": 1,
+      "single_word_parity_paf_options": [
+        [
+          0,
+          253
+        ],
+        [
+          0,
+          257
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          17
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          25
+        ],
+        [
+          1,
+          33
+        ],
+        [
+          1,
+          37
+        ],
+        [
+          1,
+          45
+        ],
+        [
+          1,
+          49
+        ],
+        [
+          1,
+          53
+        ],
+        [
+          1,
+          57
+        ],
+        [
+          1,
+          61
+        ],
+        [
+          1,
+          449
+        ],
+        [
+          1,
+          453
+        ],
+        [
+          1,
+          457
+        ],
+        [
+          1,
+          461
+        ],
+        [
+          1,
+          465
+        ],
+        [
+          1,
+          469
+        ],
+        [
+          1,
+          473
+        ],
+        [
+          1,
+          477
+        ],
+        [
+          1,
+          481
+        ],
+        [
+          1,
+          485
+        ],
+        [
+          1,
+          493
+        ],
+        [
+          1,
+          497
+        ],
+        [
+          1,
+          501
+        ],
+        [
+          1,
+          509
+        ]
+      ],
+      "required_parity": 0,
+      "attainable_paf_residues_with_even_parity": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34,
+        38,
+        42,
+        46,
+        50,
+        54,
+        58,
+        62,
+        66,
+        70,
+        74,
+        78,
+        82,
+        86,
+        90,
+        94,
+        98,
+        102,
+        106,
+        110,
+        114,
+        118,
+        122,
+        386,
+        390,
+        394,
+        398,
+        402,
+        406,
+        410,
+        414,
+        418,
+        422,
+        426,
+        430,
+        434,
+        438,
+        442,
+        446,
+        450,
+        454,
+        458,
+        462,
+        466,
+        470,
+        474,
+        478,
+        482,
+        486,
+        490,
+        494,
+        498,
+        502,
+        506,
+        510
+      ]
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 12,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 2048,
+    "signatures": 2048,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14,
+      5,
+      13,
+      3,
+      26,
+      6,
+      21
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 2098176,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 12,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 2048,
+    "signatures": 2048,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14,
+      5,
+      13,
+      3,
+      26,
+      6,
+      21
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 2048
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 12,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 2048,
+    "signatures": 2048,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14,
+      5,
+      13,
+      3,
+      26,
+      6,
+      21
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 2098176,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 12,
+    "orbit_sizes": [
+      1,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64,
+      64
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 2048,
+    "signatures": 2048,
+    "shift_representatives": [
+      1,
+      11,
+      2,
+      7,
+      4,
+      14,
+      5,
+      13,
+      3,
+      26,
+      6,
+      21
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 2048
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 1276,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "summed_paf_mod512": 264,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      23,
+      10,
+      65,
+      2,
+      13,
+      16,
+      35,
+      20,
+      7,
+      4,
+      26,
+      5,
+      53
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 82824937,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 4348,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 2812,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "summed_paf_mod512": 262,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      23,
+      10,
+      65,
+      2,
+      13,
+      16,
+      35,
+      20,
+      7,
+      4,
+      26,
+      5,
+      53
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 12872
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 4,
+    "modulus": 512,
+    "seed_order": 2820,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "summed_paf_mod512": 256,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      23,
+      10,
+      65,
+      2,
+      13,
+      16,
+      35,
+      20,
+      7,
+      4,
+      26,
+      5,
+      53
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "pivot_coordinate": 0,
+      "projection_columns": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "eligible_unordered_pairs": 82824916,
+      "full_vector_comparisons": 0
+    }
+  },
+  {
+    "order": 5892,
+    "rank": 2,
+    "modulus": 512,
+    "seed_order": 4356,
+    "group_order": 769,
+    "group": [
+      769
+    ],
+    "index": 16,
+    "orbit_sizes": [
+      1,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "summed_paf_mod512": 254,
+    "admissible_masks": 12872,
+    "signatures": 12872,
+    "shift_representatives": [
+      1,
+      11,
+      8,
+      23,
+      10,
+      65,
+      2,
+      13,
+      16,
+      35,
+      20,
+      7,
+      4,
+      26,
+      5,
+      53
+    ],
+    "status": "EXCLUDED",
+    "pair_matching": {
+      "signature_keys": 12872
+    }
+  }
+]

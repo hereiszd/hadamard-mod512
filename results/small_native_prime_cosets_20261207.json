@@ -1,0 +1,1296 @@
+[
+  {
+    "order": 5308,
+    "prime": 1327,
+    "index": 17,
+    "orbit_size": 78,
+    "modulus": 512,
+    "normalized_word_count": 82452,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 12,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 1,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 2,
+    "profiles_after_pruning": [
+      [
+        1,
+        11,
+        11,
+        16
+      ],
+      [
+        3,
+        4,
+        5,
+        11
+      ],
+      [
+        3,
+        6,
+        12,
+        14
+      ],
+      [
+        3,
+        13,
+        14,
+        17
+      ],
+      [
+        4,
+        5,
+        6,
+        12
+      ],
+      [
+        4,
+        10,
+        12,
+        17
+      ],
+      [
+        5,
+        5,
+        10,
+        11
+      ],
+      [
+        6,
+        13,
+        13,
+        15
+      ],
+      [
+        7,
+        10,
+        15,
+        15
+      ]
+    ],
+    "candidate_masks": 82315,
+    "xor_buckets_checked": 18448,
+    "xor_pairs_checked": 17751680,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 68.5565554999921
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "index": 26,
+    "orbit_size": 51,
+    "modulus": 512,
+    "normalized_word_count": 167364,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 18,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 17,
+    "profiles_after_pruning": [
+      [
+        2,
+        21,
+        26,
+        26
+      ]
+    ],
+    "distinct_signatures": 33060,
+    "pivot_coordinate": 0,
+    "projection_columns": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "eligible_unordered_pairs": 5591470,
+    "full_vector_comparisons": 0,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 21.308569899993017
+  },
+  {
+    "order": 4412,
+    "prime": 1103,
+    "index": 19,
+    "orbit_size": 58,
+    "modulus": 512,
+    "normalized_word_count": 188368,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 13,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 1,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 2,
+    "profiles_after_pruning": [
+      [
+        2,
+        5,
+        6,
+        12
+      ],
+      [
+        3,
+        6,
+        7,
+        13
+      ],
+      [
+        4,
+        5,
+        13,
+        15
+      ],
+      [
+        6,
+        6,
+        7,
+        14
+      ],
+      [
+        6,
+        12,
+        15,
+        16
+      ],
+      [
+        6,
+        13,
+        13,
+        13
+      ],
+      [
+        7,
+        12,
+        12,
+        18
+      ],
+      [
+        7,
+        12,
+        15,
+        19
+      ],
+      [
+        12,
+        12,
+        16,
+        17
+      ],
+      [
+        12,
+        13,
+        14,
+        18
+      ]
+    ],
+    "candidate_masks": 188348,
+    "xor_buckets_checked": 11545,
+    "xor_pairs_checked": 32963802,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 75.04779440001585
+  },
+  {
+    "order": 4412,
+    "prime": 1103,
+    "index": 29,
+    "orbit_size": 38,
+    "modulus": 512,
+    "normalized_word_count": 293192,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 1,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 1,
+    "profiles_after_pruning": [],
+    "distinct_signatures": 0,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 0.1633911000099033
+  },
+  {
+    "order": 5036,
+    "prime": 1259,
+    "index": 17,
+    "orbit_size": 74,
+    "modulus": 512,
+    "normalized_word_count": 82452,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 19,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 1,
+    "profiles_after_pruning": [
+      [
+        0,
+        4,
+        5,
+        14
+      ],
+      [
+        0,
+        5,
+        11,
+        11
+      ],
+      [
+        0,
+        7,
+        7,
+        13
+      ],
+      [
+        1,
+        2,
+        6,
+        14
+      ],
+      [
+        1,
+        4,
+        5,
+        17
+      ],
+      [
+        1,
+        6,
+        6,
+        10
+      ],
+      [
+        1,
+        10,
+        11,
+        13
+      ],
+      [
+        1,
+        12,
+        12,
+        14
+      ],
+      [
+        2,
+        3,
+        3,
+        11
+      ],
+      [
+        2,
+        7,
+        10,
+        12
+      ],
+      [
+        2,
+        7,
+        13,
+        13
+      ],
+      [
+        4,
+        4,
+        11,
+        12
+      ],
+      [
+        4,
+        6,
+        7,
+        14
+      ],
+      [
+        5,
+        10,
+        10,
+        14
+      ],
+      [
+        5,
+        11,
+        12,
+        15
+      ],
+      [
+        6,
+        7,
+        11,
+        11
+      ],
+      [
+        6,
+        11,
+        14,
+        16
+      ],
+      [
+        7,
+        13,
+        14,
+        17
+      ]
+    ],
+    "candidate_masks": 82452,
+    "xor_buckets_checked": 28439,
+    "xor_pairs_checked": 51162605,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 16.169027700001607
+  },
+  {
+    "order": 6988,
+    "prime": 1747,
+    "index": 18,
+    "orbit_size": 97,
+    "modulus": 512,
+    "normalized_word_count": 126008,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 53,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 37,
+    "profiles_after_pruning": [
+      [
+        0,
+        1,
+        3,
+        12
+      ],
+      [
+        1,
+        4,
+        12,
+        12
+      ],
+      [
+        3,
+        4,
+        4,
+        6
+      ],
+      [
+        4,
+        5,
+        5,
+        6
+      ],
+      [
+        4,
+        5,
+        13,
+        14
+      ],
+      [
+        4,
+        6,
+        15,
+        16
+      ],
+      [
+        4,
+        7,
+        12,
+        18
+      ],
+      [
+        4,
+        11,
+        14,
+        15
+      ],
+      [
+        5,
+        6,
+        7,
+        13
+      ],
+      [
+        5,
+        6,
+        14,
+        15
+      ],
+      [
+        5,
+        12,
+        13,
+        13
+      ],
+      [
+        6,
+        6,
+        11,
+        17
+      ],
+      [
+        7,
+        13,
+        13,
+        14
+      ],
+      [
+        11,
+        12,
+        13,
+        15
+      ],
+      [
+        11,
+        14,
+        14,
+        18
+      ],
+      [
+        12,
+        12,
+        15,
+        18
+      ]
+    ],
+    "distinct_signatures": 63053,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 77.52922450000187
+  },
+  {
+    "order": 7132,
+    "prime": 1783,
+    "index": 18,
+    "orbit_size": 99,
+    "modulus": 512,
+    "normalized_word_count": 126008,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 54,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 38,
+    "profiles_after_pruning": [
+      [
+        0,
+        5,
+        11,
+        12
+      ],
+      [
+        1,
+        3,
+        13,
+        13
+      ],
+      [
+        2,
+        2,
+        12,
+        14
+      ],
+      [
+        2,
+        4,
+        4,
+        17
+      ],
+      [
+        2,
+        4,
+        5,
+        5
+      ],
+      [
+        2,
+        5,
+        6,
+        15
+      ],
+      [
+        3,
+        3,
+        4,
+        6
+      ],
+      [
+        3,
+        4,
+        12,
+        12
+      ],
+      [
+        3,
+        5,
+        5,
+        17
+      ],
+      [
+        4,
+        6,
+        6,
+        15
+      ],
+      [
+        4,
+        11,
+        13,
+        13
+      ],
+      [
+        5,
+        5,
+        6,
+        13
+      ],
+      [
+        5,
+        11,
+        11,
+        18
+      ],
+      [
+        7,
+        7,
+        11,
+        16
+      ],
+      [
+        7,
+        7,
+        13,
+        18
+      ],
+      [
+        7,
+        15,
+        15,
+        17
+      ]
+    ],
+    "distinct_signatures": 63134,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 76.47492219999549
+  },
+  {
+    "order": 7132,
+    "prime": 1783,
+    "index": 22,
+    "orbit_size": 81,
+    "modulus": 512,
+    "normalized_word_count": 70886,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 17,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 15,
+    "profiles_after_pruning": [
+      [
+        3,
+        3,
+        3,
+        22
+      ],
+      [
+        3,
+        5,
+        5,
+        18
+      ]
+    ],
+    "distinct_signatures": 17623,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 75.40530959999887
+  },
+  {
+    "order": 7132,
+    "prime": 1783,
+    "index": 27,
+    "orbit_size": 66,
+    "modulus": 512,
+    "normalized_word_count": 203168,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 0,
+    "minority_coset_limit": 5,
+    "distinct_signatures": 0,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 0.006345300003886223
+  },
+  {
+    "order": 7148,
+    "prime": 1787,
+    "index": 19,
+    "orbit_size": 94,
+    "modulus": 512,
+    "normalized_word_count": 188368,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 18,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 1,
+    "profiles_after_pruning": [
+      [
+        0,
+        2,
+        4,
+        15
+      ],
+      [
+        0,
+        13,
+        14,
+        18
+      ],
+      [
+        1,
+        6,
+        6,
+        16
+      ],
+      [
+        2,
+        5,
+        5,
+        13
+      ],
+      [
+        2,
+        13,
+        14,
+        16
+      ],
+      [
+        3,
+        3,
+        6,
+        13
+      ],
+      [
+        3,
+        4,
+        7,
+        19
+      ],
+      [
+        3,
+        6,
+        6,
+        6
+      ],
+      [
+        3,
+        12,
+        17,
+        17
+      ],
+      [
+        4,
+        4,
+        6,
+        7
+      ],
+      [
+        5,
+        6,
+        7,
+        7
+      ],
+      [
+        5,
+        6,
+        13,
+        17
+      ],
+      [
+        5,
+        12,
+        14,
+        14
+      ],
+      [
+        5,
+        14,
+        19,
+        19
+      ],
+      [
+        7,
+        12,
+        16,
+        18
+      ],
+      [
+        12,
+        12,
+        14,
+        15
+      ],
+      [
+        13,
+        14,
+        15,
+        15
+      ]
+    ],
+    "candidate_masks": 188368,
+    "xor_buckets_checked": 45046,
+    "xor_pairs_checked": 69468517,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 75.01713180000661
+  },
+  {
+    "order": 7484,
+    "prime": 1871,
+    "index": 17,
+    "orbit_size": 110,
+    "modulus": 512,
+    "normalized_word_count": 82452,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 19,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 4,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 3,
+    "profiles_after_pruning": [
+      [
+        1,
+        4,
+        7,
+        11
+      ],
+      [
+        1,
+        6,
+        6,
+        14
+      ],
+      [
+        2,
+        4,
+        6,
+        7
+      ],
+      [
+        2,
+        10,
+        11,
+        12
+      ],
+      [
+        3,
+        3,
+        5,
+        12
+      ],
+      [
+        3,
+        6,
+        11,
+        11
+      ],
+      [
+        4,
+        6,
+        11,
+        14
+      ],
+      [
+        5,
+        7,
+        11,
+        16
+      ],
+      [
+        5,
+        13,
+        14,
+        15
+      ],
+      [
+        6,
+        11,
+        13,
+        17
+      ],
+      [
+        7,
+        14,
+        14,
+        16
+      ],
+      [
+        10,
+        10,
+        10,
+        13
+      ]
+    ],
+    "candidate_masks": 82451,
+    "xor_buckets_checked": 25276,
+    "xor_pairs_checked": 41634044,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 50.62065700002131
+  },
+  {
+    "order": 7484,
+    "prime": 1871,
+    "index": 22,
+    "orbit_size": 85,
+    "modulus": 512,
+    "normalized_word_count": 70886,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 21,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 20,
+    "profiles_after_pruning": [
+      [
+        4,
+        17,
+        17,
+        17
+      ]
+    ],
+    "distinct_signatures": 16852,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 92.35290420000092
+  },
+  {
+    "order": 9004,
+    "prime": 2251,
+    "index": 18,
+    "orbit_size": 125,
+    "modulus": 512,
+    "normalized_word_count": 126008,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 59,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 30,
+    "profiles_after_pruning": [
+      [
+        0,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        3,
+        4,
+        7
+      ],
+      [
+        1,
+        7,
+        11,
+        12
+      ],
+      [
+        1,
+        11,
+        11,
+        16
+      ],
+      [
+        2,
+        2,
+        11,
+        17
+      ],
+      [
+        2,
+        4,
+        11,
+        11
+      ],
+      [
+        2,
+        5,
+        5,
+        7
+      ],
+      [
+        2,
+        5,
+        6,
+        12
+      ],
+      [
+        2,
+        12,
+        17,
+        18
+      ],
+      [
+        3,
+        3,
+        6,
+        7
+      ],
+      [
+        3,
+        4,
+        11,
+        13
+      ],
+      [
+        3,
+        4,
+        14,
+        15
+      ],
+      [
+        3,
+        12,
+        14,
+        16
+      ],
+      [
+        4,
+        5,
+        5,
+        14
+      ],
+      [
+        4,
+        5,
+        7,
+        15
+      ],
+      [
+        4,
+        5,
+        13,
+        17
+      ],
+      [
+        4,
+        6,
+        12,
+        15
+      ],
+      [
+        4,
+        11,
+        12,
+        18
+      ],
+      [
+        5,
+        7,
+        12,
+        16
+      ],
+      [
+        5,
+        11,
+        16,
+        16
+      ],
+      [
+        6,
+        6,
+        7,
+        13
+      ],
+      [
+        6,
+        7,
+        14,
+        18
+      ],
+      [
+        6,
+        15,
+        15,
+        15
+      ],
+      [
+        7,
+        7,
+        7,
+        14
+      ],
+      [
+        7,
+        13,
+        13,
+        18
+      ],
+      [
+        11,
+        11,
+        12,
+        13
+      ],
+      [
+        11,
+        12,
+        14,
+        15
+      ],
+      [
+        11,
+        14,
+        17,
+        17
+      ],
+      [
+        11,
+        15,
+        15,
+        18
+      ]
+    ],
+    "distinct_signatures": 63134,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 77.54605239999364
+  },
+  {
+    "order": 9004,
+    "prime": 2251,
+    "index": 25,
+    "orbit_size": 90,
+    "modulus": 512,
+    "normalized_word_count": 136812,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 7,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 3,
+    "profiles_after_pruning": [
+      [
+        1,
+        4,
+        4,
+        22
+      ],
+      [
+        1,
+        5,
+        5,
+        24
+      ],
+      [
+        2,
+        2,
+        5,
+        22
+      ],
+      [
+        3,
+        20,
+        21,
+        23
+      ]
+    ],
+    "candidate_masks": 136810,
+    "xor_buckets_checked": 33472,
+    "xor_pairs_checked": 2668630,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 38.37060980001115
+  },
+  {
+    "order": 9004,
+    "prime": 2251,
+    "index": 30,
+    "orbit_size": 75,
+    "modulus": 512,
+    "normalized_word_count": 348874,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 12,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 10,
+    "profiles_after_pruning": [
+      [
+        3,
+        25,
+        25,
+        29
+      ],
+      [
+        25,
+        25,
+        27,
+        28
+      ]
+    ],
+    "distinct_signatures": 75553,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 81.64680819999194
+  },
+  {
+    "order": 10748,
+    "prime": 2687,
+    "index": 17,
+    "orbit_size": 158,
+    "modulus": 512,
+    "normalized_word_count": 82452,
+    "sum_profiles": 3876,
+    "eligible_sum_profiles": 15,
+    "minority_coset_limit": 7,
+    "constant_word_profiles_excluded": 5,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 0,
+    "profiles_after_pruning": [
+      [
+        1,
+        6,
+        7,
+        17
+      ],
+      [
+        2,
+        2,
+        4,
+        11
+      ],
+      [
+        2,
+        7,
+        10,
+        16
+      ],
+      [
+        3,
+        11,
+        12,
+        13
+      ],
+      [
+        4,
+        10,
+        13,
+        16
+      ],
+      [
+        5,
+        5,
+        6,
+        15
+      ],
+      [
+        5,
+        7,
+        12,
+        15
+      ],
+      [
+        5,
+        10,
+        15,
+        17
+      ],
+      [
+        7,
+        7,
+        7,
+        10
+      ],
+      [
+        10,
+        11,
+        14,
+        16
+      ]
+    ],
+    "candidate_masks": 82451,
+    "xor_buckets_checked": 17600,
+    "xor_pairs_checked": 49838265,
+    "status": "EXCLUDED",
+    "budget_seconds": 75,
+    "elapsed_seconds": 62.423640900000464
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "index": 26,
+    "orbit_size": 111,
+    "modulus": 512,
+    "normalized_word_count": 167364,
+    "sum_profiles": 1365,
+    "eligible_sum_profiles": 16,
+    "minority_coset_limit": 5,
+    "constant_word_profiles_excluded": 0,
+    "spectral_profiles_excluded": 0,
+    "single_shift_profiles_excluded": 9,
+    "profiles_after_pruning": [
+      [
+        2,
+        4,
+        4,
+        5
+      ],
+      [
+        2,
+        4,
+        21,
+        21
+      ],
+      [
+        2,
+        5,
+        24,
+        25
+      ],
+      [
+        3,
+        3,
+        21,
+        22
+      ],
+      [
+        3,
+        4,
+        4,
+        25
+      ],
+      [
+        3,
+        4,
+        23,
+        26
+      ],
+      [
+        5,
+        5,
+        21,
+        23
+      ]
+    ],
+    "distinct_signatures": 83760,
+    "interrupted": true,
+    "status": "UNKNOWN",
+    "budget_seconds": 75,
+    "elapsed_seconds": 135.03681930000312
+  }
+]

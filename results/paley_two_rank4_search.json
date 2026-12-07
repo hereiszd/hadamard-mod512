@@ -2034,5 +2034,1289 @@
       }
     ],
     "status": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "coset_indices": [
+      4,
+      1,
+      1
+    ],
+    "target_paf_mod512": 72,
+    "orbit_sizes": [
+      1,
+      10,
+      6,
+      60,
+      1,
+      10,
+      6,
+      60,
+      1,
+      10,
+      6,
+      60,
+      1,
+      10,
+      6,
+      60,
+      1,
+      10,
+      6,
+      60
+    ],
+    "allowed_masks": 2056,
+    "distinct_signatures": [
+      0,
+      214
+    ],
+    "search": [
+      {
+        "common_flag_parity": 1,
+        "projection": {
+          "shift_index": 77,
+          "single_word_parity_paf_options": [
+            [
+              0,
+              77
+            ],
+            [
+              0,
+              97
+            ],
+            [
+              0,
+              113
+            ],
+            [
+              0,
+              117
+            ],
+            [
+              0,
+              121
+            ],
+            [
+              0,
+              381
+            ],
+            [
+              0,
+              385
+            ],
+            [
+              0,
+              389
+            ],
+            [
+              1,
+              81
+            ],
+            [
+              1,
+              93
+            ],
+            [
+              1,
+              113
+            ],
+            [
+              1,
+              117
+            ],
+            [
+              1,
+              385
+            ],
+            [
+              1,
+              389
+            ]
+          ],
+          "required_parity": 1,
+          "attainable_paf_residues_with_odd_parity": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            220,
+            224,
+            228,
+            232,
+            236,
+            240,
+            244,
+            248,
+            252,
+            256,
+            260,
+            264,
+            312,
+            320,
+            324,
+            332,
+            340,
+            344,
+            348,
+            352,
+            356,
+            360,
+            364,
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            400,
+            404,
+            408,
+            412,
+            416,
+            420,
+            424,
+            428,
+            432,
+            436,
+            440,
+            444,
+            448,
+            452,
+            456,
+            460,
+            464,
+            468,
+            472,
+            476,
+            480,
+            484,
+            488,
+            492,
+            496,
+            500,
+            504,
+            508
+          ]
+        }
+      }
+    ],
+    "status": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      1,
+      6,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      2,
+      6,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      2,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      3,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 11,
+      "fibre_size": 35,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          28,
+          10
+        ],
+        [
+          1,
+          18,
+          11
+        ],
+        [
+          1,
+          8,
+          12
+        ],
+        [
+          2,
+          26,
+          23
+        ],
+        [
+          2,
+          16,
+          24
+        ],
+        [
+          2,
+          6,
+          25
+        ],
+        [
+          3,
+          34,
+          35
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "required_square_sum_mod128": 111,
+      "attainable_square_residue_count": 91,
+      "attainable_matching_mod8": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        127
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      6,
+      1
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      1,
+      1,
+      5
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      1,
+      1,
+      10
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      2,
+      1,
+      5
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      2,
+      1,
+      10
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      1,
+      2
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      1,
+      5
+    ]
+  },
+  {
+    "order": 3004,
+    "seed_order": 1468,
+    "group": [
+      5,
+      7,
+      11
+    ],
+    "target_paf_mod512": 72,
+    "status": "EXCLUDED",
+    "quotient": {
+      "field": 7,
+      "fibre_size": 55,
+      "marginals_k_a_b": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          26,
+          17
+        ],
+        [
+          1,
+          20,
+          18
+        ],
+        [
+          1,
+          14,
+          19
+        ],
+        [
+          2,
+          40,
+          36
+        ],
+        [
+          2,
+          34,
+          37
+        ],
+        [
+          2,
+          28,
+          38
+        ],
+        [
+          3,
+          54,
+          55
+        ]
+      ],
+      "sum_of_k_mod2": 1,
+      "overlap_target_mod128": 17,
+      "joint_norm_upper_bound": 220,
+      "required_exact_square_sum": 111,
+      "attainable_exact_square_sums_mod8_match": [
+        15,
+        31,
+        39,
+        63,
+        95,
+        103,
+        119,
+        127,
+        143,
+        151,
+        175,
+        183,
+        199,
+        207,
+        231,
+        263,
+        287,
+        343
+      ],
+      "row_gram": "EXCLUDED",
+      "column_gram": "EXCLUDED"
+    },
+    "coset_indices": [
+      4,
+      1,
+      10
+    ]
   }
 ]

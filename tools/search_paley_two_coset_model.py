@@ -63,6 +63,18 @@ def model_for(order,group,indices):
     for a,b in zip(weights,weights[1:]):
         model.add(a <= b)
     model.add(sum(weights)==1+2*model.new_int_var(0,2*(p//128),"sum_parity"))
+    if order == 3004 and group == (5, 7, 11) and indices[0] == 1:
+        # For F5 index one, the squared norm of the difference between the
+        # zero and nonzero slices is 111 modulo 128. The bound is 308, and
+        # the exact square-sum obstruction in the search notes excludes 111.
+        slice_orbits = parts // 2
+        differences = []
+        for sign, both, weight in zip(choices, quad, weights, strict=True):
+            model.add_linear_constraint(weight, 1, 2)
+            for i in range(slice_orbits):
+                j = i + slice_orbits
+                differences.append(int(lengths[i]) * (sign[i] + sign[j] - 2 * both[i, j]))
+        model.add(sum(differences) == 239)
     # A common scalar multiplication may move a nonzero support coset
     # of the first word to coset one.
     if len(group)==1:

@@ -137,10 +137,114 @@ def scope(order,q,group,indices):
     return {**answer,"status":"EXCLUDED"}
 
 
+def check_quotient_border(seed, rank):
+    """Check the two linear maps that force the line-sum congruence."""
+    tiny = np.zeros((1, 1), dtype=np.int32)
+    zero = np.zeros(1, dtype=np.intp)
+    basis = np.stack([gos_array(word[:, None], tiny, zero) for word in np.eye(rank, dtype=np.int32)])
+    row_border = basis @ seed[rank, :rank]
+    column_border = basis.transpose(0, 2, 1) @ seed[:rank, rank]
+    for border in (row_border, column_border):
+        if not np.array_equal(border @ border.T, rank * np.eye(rank, dtype=np.int32)):
+            raise ValueError("a paired border does not imply line sums modulo 128")
+
+
+def f11_quotient_obstruction():
+    """Exclude sign words constant on each nonzero F11 fibre at order 3004."""
+    group = (5, 7, 11)
+    p = prod(group)
+    seed_order, rank, modulus = 1468, 4, 512
+    field, fibre_size = group[-1], prod(group[:-1])
+    overlap_modulus = modulus // 4
+    paf_target = rank - seed_order
+    overlap_target = ((paf_target - rank * p) // 4) % overlap_modulus
+    required_square_sum = (-overlap_target) % overlap_modulus
+
+    # A marginal has value a above zero and value b above each nonzero point.
+    # Each support has size a + 10b = 128k. Bound a and b by the fibre size.
+    marginals = [(k, a, b) for k in range(p // overlap_modulus + 1)
+                 for b in range(fibre_size + 1)
+                 if 0 <= (a := overlap_modulus * k - (field - 1) * b) <= fibre_size]
+    options = [(k, (a-b)**2 % overlap_modulus) for k, a, b in marginals]
+    attainable = {sum(v for _, v in words) % overlap_modulus
+                  for words in product(options, repeat=rank) if sum(k for k, _ in words) % 2}
+    if required_square_sum in attainable:
+        raise ValueError("the F11 quotient leaves the target attainable")
+
+    seed, _ = seed_for(733)
+    check_quotient_border(seed, rank)
+
+    return {"order": seed_order + rank * (p-1), "seed_order": seed_order, "group": list(group),
+            "target_paf_mod512": paf_target % modulus, "status": "EXCLUDED",
+            "quotient": {"field": field, "fibre_size": fibre_size,
+                         "marginals_k_a_b": [list(entry) for entry in marginals],
+                         "sum_of_k_mod2": 1, "overlap_target_mod128": overlap_target,
+                         "required_square_sum_mod128": required_square_sum,
+                         "attainable_square_residue_count": len(attainable),
+                         "attainable_matching_mod8": sorted(v for v in attainable
+                                                           if v % 8 == required_square_sum % 8),
+                         "row_gram": "EXCLUDED", "column_gram": "EXCLUDED"}}
+
+
+def f7_quotient_obstruction():
+    """Use exact autocorrelation of the differences between the two F7 slices."""
+    group = (5, 7, 11)
+    seed, _ = seed_for(733)
+    seed_order, rank, modulus = len(seed), 4, 128
+    check_quotient_border(seed, rank)
+    field, p = group[1], prod(group)
+    fibre_size = p // field
+    paf_target = rank - seed_order
+    overlap_target = ((paf_target - rank * p) // 4) % modulus
+    norm = (-overlap_target) % modulus
+    upper = rank * fibre_size
+    # The difference of the two slices has entries in {-1,0,1}.
+    # Its combined norm is 111, so its nonzero correlations have magnitude
+    # below 128 and must vanish as integers.
+    if not 0 < norm <= upper < norm + modulus:
+        raise ValueError("the joint norm did not reduce to a single value")
+    marginals = [[k, a, b] for k in range(p // modulus + 1)
+                 for b in range(fibre_size + 1)
+                 if 0 <= (a := modulus * k - (field - 1) * b) <= fibre_size and (a-b)**2 <= norm]
+    options = [(k, (a-b)**2) for k, a, b in marginals]
+    attainable = {sum(v for _, v in words) for words in product(options, repeat=rank)
+                  if sum(k for k, _ in words) % 2}
+    if norm in attainable:
+        raise ValueError("the F7 slices leave the exact square sum attainable")
+    return {"order": seed_order + rank*(p-1), "seed_order": seed_order, "group": list(group),
+            "target_paf_mod512": paf_target % 512, "status": "EXCLUDED",
+            "quotient": {"field": field, "fibre_size": fibre_size, "marginals_k_a_b": marginals,
+                         "sum_of_k_mod2": 1, "overlap_target_mod128": overlap_target,
+                         "joint_norm_upper_bound": upper, "required_exact_square_sum": norm,
+                         "attainable_exact_square_sums_mod8_match": sorted(v for v in attainable
+                                                                         if v % 8 == norm % 8),
+                         "row_gram": "EXCLUDED", "column_gram": "EXCLUDED"}}
+
+
+def record_quotient_exclusions(records, proof, indices):
+    existing = {tuple(r["coset_indices"]): r for r in records
+                if r["order"] == proof["order"] and r["group"] == proof["group"]}
+    new = []
+    for choice in indices:
+        result = {**proof, "coset_indices": list(choice)}
+        old = existing.get(choice)
+        if old is None:
+            new.append(result)
+        elif old["status"] != "EXCLUDED" or (
+                old.get("quotient", {}).get("field") == proof["quotient"]["field"] and old != result):
+            raise ValueError(f"the existing record for {choice} disagrees with the quotient check")
+    return new
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--max-orbits",type=int,default=19)
     parser.add_argument("--control",action="store_true")
+    quotient = parser.add_mutually_exclusive_group()
+    quotient.add_argument("--quotient-f11", action="store_true",
+                          help="verify and record the F11 quotient exclusions at order 3004")
+    quotient.add_argument("--quotient-f7", action="store_true",
+                          help="verify and record the F7 quotient exclusions at order 3004")
     parser.add_argument("--output",type=Path,default=OUTFILE)
     args=parser.parse_args()
     if args.control:
@@ -151,6 +255,21 @@ def main():
         print("2052 rank-four control verified",flush=True)
         return
     records=json.loads(args.output.read_text(encoding="utf-8")) if args.output.exists() else []
+    if args.quotient_f11 or args.quotient_f7:
+        if args.quotient_f11:
+            proof = f11_quotient_obstruction()
+            choices = product((1, 2, 4), (1, 2, 3, 6), (1,))
+        else:
+            proof = f7_quotient_obstruction()
+            choices = product((1, 2, 4), (1,), (1, 2, 5, 10))
+        new = record_quotient_exclusions(records, proof, choices)
+        if new:
+            temporary = args.output.with_suffix(".tmp")
+            temporary.write_text(json.dumps(records + new, indent=2) + "\n", encoding="utf-8")
+            temporary.replace(args.output)
+        print(f"F{proof['quotient']['field']} quotient excludes 12 co-index choices at order 3004, "
+              f"{len(new)} newly recorded")
+        return
     seen={(r["order"],tuple(r["group"]),tuple(r["coset_indices"])) for r in records}
     plans=[
         (2876,157,(641,),(2,4,5,8,10,16,20)), (2956,197,(641,),(2,4,5,8,10,16,20)),

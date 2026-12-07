@@ -2,8 +2,10 @@
 
 import argparse
 import json
-from itertools import combinations_with_replacement
+from itertools import combinations_with_replacement, product
 from pathlib import Path
+
+from search_2876 import group_tables, square_f27
 
 
 def signatures(outer, q):
@@ -41,6 +43,106 @@ def complementary_count(values, target):
                for x, y, parity in values)
 
 
+def constant_partner_obstruction(group_size, support_size, target, modulus):
+    """Use triangle inequalities between a sign word and its first two translates."""
+    overlaps = list(range(target, support_size + 1, modulus))
+    distances = [2*(support_size - overlap) for overlap in overlaps]
+    # In an odd group, 2u is nonzero when u is. Going via the negative of
+    # the first translate bounds its distance to the second translate.
+    survivors = [overlap for overlap, distance in zip(overlaps, distances, strict=True)
+                 if 2*(group_size - distance) >= min(distances)]
+    expected_sum = support_size * (support_size - 1)
+    if survivors and (group_size-1)*min(survivors) <= expected_sum <= (group_size-1)*max(survivors):
+        return None
+    return {"support_size": support_size, "overlap_options": overlaps,
+            "overlaps_after_triangle_bound": survivors, "nonzero_overlap_sum": expected_sum}
+
+
+def inner_quotient_records(classes, distinguished, evidence, balance=None):
+    """Check rank-two marginals in three additive directions of GF(27)."""
+    outer, inner, rank, modulus = 19, len(classes), 2, 128
+    sizes = tuple(classes.count(i) for i in range(max(classes) + 1))
+    shifts = (1, 3, 9)
+    plus, _ = group_tables((3, 3, 3))
+    translated = [list(map(int, plus[u])) for u in shifts]
+    signatures = {}
+    profiles = 0
+    for tail in product(range(outer + 1), repeat=len(sizes)-1):
+        nonzero_size = sum(a*b for a, b in zip(tail, sizes[1:], strict=True))
+        for k in range(outer * inner // modulus + 1):
+            origin = modulus * k - nonzero_size
+            if not 0 <= origin <= outer:
+                continue
+            counts = (origin, *tail)
+            if balance and not 0 <= sum(a*b for a, b in zip(counts, balance, strict=True)) <= outer:
+                continue
+            fibres = [counts[label] for label in classes]
+            diffs = [sum(fibres[i] * (fibres[j] - fibres[i]) for i, j in enumerate(shift)) % modulus
+                     for shift in translated]
+            signatures.setdefault((k % 2, *diffs), set()).add(modulus * k)
+            profiles += 1
+
+    for order in (2876, 2956, 3004, 4348, 5892):
+        target = (-order // 4) % modulus
+        complements = 0
+        size_pairs = set()
+        for (parity, *diffs), sizes_a in signatures.items():
+            other = (parity, *((target - d) % modulus for d in diffs))
+            if other in signatures:
+                complements += 1
+                size_pairs.update(tuple(sorted((a, b))) for a, b in product(sizes_a, signatures[other]))
+        remaining = [pair for pair in sorted(size_pairs) if pair[0] > 0]
+        obstructions = []
+        for a, b in sorted(size_pairs):
+            if a == 0:
+                proof = constant_partner_obstruction(outer * inner, b, target, modulus)
+                if proof is None:
+                    remaining.append((a, b))
+                else:
+                    obstructions.append(proof)
+        status = "EXCLUDED" if not remaining else "UNDECIDED_BY_PROJECTION"
+        yield {"order": order, "seed_order": order - rank * (outer * inner - 1),
+               "rank": rank, "outer_size": outer, "quadratic_fibre_field_size": inner,
+               "distinguished_inner_points": distinguished,
+               "inner_shift_indices": list(shifts), "autocorrelation_difference_mod128": target,
+               "marginal_class_sizes": list(sizes), "one_word_marginals": profiles,
+               "one_word_signatures": len(signatures), "complementary_signatures": complements,
+               "compatible_support_size_pairs": sorted(size_pairs),
+               "constant_partner_obstructions": obstructions,
+               "total_support_quotient_mod2": 0, "status": status,
+               "row_gram": status, "column_gram": status, **evidence}
+
+
+def split_inner_quotients():
+    squares = {square_f27(i) for i in range(1, 27)}
+    single = [0] + [3 if i == 1 else 1 if i in squares else 2 for i in range(1, 27)]
+    yield from inner_quotient_records(single, [1], {})
+
+    plus, inverse = group_tables((3, 3, 3))
+    opposite = int(inverse[1])
+    double = single.copy()
+    double[opposite] = 4
+    gaps = []
+    allowed_balances = []
+    balance = (1, -1, -1, 1, 1)
+    for bits in product((0, 1), repeat=5):
+        word = [bits[i] for i in double]
+        at_one, at_z, at_other = (
+            sum(word[i] * word[int(j)] for i, j in enumerate(plus[u]))
+            for u in (1, 3, 11)
+        )
+        differences = (at_one - at_z, at_one - at_other)
+        gaps.extend(differences)
+        if differences == (0, 0):
+            allowed_balances.append(sum(a*b for a, b in zip(bits, balance, strict=True)))
+    if min(gaps) < 0 or max(gaps) * (2*19) >= 128 or set(allowed_balances) != {0, 1}:
+        raise ValueError("the local overlap differences do not force the marginal balance")
+    evidence = {"forcing_shift_indices": [1, 3, 11], "max_local_overlap_gap": max(gaps),
+                "allowed_local_types": len(allowed_balances), "marginal_balance": list(balance),
+                "marginal_balance_range": [0, 19]}
+    yield from inner_quotient_records(double, [1, opposite], evidence, balance)
+
+
 def evaluate():
     records = []
     for a, q, rank in ((19, 27, 2), (19, 27, 4), (27, 19, 2),
@@ -63,6 +165,7 @@ def evaluate():
                 "half_rank_signatures": len(values), "complementary_half_rank_signatures": count,
                 "status": "EXCLUDED" if count == 0 else "UNDECIDED_BY_PROJECTION",
             })
+    records.extend(split_inner_quotients())
     return records
 
 
