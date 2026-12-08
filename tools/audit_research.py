@@ -13,7 +13,8 @@ INPUTS = Path("data/sources")
 MODULUS = 512
 PROVED = {"proved_exact","verified_exact","verified_mod512_two_sided","proved_mod512_two_sided"}
 MISSING = {"unresolved","witness_mod256"}
-PROGRESSION_COVERS = {"marked_progression_cover", "conference_progression_cover", "direct_inflation_cover"}
+PROGRESSION_COVERS = {"marked_progression_cover", "conference_progression_cover", "direct_inflation_cover",
+                      "corner_progression_cover"}
 
 
 def read_json(path):
@@ -128,9 +129,13 @@ def check_direct_inflations(bases, path, replay):
 
 
 def main():
+    from check_t_double_point import RECEIPT as t_double_path, study as t_double_replay
+    from check_t_orbit_norm import RECEIPT as t_orbit_path, study as t_orbit_replay
+    from reduction import read_controls, write_ledger
     from replay_conference_progressions import RECEIPT as conference_path, replay as conference_replay
     from replay_direct_progressions import RECEIPT as direct_path, replay as direct_replay
     from replay_direct_inflations import RECEIPT as inflation_path, replay as inflation_replay
+    from replay_rank_four_extensions import RESULT as rank_four_path, replay as rank_four_replay
     from replay_realified_inflations import RECEIPT as realified_path, replay as realified_replay
 
     ledger=read_json(RESULTS/"mod512_research_ledger.json")
@@ -142,11 +147,32 @@ def main():
     marks={(case["seed_order"],case["step"]) for case in read_json(mark_file)} if mark_file.exists() else set()
     conferences=check_progressions(conference_path, conference_replay)
     direct=check_progressions(direct_path, direct_replay)
+    corners = write_ledger(RESULTS, read_controls(RESULTS), check_corner_covers=True)
     closed,minimum=check_rows(ledger,bases,marks,{"conference_progression_cover":conferences,
-                                               "direct_inflation_cover":direct})
+                                               "direct_inflation_cover":direct,
+                                               "corner_progression_cover":corners})
     conference_count=check_conference_patches(bases)
     direct_count=check_direct_inflations(bases,inflation_path,inflation_replay)
     realified_count=check_direct_inflations(bases,realified_path,realified_replay)
+    rank_four_count = 0
+    if rank_four_path.exists():
+        rank_four = read_json(rank_four_path)
+        assert rank_four == rank_four_replay()
+        for case in rank_four:
+            assert all(case[side]["mod512"] for side in ("rows", "columns")), case["order"]
+            if case["order"] in bases:
+                assert bases[case["order"]]["status"] in PROVED
+        rank_four_count = len(rank_four)
+    t_orbit_count = 0
+    if t_orbit_path.exists():
+        t_orbit = t_orbit_replay()
+        assert t_orbit == read_json(t_orbit_path)
+        t_orbit_count = len(t_orbit)
+    t_double_count = 0
+    if t_double_path.exists():
+        t_double = t_double_replay()
+        assert t_double == read_json(t_double_path)
+        t_double_count = len(t_double)
     for path in (*Path(".").glob("*.md"), INPUTS/"README.md"):
         for target in re.findall(r"\]\(([^()]+)\)",path.read_text(encoding="utf-8")):
             if not target.startswith(("http://","https://","#")):
@@ -159,8 +185,12 @@ def main():
         "replicated_conference_witnesses":conference_count,
         "direct_inflation_witnesses":direct_count,
         "realified_inflation_witnesses":realified_count,
+        "rank_four_corner_extensions":rank_four_count,
+        "t_orbit_norm_scopes":t_orbit_count,
+        "t_double_point_scopes":t_double_count,
         "conference_progressions":len(conferences),
         "direct_inflation_progressions":len(direct),
+        "corner_progressions":len(corners),
     }))
 
 

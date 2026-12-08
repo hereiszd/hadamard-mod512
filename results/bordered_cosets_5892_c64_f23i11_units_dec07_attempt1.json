@@ -1,0 +1,35 @@
+{
+  "order": 5892,
+  "group": [
+    64,
+    23
+  ],
+  "modulus": 512,
+  "border": 4,
+  "orbits": {
+    "cyclic": 64,
+    "fields": [
+      23
+    ],
+    "indices": [
+      11
+    ],
+    "split": [],
+    "cyclic_units": true
+  },
+  "orbit_count": 84,
+  "distinct_nonzero_shift_forms": 83,
+  "line_sums_mod512": [
+    2,
+    0,
+    0,
+    0
+  ],
+  "nonzero_overlap_mod128": 62,
+  "seconds_limit": 600.0,
+  "random_seed": 202629141,
+  "workers": 1,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 600.0375813,
+  "conflicts": 43805
+}

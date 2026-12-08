@@ -1,0 +1,29 @@
+{
+  "order": 7916,
+  "group": [
+    257
+  ],
+  "p": 257,
+  "seed_order": 5868,
+  "rank": 8,
+  "index": 16,
+  "modulus": 512,
+  "symmetric": true,
+  "support_profile": [
+    0,
+    0,
+    0,
+    128,
+    128,
+    128,
+    128,
+    256
+  ],
+  "overlap_target_mod128": 69,
+  "seconds_limit": 180.0,
+  "random_seed": 202630871,
+  "workers": 1,
+  "elapsed_seconds": 180.0154535,
+  "conflicts": 4665,
+  "status": "UNKNOWN"
+}

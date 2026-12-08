@@ -6,6 +6,8 @@
 - skew/ 保存斜 Hadamard 的符号序列和构造参数。每份输入记录出处，`LICENSE` 来自 996 阶公开证书所在仓库。 [斜拼接输入核验](../../results/skew_couplings.json)
 - conference/ 保存会议矩阵的边轨道代表、符号掩码或上三角压缩矩阵。数据分别取自 Gritsenko 图的 Sage 实现、Verma 的 86 阶构造，以及 940 阶 propus 证书。 [会议矩阵输入核验](../../results/conference_couplings.json)
 - hanson/H_2396.txt.gz 为 Robert John Hanson 发布的数据，由相邻项目的公开归档取得。同步保留数据许可。 [Zenodo 发布记录](https://doi.org/10.5281/zenodo.24761030)
+- hanson/VERIFIED_2396_SOLUTION.json 为 Robert John Hanson 发布的 2396 阶主证书原件，按 CC BY 4.0 许可保留。 [证书与许可](https://github.com/roberthansonco/hadamard-2396#files)
+- wide_borders.json 抄录表 A2 的 1388、1436、1916 阶构造参数。来源按 CC0 1.0 发布，原始 TeX 散列随数据保存。 [公开构造与许可](https://hexagonmath.org/2611.00637v1)
 - gsi/ 保存 Kishan Kumar 的 GSI 档案中的紧凑证书、周期 T 矩阵和斜种子。数据固定在同一提交，原许可与 `skew/LICENSE` 相同。 [固定提交](https://github.com/vatskishan03/Hadamard/tree/d885022144ba6bf4efa8315e14871a3736947527) · [矩阵复算](../../results/gsi_exact_replay.json) · [结构化输入复算](../../results/gsi_ingredients_replay.json)
 
 研究输入文件的散列见 [SHA256SUMS.txt](SHA256SUMS.txt)。Math74 图像可按复算回执内的 URL 取得。Hanson 的压缩矩阵按发布版原样保存，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。

@@ -1,0 +1,26 @@
+{
+  "order": 2876,
+  "source": "data/sources/yum/M256_2876.packed",
+  "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0",
+  "positions_zero_based": [
+    0,
+    512
+  ],
+  "positions_are_inclusive": true,
+  "rows": {
+    "pairs_checked": 131328,
+    "inner_products": {
+      "1792": 124659,
+      "2816": 6669
+    },
+    "minimum_rectangular_switches": 10
+  },
+  "columns": {
+    "pairs_checked": 131328,
+    "inner_products": {
+      "1792": 124659,
+      "2816": 6669
+    },
+    "minimum_rectangular_switches": 10
+  }
+}

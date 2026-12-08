@@ -1,0 +1,19 @@
+{
+  "order": 29692,
+  "core_order": 29691,
+  "group": [
+    3,
+    3,
+    3299
+  ],
+  "modulus": 512,
+  "seconds_limit": 120,
+  "random_seed": 0,
+  "nonzero_doubling_orbits": 13,
+  "method": "enumeration",
+  "status": "EXCLUDED",
+  "masks_checked": 4096,
+  "mask_domain_size": 4096,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

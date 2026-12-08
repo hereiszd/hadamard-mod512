@@ -1,0 +1,300 @@
+[
+  {
+    "order": 6652,
+    "group": [
+      3,
+      3,
+      739
+    ],
+    "modulus": 512,
+    "status": "NOT_EXCLUDED_BY_PROJECTION",
+    "nonzero_doubling_orbits": 31
+  },
+  {
+    "order": 6652,
+    "group": [
+      9,
+      739
+    ],
+    "modulus": 512,
+    "status": "NOT_EXCLUDED_BY_PROJECTION",
+    "nonzero_doubling_orbits": 29
+  },
+  {
+    "order": 7948,
+    "group": [
+      3,
+      3,
+      883
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 13,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 2649,
+    "required_square_mod512": 89,
+    "nonzero_fibre_weights": [
+      1,
+      1,
+      1,
+      441,
+      441,
+      441,
+      441,
+      441,
+      441
+    ],
+    "fibre_sum_count": 28
+  },
+  {
+    "order": 7948,
+    "group": [
+      9,
+      883
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 11,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 2649,
+    "required_square_mod512": 89,
+    "nonzero_fibre_weights": [
+      3,
+      441,
+      441,
+      441,
+      441,
+      441,
+      441
+    ],
+    "fibre_sum_count": 14
+  },
+  {
+    "order": 8108,
+    "group": [
+      11,
+      11,
+      67
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 37,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "projective_line_parity",
+    "plane_order": 121,
+    "line_count": 12,
+    "fibre_weights": [
+      1,
+      33,
+      33
+    ],
+    "coarse_sums": [
+      -8,
+      -4,
+      4,
+      8
+    ],
+    "quotient_order": 11,
+    "required_square_mod512": 225
+  },
+  {
+    "order": 8108,
+    "group": [
+      121,
+      67
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 27,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 11,
+    "axis": 0,
+    "kernel_order": 737,
+    "required_square_mod512": 225,
+    "nonzero_fibre_weights": [
+      11,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33,
+      33
+    ],
+    "fibre_sum_count": 46
+  },
+  {
+    "order": 10708,
+    "group": [
+      3,
+      43,
+      83
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 31,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 83,
+    "axis": 2,
+    "kernel_order": 129,
+    "required_square_mod512": 129,
+    "nonzero_fibre_weights": [
+      1,
+      1,
+      1,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ],
+    "fibre_sum_count": 76
+  },
+  {
+    "order": 11548,
+    "group": [
+      3,
+      3,
+      1283
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 13,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 3849,
+    "required_square_mod512": 265,
+    "nonzero_fibre_weights": [
+      1,
+      1,
+      1,
+      641,
+      641,
+      641,
+      641,
+      641,
+      641
+    ],
+    "fibre_sum_count": 28
+  },
+  {
+    "order": 11548,
+    "group": [
+      9,
+      1283
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 7,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 3849,
+    "required_square_mod512": 265,
+    "nonzero_fibre_weights": [
+      3,
+      1923,
+      1923
+    ],
+    "fibre_sum_count": 6
+  },
+  {
+    "order": 29692,
+    "group": [
+      3,
+      3,
+      3299
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 13,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 9897,
+    "required_square_mod512": 169,
+    "nonzero_fibre_weights": [
+      1,
+      1,
+      1,
+      1649,
+      1649,
+      1649,
+      1649,
+      1649,
+      1649
+    ],
+    "fibre_sum_count": 28
+  },
+  {
+    "order": 29692,
+    "group": [
+      9,
+      3299
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "nonzero_doubling_orbits": 7,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "method": "prime_quotient_square",
+    "quotient_order": 3,
+    "axis": 0,
+    "kernel_order": 9897,
+    "required_square_mod512": 169,
+    "nonzero_fibre_weights": [
+      3,
+      4947,
+      4947
+    ],
+    "fibre_sum_count": 6
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "order": 7916,
+  "seed_order": 5868,
+  "modulus": 512,
+  "rank": 4,
+  "model": "two_points",
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "seconds_limit": 1400,
+  "random_seed": 202622073,
+  "workers": 2,
+  "elapsed_seconds": 1050.5028135,
+  "status": "UNKNOWN",
+  "conflicts": 67413,
+  "branches": 690147
+}

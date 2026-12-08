@@ -1,0 +1,291 @@
+[
+  {
+    "order": 27116,
+    "seed_order": 10732,
+    "step": 16384,
+    "modulus": 512,
+    "template_source": "results/direct_inflation_progressions.json",
+    "template": {
+      "p": 4097,
+      "group": [
+        17,
+        241
+      ],
+      "index": null,
+      "coset_indices": [
+        2,
+        2
+      ],
+      "masks": [
+        58,
+        452,
+        510,
+        510
+      ],
+      "shifts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "seed": {
+      "kind": "yum_cyclic",
+      "source": "data/sources/yum/words/10732.json",
+      "source_sha256": "c95d72bb35db1c138ce484a4d2b30767e3c565bc4e2651acef2d2ed538d49908",
+      "corner": {
+        "rows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "columns": [
+          8,
+          2,
+          1,
+          36
+        ],
+        "row_signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "column_signs": [
+          1,
+          1,
+          -1,
+          1
+        ]
+      },
+      "rows": {
+        "shift_count": 2682,
+        "gcd": 1024,
+        "mod512": true
+      },
+      "columns": {
+        "shift_count": 2682,
+        "gcd": 1024,
+        "mod512": true
+      }
+    },
+    "patch_word_sums": [
+      1,
+      1,
+      -4095,
+      -4095
+    ],
+    "rows": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    },
+    "columns": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    }
+  },
+  {
+    "order": 32236,
+    "seed_order": 15852,
+    "step": 16384,
+    "modulus": 512,
+    "template_source": "results/direct_inflation_progressions.json",
+    "template": {
+      "p": 4097,
+      "group": [
+        17,
+        241
+      ],
+      "index": null,
+      "coset_indices": [
+        2,
+        2
+      ],
+      "masks": [
+        58,
+        452,
+        510,
+        510
+      ],
+      "shifts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "seed": {
+      "kind": "yum_cyclic",
+      "source": "data/sources/yum/words/15852.json",
+      "source_sha256": "1e2ec41f9fae7e98fbe35b76849bd60717286510faf00ec83c353959184604be",
+      "corner": {
+        "rows": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "columns": [
+          2,
+          6,
+          0,
+          22
+        ],
+        "row_signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "column_signs": [
+          1,
+          1,
+          -1,
+          -1
+        ]
+      },
+      "rows": {
+        "shift_count": 3962,
+        "gcd": 12288,
+        "mod512": true
+      },
+      "columns": {
+        "shift_count": 3962,
+        "gcd": 12288,
+        "mod512": true
+      }
+    },
+    "patch_word_sums": [
+      1,
+      1,
+      -4095,
+      -4095
+    ],
+    "rows": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    },
+    "columns": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    }
+  },
+  {
+    "order": 44524,
+    "seed_order": 28140,
+    "step": 16384,
+    "modulus": 512,
+    "template_source": "results/direct_inflation_progressions.json",
+    "template": {
+      "p": 4097,
+      "group": [
+        17,
+        241
+      ],
+      "index": null,
+      "coset_indices": [
+        2,
+        2
+      ],
+      "masks": [
+        58,
+        452,
+        510,
+        510
+      ],
+      "shifts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "seed": {
+      "kind": "paley_block_product",
+      "source": "https://arxiv.org/html/2610.27175v2#S4",
+      "prime": 4019,
+      "t_matrix_order": 7,
+      "t_sequences": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "rows": {
+        "t_matrix_nonzero_shifts": 6,
+        "seed_gram_exact": true,
+        "mod512": true
+      },
+      "columns": {
+        "t_matrix_nonzero_shifts": 6,
+        "seed_gram_exact": true,
+        "mod512": true
+      }
+    },
+    "patch_word_sums": [
+      1,
+      1,
+      -4095,
+      -4095
+    ],
+    "rows": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    },
+    "columns": {
+      "shift_count": 4097,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 24,
+      "mod512": true
+    }
+  }
+]

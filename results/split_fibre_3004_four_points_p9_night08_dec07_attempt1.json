@@ -1,0 +1,21 @@
+{
+  "order": 3004,
+  "seed_order": 956,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "rank": 4,
+  "modulus": 512,
+  "second_point": 9,
+  "refined_words": 4,
+  "seconds_limit": 2700,
+  "random_seed": 202628081,
+  "workers": 1,
+  "elapsed_seconds": 2700.0707512000004,
+  "status": "UNKNOWN",
+  "conflicts": 35862,
+  "branches": 700763
+}

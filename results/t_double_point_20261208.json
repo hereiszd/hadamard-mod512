@@ -1,0 +1,852 @@
+[
+  {
+    "order": 2876,
+    "prime": 719,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 2876,
+    "prime": 719,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 3,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 9,
+    "distinct_equations": 99,
+    "rank": 6,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 5,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 13,
+    "distinct_equations": 317,
+    "rank": 10,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 6,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 15,
+    "distinct_equations": 327,
+    "rank": 12,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 10,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 23,
+    "distinct_equations": 368,
+    "rank": 20,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 15,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 33,
+    "distinct_equations": 361,
+    "rank": 30,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 25,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 53,
+    "distinct_equations": 351,
+    "rank": 50,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 30,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 63,
+    "distinct_equations": 361,
+    "rank": 60,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 50,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 103,
+    "distinct_equations": 351,
+    "rank": 100,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 3,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 9,
+    "distinct_equations": 104,
+    "rank": 6,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 6,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 15,
+    "distinct_equations": 428,
+    "rank": 12,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5276,
+    "prime": 1319,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5276,
+    "prime": 1319,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 3,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 9,
+    "distinct_equations": 91,
+    "rank": 6,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 6,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 15,
+    "distinct_equations": 501,
+    "rank": 12,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 13,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 29,
+    "distinct_equations": 651,
+    "rank": 26,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 17,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 37,
+    "distinct_equations": 645,
+    "rank": 34,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 26,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 55,
+    "distinct_equations": 651,
+    "rank": 52,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 34,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 71,
+    "distinct_equations": 647,
+    "rank": 68,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 39,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 81,
+    "distinct_equations": 625,
+    "rank": 78,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 51,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 105,
+    "distinct_equations": 613,
+    "rank": 102,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 5,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 13,
+    "distinct_equations": 192,
+    "rank": 10,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 7,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 17,
+    "distinct_equations": 235,
+    "rank": 14,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 10,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 23,
+    "distinct_equations": 237,
+    "rank": 20,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 14,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 31,
+    "distinct_equations": 239,
+    "rank": 28,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 35,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 73,
+    "distinct_equations": 211,
+    "rank": 70,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 49,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 101,
+    "distinct_equations": 197,
+    "rank": 98,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 70,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 143,
+    "distinct_equations": 211,
+    "rank": 140,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 23,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 49,
+    "distinct_equations": 967,
+    "rank": 46,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 43,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 89,
+    "distinct_equations": 947,
+    "rank": 86,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 46,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 95,
+    "distinct_equations": 967,
+    "rank": 92,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 1,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 5,
+    "distinct_equations": 3,
+    "rank": 2,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 2,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 7,
+    "distinct_equations": 11,
+    "rank": 4,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 3,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 9,
+    "distinct_equations": 108,
+    "rank": 6,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 6,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 15,
+    "distinct_equations": 842,
+    "rank": 12,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 13,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 29,
+    "distinct_equations": 1418,
+    "rank": 26,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 26,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 55,
+    "distinct_equations": 1429,
+    "rank": 52,
+    "status": "EQUIVALENT_TO_UNSPLIT",
+    "rows": "EQUIVALENT_TO_UNSPLIT",
+    "columns": "EQUIVALENT_TO_UNSPLIT"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 37,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 77,
+    "distinct_equations": 1407,
+    "rank": 74,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 39,
+    "points": [
+      1,
+      2
+    ],
+    "rank_prime": 257,
+    "variables": 81,
+    "distinct_equations": 1405,
+    "rank": 78,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  }
+]

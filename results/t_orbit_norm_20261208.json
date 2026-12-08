@@ -1,0 +1,1431 @@
+[
+  {
+    "order": 2876,
+    "prime": 719,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 718,
+    "line_norm_modulus": 91904,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 2876,
+    "prime": 719,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 359,
+    "line_norm_modulus": 91904,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 750,
+    "line_norm_modulus": 96000,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 375,
+    "line_norm_modulus": 96000,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 3,
+    "orbit_size": 250,
+    "line_norm_modulus": 32000,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 9,
+    "first_permitted_edits": 10,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        5,
+        15
+      ],
+      "orbit_totals": [
+        -1,
+        0,
+        -1,
+        1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 9
+    },
+    "columns": {
+      "excluded_through": 9
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 5,
+    "orbit_size": 150,
+    "line_norm_modulus": 19200,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 8,
+    "first_permitted_edits": 9,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        7,
+        10
+      ],
+      "orbit_totals": [
+        1,
+        1,
+        1,
+        -2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 8
+    },
+    "columns": {
+      "excluded_through": 8
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 6,
+    "orbit_size": 125,
+    "line_norm_modulus": 32000,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 9,
+    "first_permitted_edits": 10,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        5,
+        15
+      ],
+      "orbit_totals": [
+        -2,
+        0,
+        -2,
+        2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 9
+    },
+    "columns": {
+      "excluded_through": 9
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 10,
+    "orbit_size": 75,
+    "line_norm_modulus": 19200,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 8,
+    "first_permitted_edits": 9,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        7,
+        10
+      ],
+      "orbit_totals": [
+        3,
+        -2,
+        0,
+        -1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 8
+    },
+    "columns": {
+      "excluded_through": 8
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 15,
+    "orbit_size": 50,
+    "line_norm_modulus": 6400,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 3,
+    "first_permitted_edits": 4,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        1,
+        7
+      ],
+      "orbit_totals": [
+        -1,
+        6,
+        -1,
+        -3
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 3
+    },
+    "columns": {
+      "excluded_through": 3
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 25,
+    "orbit_size": 30,
+    "line_norm_modulus": 3840,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 3,
+    "first_permitted_edits": 4,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        2,
+        5
+      ],
+      "orbit_totals": [
+        -8,
+        -1,
+        0,
+        2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 3
+    },
+    "columns": {
+      "excluded_through": 3
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 30,
+    "orbit_size": 25,
+    "line_norm_modulus": 6400,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -7,
+        -5,
+        -7,
+        1
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 50,
+    "orbit_size": 15,
+    "line_norm_modulus": 3840,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -19,
+        -6,
+        -7,
+        -6
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 1086,
+    "line_norm_modulus": 139008,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 543,
+    "line_norm_modulus": 139008,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 3,
+    "orbit_size": 362,
+    "line_norm_modulus": 46336,
+    "max_edits_checked": 15,
+    "residuals_checked": 6,
+    "excluded_through": 14,
+    "first_permitted_edits": 15,
+    "line_norm_example": {
+      "residual": [
+        1,
+        4,
+        11,
+        15
+      ],
+      "orbit_totals": [
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 14
+    },
+    "columns": {
+      "excluded_through": 14
+    }
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 6,
+    "orbit_size": 181,
+    "line_norm_modulus": 46336,
+    "max_edits_checked": 15,
+    "residuals_checked": 3,
+    "excluded_through": 13,
+    "first_permitted_edits": 14,
+    "line_norm_example": {
+      "residual": [
+        0,
+        5,
+        7,
+        17
+      ],
+      "orbit_totals": [
+        -1,
+        1,
+        0,
+        -2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 13
+    },
+    "columns": {
+      "excluded_through": 13
+    }
+  },
+  {
+    "order": 5276,
+    "prime": 1319,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 1318,
+    "line_norm_modulus": 168704,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 5276,
+    "prime": 1319,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 659,
+    "line_norm_modulus": 168704,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 1326,
+    "line_norm_modulus": 169728,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 663,
+    "line_norm_modulus": 169728,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 3,
+    "orbit_size": 442,
+    "line_norm_modulus": 56576,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 10,
+    "first_permitted_edits": 11,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        1,
+        21
+      ],
+      "orbit_totals": [
+        -1,
+        -1,
+        0,
+        -1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 10
+    },
+    "columns": {
+      "excluded_through": 10
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 6,
+    "orbit_size": 221,
+    "line_norm_modulus": 56576,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 10,
+    "first_permitted_edits": 11,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        1,
+        21
+      ],
+      "orbit_totals": [
+        -2,
+        0,
+        -2,
+        -2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 10
+    },
+    "columns": {
+      "excluded_through": 10
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 13,
+    "orbit_size": 102,
+    "line_norm_modulus": 13056,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 5,
+    "first_permitted_edits": 6,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        1,
+        10
+      ],
+      "orbit_totals": [
+        -4,
+        -1,
+        0,
+        6
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 5
+    },
+    "columns": {
+      "excluded_through": 5
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 17,
+    "orbit_size": 78,
+    "line_norm_modulus": 9984,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 6,
+    "first_permitted_edits": 7,
+    "line_norm_example": {
+      "residual": [
+        1,
+        2,
+        5,
+        7
+      ],
+      "orbit_totals": [
+        -1,
+        8,
+        -2,
+        0
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 6
+    },
+    "columns": {
+      "excluded_through": 6
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 26,
+    "orbit_size": 51,
+    "line_norm_modulus": 13056,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -19,
+        -3,
+        -1,
+        -1
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 34,
+    "orbit_size": 39,
+    "line_norm_modulus": 9984,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -14,
+        -1,
+        -5,
+        10
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 39,
+    "orbit_size": 34,
+    "line_norm_modulus": 4352,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 3,
+    "first_permitted_edits": 4,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        3,
+        5
+      ],
+      "orbit_totals": [
+        -11,
+        1,
+        1,
+        4
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 3
+    },
+    "columns": {
+      "excluded_through": 3
+    }
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 51,
+    "orbit_size": 26,
+    "line_norm_modulus": 3328,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 2,
+    "first_permitted_edits": 3,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        1,
+        5
+      ],
+      "orbit_totals": [
+        -5,
+        -3,
+        3,
+        -2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 2
+    },
+    "columns": {
+      "excluded_through": 2
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 1,
+    "orbit_size": 490,
+    "line_norm_modulus": 62720,
+    "max_edits_checked": 15,
+    "residuals_checked": 3,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 2,
+    "orbit_size": 245,
+    "line_norm_modulus": 62720,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 13,
+    "first_permitted_edits": 14,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        7,
+        21
+      ],
+      "orbit_totals": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 13
+    },
+    "columns": {
+      "excluded_through": 13
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 5,
+    "orbit_size": 98,
+    "line_norm_modulus": 12544,
+    "max_edits_checked": 15,
+    "residuals_checked": 3,
+    "excluded_through": 6,
+    "first_permitted_edits": 7,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        7,
+        7
+      ],
+      "orbit_totals": [
+        -4,
+        1,
+        0,
+        0
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 6
+    },
+    "columns": {
+      "excluded_through": 6
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 7,
+    "orbit_size": 70,
+    "line_norm_modulus": 8960,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 6,
+    "first_permitted_edits": 7,
+    "line_norm_example": {
+      "residual": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "orbit_totals": [
+        -1,
+        3,
+        0,
+        -1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 6
+    },
+    "columns": {
+      "excluded_through": 6
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 10,
+    "orbit_size": 49,
+    "line_norm_modulus": 12544,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -5,
+        -4,
+        -1,
+        0
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 14,
+    "orbit_size": 35,
+    "line_norm_modulus": 8960,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -7,
+        -1,
+        0,
+        4
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 35,
+    "orbit_size": 14,
+    "line_norm_modulus": 1792,
+    "max_edits_checked": 15,
+    "residuals_checked": 3,
+    "excluded_through": 2,
+    "first_permitted_edits": 3,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        2,
+        3
+      ],
+      "orbit_totals": [
+        2,
+        5,
+        1,
+        -3
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 2
+    },
+    "columns": {
+      "excluded_through": 2
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 49,
+    "orbit_size": 10,
+    "line_norm_modulus": 1280,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 1,
+    "first_permitted_edits": 2,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "orbit_totals": [
+        0,
+        15,
+        2,
+        -2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 1
+    },
+    "columns": {
+      "excluded_through": 1
+    }
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 70,
+    "orbit_size": 7,
+    "line_norm_modulus": 1792,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        0,
+        -13,
+        -3,
+        -4
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 1978,
+    "line_norm_modulus": 253184,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 989,
+    "line_norm_modulus": 253184,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 23,
+    "orbit_size": 86,
+    "line_norm_modulus": 11008,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 5,
+    "first_permitted_edits": 6,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        2,
+        9
+      ],
+      "orbit_totals": [
+        -13,
+        2,
+        -1,
+        3
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 5
+    },
+    "columns": {
+      "excluded_through": 5
+    }
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 43,
+    "orbit_size": 46,
+    "line_norm_modulus": 5888,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 4,
+    "first_permitted_edits": 5,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        3,
+        6
+      ],
+      "orbit_totals": [
+        -1,
+        3,
+        -12,
+        3
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 4
+    },
+    "columns": {
+      "excluded_through": 4
+    }
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 46,
+    "orbit_size": 43,
+    "line_norm_modulus": 11008,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -8,
+        -13,
+        -1,
+        10
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 1,
+    "orbit_size": 2886,
+    "line_norm_modulus": 369408,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 2,
+    "orbit_size": 1443,
+    "line_norm_modulus": 369408,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 3,
+    "orbit_size": 962,
+    "line_norm_modulus": 123136,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 6,
+    "orbit_size": 481,
+    "line_norm_modulus": 123136,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": 15,
+    "first_permitted_edits": null,
+    "line_norm_example": null,
+    "status": "EXCLUDED",
+    "rows": {
+      "excluded_through": 15
+    },
+    "columns": {
+      "excluded_through": 15
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 13,
+    "orbit_size": 222,
+    "line_norm_modulus": 28416,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 9,
+    "first_permitted_edits": 10,
+    "line_norm_example": {
+      "residual": [
+        1,
+        1,
+        5,
+        14
+      ],
+      "orbit_totals": [
+        -5,
+        0,
+        -4,
+        2
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 9
+    },
+    "columns": {
+      "excluded_through": 9
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 26,
+    "orbit_size": 111,
+    "line_norm_modulus": 28416,
+    "max_edits_checked": 15,
+    "residuals_checked": 1,
+    "excluded_through": -1,
+    "first_permitted_edits": 0,
+    "line_norm_example": {
+      "residual": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbit_totals": [
+        -5,
+        -1,
+        -3,
+        3
+      ]
+    },
+    "status": "UNDECIDED_BY_LINE_NORM",
+    "rows": {
+      "excluded_through": -1
+    },
+    "columns": {
+      "excluded_through": -1
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 37,
+    "orbit_size": 78,
+    "line_norm_modulus": 9984,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 6,
+    "first_permitted_edits": 7,
+    "line_norm_example": {
+      "residual": [
+        1,
+        2,
+        5,
+        7
+      ],
+      "orbit_totals": [
+        3,
+        -6,
+        0,
+        0
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 6
+    },
+    "columns": {
+      "excluded_through": 6
+    }
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 39,
+    "orbit_size": 74,
+    "line_norm_modulus": 9472,
+    "max_edits_checked": 15,
+    "residuals_checked": 2,
+    "excluded_through": 5,
+    "first_permitted_edits": 6,
+    "line_norm_example": {
+      "residual": [
+        0,
+        1,
+        5,
+        7
+      ],
+      "orbit_totals": [
+        -5,
+        1,
+        4,
+        1
+      ]
+    },
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 5
+    },
+    "columns": {
+      "excluded_through": 5
+    }
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "order": 2876,
+  "group": [
+    19,
+    3,
+    3,
+    3
+  ],
+  "modulus": 512,
+  "rank": 4,
+  "seed_order": 828,
+  "inner_group": "mixed",
+  "outer_step": 2,
+  "inner_step": 1,
+  "orbit_count": 15,
+  "symmetric": false,
+  "seconds_limit": 30.0,
+  "random_seed": 202628071,
+  "method": "exact_correlation_matching",
+  "admissible_masks": 50,
+  "status": "EXCLUDED",
+  "single_shift": {
+    "shift_index": 1,
+    "single_word_parity_paf_options": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        509
+      ],
+      [
+        1,
+        157
+      ],
+      [
+        1,
+        221
+      ],
+      [
+        1,
+        225
+      ]
+    ],
+    "required_parity": 0,
+    "attainable_paf_residues_with_even_parity": [
+      0,
+      4,
+      116,
+      180,
+      184,
+      244,
+      248,
+      252,
+      308,
+      312,
+      316,
+      320,
+      372,
+      376,
+      380,
+      384,
+      388,
+      436,
+      440,
+      444,
+      448,
+      452,
+      500,
+      504,
+      508
+    ]
+  },
+  "elapsed_seconds": 0.0026153000071644783,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

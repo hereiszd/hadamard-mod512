@@ -1,0 +1,20 @@
+{
+  "order": 3452,
+  "q": 701,
+  "p": 129,
+  "group": [
+    3,
+    43
+  ],
+  "index": null,
+  "coset_indices": [
+    2,
+    42
+  ],
+  "overlap_mod64": 17,
+  "support_size": 64,
+  "seconds_limit": 3000,
+  "random_seed": 202629081,
+  "elapsed_seconds": 3000.0522927,
+  "status": "UNKNOWN"
+}

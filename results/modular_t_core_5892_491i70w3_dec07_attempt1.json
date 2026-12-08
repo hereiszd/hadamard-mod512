@@ -1,0 +1,21 @@
+{
+  "order": 5892,
+  "group": [
+    491,
+    3
+  ],
+  "modulus": 512,
+  "t_prime": 491,
+  "t_modulus": 128,
+  "index": 70,
+  "williamson_order": 3,
+  "orbit_size": 7,
+  "line_sum_profiles": 1597,
+  "seconds_limit": 540.0,
+  "random_seed": 202628101,
+  "workers": 1,
+  "distinct_nonzero_shift_forms": 35,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 540.0767419,
+  "conflicts": 53824
+}

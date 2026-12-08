@@ -1,0 +1,944 @@
+[
+  {
+    "order": 2876,
+    "t_prime": 719,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          359,
+          358,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 357,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 276431,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          359,
+          359,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 358,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 276431,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          360,
+          359,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 359,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 276431,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          717,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 715,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          718,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 717,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          719,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 719,
+        "candidates": []
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 3004,
+    "t_prime": 751,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          375,
+          374,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 373,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 288751,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          375,
+          375,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 374,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 288751,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          376,
+          375,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 375,
+        "candidates": [
+          {
+            "required_autocorrelation": 384,
+            "required_line_norm": 288751,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          749,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 747,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          750,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 749,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          751,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 751,
+        "candidates": []
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 4348,
+    "t_prime": 1087,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          543,
+          542,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 541,
+        "candidates": [
+          {
+            "required_autocorrelation": 512,
+            "required_line_norm": 557119,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          543,
+          543,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 542,
+        "candidates": [
+          {
+            "required_autocorrelation": 512,
+            "required_line_norm": 557119,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          544,
+          543,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 543,
+        "candidates": [
+          {
+            "required_autocorrelation": 512,
+            "required_line_norm": 557119,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1085,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1083,
+        "candidates": [
+          {
+            "required_autocorrelation": 1024,
+            "required_line_norm": 1113151,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1086,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1085,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1087,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1087,
+        "candidates": []
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5276,
+    "t_prime": 1319,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          659,
+          658,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 657,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 844839,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          659,
+          659,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 658,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 844839,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          660,
+          659,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 659,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 844839,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1317,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1315,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1688359,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1318,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1317,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1688359,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1319,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1319,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1688359,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5308,
+    "t_prime": 1327,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          663,
+          662,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 661,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 849967,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          663,
+          663,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 662,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 849967,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          664,
+          663,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 663,
+        "candidates": [
+          {
+            "required_autocorrelation": 640,
+            "required_line_norm": 849967,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1325,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1323,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1698607,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1326,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1325,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1698607,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1327,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1327,
+        "candidates": [
+          {
+            "required_autocorrelation": 1280,
+            "required_line_norm": 1698607,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5892,
+    "t_prime": 491,
+    "williamson_order": 3,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          245,
+          244,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 243,
+        "candidates": [
+          {
+            "required_autocorrelation": 256,
+            "required_line_norm": 125931,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          245,
+          245,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 244,
+        "candidates": [
+          {
+            "required_autocorrelation": 256,
+            "required_line_norm": 125931,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          246,
+          245,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 245,
+        "candidates": [
+          {
+            "required_autocorrelation": 256,
+            "required_line_norm": 125931,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          489,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 487,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          490,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 489,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          491,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 491,
+        "candidates": []
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 7916,
+    "t_prime": 1979,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          989,
+          988,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 987,
+        "candidates": [
+          {
+            "required_autocorrelation": 1024,
+            "required_line_norm": 2027451,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          989,
+          989,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 988,
+        "candidates": [
+          {
+            "required_autocorrelation": 1024,
+            "required_line_norm": 2027451,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          990,
+          989,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 989,
+        "candidates": [
+          {
+            "required_autocorrelation": 1024,
+            "required_line_norm": 2027451,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1977,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1975,
+        "candidates": [
+          {
+            "required_autocorrelation": 1920,
+            "required_line_norm": 3799739,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1978,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1977,
+        "candidates": [
+          {
+            "required_autocorrelation": 1920,
+            "required_line_norm": 3799739,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1979,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1979,
+        "candidates": [
+          {
+            "required_autocorrelation": 1920,
+            "required_line_norm": 3799739,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 11548,
+    "t_prime": 2887,
+    "williamson_order": 1,
+    "index": 2,
+    "max_changed_positions": 15,
+    "modulus": 512,
+    "t_modulus": 128,
+    "line_sum_distance_bound": 30,
+    "correlation_distance_bound": 60,
+    "profiles": [
+      {
+        "baseline_absolute_line_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": -1,
+        "exceptional_shift_bound": 240,
+        "candidates": [],
+        "reason": "even_correction_at_a_generic_shift"
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1443,
+          1442,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1441,
+        "candidates": [
+          {
+            "required_autocorrelation": 1408,
+            "required_line_norm": 4066375,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1443,
+          1443,
+          1,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1442,
+        "candidates": [
+          {
+            "required_autocorrelation": 1408,
+            "required_line_norm": 4066375,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          1444,
+          1443,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 1443,
+        "candidates": [
+          {
+            "required_autocorrelation": 1408,
+            "required_line_norm": 4066375,
+            "compatible_line_totals": 0,
+            "sample": []
+          }
+        ]
+      },
+      {
+        "baseline_absolute_line_totals": [
+          2885,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 2883,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          2886,
+          1,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 2885,
+        "candidates": []
+      },
+      {
+        "baseline_absolute_line_totals": [
+          2887,
+          0,
+          0,
+          0
+        ],
+        "baseline_nonzero_autocorrelation": 2887,
+        "candidates": []
+      }
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  }
+]

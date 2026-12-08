@@ -1,0 +1,36 @@
+[
+  {
+    "core_order": 2945,
+    "group": [
+      5,
+      19,
+      31
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 18,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 262144,
+    "row_sum_compatible_masks": 4160,
+    "order": 5892,
+    "hadamard_modulus": 512,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "core_order": 8697,
+    "group": [
+      3,
+      13,
+      223
+    ],
+    "modulus": 256,
+    "nonzero_orbits": 18,
+    "status": "EXCLUDED_BY_ENUMERATION",
+    "masks_checked": 262144,
+    "row_sum_compatible_masks": 3384,
+    "order": 17396,
+    "hadamard_modulus": 512,
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  }
+]

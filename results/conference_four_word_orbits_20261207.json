@@ -1,0 +1,111 @@
+[
+  {
+    "order": 3452,
+    "seed_field": 701,
+    "group": [
+      3,
+      43
+    ],
+    "word_sizes": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "overlap_mod64": 17,
+    "inner_multiplier_subgroup_order": 3,
+    "outer_nonzero_shift_overlaps": [],
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 4076,
+    "seed_field": 1013,
+    "group": [
+      3,
+      43
+    ],
+    "word_sizes": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "overlap_mod64": 3,
+    "inner_multiplier_subgroup_order": 3,
+    "outer_nonzero_shift_overlaps": [
+      195
+    ],
+    "projected_norm": 61,
+    "projected_word_norms": {
+      "1": [
+        [
+          21,
+          21,
+          22
+        ]
+      ],
+      "19": [
+        [
+          19,
+          21,
+          24
+        ]
+      ],
+      "28": [
+        [
+          18,
+          22,
+          24
+        ]
+      ],
+      "37": [
+        [
+          18,
+          21,
+          25
+        ]
+      ]
+    },
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  },
+  {
+    "order": 5276,
+    "seed_field": 1613,
+    "group": [
+      3,
+      43
+    ],
+    "word_sizes": [
+      64,
+      64,
+      64,
+      64
+    ],
+    "overlap_mod64": 45,
+    "inner_multiplier_subgroup_order": 3,
+    "outer_nonzero_shift_overlaps": [
+      237
+    ],
+    "projected_norm": 19,
+    "projected_word_norms": {
+      "1": [
+        [
+          21,
+          21,
+          22
+        ]
+      ],
+      "19": [
+        [
+          19,
+          21,
+          24
+        ]
+      ]
+    },
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "order": 12,
+  "group": [
+    3,
+    1
+  ],
+  "modulus": 512,
+  "t_prime": 3,
+  "t_modulus": 128,
+  "index": 1,
+  "williamson_order": 1,
+  "orbit_size": 2,
+  "seconds_limit": 10.0,
+  "random_seed": 0,
+  "workers": 1,
+  "split": [
+    1
+  ],
+  "orbit_sizes": [
+    1,
+    1,
+    1
+  ],
+  "distinct_nonzero_shift_forms": 1,
+  "status": "OPTIMAL",
+  "elapsed_seconds": 0.0048123,
+  "conflicts": 0,
+  "symbols": [
+    0,
+    2,
+    4
+  ],
+  "t_line_sums": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "full_matrix": {
+    "order": 12,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "b3d9c688ba40c48b26d2e9408b4460edb458050d03b96490278ac7e840e03db3",
+    "rows": {
+      "pairs_checked": 66,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 66,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "order": 9004,
+  "group": [
+    2251,
+    1
+  ],
+  "modulus": 512,
+  "t_prime": 2251,
+  "t_modulus": 128,
+  "index": 30,
+  "williamson_order": 1,
+  "orbit_size": 75,
+  "seconds_limit": 360.0,
+  "random_seed": 202630121,
+  "workers": 1,
+  "line_sum_profiles": 67,
+  "distinct_nonzero_shift_forms": 15,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 360.01666850000004,
+  "conflicts": 138147
+}

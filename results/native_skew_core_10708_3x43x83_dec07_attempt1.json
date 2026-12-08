@@ -1,0 +1,17 @@
+{
+  "order": 10708,
+  "core_order": 10707,
+  "group": [
+    3,
+    43,
+    83
+  ],
+  "modulus": 512,
+  "seconds_limit": 240.0,
+  "random_seed": 202630111,
+  "nonzero_doubling_orbits": 31,
+  "method": "CP-SAT",
+  "status": "UNKNOWN",
+  "elapsed_seconds": 240.00511390000003,
+  "conflicts": 127549
+}

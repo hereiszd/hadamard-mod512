@@ -1,0 +1,182 @@
+[
+  {
+    "order": 2876,
+    "modulus": 512,
+    "group": [
+      257
+    ],
+    "p": 257,
+    "index": 64,
+    "balanced": 6,
+    "full": 0,
+    "reduced_overlap_mod128": 49,
+    "seconds_limit": 90.0,
+    "status": "UNKNOWN",
+    "elapsed_seconds": 90.0018203,
+    "word_overlap_interval": [
+      1,
+      125
+    ],
+    "rational_eigenvalue_bounds": [
+      -504,
+      494,
+      256
+    ],
+    "combined_overlap_interval": [
+      49,
+      561
+    ],
+    "aggregate_invariance_only": true,
+    "rational_average_intervals": [
+      [
+        130,
+        257
+      ],
+      [
+        64631,
+        514
+      ]
+    ],
+    "integer_test_vectors": 64,
+    "triangle_inequalities": 8128,
+    "triangle_perimeter_inequalities": 8128,
+    "prime_gap_upper_bound": 640,
+    "rows": "UNDECIDED",
+    "columns": "UNDECIDED"
+  },
+  {
+    "order": 2876,
+    "modulus": 512,
+    "group": [
+      257
+    ],
+    "p": 257,
+    "index": 64,
+    "balanced": 6,
+    "full": 2,
+    "reduced_overlap_mod128": 51,
+    "seconds_limit": 90.0,
+    "status": "UNKNOWN",
+    "elapsed_seconds": 90.0037113,
+    "word_overlap_interval": [
+      1,
+      125
+    ],
+    "rational_eigenvalue_bounds": [
+      -504,
+      494,
+      256
+    ],
+    "combined_overlap_interval": [
+      51,
+      563
+    ],
+    "aggregate_invariance_only": true,
+    "rational_average_intervals": [
+      [
+        130,
+        257
+      ],
+      [
+        64631,
+        514
+      ]
+    ],
+    "integer_test_vectors": 64,
+    "triangle_inequalities": 8128,
+    "triangle_perimeter_inequalities": 8128,
+    "prime_gap_upper_bound": 640,
+    "rows": "UNDECIDED",
+    "columns": "UNDECIDED"
+  },
+  {
+    "order": 3004,
+    "modulus": 512,
+    "group": [
+      257
+    ],
+    "p": 257,
+    "index": 64,
+    "balanced": 6,
+    "full": 0,
+    "reduced_overlap_mod128": 17,
+    "seconds_limit": 90.0,
+    "status": "UNKNOWN",
+    "elapsed_seconds": 90.0073491,
+    "word_overlap_interval": [
+      1,
+      125
+    ],
+    "rational_eigenvalue_bounds": [
+      -504,
+      494,
+      256
+    ],
+    "combined_overlap_interval": [
+      17,
+      529
+    ],
+    "aggregate_invariance_only": true,
+    "rational_average_intervals": [
+      [
+        130,
+        257
+      ],
+      [
+        64631,
+        514
+      ]
+    ],
+    "integer_test_vectors": 64,
+    "triangle_inequalities": 8128,
+    "triangle_perimeter_inequalities": 8128,
+    "prime_gap_upper_bound": 640,
+    "rows": "UNDECIDED",
+    "columns": "UNDECIDED"
+  },
+  {
+    "order": 3004,
+    "modulus": 512,
+    "group": [
+      257
+    ],
+    "p": 257,
+    "index": 64,
+    "balanced": 6,
+    "full": 2,
+    "reduced_overlap_mod128": 19,
+    "seconds_limit": 90.0,
+    "status": "UNKNOWN",
+    "elapsed_seconds": 90.008487,
+    "word_overlap_interval": [
+      1,
+      125
+    ],
+    "rational_eigenvalue_bounds": [
+      -504,
+      494,
+      256
+    ],
+    "combined_overlap_interval": [
+      19,
+      531
+    ],
+    "aggregate_invariance_only": true,
+    "rational_average_intervals": [
+      [
+        130,
+        257
+      ],
+      [
+        64631,
+        514
+      ]
+    ],
+    "integer_test_vectors": 64,
+    "triangle_inequalities": 8128,
+    "triangle_perimeter_inequalities": 8128,
+    "prime_gap_upper_bound": 640,
+    "rows": "UNDECIDED",
+    "columns": "UNDECIDED"
+  }
+]

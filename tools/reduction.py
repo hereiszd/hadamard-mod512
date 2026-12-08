@@ -5,15 +5,18 @@ import csv
 import json
 from collections import Counter, defaultdict
 from functools import cache
+from io import StringIO
 from math import isqrt
 from pathlib import Path
 
 import numpy as np
 
+from collect_local_searches import write_atomic
 from fibre_correlations import amicable, check_split_template, check_unsplit_template
 
 MODULUS = 512
 RESIDUES = range(4, MODULUS, 8)
+PROVED_STATUSES = {"verified_exact", "proved_exact", "verified_mod512_two_sided", "proved_mod512_two_sided"}
 YUM = Path("data/sources/yum")
 YUM_URL = "https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/"
 PALEY_URL = "https://arxiv.org/html/2610.27175v2#S2"
@@ -343,7 +346,7 @@ def classify(order, catalog, exact_proof, progressions, progression_file, modula
     classical, published, recipes, local = catalog
     if order in local:
         item = local[order]
-        fields = ("status", "source", "construction", "prime_power_q", "proof_seed_order",
+        fields = ("status", "source", "construction", "prime_power_q", "proof_seed_order", "proof_step",
                   "rows_gcd", "columns_gcd", "matrix_sha256")
         return {key: item[key] for key in fields if key in item}
     proof = exact_proof(order)
@@ -426,6 +429,15 @@ def timed_search_results(output, controls):
         "paley_paired_cosets": "paley_two_coset_*.json",
         "dyadic_inflation": "dyadic_p257_*.json",
         "prime_coset": "prime_coset_witness_*.json",
+        "octonion_257": "octonion_257_[0-9]*.json",
+        "octonion_257_pairs": "check_octonion_257_pairs_*.json",
+        "bordered_goethals_seidel": "bordered_cosets_*.json",
+        "bordered_goethals_seidel_pairs": "exact_bordered_cosets_*.json",
+        "hanson_border": "hanson_border_[0-9]*.json",
+        "quotient_border": "quotient_border_[0-9]*_dec07_attempt[0-9]*.json",
+        "native_skew": "native_skew_core_[0-9]*.json",
+        "modular_t_matrix_product": "modular_t_core_[0-9]*.json",
+        "coupled_multiplier_inflation": "coupled_inflation_[0-9]*.json",
     }
     reports = {}
     for name, pattern in patterns.items():
@@ -436,7 +448,8 @@ def timed_search_results(output, controls):
             modulus = item.get("modulus", MODULUS)
             rows.append({"order":order, "status":status, "evidence":path.as_posix(),
                          "modulus":modulus, "seconds":item.get("elapsed_seconds")})
-            if modulus != MODULUS or status not in ("OPTIMAL","FEASIBLE"):
+            if modulus != MODULUS or not (status in ("OPTIMAL","FEASIBLE")
+                                         or name == "native_skew" and status == "PROVED"):
                 continue
             matrix = item["full_matrix"]
             if matrix["order"] != order or not all(matrix[side]["mod512"] for side in ("rows","columns")):
@@ -547,7 +560,55 @@ def progression_covers(path, method):
     return covers
 
 
-def write_ledger(output, controls):
+def corner_templates(output):
+    from replay_conference_patches import patch_specification
+
+    templates = defaultdict(dict)
+    progressions = output / "direct_inflation_progressions.json"
+    witnesses = output / "direct_inflation_witnesses.json"
+    for source in (progressions, witnesses):
+        if not source.exists():
+            continue
+        for case in json.loads(source.read_bytes()):
+            residue = case["residue"] if "templates" in case else case["order"] % MODULUS
+            for word_spec in case.get("templates", [case]):
+                rank = len(word_spec.get("masks", ()))
+                p = word_spec.get("p", 0)
+                if rank in (2, 4) and p > 1 and p % 256 == 1:
+                    step = rank * (p - 1)
+                    templates[residue].setdefault(step, (source, json.loads(patch_specification(word_spec))))
+    return templates
+
+
+def corner_cover(residue, original_threshold, templates, classify_base):
+    from replay_direct_inflations import direct_patch_checks
+
+    candidates = []
+    for period, (source, template) in sorted(templates.items()):
+        seeds = {}
+        for n in range(residue, original_threshold, MODULUS):
+            phase = str(n % period)
+            if phase in seeds:
+                continue
+            proof = classify_base(n)
+            if proof["status"] in PROVED_STATUSES:
+                seeds[phase] = {"order": n, **proof}
+        if len(seeds) != period // MODULUS:
+            continue
+        starts = {phase: seed["order"] for phase, seed in seeds.items()}
+        threshold = max(residue, max(starts.values()) - period + MODULUS)
+        if threshold < original_threshold:
+            candidates.append((threshold, period, source, template, starts, seeds))
+    if not candidates:
+        return None
+    threshold, period, source, template, starts, seeds = min(candidates, key=lambda item: item[:2])
+    _, checks = direct_patch_checks(template, residue)
+    return {"residue": residue, "period": period, "template_source": source.as_posix(),
+            "template": template, "seeds": seeds,
+            "certificate": {"T": threshold, "phase_seeds": starts, **checks}}
+
+
+def write_ledger(output, controls, check_corner_covers=False):
     timed_reports = timed_search_results(output, controls)
     product_templates, amicable_templates = verified_product_templates(output)
     conference_patches = output / "conference_patches.json"
@@ -590,6 +651,53 @@ def write_ledger(output, controls):
                 proof.update(status="verified_mod512_two_sided", rows_gcd=full["rows"]["gcd"],
                              columns_gcd=full["columns"]["gcd"], matrix_sha256=full["sha256_packed_rows"])
             controls.setdefault(order, proof)
+    rank_four_extensions = output / "rank_four_extensions.json"
+    if rank_four_extensions.exists():
+        from replay_rank_four_extensions import replay as replay_rank_four_extensions
+
+        extensions = json.loads(rank_four_extensions.read_bytes())
+        if extensions != replay_rank_four_extensions():
+            raise ValueError("a rank-four extension does not reproduce")
+        for entry in extensions:
+            controls.setdefault(entry["order"], {
+                "status": "proved_mod512_two_sided", "source": rank_four_extensions.as_posix(),
+                "construction": "rank-four inflation with a guaranteed seed corner",
+                "proof_seed_order": entry["seed_order"], "proof_step": entry["step"],
+            })
+    native_difference = output / "native_difference_cores_20261208.json"
+    if native_difference.exists():
+        for entry in json.loads(native_difference.read_bytes()):
+            if entry["status"] != "PROVED":
+                continue
+            from search_native_difference_cores import replay as replay_native_difference
+
+            evidence = replay_native_difference(entry)
+            if any(entry[key] != value for key, value in evidence.items()):
+                raise ValueError("a normalized difference core does not reproduce")
+            record = {"status": "proved_mod512_two_sided", "source": native_difference.as_posix(),
+                      "construction": "normalized group-developed difference core"}
+            if full := evidence.get("full_matrix"):
+                record.update(status="verified_mod512_two_sided", rows_gcd=full["rows"]["gcd"],
+                              columns_gcd=full["columns"]["gcd"], matrix_sha256=full["sha256_packed_rows"])
+            controls.setdefault(entry["order"], record)
+    semidirect = output / "semidirect_difference_cores_20261208.json"
+    if semidirect.exists():
+        for entry in json.loads(semidirect.read_bytes()):
+            if entry["status"] != "PROVED":
+                continue
+            from search_semidirect_difference_cores import SemidirectCore
+
+            scope = SemidirectCore(entry["complement"], entry["primes"], entry["multipliers"], entry["indices"],
+                                   entry["conjugation_invariant"])
+            full = scope.replay(entry["mask"])
+            if full != entry["full_matrix"]:
+                raise ValueError("a semidirect difference core does not reproduce")
+            controls.setdefault(entry["order"], {
+                "status": "verified_mod512_two_sided", "source": semidirect.as_posix(),
+                "construction": "normalized semidirect difference core",
+                "rows_gcd": full["rows"]["gcd"], "columns_gcd": full["columns"]["gcd"],
+                "matrix_sha256": full["sha256_packed_rows"],
+            })
     conference_covers = progression_covers(output / "conference_progressions.json", "conference_progression_cover")
     direct_covers = progression_covers(output / "direct_inflation_progressions.json", "direct_inflation_cover")
     evidence = base_catalog(controls)
@@ -727,6 +835,14 @@ def write_ledger(output, controls):
                 return {"source": cover["replay"], "construction": name}
         return sequence_product(n)
 
+    # Phase seeds use the earlier proof families, so no corner cover can cite
+    # itself or depend on a seed established by another new corner cover.
+    def classify_base(n):
+        return classify(n, evidence, exact_proof, progressions, progression_file, modular_product)
+
+    universal_templates = corner_templates(output)
+    corner_records = []
+    corner_file = output / "corner_progressions.json"
     missing = {"unresolved", "witness_mod256"}
     replay_needed = {"reported_exact", "catalog_exact", "reported_mod512_row", "reported_mod512_two_sided"}
     for a in RESIDUES:
@@ -749,20 +865,27 @@ def write_ledger(output, controls):
             cover = group.get(a)
             if cover is not None and cover["T"] < ordered[0]["T"]:
                 ordered.insert(0,cover)
+        if a in universal_templates:
+            cover = corner_cover(a, ordered[0]["T"], universal_templates[a], classify_base)
+            if cover is not None:
+                corner_records.append(cover)
+                threshold = cover["certificate"]["T"]
+                ordered.insert(0, {"method": "corner_progression_cover", "T": threshold,
+                                   "base_count": (threshold-a)//MODULUS, "largest_base": threshold-MODULUS,
+                                   "period": cover["period"], "phase_seeds": cover["certificate"]["phase_seeds"],
+                                   "replay": corner_file.as_posix()})
         ordered = ordered[:5]
         # Each candidate needs a prefix of the same progression. A longer
         # prefix cannot have fewer missing bases.
         for item in ordered:
-            counts = Counter(classify(n,evidence,exact_proof,progressions,progression_file,modular_product)["status"]
-                             for n in base_orders(a, item))
+            counts = Counter(classify_base(n)["status"] for n in base_orders(a, item))
             item["base_status_counts"] = dict(counts)
             item["without_mod512_witness"] = sum(counts[key] for key in missing)
             item["pending_independent_replay"] = sum(counts[key] for key in replay_needed)
         selected = ordered[0]
         if selected["method"] == "marked_progression_cover":
             marked_cover_count += 1
-        class_bases = [{"order": n, "residue": a,
-                        **classify(n,evidence,exact_proof,progressions,progression_file,modular_product)}
+        class_bases = [{"order": n, "residue": a, **classify_base(n)}
                        for n in base_orders(a, selected)]
         bases.extend(class_bases)
         rows.append({
@@ -774,6 +897,12 @@ def write_ledger(output, controls):
             "selected": selected,
             "candidates": ordered,
         })
+    if check_corner_covers:
+        stored = json.loads(corner_file.read_bytes())
+        if stored != corner_records:
+            raise ValueError("the phase seeds or a row or column patch proof do not reproduce")
+        return {case["residue"]: case for case in stored}
+
     counts = Counter(base["status"] for base in bases)
     absent = sorted(base["order"] for base in bases if base["status"] in missing)
     ledger = {
@@ -793,6 +922,7 @@ def write_ledger(output, controls):
         "residues_shortened_by_direct_progressions": sum(
             row.get("selected", {}).get("method") == "direct_inflation_cover" for row in rows
         ),
+        "residues_shortened_by_corner_progressions": len(corner_records),
         "candidate_domain": "published or replayed couplings, admissible Paley prime powers, and weight-three marked enlargements shorter than the first splice",
         "upstream_mod512_two_sided": sum(
             item["rows_gcd"] % 512 == item["columns_gcd"] % 512 == 0
@@ -827,7 +957,15 @@ def write_ledger(output, controls):
                 "case_status_counts": dict(Counter(case["status"] for case in search)),
             }
     for name in ("fibre_projection", "alternative_groups_2876", "octonion_correlation_search",
-                 "quaternary_conference_search"):
+                 "quaternary_conference_search", "native_conference_doubling_20261208",
+                 "native_conference_doubling18_20261208", "octonion_257_psd_20261208",
+                 "octonion_257_psd_index64_20261208", "octonion_257_psd_index64_refined_20261208",
+                 "factored_rank4_20261208",
+                 "native_legendre_pairs_20261208", "native_quaternary_20261208",
+                 "native_skew_doubling_20261208", "native_skew_projection_20261208",
+                 "native_difference_cores_20261208", "coupled_513_projection_20261208",
+                 "semidirect_difference_cores_20261208", "sparse_quadratic_t_20261208",
+                 "t_orbit_norm_20261208", "t_double_point_20261208", "t_pair_ratios_20261208"):
         search_file = output / f"{name}.json"
         if search_file.exists():
             search = json.loads(search_file.read_text(encoding="utf-8"))
@@ -845,6 +983,8 @@ def write_ledger(output, controls):
         }
     theorem_bases = {base["order"] for base in bases if base["status"] == "proved_exact"
                      and base["construction"] not in ("paley_I", "paley_II")}
+    phase_theorem_seeds = {seed["order"] for case in corner_records for seed in case["seeds"].values()
+                           if seed["status"] == "proved_exact"}
     if timed_reports:
         ledger["timed_searches"] = timed_reports
     if product_templates:
@@ -860,7 +1000,7 @@ def write_ledger(output, controls):
         cw_file.write_text(json.dumps(cw_proofs,indent=2,sort_keys=True)+"\n",encoding="utf-8")
         ledger["modular_cw_proofs"] = {"base_count":len(cw_proofs),"evidence":cw_file.as_posix()}
     proof_nodes = {}
-    remaining = set(theorem_bases)
+    remaining = theorem_bases | phase_theorem_seeds
     while remaining:
         n = remaining.pop()
         if n not in proof_nodes:
@@ -876,33 +1016,43 @@ def write_ledger(output, controls):
         "base_constructions": dict(Counter(proof_nodes[n]["construction"] for n in theorem_bases)),
     }
     output.mkdir(parents=True, exist_ok=True)
-    proof_file.write_text(json.dumps({"base_orders": sorted(theorem_bases), "orders": proof_nodes},
+    fields = ("order", "residue", "status", "source", "construction", "prime_power_q",
+              "proof_seed_order", "proof_step", "rows_gcd", "columns_gcd", "matrix_sha256")
+    stream = StringIO()
+    writer = csv.DictWriter(stream, fields, lineterminator="\n")
+    writer.writeheader()
+    writer.writerows(sorted(bases, key=lambda item: item["order"]))
+    csv_text = stream.getvalue()
+    gap_report = output / "gap_report.csv"
+    if not gap_report.exists() or gap_report.read_text(encoding="utf-8") != csv_text:
+        write_atomic(gap_report, csv_text.encode("utf-8"))
+    corner_file.write_text(json.dumps(corner_records, indent=2) + "\n", encoding="utf-8")
+    proof_file.write_text(json.dumps({"base_orders": sorted(theorem_bases),
+                                      "corner_phase_seed_orders": sorted(phase_theorem_seeds), "orders": proof_nodes},
                                       indent=2, sort_keys=True) + "\n", encoding="utf-8")
     (output / "mod512_research_ledger.json").write_text(
         json.dumps(ledger, indent=2) + "\n", encoding="utf-8"
     )
-    fields = ("order", "residue", "status", "source", "construction", "prime_power_q",
-              "proof_seed_order", "proof_step", "rows_gcd", "columns_gcd", "matrix_sha256")
-    with (output / "gap_report.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fields)
-        writer.writeheader()
-        writer.writerows(sorted(bases, key=lambda item: item["order"]))
     return {key: value for key, value in ledger.items() if key != "rows"}
+
+
+def read_controls(output):
+    controls = {}
+    for name in (
+        "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
+        "small_exact_replay.json", "local_witnesses.json",
+    ):
+        verified = output / name
+        if verified.exists():
+            controls.update({int(order): item for order, item in json.loads(verified.read_text(encoding="utf-8")).items()})
+    return controls
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("results"))
     args = parser.parse_args()
-    controls = {}
-    for name in (
-        "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
-        "small_exact_replay.json", "local_witnesses.json",
-    ):
-        verified = args.output / name
-        if verified.exists():
-            controls.update({int(order): item for order, item in json.loads(verified.read_text(encoding="utf-8")).items()})
-    print(json.dumps(write_ledger(args.output, controls), indent=2))
+    print(json.dumps(write_ledger(args.output, read_controls(args.output)), indent=2))
 
 
 if __name__ == "__main__":

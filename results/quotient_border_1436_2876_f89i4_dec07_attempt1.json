@@ -1,0 +1,40 @@
+{
+  "order": 2876,
+  "group": [
+    2,
+    2,
+    2,
+    89
+  ],
+  "modulus": 512,
+  "border": 28,
+  "frame_order": 1436,
+  "quotient": [
+    2,
+    2,
+    2
+  ],
+  "fields": [
+    89
+  ],
+  "indices": [
+    4
+  ],
+  "border_source_sha256": "585d38c51a7a47d5729269d94f5b796ca6df2e176f35b5556df71a737474521c",
+  "orbits_per_fibre": 5,
+  "compressed_offset_counts": [
+    5,
+    5,
+    5,
+    0
+  ],
+  "nonzero_shift_forms": 39,
+  "seconds_limit": 240.0,
+  "random_seed": 202628101,
+  "workers": 1,
+  "status": "EXCLUDED",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED",
+  "reason": "empty_fibre_sum_profile",
+  "elapsed_seconds": 0
+}

@@ -1,0 +1,21 @@
+{
+  "order": 2876,
+  "group": [
+    3,
+    3,
+    3,
+    19
+  ],
+  "modulus": 512,
+  "rank": 4,
+  "seed_order": 828,
+  "inner_orbit_index": 2,
+  "nonzero_overlap_mod128": 49,
+  "shift_forms": 40,
+  "seconds_limit": 66.0,
+  "random_seed": 202633472,
+  "workers": 1,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 66.0174003,
+  "conflicts": 8804
+}

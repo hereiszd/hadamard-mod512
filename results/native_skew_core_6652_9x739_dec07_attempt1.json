@@ -1,0 +1,18 @@
+{
+  "order": 6652,
+  "core_order": 6651,
+  "group": [
+    9,
+    739
+  ],
+  "modulus": 512,
+  "seconds_limit": 180.0,
+  "random_seed": 202628071,
+  "nonzero_doubling_orbits": 29,
+  "method": "CP-SAT",
+  "status": "EXCLUDED",
+  "elapsed_seconds": 0.0479457,
+  "conflicts": 0,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

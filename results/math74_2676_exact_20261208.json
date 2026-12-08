@@ -1,0 +1,27 @@
+{
+  "source": "Hadamard Matrix Explorer, version 68",
+  "source_url": "https://www.math74.com/Hadamard/02/Hadamard_2676.png",
+  "source_png_sha256": "2d1bc6612847820a062d0403c62bf96a74a41f4f038d9aeee5d90d5c0fe29b79",
+  "pixels_per_entry": 1,
+  "verification": {
+    "order": 2676,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "c670a6e5219764a925096fb5e7c32e736c706147ddac01391b96001c7d9f9dce",
+    "rows": {
+      "pairs_checked": 3579150,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 3579150,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

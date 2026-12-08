@@ -1,0 +1,90 @@
+{
+  "order": 28,
+  "group": [
+    2,
+    2
+  ],
+  "modulus": 512,
+  "border": 12,
+  "frame_order": 1916,
+  "quotient": [
+    2,
+    2
+  ],
+  "fields": [],
+  "indices": [],
+  "border_source_sha256": "585d38c51a7a47d5729269d94f5b796ca6df2e176f35b5556df71a737474521c",
+  "orbits_per_fibre": 1,
+  "compressed_offset_counts": [
+    1,
+    1,
+    1,
+    2
+  ],
+  "nonzero_shift_forms": 3,
+  "seconds_limit": 5,
+  "random_seed": 0,
+  "workers": 1,
+  "status": "OPTIMAL",
+  "elapsed_seconds": 0.0037080000000000004,
+  "conflicts": 0,
+  "masks": [
+    14,
+    7,
+    13,
+    0
+  ],
+  "offsets": [
+    -2,
+    -2,
+    -10,
+    -4
+  ],
+  "compressed_words": [
+    [
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "full_matrix": {
+    "order": 28,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "c0a9ea66ea668af50c022ab6017ddf5275a0dedd0a47cdcd2b1c845511aea0b0",
+    "rows": {
+      "pairs_checked": 378,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 378,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

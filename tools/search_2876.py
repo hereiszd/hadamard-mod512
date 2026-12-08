@@ -84,7 +84,9 @@ def group_tables(moduli):
 
 
 def words_for(masks, labels):
-    return (1 - 2 * ((np.asarray(masks, dtype=np.int64)[:, None] >> labels) & 1)).astype(np.int16)
+    dtype = object if np.max(labels, initial=0) >= 63 else np.int64
+    bits = np.asarray(masks, dtype=dtype)[:, None] >> labels
+    return (1 - 2 * (bits & 1)).astype(np.int16)
 
 
 def admissible_masks(labels):

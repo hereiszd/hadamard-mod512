@@ -1,0 +1,47 @@
+{
+  "order": 2876,
+  "group": [
+    2,
+    359
+  ],
+  "modulus": 512,
+  "border": 4,
+  "orbits": {
+    "cyclic": 2,
+    "fields": [
+      359
+    ],
+    "indices": [
+      2
+    ],
+    "split": [],
+    "cyclic_units": false
+  },
+  "line_sums_mod512": [
+    2,
+    0,
+    0,
+    0
+  ],
+  "nonzero_overlap_mod128": 76,
+  "shift_representatives": [
+    1,
+    359,
+    360
+  ],
+  "admissible_mask_counts": [
+    6,
+    12
+  ],
+  "distinct_overlap_signatures": [
+    3,
+    4
+  ],
+  "completed_pair_buckets": 2,
+  "pairs_queried": 3,
+  "status": "EXCLUDED",
+  "elapsed_seconds": 0.3734542999882251,
+  "seconds_limit": 60.0,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

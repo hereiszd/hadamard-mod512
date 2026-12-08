@@ -1,0 +1,31 @@
+{
+  "order": 7916,
+  "modulus": 512,
+  "group": [
+    257
+  ],
+  "p": 257,
+  "index": 16,
+  "seed_order": 5868,
+  "rank": 8,
+  "symmetric": true,
+  "support_profile": [
+    0,
+    0,
+    0,
+    128,
+    128,
+    128,
+    128,
+    256
+  ],
+  "reduced_overlap_mod128": 70,
+  "balanced_masks": 12870,
+  "xor_buckets_completed": 2068,
+  "unordered_pairs_examined": 5241981,
+  "elapsed_seconds": 27.125053800002206,
+  "seconds_limit": 60.0,
+  "status": "EXCLUDED",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

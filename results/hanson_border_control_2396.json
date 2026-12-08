@@ -1,0 +1,58 @@
+{
+  "source_sha256": "2f37856b2ffb4d599875c4f840ab9ffeffce954d5bf9b692ccff79a3a2357d15",
+  "compressed_words": [
+    [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      9,
+      7,
+      7,
+      9,
+      7,
+      7
+    ],
+    [
+      -1,
+      -3,
+      -3,
+      -1,
+      -1,
+      -1
+    ],
+    [
+      -3,
+      -1,
+      -1,
+      -1,
+      -3,
+      -3
+    ]
+  ],
+  "full_matrix": {
+    "order": 2396,
+    "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+    "sha256_packed_rows": "d095e0205c5ea7b456aae2dff14dd141178a16f5f4f252d6b3fca2537717372f",
+    "rows": {
+      "pairs_checked": 2869210,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    },
+    "columns": {
+      "pairs_checked": 2869210,
+      "gcd": 0,
+      "max_abs_off_diagonal": 0,
+      "mod512": true,
+      "bad_pairs_mod512": 0,
+      "first_failure_mod512": null
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "order": 5892,
+  "group": [
+    491,
+    3
+  ],
+  "modulus": 512,
+  "t_prime": 491,
+  "t_modulus": 128,
+  "index": 2,
+  "williamson_order": 3,
+  "orbit_size": 245,
+  "line_sum_profiles": 0,
+  "seconds_limit": 30.0,
+  "random_seed": 202628071,
+  "workers": 1,
+  "status": "EXCLUDED",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED",
+  "reason": "orbit_sum_congruence",
+  "elapsed_seconds": 0
+}

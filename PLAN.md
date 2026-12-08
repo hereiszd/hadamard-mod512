@@ -15,9 +15,20 @@
 
 每批推进前读取 Codex 用量。5 小时或周窗口任一余量小于 5% 时暂停，保存最后完成的批次、待处理项和适用重置时间。在当前聊天等候额度恢复。重新查询确认两个窗口均至少剩余 5% 后，从同一检查点继续。该规则也用于后续接续本项目。
 
+凌晨批次在北京时间 08:00 保存检查点，早间续跑从该检查点接续。 [凌晨续跑](#12-月-8-日-0142-至-0800-续跑)
+
+
+
 ## 当前检查点
 
-2026-12-07（北京时间）。64 个余类中已有 42 个完整覆盖。当前有限归约含 2,530 个基例，其中 58 个缺少模 512 见证。最小的两个未决阶数为 2876、3004。 [日间检查点](DAY_2026-12-06.md) · [归约总账](results/mod512_research_ledger.json) · [基例缺口表](results/gap_report.csv)
+2026-12-08 19:12（北京时间）停止搜索，并暂停本聊天的整点简报。64 个余类中已有 42 个完整覆盖，1,694 个有限基例中尚缺 55 个，最小缺口为 2876、3004。 [12 月 8 日记录](DAY_2026-12-08.md) · [归约总账](results/mod512_research_ledger.json) · [基例缺口表](results/gap_report.csv)
+
+只缺一阶的七个余类及其缺口为 156（5276）、188（5308）、236（7916）、252（4348）、260（5892）、284（11548）和 444（3004）。11548 阶细分点 $1,2$ 的 T 矩阵批次用完剩余 235 秒，仍未判定。后续证明将该参数归约到未细分陪集。收到继续指令后，先复查额度并按下表恢复两个在途批次。调度清单和原始日志位于系统临时目录 `moldet01-evening-20261206` 下的 `continue-35-20261208/followups.json` 与 `new-conference-20261208/progress.jsonl`。 [11548 阶双点回执](results/modular_t_core_11548_2887i26w1_split1x2_dec07_attempt4.json) · [T 字两点比值](results/t_pair_ratios_20261208.json)
+
+| 阶数 | 在途参数 | 剩余求解秒数 |
+| ---: | --- | ---: |
+| 2876 | 宽 28 边框，$\mathbb F_{89}$ 指数 22，细分点 $1,-1$ | 481 |
+| 11548 | 2887 点 T 字指数 26，细分点 $1,-1,2,-2$ | 36 |
 
 2876、3004 阶的局部替换块及陪集搜索保留各参数范围的回执。2956 阶由 $\mathbb F_{739}$ 的指数 18 陪集构造解决，补齐余类 396。14660 阶用 $\mathbb Z_5\times\mathbb F_{733}$ 的二次特征，补齐余类 324。 [2956 阶证书](results/prime_coset_witness_2956_18.json) · [14660 阶证书](results/split_fibre_14660_quadratic_q1.json) · [基例缺口表](results/gap_report.csv)
 
@@ -35,7 +46,7 @@
 
 ### 08 点检查点
 
-2026-12-07 08:00（北京时间）停止夜间搜索。主队列完成 50 批，其中 1 批不可行、49 批达到时限。系统临时目录 `moldet01-evening-20261206/overnight-to-0800` 中的 `morning-pause.json` 汇总了已完成、已排除及待续批次，`progress.jsonl` 保留每次开跑的参数和用量记录。下一次接续时，先确认两窗口均至少剩余 5%，再按以下剩余预算恢复。 [夜间核验](OVERNIGHT_2026-12-07.md#0800-截止)
+2026-12-07 08:00（北京时间）停止夜间搜索。主队列完成 50 批，其中 1 批不可行、49 批达到时限。系统临时目录 `moldet01-evening-20261206/overnight-to-0800` 中的 `morning-pause.json` 汇总了已完成、已排除及待续批次，`progress.jsonl` 保留每次开跑的参数和用量记录。 [夜间核验](OVERNIGHT_2026-12-07.md#0800-截止)
 
 | 阶数 | 截止时的参数 | 剩余预算（秒） | 已保存回执 |
 | ---: | --- | ---: | --- |
@@ -44,7 +55,7 @@
 | 21396 | $\mathbb Z_3\times\mathbb F_{1783}$，内层陪集指数 9 | 510 | [乘积群](results/split_fibre_21396_inner9_dec07_attempt1.json) |
 | 22452 | $\mathbb Z_3\times\mathbb F_{1871}$，内层陪集指数 5 | 500 | [乘积群](results/split_fibre_22452_inner5_dec07_attempt1.json) |
 
-08:00 时，双侧见证缺口仍为 407 个。 [归约总账](results/mod512_research_ledger.json)
+双侧见证缺口仍为 407 个。 [归约总账](results/mod512_research_ledger.json)
 
 ### 10:48 恢复
 
@@ -85,13 +96,13 @@
 
 ### 16:14 额度暂停
 
-暂停时，59316 阶内层指数 7、14 分别从剩余 880、1154 秒续跑。原清单只剩这两批。 [指数 7 检查点](results/split_fibre_59316_inner7_dec07_attempt1.json) · [指数 14 检查点](results/split_fibre_59316_inner14_dec07_attempt1.json)
+运行器已暂停搜索并继续读取账户额度。原清单只剩这两批。 [指数 7 检查点](results/split_fibre_59316_inner7_dec07_attempt1.json) · [指数 14 检查点](results/split_fibre_59316_inner14_dec07_attempt1.json)
 
 续跑后继续按全覆盖检查点补缺。4348 阶在 257 点群上的秩 2 替换已由交集计数和 Hamming 距离排除。下一步查不同秩和群的构造，以及其余缺口可用的已核验扩阶种子。 [秩 2 排除](OVERNIGHT_2026-12-07.md#4348-阶的-257-点秩-2-替换)
 
 ### 17:39 恢复与新增覆盖
 
-59316 阶内层陪集指数 7、14 分别按剩余 880、1154 秒恢复求解。
+
 
 用 513 点替换核和五个已核验的普通 Hadamard 种子作标记扩阶。对每个扩阶分别复算行 Gram 和列 Gram，以下阶数均满足模 512 条件。 [标记与双侧核验回执](results/marked_progressions.json) · [复算程序](tools/replay_marked_progressions.py)
 
@@ -147,7 +158,7 @@
 
 ### 19:31 额度暂停
 
-12 月 7 日 19:28（北京时间）暂停。19:31 核对时，三个求解批次均已退出并保存剩余预算。
+三个求解批次均已退出并保存剩余预算。
 
 | 阶数 | 在途参数 | 剩余预算（秒） | 检查点 |
 | ---: | --- | ---: | --- |
@@ -159,7 +170,7 @@
 
 ### 19:36 恢复与 19:56 检查点
 
-应本次续跑请求，临时取消本地运行器的 5% 暂停条件。4348 阶两个会议矩阵批次分别续了 214 秒和 1071 秒，5892 阶秩 4 双点细分续了 655 秒。三批用完预算，仍未判定。5892 阶 Paley II 的 1153 点指数 16 已精确排除。4348 阶的秩 4 反演对称和双点细分仍按原队列记录。 [4348 阶会议矩阵回执](results/conference_4348_timed.json) · [5892 阶双点细分](results/split_fibre_5892_rank4_two_points_coverage_dec07_attempt2.json) · [5892 阶指数 16](results/paley_two_coset_5892_1153_16_coverage_dec07_attempt3.json)
+4348 阶两个会议矩阵批次分别续了 214 秒和 1071 秒，5892 阶秩 4 双点细分续了 655 秒。三批用完预算，仍未判定。5892 阶 Paley II 的 1153 点指数 16 已精确排除。4348 阶的秩 4 反演对称和双点细分仍按原队列记录。 [4348 阶会议矩阵回执](results/conference_4348_timed.json) · [5892 阶双点细分](results/split_fibre_5892_rank4_two_points_coverage_dec07_attempt2.json) · [5892 阶指数 16](results/paley_two_coset_5892_1153_16_coverage_dec07_attempt3.json)
 
 原候选的四个会议矩阵递推阈值均已核实。八字对称阵列、扩域种子和乘积群替换补上 23 个基例。余类 300 和 316 的有限归约上端分别降为 47404 和 34108，余类 164、228、356 也得到更短的有限前缀。审计确认 36 个余类完整覆盖，3,100 个有限基例中尚缺 183 个。 [双侧回执](results/conference_patches.json) · [递推证书](results/conference_progressions.json) · [归约总账](results/mod512_research_ledger.json)
 
@@ -173,7 +184,7 @@
 
 余类 76、212、372 已完整覆盖。5708、11852 阶用 $\mathbb F_{19}\times\mathbb F_{27}$ 的 513 点扩阶，44756 阶从 $\mathbb F_{361}$ 的 Paley II 种子扩阶；28532 阶用 16244 阶普通种子，33652 阶从 9076 阶连续扩阶两次。再用八字阵列核验 24 个直接扩阶。余类 156、236、332、428、460 的归约阈值分别降到 7836、8428、7500、32172、24012。总账含 2,530 个有限基例，尚缺 61 个，41 个余类已完整覆盖。 [直接扩阶回执](results/direct_inflation_witnesses.json) · [重复扩阶证书](results/direct_inflation_progressions.json) · [归约总账](results/mod512_research_ledger.json)
 
-4348 阶原队列已结清预算，秩 4 双点细分仍未判定。补跑 257 点会议矩阵模型，指数 2、4 已排除，指数 8、16 用完预算，仍未判定。5308 阶反演对称批次用完 1100 秒，继续跑双点细分。在首尾分别登记 5708 阶求解及独立构造，随后提前结束该批次并跳过 11852 阶。后续小阶批次在系统临时目录 `nearest-targets-20261207/progress.jsonl`。乘积群批次在 `product-directed-20261207/progress.jsonl`，三个超出原程序指数范围的批次改用专用运行器，见 `product-refined-20261207/progress.jsonl`。两个额度窗口均恢复到至少 5%，新队列按常规门槛运行。 [4348 阶双点细分](results/split_fibre_4348_rank4_two_points_coverage_dec07_attempt3.json) · [4348 阶会议矩阵各指数](results/conference_4348_timed.json) · [5308 阶反演对称](results/split_fibre_5308_reflected_w4_nearest_dec07_attempt1.json) · [小阶原群陪集回执](results/small_native_prime_cosets_20261207.json)
+4348 阶原队列已结清预算，秩 4 双点细分仍未判定。补跑 257 点会议矩阵模型，指数 2、4 已排除，指数 8、16 用完预算，仍未判定。5308 阶反演对称批次用完 1100 秒，继续跑双点细分。在首尾分别登记 5708 阶求解及独立构造，随后提前结束该批次并跳过 11852 阶。后续小阶批次在系统临时目录 `nearest-targets-20261207/progress.jsonl`。乘积群批次在 `product-directed-20261207/progress.jsonl`，三个超出原程序指数范围的批次改用专用运行器，见 `product-refined-20261207/progress.jsonl`。 [4348 阶双点细分](results/split_fibre_4348_rank4_two_points_coverage_dec07_attempt3.json) · [4348 阶会议矩阵各指数](results/conference_4348_timed.json) · [5308 阶反演对称](results/split_fibre_5308_reflected_w4_nearest_dec07_attempt1.json) · [小阶原群陪集回执](results/small_native_prime_cosets_20261207.json)
 
 ### 21 点前的核验
 
@@ -188,3 +199,124 @@
 对普通 Hadamard 种子使用会议矩阵替换块，分别复算行、列两侧，补齐 13604、32244 阶。25044 阶用四字阵列和 $\pm(2I-J)$ 子块补齐。余类 292 已完整覆盖，尚缺 58 个有限基例。11548 阶的已知 257 点会议替换块未满足普通种子的子块和条件。 [构造与证明](OVERNIGHT_2026-12-07.md#在普通-hadamard-种子上复用会议矩阵替换块) · [双侧证书](results/realified_inflation_witnesses.json)
 
 5308 阶双点模型、5892 阶乘积群内层指数 35、13604 阶乘积群指数 2 均用完整批次的预算，求解状态为未判定。13604 阶另由上述构造闭合。5308 阶自由外层扇区 0 和 5892 阶内层指数 49 已按检查点接续。 [5308 阶回执](results/split_fibre_5308_two_points_nearest_dec07_attempt1.json) · [5892 阶指数 35](results/split_fibre_5892_inner35_refined_dec07_attempt1.json) · [13604 阶指数 2](results/split_fibre_13604_supports_inner2_directed_dec07_attempt1.json)
+
+### 22 点前续跑
+
+2876 阶四点细分第一批用完 2400 秒，仍未判定。3004 阶同模型已接续。5308 阶自由外层扇区 0、5892 阶内层指数 49 均达到时限。随后开跑 5276、7916 阶双点细分和 13236 阶乘积群指数 19。新的双点批首次调用的 Python 环境缺少 OR-Tools，修正后按原预算接续。 [2876 阶回执](results/split_fibre_2876_four_points_dec07_attempt1.json) · [5308 阶扇区 0](results/split_fibre_5308_free_w4_sector0_nearest_dec07_attempt1.json) · [5892 阶指数 49](results/split_fibre_5892_inner49_refined_dec07_attempt1.json)
+
+3452、4076、5276 阶在 129 点四字替换中，第二坐标在 3 阶乘法子群下不变的序列族已由投影排除。5276 阶指数 14 批据此提前结束，未使用的时限无需补跑。新会议矩阵批次保存在系统临时目录 `conference-low-gaps-20261207/progress.jsonl`。 [投影证明](OVERNIGHT_2026-12-07.md#129-点四字替换的三点乘法轨道) · [两侧必要条件复算](results/conference_four_word_orbits_20261207.json)
+
+5276 阶 129 点模型改跑第二坐标陪集指数 21，后续参数已登记在同一日志。公开的 2876 阶模 256 见证中，前 513 行和前 513 列分别有 131,328 对不满足模 512 条件。若只做矩形换号，至少需要十次。 [换号下界](results/rectangular_switching_2876.json)
+
+### 22:06 额度暂停
+
+四个批次已保存剩余预算，后台运行器继续查额度。汇总检查点为系统临时目录 `moldet01-evening-20261206/quota-pause-20261207-2206.json`。
+
+| 阶数 | 在途参数 | 剩余预算（秒） | 回执 |
+| ---: | --- | ---: | --- |
+| 3004 | 513 点秩 4 四点细分，允许至多两条字细分第二对 | 1119 | [回执](results/split_fibre_3004_four_points_dec07_attempt1.json) |
+| 5276 | 513 点秩 4 双点细分 | 448 | [回执](results/split_fibre_5276_two_points_single_gap_dec07_attempt3.json) |
+| 5276 | 129 点四字会议矩阵，第二坐标指数 21 | 1338 | [回执](results/conference_four_words_5276_129_index21_dec07_attempt1.json) |
+| 7916 | 513 点秩 4 双点细分 | 350 | [回执](results/split_fibre_7916_two_points_single_gap_dec07_attempt3.json) |
+
+13236 阶乘积群内层指数 19 用完 1400 秒预算，仍未判定。审计确认 42 个余类完整覆盖，2,530 个有限基例尚缺 58 个。 [13236 阶回执](results/split_fibre_13236_inner19_refined_dec07_attempt1.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 22:41 恢复与后续批次
+
+22:40 至 22:41（北京时间），四个批次按上表的剩余预算恢复。各行对应一条运行队列，按列出的顺序取下一批。括号内为尚未开跑的批次预算，单位为秒。
+
+| 已恢复批次 | 同队列后续批次 |
+| --- | --- |
+| 3004 阶四点细分，至多两条序列细分第二对 | 2876 阶四点细分，至多四条序列（2400）→ 3004 阶同设置（2400） |
+| 5276 阶双点细分 | 5308 阶自由外层扇区 1（1400）→ 5276 阶反演对称替换（1200） |
+| 7916 阶双点细分 | 11548 阶双点细分（1400）→ 7916 阶反演对称替换（1200） |
+| 5276 阶 129 点四字替换，第二坐标指数 21 | 3452 阶指数 21（1500）→ 4076 阶指数 21（1500）→ 4412 阶指数 14（1350） |
+
+22:47，7916 阶双点细分用完剩余 350 秒，仍未判定。同队列已开跑 11548 阶双点细分。 [7916 阶续跑回执](results/split_fibre_7916_two_points_single_gap_dec07_attempt4.json)
+
+距离完整覆盖还差 22 个余类。7 个余类各只缺一阶，依余类顺序为 156 的 5276 阶、188 的 5308 阶、236 的 7916 阶、252 的 4348 阶、260 的 5892 阶、284 的 11548 阶、444 的 3004 阶。4348、5892 阶既定队列已用完预算，待选定下一组参数。其余 15 个余类共缺 51 个基例，最小缺口为余类 316 的 2876 阶。 [基例缺口表](results/gap_report.csv)
+
+### 已取消的 12 月 8 日 02:00 安排
+
+原一次性 Codex 任务已删除，对应 Windows 任务 `Moldet01-Resume-20261208-0200` 已禁用。4348、5892 阶的批次改为 01:42 启动，沿用原队列目录保存日志。
+
+### 12 月 8 日 01:20 检查点
+
+12 月 7 日 23:00 左右触发额度暂停。12 月 8 日 01:08 起按记录续跑 11548 阶双点细分的 607 秒、5308 阶自由外层扇区 1 的 701 秒，以及 5276 阶 129 点替换指数 21 的 173 秒。 [11548 阶暂停回执](results/split_fibre_11548_two_points_single_gap_dec07_attempt3.json) · [5308 阶暂停回执](results/split_fibre_5308_free_w4_sector1_single_gap_dec07_attempt3.json) · [5276 阶暂停回执](results/conference_four_words_5276_129_index21_dec07_attempt2.json)
+
+3004 阶四点细分和 5276 阶 129 点指数 21 均用完相应批次预算，仍未判定。两条队列分别转入 2876 阶允许四条序列的四点细分和 3452 阶 129 点指数 21。01:18 至 01:20，11548 阶双点细分和 5308 阶自由外层扇区 1 也用完剩余预算，仍未判定，分别转入 7916、5276 阶反演对称替换。审计确认完整覆盖仍为 42 个余类，尚缺 58 个有限基例。 [3004 阶回执](results/split_fibre_3004_four_points_dec07_attempt2.json) · [5276 阶回执](results/conference_four_words_5276_129_index21_dec07_attempt3.json) · [11548 阶回执](results/split_fibre_11548_two_points_single_gap_dec07_attempt4.json) · [5308 阶回执](results/split_fibre_5308_free_w4_sector1_single_gap_dec07_attempt4.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 01:42 至 08:00 续跑
+
+本轮到北京时间 08:00 保存剩余秒数并停止。到 08:00 后保留暂停标记，等用户明确续跑。监视器和停止时的 `cutoff-checkpoint.json` 位于系统临时目录 `moldet01-evening-20261206/until-0800-20261208`。
+
+2876 阶四点细分按剩余 398 秒恢复，4076 阶 129 点指数 21 按剩余 1112 秒恢复。原 02:00 的 4348 阶扇区 2、3 和 5892 阶扇区 0、1 改为此时开跑，每批 2100 秒。
+
+01:47 启动三个补充队列，采用第二细分点 9 的 2876、3004 阶四点模型，5276、3452、4076、4412 阶 129 点四字替换的指数 42，以及 12756、13236 等阶的十组新乘积群陪集参数。具体预算和实际运行区间在 `extra-until-0800-20261208/progress.jsonl`。 [回执收录程序](tools/collect_local_searches.py)
+
+01:49，2876 阶原四点批用完续跑预算，仍未判定，随后转入 3004 阶原四点批。2876 阶第二细分点 9 的补充批继续运行。 [2876 阶续跑回执](results/split_fibre_2876_four_points_all_dec07_attempt2.json)
+
+### 12 月 8 日 02:18 检查点
+
+4076 阶 129 点四字替换的指数 21 用完剩余 1112 秒，仍未判定，随后转入 4412 阶指数 14。4348 阶自由外层扇区 2 和 5892 阶扇区 0 均用完 2100 秒，仍未判定，分别转入扇区 3 和扇区 1。完整覆盖仍为 42 个余类，尚缺 58 个有限基例。 [4076 阶回执](results/conference_four_words_4076_129_index21_dec07_attempt2.json) · [4348 阶回执](results/split_fibre_4348_free_w4_sector2_0200_dec07_attempt1.json) · [5892 阶回执](results/split_fibre_5892_free_w4_sector0_0200_dec07_attempt1.json)
+
+### 12 月 8 日 03:19 检查点
+
+下列九个批次用完预算，均仍未判定。审计过的基例清单仍有 58 个缺口，42 个余类完整覆盖。 [归约总账](results/mod512_research_ledger.json)
+
+| 模型 | 本小时用完预算的参数 |
+| --- | --- |
+| 513 点四点细分 | [2876 阶，第二细分点 9](results/split_fibre_2876_four_points_p9_night08_dec07_attempt1.json) · [3004 阶，第二细分点 3](results/split_fibre_3004_four_points_all_dec07_attempt1.json) · [3004 阶，第二细分点 9](results/split_fibre_3004_four_points_p9_night08_dec07_attempt1.json) |
+| 自由外层 | [4348 阶扇区 3](results/split_fibre_4348_free_w4_sector3_0200_dec07_attempt1.json) · [5892 阶扇区 1](results/split_fibre_5892_free_w4_sector1_0200_dec07_attempt1.json) |
+| 129 点四字替换 | [4412 阶指数 14](results/conference_four_words_4412_129_index14_dec07_attempt1.json) · [5276 阶指数 42](results/conference_four_words_5276_129_index42_dec07_attempt1.json) |
+| 乘积群 | [12756 阶内层指数 18](results/split_fibre_12756_inner18_night08_dec07_attempt1.json) · [13236 阶内层指数 29](results/split_fibre_13236_inner29_night08_dec07_attempt1.json) |
+
+截至 03:19，补充队列在跑 3452 阶 129 点四字替换指数 42 和 13236 阶乘积群内层指数 38。
+
+### 12 月 8 日 04:13 检查点
+
+3452 阶 129 点四字替换指数 42 和 13236 阶乘积群内层指数 38 分别用完 3000 秒和 2300 秒，仍未判定。两条队列分别转入 4076 阶 129 点四字替换指数 42 和 17796 阶乘积群内层指数 13。完整覆盖仍为 42 个余类，尚缺 58 个有限基例。 [3452 阶回执](results/conference_four_words_3452_129_index42_dec07_attempt1.json) · [13236 阶回执](results/split_fibre_13236_inner38_night08_dec07_attempt1.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 05:17 检查点
+
+4076、4412 阶的 129 点四字替换指数 42 各用完 3000 秒，17796 阶的乘积群内层指数 13、19 各用完 2300 秒，四批均仍未判定。129 点四字替换队列已跑完本轮清单。乘积群队列继续运行 15164 阶内层指数 6。完整覆盖仍为 42 个余类，尚缺 58 个有限基例，08:00 截止守护器仍在运行。 [4076 阶回执](results/conference_four_words_4076_129_index42_dec07_attempt1.json) · [4412 阶回执](results/conference_four_words_4412_129_index42_dec07_attempt1.json) · [17796 阶指数 13](results/split_fibre_17796_inner13_night08_dec07_attempt1.json) · [指数 19](results/split_fibre_17796_inner19_night08_dec07_attempt1.json)
+
+### 12 月 8 日 06:20 检查点
+
+15164 阶乘积群内层指数 6 和 17796 阶内层指数 26 均用完 2300 秒，仍未判定。06:17 转入 17796 阶内层指数 38。完整覆盖仍为 42 个余类，尚缺 58 个有限基例，本轮 08:00 截止。 [15164 阶回执](results/split_fibre_15164_inner6_night08_dec07_attempt1.json) · [17796 阶回执](results/split_fibre_17796_inner26_night08_dec07_attempt1.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 07:16 检查点
+
+17796 阶乘积群内层指数 38 于 06:56 用完 2300 秒，仍未判定。同队列已转入内层指数 39，后面是 23036 阶内层指数 13。本轮按北京时间 08:00 保存停跑检查点。完整覆盖仍为 42 个余类，尚缺 58 个有限基例。 [17796 阶回执](results/split_fibre_17796_inner38_night08_dec07_attempt1.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 08:00 停跑
+
+守护器在北京时间 08:00 发出停止信号，08:00:04 确认没有在途批次。保留暂停标记，等用户明确恢复。凌晨 01:42 至 08:00 共 23 个批次用完预算，均仍未判定。双侧完整覆盖为 42 个余类，尚缺 58 个有限基例，最小缺口仍是 2876、3004 阶。 [归约总账](results/mod512_research_ledger.json)
+
+17796 阶内层指数 39 用完 2300 秒。23036 阶的 $\mathbb Z_{13}\times\mathbb F_{443}$ 乘积群模型在内层指数 13 处停下，原预算为 2300 秒，复开时还可用 809 秒。 [17796 阶回执](results/split_fibre_17796_inner39_night08_dec07_attempt1.json) · [23036 阶分段回执](results/split_fibre_23036_inner13_night08_dec07_attempt1.json)
+
+### 12 月 8 日 09:48 检查点
+
+23036 阶在 09:34 按剩余 809 秒恢复。内层指数 13 用完本轮预算，状态仍为未判定。凌晨补充队列的计划批次已结清。双侧完整覆盖为 42 类，尚缺 58 个有限基例。 [23036 阶续跑回执](results/split_fibre_23036_inner13_night08_dec07_attempt2.json) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 10:20 检查点
+
+本轮精确排除 2876 阶四行四列边框的两组轨道、3004 阶同一边框的一组乘积域轨道，以及 7916 阶八字指数 16 的四条平衡字范围。原阶对称会议核排除 67 组阿贝尔群，还有 9 组超过本次枚举上限。基例覆盖数不变。 [模型与复算回执](DAY_2026-12-08.md)
+
+临时目录下继续使用 `morning-refinements-20261208` 和 `new-product-20261208` 两条队列的 `progress.jsonl`，分别保存 257 点八字和四行四列边框的进度。复用 `resume-morning-20261208` 的配额守护。 [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 10:44 检查点
+
+257 点八字的指数 32 剩余参数均由整数半正定必要条件排除。2876 阶公开见证的行、列 Gram 给出内部替换块至少要改动 612 列及 612 行的下界。乘积域四字和两字 Legendre 两条匹配队列已跑完本轮清单，新增核验范围尚无见证。指数 64 的半正定检查和四行四列边框的后续批次在途。 [早间证明与回执](DAY_2026-12-08.md) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 10:56 检查点
+
+指数 64 半正定初筛排除 9 组，9 组达到时限。反向分纤队列已开跑，2876、3004 阶各查 27 点外群的两种结构，内层取 $\mathbb F_{19}$ 的平方陪集。调度见系统临时目录 `moldet01-evening-20261206/new-conference-20261208/progress.jsonl`。完整覆盖仍为 42 类，尚缺 58 个有限基例。 [反向分纤核验](DAY_2026-12-08.md#27-点外层与-19-点内层) · [归约总账](results/mod512_research_ledger.json)
+
+### 12 月 8 日 11:07 额度暂停
+
+守护器已保留五个在途批次及其剩余预算。四个反向分纤批次余 66、74、71、74 秒，11548 阶边框批次余 238 秒。四组指数 64 的六平衡字追加投影均到时未判定。 [追加投影回执](results/octonion_257_psd_index64_refined_20261208.json)
+
+### 12 月 8 日 12:13 检查点
+
+五个批次在 11:20 按检查点中的秒数自动续跑。两个边框批次到 11:34 完成，反向分纤队列的十二组参数到 11:51 全部用完预算，状态均为未判定。两条队列均已结清。 [2876 阶续跑回执](results/split_fibre_2876_outer27_field19i2_dec07_attempt2.json) · [3004 阶续跑回执](results/split_fibre_3004_outer3x3x3_field19i2_dec07_attempt2.json) · [11548 阶续跑回执](results/bordered_cosets_11548_c6_f13i2_f37i2_dec07_attempt2.json)

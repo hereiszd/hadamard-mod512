@@ -9,19 +9,20 @@
   "residues_shortened_by_weight_three_mark": 5,
   "verified_marked_progressions": 642,
   "residues_shortened_by_complete_marked_progressions": 6,
-  "residues_shortened_by_conference_progressions": 15,
-  "residues_shortened_by_direct_progressions": 10,
+  "residues_shortened_by_conference_progressions": 11,
+  "residues_shortened_by_direct_progressions": 4,
+  "residues_shortened_by_corner_progressions": 12,
   "candidate_domain": "published or replayed couplings, admissible Paley prime powers, and weight-three marked enlargements shorter than the first splice",
   "upstream_mod512_two_sided": 24,
-  "base_count": 2530,
-  "largest_base": 115124,
+  "base_count": 1694,
+  "largest_base": 56684,
   "status_counts": {
-    "proved_exact": 1770,
-    "verified_exact": 484,
-    "verified_mod512_two_sided": 28,
-    "proved_mod512_two_sided": 190,
+    "proved_exact": 1130,
+    "verified_exact": 403,
+    "verified_mod512_two_sided": 17,
+    "proved_mod512_two_sided": 89,
     "unresolved": 33,
-    "witness_mod256": 25
+    "witness_mod256": 22
   },
   "classes_with_all_bases_locally_proved": [
     4,
@@ -67,7 +68,7 @@
     452,
     484
   ],
-  "without_mod512_witness_count": 58,
+  "without_mod512_witness_count": 55,
   "smallest_without_mod512_witness": [
     2876,
     3004,
@@ -1260,34 +1261,43 @@
     },
     {
       "residue": 76,
-      "base_count": 25,
+      "base_count": 0,
       "smallest_without_mod512_witness": null,
       "selected": {
-        "b": 174,
-        "d": 2,
-        "T": 12876,
-        "step": 12800,
-        "base_count": 25,
-        "largest_base": 12364,
-        "repeated_input": 76,
-        "method": "splice",
-        "coupling": {
-          "certificate": "paley_conference",
-          "q": 173,
-          "prime": 173,
-          "exponent": 1,
-          "source": "https://arxiv.org/html/2610.27175v2#S2"
+        "method": "corner_progression_cover",
+        "T": 76,
+        "base_count": 0,
+        "largest_base": -436,
+        "period": 2048,
+        "phase_seeds": {
+          "76": 76,
+          "588": 588,
+          "1100": 1100,
+          "1612": 1612
         },
-        "base_status_counts": {
-          "proved_exact": 14,
-          "verified_exact": 8,
-          "verified_mod512_two_sided": 1,
-          "proved_mod512_two_sided": 2
-        },
+        "replay": "results/corner_progressions.json",
+        "base_status_counts": {},
         "without_mod512_witness": 0,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 76,
+          "base_count": 0,
+          "largest_base": -436,
+          "period": 2048,
+          "phase_seeds": {
+            "76": 76,
+            "588": 588,
+            "1100": 1100,
+            "1612": 1612
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {},
+          "without_mod512_witness": 0,
+          "pending_independent_replay": 0
+        },
         {
           "b": 174,
           "d": 2,
@@ -1389,32 +1399,6 @@
             "unresolved": 51
           },
           "without_mod512_witness": 51,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 2222,
-          "d": 2,
-          "T": 164428,
-          "step": 164352,
-          "base_count": 321,
-          "largest_base": 163916,
-          "repeated_input": 76,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 2221,
-            "prime": 2221,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 236,
-            "verified_exact": 8,
-            "verified_mod512_two_sided": 1,
-            "proved_mod512_two_sided": 9,
-            "unresolved": 67
-          },
-          "without_mod512_witness": 67,
           "pending_independent_replay": 0
         }
       ]
@@ -3899,42 +3883,207 @@
     },
     {
       "residue": 212,
-      "base_count": 128,
+      "base_count": 0,
       "smallest_without_mod512_witness": null,
       "selected": {
-        "method": "conference_progression_cover",
-        "T": 65748,
-        "base_count": 128,
-        "largest_base": 65236,
-        "period": 8192,
+        "method": "corner_progression_cover",
+        "T": 212,
+        "base_count": 0,
+        "largest_base": -300,
+        "period": 44032,
         "phase_seeds": {
-          "212": 8404,
-          "724": 8916,
+          "212": 212,
+          "724": 724,
           "1236": 1236,
-          "1748": 9940,
+          "1748": 1748,
           "2260": 2260,
-          "2772": 68308,
-          "3284": 11476,
-          "3796": 69332,
+          "2772": 2772,
+          "3284": 3284,
+          "3796": 3796,
           "4308": 4308,
-          "4820": 21204,
-          "5332": 13524,
-          "5844": 22228,
-          "6356": 22740,
+          "4820": 4820,
+          "5332": 5332,
+          "5844": 5844,
+          "6356": 6356,
           "6868": 6868,
-          "7380": 48340,
-          "7892": 73428
+          "7380": 7380,
+          "7892": 7892,
+          "8404": 8404,
+          "8916": 8916,
+          "9428": 9428,
+          "9940": 9940,
+          "10452": 10452,
+          "10964": 10964,
+          "11476": 11476,
+          "11988": 11988,
+          "12500": 12500,
+          "13012": 13012,
+          "13524": 13524,
+          "14036": 14036,
+          "14548": 14548,
+          "15060": 15060,
+          "15572": 15572,
+          "16084": 16084,
+          "16596": 16596,
+          "17108": 17108,
+          "17620": 17620,
+          "18132": 18132,
+          "18644": 18644,
+          "19156": 19156,
+          "19668": 19668,
+          "20180": 20180,
+          "20692": 20692,
+          "21204": 21204,
+          "21716": 21716,
+          "22228": 22228,
+          "22740": 22740,
+          "23252": 23252,
+          "23764": 23764,
+          "24276": 24276,
+          "24788": 24788,
+          "25300": 25300,
+          "25812": 25812,
+          "26324": 26324,
+          "26836": 26836,
+          "27348": 27348,
+          "27860": 27860,
+          "28372": 28372,
+          "28884": 28884,
+          "29396": 29396,
+          "29908": 29908,
+          "30420": 30420,
+          "30932": 30932,
+          "31444": 31444,
+          "31956": 31956,
+          "32468": 32468,
+          "32980": 32980,
+          "33492": 33492,
+          "34004": 34004,
+          "34516": 34516,
+          "35028": 35028,
+          "35540": 35540,
+          "36052": 36052,
+          "36564": 36564,
+          "37076": 37076,
+          "37588": 37588,
+          "38100": 38100,
+          "38612": 38612,
+          "39124": 39124,
+          "39636": 39636,
+          "40148": 40148,
+          "40660": 40660,
+          "41172": 41172,
+          "41684": 41684,
+          "42196": 42196,
+          "42708": 42708,
+          "43220": 43220,
+          "43732": 43732
         },
-        "replay": "results/conference_progressions.json",
-        "base_status_counts": {
-          "proved_exact": 104,
-          "verified_exact": 11,
-          "proved_mod512_two_sided": 13
-        },
+        "replay": "results/corner_progressions.json",
+        "base_status_counts": {},
         "without_mod512_witness": 0,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 212,
+          "base_count": 0,
+          "largest_base": -300,
+          "period": 44032,
+          "phase_seeds": {
+            "212": 212,
+            "724": 724,
+            "1236": 1236,
+            "1748": 1748,
+            "2260": 2260,
+            "2772": 2772,
+            "3284": 3284,
+            "3796": 3796,
+            "4308": 4308,
+            "4820": 4820,
+            "5332": 5332,
+            "5844": 5844,
+            "6356": 6356,
+            "6868": 6868,
+            "7380": 7380,
+            "7892": 7892,
+            "8404": 8404,
+            "8916": 8916,
+            "9428": 9428,
+            "9940": 9940,
+            "10452": 10452,
+            "10964": 10964,
+            "11476": 11476,
+            "11988": 11988,
+            "12500": 12500,
+            "13012": 13012,
+            "13524": 13524,
+            "14036": 14036,
+            "14548": 14548,
+            "15060": 15060,
+            "15572": 15572,
+            "16084": 16084,
+            "16596": 16596,
+            "17108": 17108,
+            "17620": 17620,
+            "18132": 18132,
+            "18644": 18644,
+            "19156": 19156,
+            "19668": 19668,
+            "20180": 20180,
+            "20692": 20692,
+            "21204": 21204,
+            "21716": 21716,
+            "22228": 22228,
+            "22740": 22740,
+            "23252": 23252,
+            "23764": 23764,
+            "24276": 24276,
+            "24788": 24788,
+            "25300": 25300,
+            "25812": 25812,
+            "26324": 26324,
+            "26836": 26836,
+            "27348": 27348,
+            "27860": 27860,
+            "28372": 28372,
+            "28884": 28884,
+            "29396": 29396,
+            "29908": 29908,
+            "30420": 30420,
+            "30932": 30932,
+            "31444": 31444,
+            "31956": 31956,
+            "32468": 32468,
+            "32980": 32980,
+            "33492": 33492,
+            "34004": 34004,
+            "34516": 34516,
+            "35028": 35028,
+            "35540": 35540,
+            "36052": 36052,
+            "36564": 36564,
+            "37076": 37076,
+            "37588": 37588,
+            "38100": 38100,
+            "38612": 38612,
+            "39124": 39124,
+            "39636": 39636,
+            "40148": 40148,
+            "40660": 40660,
+            "41172": 41172,
+            "41684": 41684,
+            "42196": 42196,
+            "42708": 42708,
+            "43220": 43220,
+            "43732": 43732
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {},
+          "without_mod512_witness": 0,
+          "pending_independent_replay": 0
+        },
         {
           "method": "conference_progression_cover",
           "T": 65748,
@@ -4036,30 +4185,6 @@
             "proved_exact": 302,
             "verified_exact": 11,
             "proved_mod512_two_sided": 41
-          },
-          "without_mod512_witness": 0,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 1754,
-          "d": 2,
-          "T": 368340,
-          "step": 368128,
-          "base_count": 719,
-          "largest_base": 367828,
-          "repeated_input": 212,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 1753,
-            "prime": 1753,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 599,
-            "verified_exact": 11,
-            "proved_mod512_two_sided": 109
           },
           "without_mod512_witness": 0,
           "pending_independent_replay": 0
@@ -5374,35 +5499,157 @@
     },
     {
       "residue": 284,
-      "base_count": 81,
+      "base_count": 23,
       "smallest_without_mod512_witness": 11548,
       "selected": {
-        "method": "conference_progression_cover",
-        "T": 41756,
-        "base_count": 81,
-        "largest_base": 41244,
-        "period": 4096,
+        "method": "corner_progression_cover",
+        "T": 12060,
+        "base_count": 23,
+        "largest_base": 11548,
+        "period": 28672,
         "phase_seeds": {
-          "284": 45340,
+          "284": 284,
           "796": 796,
           "1308": 1308,
-          "1820": 5916,
-          "2332": 10524,
-          "2844": 6940,
-          "3356": 36124,
-          "3868": 3868
+          "1820": 1820,
+          "2332": 2332,
+          "2844": 2844,
+          "3356": 3356,
+          "3868": 3868,
+          "4380": 4380,
+          "4892": 4892,
+          "5404": 5404,
+          "5916": 5916,
+          "6428": 6428,
+          "6940": 6940,
+          "7452": 7452,
+          "7964": 7964,
+          "8476": 8476,
+          "8988": 8988,
+          "9500": 9500,
+          "10012": 10012,
+          "10524": 10524,
+          "11036": 11036,
+          "12060": 12060,
+          "12572": 12572,
+          "13084": 13084,
+          "13596": 13596,
+          "14108": 14108,
+          "14620": 14620,
+          "15132": 15132,
+          "15644": 15644,
+          "16156": 16156,
+          "16668": 16668,
+          "17180": 17180,
+          "17692": 17692,
+          "18204": 18204,
+          "18716": 18716,
+          "19228": 19228,
+          "19740": 19740,
+          "20252": 20252,
+          "20764": 20764,
+          "21276": 21276,
+          "21788": 21788,
+          "22300": 22300,
+          "22812": 22812,
+          "23324": 23324,
+          "23836": 23836,
+          "24348": 24348,
+          "24860": 24860,
+          "25372": 25372,
+          "25884": 25884,
+          "26396": 26396,
+          "26908": 26908,
+          "27420": 27420,
+          "27932": 27932,
+          "28444": 28444,
+          "11548": 40220
         },
-        "replay": "results/conference_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 58,
-          "verified_exact": 8,
-          "proved_mod512_two_sided": 14,
+          "proved_exact": 13,
+          "verified_exact": 7,
+          "proved_mod512_two_sided": 2,
           "unresolved": 1
         },
         "without_mod512_witness": 1,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 12060,
+          "base_count": 23,
+          "largest_base": 11548,
+          "period": 28672,
+          "phase_seeds": {
+            "284": 284,
+            "796": 796,
+            "1308": 1308,
+            "1820": 1820,
+            "2332": 2332,
+            "2844": 2844,
+            "3356": 3356,
+            "3868": 3868,
+            "4380": 4380,
+            "4892": 4892,
+            "5404": 5404,
+            "5916": 5916,
+            "6428": 6428,
+            "6940": 6940,
+            "7452": 7452,
+            "7964": 7964,
+            "8476": 8476,
+            "8988": 8988,
+            "9500": 9500,
+            "10012": 10012,
+            "10524": 10524,
+            "11036": 11036,
+            "12060": 12060,
+            "12572": 12572,
+            "13084": 13084,
+            "13596": 13596,
+            "14108": 14108,
+            "14620": 14620,
+            "15132": 15132,
+            "15644": 15644,
+            "16156": 16156,
+            "16668": 16668,
+            "17180": 17180,
+            "17692": 17692,
+            "18204": 18204,
+            "18716": 18716,
+            "19228": 19228,
+            "19740": 19740,
+            "20252": 20252,
+            "20764": 20764,
+            "21276": 21276,
+            "21788": 21788,
+            "22300": 22300,
+            "22812": 22812,
+            "23324": 23324,
+            "23836": 23836,
+            "24348": 24348,
+            "24860": 24860,
+            "25372": 25372,
+            "25884": 25884,
+            "26396": 26396,
+            "26908": 26908,
+            "27420": 27420,
+            "27932": 27932,
+            "28444": 28444,
+            "11548": 40220
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 13,
+            "verified_exact": 7,
+            "proved_mod512_two_sided": 2,
+            "unresolved": 1
+          },
+          "without_mod512_witness": 1,
+          "pending_independent_replay": 0
+        },
         {
           "method": "conference_progression_cover",
           "T": 41756,
@@ -5498,31 +5745,6 @@
             "proved_exact": 446,
             "verified_exact": 8,
             "proved_mod512_two_sided": 147,
-            "unresolved": 1
-          },
-          "without_mod512_witness": 1,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 1812,
-          "d": 1,
-          "T": 512796,
-          "step": 512512,
-          "base_count": 1001,
-          "largest_base": 512284,
-          "repeated_input": 284,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_skew",
-            "q": 1811,
-            "prime": 1811,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 715,
-            "verified_exact": 8,
-            "proved_mod512_two_sided": 277,
             "unresolved": 1
           },
           "without_mod512_witness": 1,
@@ -5689,43 +5911,93 @@
     },
     {
       "residue": 300,
-      "base_count": 92,
+      "base_count": 42,
       "smallest_without_mod512_witness": 3884,
       "selected": {
-        "method": "conference_progression_cover",
-        "T": 47404,
-        "base_count": 92,
-        "largest_base": 46892,
-        "period": 8192,
+        "method": "corner_progression_cover",
+        "T": 21804,
+        "base_count": 42,
+        "largest_base": 21292,
+        "period": 12288,
         "phase_seeds": {
           "300": 300,
-          "812": 17196,
+          "812": 812,
           "1324": 1324,
-          "1836": 18220,
-          "2348": 51500,
+          "1836": 1836,
+          "2348": 2348,
           "2860": 2860,
-          "3372": 52524,
-          "3884": 12076,
+          "3372": 3372,
           "4396": 4396,
-          "4908": 29484,
-          "5420": 46380,
-          "5932": 55084,
+          "4908": 4908,
+          "5420": 5420,
+          "5932": 5932,
           "6444": 6444,
-          "6956": 15148,
+          "6956": 6956,
           "7468": 7468,
-          "7980": 7980
+          "7980": 7980,
+          "8492": 8492,
+          "9516": 9516,
+          "10028": 10028,
+          "10540": 10540,
+          "11052": 11052,
+          "11564": 11564,
+          "12076": 12076,
+          "3884": 16172,
+          "9004": 33580
         },
-        "replay": "results/conference_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 64,
-          "verified_exact": 8,
+          "proved_exact": 29,
+          "verified_exact": 6,
           "unresolved": 3,
-          "proved_mod512_two_sided": 17
+          "proved_mod512_two_sided": 4
         },
         "without_mod512_witness": 3,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 21804,
+          "base_count": 42,
+          "largest_base": 21292,
+          "period": 12288,
+          "phase_seeds": {
+            "300": 300,
+            "812": 812,
+            "1324": 1324,
+            "1836": 1836,
+            "2348": 2348,
+            "2860": 2860,
+            "3372": 3372,
+            "4396": 4396,
+            "4908": 4908,
+            "5420": 5420,
+            "5932": 5932,
+            "6444": 6444,
+            "6956": 6956,
+            "7468": 7468,
+            "7980": 7980,
+            "8492": 8492,
+            "9516": 9516,
+            "10028": 10028,
+            "10540": 10540,
+            "11052": 11052,
+            "11564": 11564,
+            "12076": 12076,
+            "3884": 16172,
+            "9004": 33580
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 29,
+            "verified_exact": 6,
+            "unresolved": 3,
+            "proved_mod512_two_sided": 4
+          },
+          "without_mod512_witness": 3,
+          "pending_independent_replay": 0
+        },
         {
           "method": "conference_progression_cover",
           "T": 47404,
@@ -5830,31 +6102,6 @@
             "verified_exact": 8,
             "unresolved": 3,
             "proved_mod512_two_sided": 187
-          },
-          "without_mod512_witness": 3,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 2238,
-          "d": 2,
-          "T": 666924,
-          "step": 666624,
-          "base_count": 1302,
-          "largest_base": 666412,
-          "repeated_input": 300,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 2237,
-            "prime": 2237,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 923,
-            "verified_exact": 8,
-            "unresolved": 3,
-            "proved_mod512_two_sided": 368
           },
           "without_mod512_witness": 3,
           "pending_independent_replay": 0
@@ -7164,33 +7411,83 @@
     },
     {
       "residue": 372,
-      "base_count": 99,
+      "base_count": 0,
       "smallest_without_mod512_witness": null,
       "selected": {
-        "b": 138,
-        "d": 2,
-        "T": 51060,
-        "step": 50688,
-        "base_count": 99,
-        "largest_base": 50548,
-        "repeated_input": 372,
-        "method": "splice",
-        "coupling": {
-          "certificate": "paley_conference",
-          "q": 137,
-          "prime": 137,
-          "exponent": 1,
-          "source": "https://arxiv.org/html/2610.27175v2#S2"
+        "method": "corner_progression_cover",
+        "T": 372,
+        "base_count": 0,
+        "largest_base": -140,
+        "period": 12288,
+        "phase_seeds": {
+          "372": 372,
+          "884": 884,
+          "1396": 1396,
+          "1908": 1908,
+          "2420": 2420,
+          "2932": 2932,
+          "3444": 3444,
+          "3956": 3956,
+          "4468": 4468,
+          "4980": 4980,
+          "5492": 5492,
+          "6004": 6004,
+          "6516": 6516,
+          "7028": 7028,
+          "7540": 7540,
+          "8052": 8052,
+          "8564": 8564,
+          "9076": 9076,
+          "9588": 9588,
+          "10100": 10100,
+          "10612": 10612,
+          "11124": 11124,
+          "11636": 11636,
+          "12148": 12148
         },
-        "base_status_counts": {
-          "verified_exact": 13,
-          "proved_exact": 78,
-          "proved_mod512_two_sided": 8
-        },
+        "replay": "results/corner_progressions.json",
+        "base_status_counts": {},
         "without_mod512_witness": 0,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 372,
+          "base_count": 0,
+          "largest_base": -140,
+          "period": 12288,
+          "phase_seeds": {
+            "372": 372,
+            "884": 884,
+            "1396": 1396,
+            "1908": 1908,
+            "2420": 2420,
+            "2932": 2932,
+            "3444": 3444,
+            "3956": 3956,
+            "4468": 4468,
+            "4980": 4980,
+            "5492": 5492,
+            "6004": 6004,
+            "6516": 6516,
+            "7028": 7028,
+            "7540": 7540,
+            "8052": 8052,
+            "8564": 8564,
+            "9076": 9076,
+            "9588": 9588,
+            "10100": 10100,
+            "10612": 10612,
+            "11124": 11124,
+            "11636": 11636,
+            "12148": 12148
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {},
+          "without_mod512_witness": 0,
+          "pending_independent_replay": 0
+        },
         {
           "b": 138,
           "d": 2,
@@ -7289,43 +7586,18 @@
           },
           "without_mod512_witness": 313,
           "pending_independent_replay": 0
-        },
-        {
-          "b": 2954,
-          "d": 2,
-          "T": 1092980,
-          "step": 1092608,
-          "base_count": 2134,
-          "largest_base": 1092468,
-          "repeated_input": 372,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 2953,
-            "prime": 2953,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "verified_exact": 13,
-            "proved_exact": 1687,
-            "proved_mod512_two_sided": 33,
-            "unresolved": 401
-          },
-          "without_mod512_witness": 401,
-          "pending_independent_replay": 0
         }
       ]
     },
     {
       "residue": 380,
-      "base_count": 43,
+      "base_count": 19,
       "smallest_without_mod512_witness": 3452,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 22396,
-        "base_count": 43,
-        "largest_base": 21884,
+        "method": "corner_progression_cover",
+        "T": 10108,
+        "base_count": 19,
+        "largest_base": 9596,
         "period": 12288,
         "phase_seeds": {
           "380": 380,
@@ -7345,25 +7617,65 @@
           "8060": 8060,
           "8572": 8572,
           "9084": 9084,
+          "10108": 10108,
           "10620": 10620,
           "11132": 11132,
           "11644": 11644,
+          "12156": 12156,
           "3452": 15740,
-          "10108": 22396,
-          "12156": 24444,
-          "9596": 34172
+          "9596": 21884
         },
-        "replay": "results/direct_inflation_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 30,
+          "proved_exact": 11,
           "verified_exact": 6,
-          "unresolved": 2,
-          "proved_mod512_two_sided": 5
+          "unresolved": 2
         },
         "without_mod512_witness": 2,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 10108,
+          "base_count": 19,
+          "largest_base": 9596,
+          "period": 12288,
+          "phase_seeds": {
+            "380": 380,
+            "892": 892,
+            "1404": 1404,
+            "1916": 1916,
+            "2428": 2428,
+            "2940": 2940,
+            "3964": 3964,
+            "4476": 4476,
+            "4988": 4988,
+            "5500": 5500,
+            "6012": 6012,
+            "6524": 6524,
+            "7036": 7036,
+            "7548": 7548,
+            "8060": 8060,
+            "8572": 8572,
+            "9084": 9084,
+            "10108": 10108,
+            "10620": 10620,
+            "11132": 11132,
+            "11644": 11644,
+            "12156": 12156,
+            "3452": 15740,
+            "9596": 21884
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 11,
+            "verified_exact": 6,
+            "unresolved": 2
+          },
+          "without_mod512_witness": 2,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 22396,
@@ -7477,31 +7789,6 @@
             "verified_exact": 8,
             "unresolved": 2,
             "proved_mod512_two_sided": 173
-          },
-          "without_mod512_witness": 2,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 1430,
-          "d": 2,
-          "T": 540540,
-          "step": 540160,
-          "base_count": 1055,
-          "largest_base": 540028,
-          "repeated_input": 380,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 1429,
-            "prime": 1429,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 762,
-            "verified_exact": 8,
-            "unresolved": 2,
-            "proved_mod512_two_sided": 283
           },
           "without_mod512_witness": 2,
           "pending_independent_replay": 0
@@ -7819,13 +8106,13 @@
     },
     {
       "residue": 404,
-      "base_count": 72,
+      "base_count": 0,
       "smallest_without_mod512_witness": null,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 37268,
-        "base_count": 72,
-        "largest_base": 36756,
+        "method": "corner_progression_cover",
+        "T": 404,
+        "base_count": 0,
+        "largest_base": -108,
         "period": 10240,
         "phase_seeds": {
           "404": 404,
@@ -7834,31 +8121,60 @@
           "1940": 1940,
           "2452": 2452,
           "2964": 2964,
+          "3476": 3476,
           "3988": 3988,
+          "4500": 4500,
           "5012": 5012,
           "5524": 5524,
+          "6036": 6036,
           "6548": 6548,
           "7060": 7060,
           "7572": 7572,
+          "8084": 8084,
           "8596": 8596,
+          "9108": 9108,
           "9620": 9620,
-          "3476": 13716,
-          "4500": 14740,
-          "8084": 18324,
-          "9108": 29588,
-          "6036": 46996,
-          "10132": 40852
+          "10132": 10132
         },
-        "replay": "results/direct_inflation_progressions.json",
-        "base_status_counts": {
-          "verified_exact": 14,
-          "proved_exact": 54,
-          "proved_mod512_two_sided": 4
-        },
+        "replay": "results/corner_progressions.json",
+        "base_status_counts": {},
         "without_mod512_witness": 0,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 404,
+          "base_count": 0,
+          "largest_base": -108,
+          "period": 10240,
+          "phase_seeds": {
+            "404": 404,
+            "916": 916,
+            "1428": 1428,
+            "1940": 1940,
+            "2452": 2452,
+            "2964": 2964,
+            "3476": 3476,
+            "3988": 3988,
+            "4500": 4500,
+            "5012": 5012,
+            "5524": 5524,
+            "6036": 6036,
+            "6548": 6548,
+            "7060": 7060,
+            "7572": 7572,
+            "8084": 8084,
+            "8596": 8596,
+            "9108": 9108,
+            "9620": 9620,
+            "10132": 10132
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {},
+          "without_mod512_witness": 0,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 37268,
@@ -7962,30 +8278,6 @@
             "verified_exact": 15,
             "proved_exact": 1222,
             "proved_mod512_two_sided": 265
-          },
-          "without_mod512_witness": 0,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 2204,
-          "d": 1,
-          "T": 888212,
-          "step": 887808,
-          "base_count": 1734,
-          "largest_base": 887700,
-          "repeated_input": 404,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_skew",
-            "q": 2203,
-            "prime": 2203,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "verified_exact": 15,
-            "proved_exact": 1397,
-            "proved_mod512_two_sided": 322
           },
           "without_mod512_witness": 0,
           "pending_independent_replay": 0
@@ -8296,13 +8588,13 @@
     },
     {
       "residue": 428,
-      "base_count": 62,
+      "base_count": 26,
       "smallest_without_mod512_witness": 5036,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 32172,
-        "base_count": 62,
-        "largest_base": 31660,
+        "method": "corner_progression_cover",
+        "T": 13740,
+        "base_count": 26,
+        "largest_base": 13228,
         "period": 18432,
         "phase_seeds": {
           "428": 428,
@@ -8324,35 +8616,87 @@
           "9644": 9644,
           "10156": 10156,
           "10668": 10668,
+          "11180": 11180,
+          "11692": 11692,
           "12204": 12204,
+          "12716": 12716,
           "13740": 13740,
           "14252": 14252,
+          "14764": 14764,
+          "15276": 15276,
           "15788": 15788,
           "16300": 16300,
           "16812": 16812,
+          "17324": 17324,
+          "17836": 17836,
           "18348": 18348,
-          "8108": 26540,
-          "11180": 29612,
-          "11692": 30124,
-          "12716": 31148,
-          "17324": 35756,
-          "17836": 36268,
           "5036": 23468,
-          "13228": 50092,
-          "15276": 33708,
-          "14764": 33196
+          "8108": 26540,
+          "13228": 31660
         },
-        "replay": "results/direct_inflation_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "verified_exact": 9,
-          "proved_exact": 42,
-          "unresolved": 3,
-          "proved_mod512_two_sided": 8
+          "verified_exact": 8,
+          "proved_exact": 15,
+          "unresolved": 3
         },
         "without_mod512_witness": 3,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 13740,
+          "base_count": 26,
+          "largest_base": 13228,
+          "period": 18432,
+          "phase_seeds": {
+            "428": 428,
+            "940": 940,
+            "1452": 1452,
+            "1964": 1964,
+            "2476": 2476,
+            "2988": 2988,
+            "3500": 3500,
+            "4012": 4012,
+            "4524": 4524,
+            "5548": 5548,
+            "6060": 6060,
+            "6572": 6572,
+            "7084": 7084,
+            "7596": 7596,
+            "8620": 8620,
+            "9132": 9132,
+            "9644": 9644,
+            "10156": 10156,
+            "10668": 10668,
+            "11180": 11180,
+            "11692": 11692,
+            "12204": 12204,
+            "12716": 12716,
+            "13740": 13740,
+            "14252": 14252,
+            "14764": 14764,
+            "15276": 15276,
+            "15788": 15788,
+            "16300": 16300,
+            "16812": 16812,
+            "17324": 17324,
+            "17836": 17836,
+            "18348": 18348,
+            "5036": 23468,
+            "8108": 26540,
+            "13228": 31660
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "verified_exact": 8,
+            "proved_exact": 15,
+            "unresolved": 3
+          },
+          "without_mod512_witness": 3,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 32172,
@@ -8481,106 +8825,122 @@
           },
           "without_mod512_witness": 3,
           "pending_independent_replay": 0
-        },
-        {
-          "b": 3332,
-          "d": 1,
-          "T": 1422764,
-          "step": 1422336,
-          "base_count": 2778,
-          "largest_base": 1422252,
-          "repeated_input": 428,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_skew",
-            "q": 3331,
-            "prime": 3331,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "verified_exact": 10,
-            "proved_exact": 1925,
-            "unresolved": 3,
-            "proved_mod512_two_sided": 840
-          },
-          "without_mod512_witness": 3,
-          "pending_independent_replay": 0
         }
       ]
     },
     {
       "residue": 436,
-      "base_count": 225,
+      "base_count": 31,
       "smallest_without_mod512_witness": 13236,
       "selected": {
-        "method": "conference_progression_cover",
-        "T": 115636,
-        "base_count": 225,
-        "largest_base": 115124,
-        "period": 24576,
+        "method": "corner_progression_cover",
+        "T": 16308,
+        "base_count": 31,
+        "largest_base": 15796,
+        "period": 18432,
         "phase_seeds": {
-          "436": 49588,
-          "948": 74676,
-          "1460": 124340,
-          "1972": 51124,
-          "2484": 76212,
-          "2996": 76724,
+          "436": 436,
+          "948": 948,
+          "1460": 1460,
+          "1972": 1972,
+          "2484": 2484,
+          "2996": 2996,
           "3508": 3508,
-          "4020": 77748,
-          "4532": 78260,
+          "4020": 4020,
+          "4532": 4532,
           "5044": 5044,
           "5556": 5556,
-          "6068": 128948,
-          "6580": 80308,
-          "7092": 80820,
-          "7604": 105908,
+          "6068": 6068,
+          "6580": 6580,
+          "7092": 7092,
+          "7604": 7604,
           "8116": 8116,
-          "8628": 82356,
-          "9140": 132020,
-          "9652": 58804,
+          "8628": 8628,
+          "9140": 9140,
+          "9652": 9652,
           "10164": 10164,
-          "10676": 133556,
-          "11188": 35764,
+          "10676": 10676,
+          "11188": 11188,
           "11700": 11700,
-          "12212": 135092,
+          "12212": 12212,
           "12724": 12724,
-          "13236": 62388,
-          "13748": 62900,
+          "13748": 13748,
           "14260": 14260,
-          "14772": 88500,
-          "15284": 89012,
-          "15796": 64948,
-          "16308": 40884,
-          "16820": 139700,
-          "17332": 66484,
-          "17844": 66996,
-          "18356": 67508,
-          "18868": 18868,
-          "19380": 19380,
-          "19892": 69044,
-          "20404": 69556,
-          "20916": 20916,
-          "21428": 119732,
-          "21940": 95668,
-          "22452": 71604,
-          "22964": 96692,
-          "23476": 72628,
-          "23988": 48564,
-          "24500": 98228
+          "14772": 14772,
+          "15284": 15284,
+          "16308": 16308,
+          "16820": 16820,
+          "17332": 17332,
+          "17844": 17844,
+          "18356": 18356,
+          "13236": 31668,
+          "15796": 34228
         },
-        "replay": "results/conference_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "verified_exact": 15,
-          "proved_exact": 187,
+          "verified_exact": 9,
+          "proved_exact": 19,
           "witness_mod256": 2,
-          "proved_mod512_two_sided": 19,
-          "verified_mod512_two_sided": 2
+          "proved_mod512_two_sided": 1
         },
         "without_mod512_witness": 2,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 16308,
+          "base_count": 31,
+          "largest_base": 15796,
+          "period": 18432,
+          "phase_seeds": {
+            "436": 436,
+            "948": 948,
+            "1460": 1460,
+            "1972": 1972,
+            "2484": 2484,
+            "2996": 2996,
+            "3508": 3508,
+            "4020": 4020,
+            "4532": 4532,
+            "5044": 5044,
+            "5556": 5556,
+            "6068": 6068,
+            "6580": 6580,
+            "7092": 7092,
+            "7604": 7604,
+            "8116": 8116,
+            "8628": 8628,
+            "9140": 9140,
+            "9652": 9652,
+            "10164": 10164,
+            "10676": 10676,
+            "11188": 11188,
+            "11700": 11700,
+            "12212": 12212,
+            "12724": 12724,
+            "13748": 13748,
+            "14260": 14260,
+            "14772": 14772,
+            "15284": 15284,
+            "16308": 16308,
+            "16820": 16820,
+            "17332": 17332,
+            "17844": 17844,
+            "18356": 18356,
+            "13236": 31668,
+            "15796": 34228
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "verified_exact": 9,
+            "proved_exact": 19,
+            "witness_mod256": 2,
+            "proved_mod512_two_sided": 1
+          },
+          "without_mod512_witness": 2,
+          "pending_independent_replay": 0
+        },
         {
           "method": "conference_progression_cover",
           "T": 115636,
@@ -8725,44 +9085,18 @@
           },
           "without_mod512_witness": 2,
           "pending_independent_replay": 0
-        },
-        {
-          "b": 1130,
-          "d": 2,
-          "T": 490420,
-          "step": 489984,
-          "base_count": 957,
-          "largest_base": 489908,
-          "repeated_input": 436,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 1129,
-            "prime": 1129,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "verified_exact": 15,
-            "proved_exact": 789,
-            "witness_mod256": 2,
-            "proved_mod512_two_sided": 149,
-            "verified_mod512_two_sided": 2
-          },
-          "without_mod512_witness": 2,
-          "pending_independent_replay": 0
         }
       ]
     },
     {
       "residue": 444,
-      "base_count": 42,
+      "base_count": 6,
       "smallest_without_mod512_witness": 3004,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 21948,
-        "base_count": 42,
-        "largest_base": 21436,
+        "method": "corner_progression_cover",
+        "T": 3516,
+        "base_count": 6,
+        "largest_base": 3004,
         "period": 6144,
         "phase_seeds": {
           "444": 444,
@@ -8770,26 +9104,53 @@
           "1468": 1468,
           "1980": 1980,
           "2492": 2492,
+          "3516": 3516,
           "4028": 4028,
           "4540": 4540,
           "5052": 5052,
           "5564": 5564,
           "6076": 6076,
-          "3516": 15804,
-          "3004": 27580
+          "3004": 9148
         },
-        "replay": "results/direct_inflation_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 25,
-          "verified_exact": 10,
-          "witness_mod256": 1,
-          "verified_mod512_two_sided": 4,
-          "proved_mod512_two_sided": 2
+          "proved_exact": 3,
+          "verified_exact": 2,
+          "witness_mod256": 1
         },
         "without_mod512_witness": 1,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 3516,
+          "base_count": 6,
+          "largest_base": 3004,
+          "period": 6144,
+          "phase_seeds": {
+            "444": 444,
+            "956": 956,
+            "1468": 1468,
+            "1980": 1980,
+            "2492": 2492,
+            "3516": 3516,
+            "4028": 4028,
+            "4540": 4540,
+            "5052": 5052,
+            "5564": 5564,
+            "6076": 6076,
+            "3004": 9148
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 3,
+            "verified_exact": 2,
+            "witness_mod256": 1
+          },
+          "without_mod512_witness": 1,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 21948,
@@ -8893,32 +9254,6 @@
             "witness_mod256": 1,
             "verified_mod512_two_sided": 4,
             "proved_mod512_two_sided": 67
-          },
-          "without_mod512_witness": 1,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 884,
-          "d": 1,
-          "T": 391612,
-          "step": 391168,
-          "base_count": 764,
-          "largest_base": 391100,
-          "repeated_input": 444,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_skew",
-            "q": 883,
-            "prime": 883,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 551,
-            "verified_exact": 12,
-            "witness_mod256": 1,
-            "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 196
           },
           "without_mod512_witness": 1,
           "pending_independent_replay": 0
@@ -9076,13 +9411,13 @@
     },
     {
       "residue": 460,
-      "base_count": 46,
+      "base_count": 22,
       "smallest_without_mod512_witness": 7628,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 24012,
-        "base_count": 46,
-        "largest_base": 23500,
+        "method": "corner_progression_cover",
+        "T": 11724,
+        "base_count": 22,
+        "largest_base": 11212,
         "period": 12288,
         "phase_seeds": {
           "460": 460,
@@ -9103,25 +9438,64 @@
           "8652": 8652,
           "9164": 9164,
           "9676": 9676,
+          "10188": 10188,
+          "10700": 10700,
           "11724": 11724,
           "12236": 12236,
           "7628": 19916,
-          "10188": 34764,
-          "10700": 35276,
-          "11212": 35788
+          "11212": 23500
         },
-        "replay": "results/direct_inflation_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 28,
-          "verified_exact": 13,
-          "witness_mod256": 2,
-          "verified_mod512_two_sided": 1,
-          "proved_mod512_two_sided": 2
+          "proved_exact": 11,
+          "verified_exact": 9,
+          "witness_mod256": 2
         },
         "without_mod512_witness": 2,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 11724,
+          "base_count": 22,
+          "largest_base": 11212,
+          "period": 12288,
+          "phase_seeds": {
+            "460": 460,
+            "972": 972,
+            "1484": 1484,
+            "1996": 1996,
+            "2508": 2508,
+            "3020": 3020,
+            "3532": 3532,
+            "4044": 4044,
+            "4556": 4556,
+            "5068": 5068,
+            "5580": 5580,
+            "6092": 6092,
+            "6604": 6604,
+            "7116": 7116,
+            "8140": 8140,
+            "8652": 8652,
+            "9164": 9164,
+            "9676": 9676,
+            "10188": 10188,
+            "10700": 10700,
+            "11724": 11724,
+            "12236": 12236,
+            "7628": 19916,
+            "11212": 23500
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 11,
+            "verified_exact": 9,
+            "witness_mod256": 2
+          },
+          "without_mod512_witness": 2,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 24012,
@@ -9260,32 +9634,6 @@
             "witness_mod256": 2,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 233
-          },
-          "without_mod512_witness": 2,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 2030,
-          "d": 2,
-          "T": 929740,
-          "step": 929280,
-          "base_count": 1815,
-          "largest_base": 929228,
-          "repeated_input": 460,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 2029,
-            "prime": 2029,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 1278,
-            "verified_exact": 13,
-            "witness_mod256": 2,
-            "verified_mod512_two_sided": 1,
-            "proved_mod512_two_sided": 521
           },
           "without_mod512_witness": 2,
           "pending_independent_replay": 0
@@ -9765,13 +10113,13 @@
     },
     {
       "residue": 492,
-      "base_count": 113,
+      "base_count": 23,
       "smallest_without_mod512_witness": 4076,
       "selected": {
-        "method": "direct_inflation_cover",
-        "T": 58348,
-        "base_count": 113,
-        "largest_base": 57836,
+        "method": "corner_progression_cover",
+        "T": 12268,
+        "base_count": 23,
+        "largest_base": 11756,
         "period": 16384,
         "phase_seeds": {
           "492": 492,
@@ -9780,45 +10128,94 @@
           "2028": 2028,
           "2540": 2540,
           "3052": 3052,
+          "3564": 3564,
           "4588": 4588,
           "5100": 5100,
+          "5612": 5612,
           "6124": 6124,
+          "6636": 6636,
+          "7660": 7660,
           "8172": 8172,
           "9196": 9196,
           "9708": 9708,
+          "10220": 10220,
+          "10732": 10732,
           "11244": 11244,
           "12268": 12268,
           "12780": 12780,
           "13292": 13292,
+          "13804": 13804,
+          "14316": 14316,
           "14828": 14828,
           "15340": 15340,
+          "15852": 15852,
           "16364": 16364,
-          "3564": 19948,
+          "4076": 20460,
           "7148": 23532,
-          "7660": 24044,
-          "13804": 30188,
-          "14316": 30700,
-          "10220": 42988,
-          "10732": 43500,
-          "15852": 48620,
-          "6636": 55788,
-          "5612": 71148,
-          "8684": 74220,
-          "11756": 60908,
-          "4076": 69612
+          "8684": 25068,
+          "11756": 28140
         },
-        "replay": "results/direct_inflation_progressions.json",
+        "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "proved_exact": 68,
-          "verified_exact": 20,
-          "witness_mod256": 7,
-          "verified_mod512_two_sided": 4,
-          "proved_mod512_two_sided": 14
+          "proved_exact": 11,
+          "verified_exact": 7,
+          "witness_mod256": 4,
+          "verified_mod512_two_sided": 1
         },
-        "without_mod512_witness": 7,
+        "without_mod512_witness": 4,
         "pending_independent_replay": 0
       },
       "candidates": [
+        {
+          "method": "corner_progression_cover",
+          "T": 12268,
+          "base_count": 23,
+          "largest_base": 11756,
+          "period": 16384,
+          "phase_seeds": {
+            "492": 492,
+            "1004": 1004,
+            "1516": 1516,
+            "2028": 2028,
+            "2540": 2540,
+            "3052": 3052,
+            "3564": 3564,
+            "4588": 4588,
+            "5100": 5100,
+            "5612": 5612,
+            "6124": 6124,
+            "6636": 6636,
+            "7660": 7660,
+            "8172": 8172,
+            "9196": 9196,
+            "9708": 9708,
+            "10220": 10220,
+            "10732": 10732,
+            "11244": 11244,
+            "12268": 12268,
+            "12780": 12780,
+            "13292": 13292,
+            "13804": 13804,
+            "14316": 14316,
+            "14828": 14828,
+            "15340": 15340,
+            "15852": 15852,
+            "16364": 16364,
+            "4076": 20460,
+            "7148": 23532,
+            "8684": 25068,
+            "11756": 28140
+          },
+          "replay": "results/corner_progressions.json",
+          "base_status_counts": {
+            "proved_exact": 11,
+            "verified_exact": 7,
+            "witness_mod256": 4,
+            "verified_mod512_two_sided": 1
+          },
+          "without_mod512_witness": 4,
+          "pending_independent_replay": 0
+        },
         {
           "method": "direct_inflation_cover",
           "T": 58348,
@@ -9863,11 +10260,11 @@
           "base_status_counts": {
             "proved_exact": 68,
             "verified_exact": 20,
-            "witness_mod256": 7,
+            "witness_mod256": 4,
             "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 14
+            "proved_mod512_two_sided": 17
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 4,
           "pending_independent_replay": 0
         },
         {
@@ -9887,11 +10284,11 @@
           "base_status_counts": {
             "proved_exact": 123,
             "verified_exact": 20,
-            "witness_mod256": 7,
+            "witness_mod256": 4,
             "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 33
+            "proved_mod512_two_sided": 36
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 4,
           "pending_independent_replay": 0
         },
         {
@@ -9913,11 +10310,11 @@
           "base_status_counts": {
             "proved_exact": 234,
             "verified_exact": 20,
-            "witness_mod256": 7,
+            "witness_mod256": 4,
             "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 69
+            "proved_mod512_two_sided": 72
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 4,
           "pending_independent_replay": 0
         },
         {
@@ -9939,37 +10336,11 @@
           "base_status_counts": {
             "proved_exact": 753,
             "verified_exact": 20,
-            "witness_mod256": 7,
+            "witness_mod256": 4,
             "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 285
+            "proved_mod512_two_sided": 288
           },
-          "without_mod512_witness": 7,
-          "pending_independent_replay": 0
-        },
-        {
-          "b": 1374,
-          "d": 2,
-          "T": 673260,
-          "step": 672768,
-          "base_count": 1314,
-          "largest_base": 672748,
-          "repeated_input": 492,
-          "method": "splice",
-          "coupling": {
-            "certificate": "paley_conference",
-            "q": 1373,
-            "prime": 1373,
-            "exponent": 1,
-            "source": "https://arxiv.org/html/2610.27175v2#S2"
-          },
-          "base_status_counts": {
-            "proved_exact": 921,
-            "verified_exact": 20,
-            "witness_mod256": 7,
-            "verified_mod512_two_sided": 4,
-            "proved_mod512_two_sided": 362
-          },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 4,
           "pending_independent_replay": 0
         }
       ]
@@ -10338,6 +10709,118 @@
       "EXCLUDED": 28
     }
   },
+  "native_conference_doubling_20261208": {
+    "evidence": "results/native_conference_doubling_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED_BY_DOUBLING": 56,
+      "EXCLUDED_BY_ENUMERATION": 11,
+      "NOT_ENUMERATED": 9
+    }
+  },
+  "native_conference_doubling18_20261208": {
+    "evidence": "results/native_conference_doubling18_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED_BY_ENUMERATION": 2
+    }
+  },
+  "octonion_257_psd_20261208": {
+    "evidence": "results/octonion_257_psd_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 15
+    }
+  },
+  "octonion_257_psd_index64_20261208": {
+    "evidence": "results/octonion_257_psd_index64_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 9,
+      "UNKNOWN": 9
+    }
+  },
+  "octonion_257_psd_index64_refined_20261208": {
+    "evidence": "results/octonion_257_psd_index64_refined_20261208.json",
+    "case_status_counts": {
+      "UNKNOWN": 4
+    }
+  },
+  "factored_rank4_20261208": {
+    "evidence": "results/factored_rank4_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 180,
+      "UNKNOWN": 2
+    }
+  },
+  "native_legendre_pairs_20261208": {
+    "evidence": "results/native_legendre_pairs_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 468
+    }
+  },
+  "native_quaternary_20261208": {
+    "evidence": "results/native_quaternary_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 444
+    }
+  },
+  "native_skew_doubling_20261208": {
+    "evidence": "results/native_skew_doubling_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED_BY_DOUBLING": 52,
+      "ELIGIBLE": 11
+    }
+  },
+  "native_skew_projection_20261208": {
+    "evidence": "results/native_skew_projection_20261208.json",
+    "case_status_counts": {
+      "NOT_EXCLUDED_BY_PROJECTION": 2,
+      "EXCLUDED": 9
+    }
+  },
+  "native_difference_cores_20261208": {
+    "evidence": "results/native_difference_cores_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 443
+    }
+  },
+  "coupled_513_projection_20261208": {
+    "evidence": "results/coupled_513_projection_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 2,
+      "PROJECTION_MATCH": 4
+    }
+  },
+  "semidirect_difference_cores_20261208": {
+    "evidence": "results/semidirect_difference_cores_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 45
+    }
+  },
+  "sparse_quadratic_t_20261208": {
+    "evidence": "results/sparse_quadratic_t_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 8
+    }
+  },
+  "t_orbit_norm_20261208": {
+    "evidence": "results/t_orbit_norm_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 17,
+      "PARTIAL": 24,
+      "UNDECIDED_BY_LINE_NORM": 9
+    }
+  },
+  "t_double_point_20261208": {
+    "evidence": "results/t_double_point_20261208.json",
+    "case_status_counts": {
+      "EXCLUDED": 41,
+      "EQUIVALENT_TO_UNSPLIT": 9
+    }
+  },
+  "t_pair_ratios_20261208": {
+    "evidence": "results/t_pair_ratios_20261208.json",
+    "case_status_counts": {
+      "EQUIVALENT_TO_UNSPLIT": 3
+    }
+  },
   "order_3004": {
     "evidence": "results/search_3004.json",
     "ordered_triples_in_scope": 524288,
@@ -10381,6 +10864,20 @@
         "seconds": 79.64959760000056
       },
       {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_11548_two_points_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 793.3866277000001
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_11548_two_points_single_gap_dec07_attempt4.json",
+        "modulus": 512,
+        "seconds": 607.0883443
+      },
+      {
         "order": 11596,
         "status": "UNKNOWN",
         "evidence": "results/split_fibre_11596_inner6_dec07_attempt1.json",
@@ -10411,6 +10908,13 @@
       {
         "order": 12756,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_12756_inner18_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0572629000003
+      },
+      {
+        "order": 12756,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_12756_inner6_dec07_attempt1.json",
         "modulus": 512,
         "seconds": 1500.0316209
@@ -10421,6 +10925,27 @@
         "evidence": "results/split_fibre_12756_inner9_dec07_attempt1.json",
         "modulus": 512,
         "seconds": 1500.0319878
+      },
+      {
+        "order": 13236,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_13236_inner19_refined_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 1400.0182071000002
+      },
+      {
+        "order": 13236,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_13236_inner29_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0560155000003
+      },
+      {
+        "order": 13236,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_13236_inner38_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0822964000004
       },
       {
         "order": 13604,
@@ -10458,6 +10983,13 @@
         "seconds": null
       },
       {
+        "order": 15164,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_15164_inner6_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.1180599
+      },
+      {
         "order": 156596,
         "status": "UNKNOWN",
         "evidence": "results/split_fibre_156596_match_n4_l5.json",
@@ -10484,6 +11016,41 @@
         "evidence": "results/split_fibre_16172_inner5_dec07_attempt1.json",
         "modulus": 512,
         "seconds": 1500.090108
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner13_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0243278000003
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner19_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0298218000003
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner26_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0629181
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner38_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0669926
+      },
+      {
+        "order": 17796,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_17796_inner39_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2300.0930149
       },
       {
         "order": 17796,
@@ -10575,6 +11142,20 @@
         "evidence": "results/split_fibre_22460_inner6_dec07_attempt1.json",
         "modulus": 512,
         "seconds": 1500.0391409000001
+      },
+      {
+        "order": 23036,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_23036_inner13_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 1491.7069262
+      },
+      {
+        "order": 23036,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_23036_inner13_night08_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 809.1869238
       },
       {
         "order": 23844,
@@ -10698,6 +11279,34 @@
       {
         "order": 2876,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_four_points_all_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2002.7595763000002
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_four_points_all_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 398.30111300000004
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_four_points_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2400.0945407
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_four_points_p9_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2700.1401509
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_2876_free_w2_sector0.json",
         "modulus": 512,
         "seconds": 1801.8685189
@@ -10792,6 +11401,62 @@
         "evidence": "results/split_fibre_2876_free_w4_sector4.json",
         "modulus": 512,
         "seconds": 0.3602959
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer27_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 826.0738475
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer27_field19i2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 74.01031710000001
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer27_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0225094000001
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer3x3x3_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 834.0942461000001
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer3x3x3_field19i2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 66.0174003
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer3x3x3_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0223769
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer9x3_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0214631
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_2876_outer9x3_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.050517
       },
       {
         "order": 2876,
@@ -11055,6 +11720,34 @@
       {
         "order": 3004,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_four_points_all_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2400.0920364000003
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_four_points_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 1281.4332644
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_four_points_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 1119.3470646
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_four_points_p9_night08_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2700.0707512000004
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_3004_inner25.json",
         "modulus": 512,
         "seconds": 2700.0563904
@@ -11300,6 +11993,62 @@
       {
         "order": 3004,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer27_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 826.1041672
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer27_field19i2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 74.0175974
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer27_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0380966
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer3x3x3_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 829.2617570000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer3x3x3_field19i2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 71.01278570000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer3x3x3_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0324708
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer9x3_field19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0206682
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_3004_outer9x3_field19i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0465489000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_3004_rank2_two_points.json",
         "modulus": 512,
         "seconds": 1700.0270713000002
@@ -11496,6 +12245,20 @@
       {
         "order": 4348,
         "status": "UNKNOWN",
+        "evidence": "results/split_fibre_4348_free_w4_sector2_0200_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2100.8353109
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_4348_free_w4_sector3_0200_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2100.4684732
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
         "evidence": "results/split_fibre_4348_rank4_two_points_coverage_dec07_attempt3.json",
         "modulus": 512,
         "seconds": 2400.4135722
@@ -11599,6 +12362,48 @@
         "seconds": 1500.1077175
       },
       {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5276_reflected_w4_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 1200.1096431
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5276_two_points_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 1052.6615551
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5276_two_points_single_gap_dec07_attempt4.json",
+        "modulus": 512,
+        "seconds": 448.06875010000005
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5308_free_w4_sector0_nearest_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 1800.4174662
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5308_free_w4_sector1_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 699.0902383
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5308_free_w4_sector1_single_gap_dec07_attempt4.json",
+        "modulus": 512,
+        "seconds": 701.1563577000001
+      },
+      {
         "order": 5308,
         "status": "UNKNOWN",
         "evidence": "results/split_fibre_5308_reflected_w4_nearest_dec07_attempt1.json",
@@ -11646,6 +12451,20 @@
         "evidence": "results/split_fibre_5748_unsplit.json",
         "modulus": 512,
         "seconds": 0.0033956000000000004
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5892_free_w4_sector0_0200_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2100.7979181
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_5892_free_w4_sector1_0200_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 2100.7371808000003
       },
       {
         "order": 5892,
@@ -11807,6 +12626,27 @@
         "evidence": "results/split_fibre_7180_unsplit.json",
         "modulus": 512,
         "seconds": 11.0273312
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_7916_reflected_w4_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 1200.2569265
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_7916_two_points_single_gap_dec07_attempt3.json",
+        "modulus": 512,
+        "seconds": 1050.5028135
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/split_fibre_7916_two_points_single_gap_dec07_attempt4.json",
+        "modulus": 512,
+        "seconds": 350.07573010000004
       },
       {
         "order": 7924,
@@ -12353,6 +13193,1494 @@
         "modulus": 512,
         "seconds": null
       }
+    ],
+    "octonion_257": [
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_11548_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0086562
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_11548_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 726.0977318
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_11548_32_6_0_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 174.00814680000002
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_2876_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0232118
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_2876_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0391227
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_3004_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0256057
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_3004_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0358313
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_4348_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0300124
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_4348_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.2611418
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_5276_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0212527000001
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_5276_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0243419000001
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_5308_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0254832
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_5308_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0369046000001
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_7916_16_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0154535
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_7916_16_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01179810000002
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_7916_32_4_1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0157406000001
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/octonion_257_7916_32_6_0_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 900.0385058
+      }
+    ],
+    "octonion_257_pairs": [
+      {
+        "order": 7916,
+        "status": "EXCLUDED",
+        "evidence": "results/check_octonion_257_pairs_7916_16.json",
+        "modulus": 512,
+        "seconds": 27.125053800002206
+      }
+    ],
+    "bordered_goethals_seidel": [
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_11548_c6_f13i2_f37i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 182.19133720000002
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_11548_c6_f13i2_f37i2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 238.03124810000003
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_11548_c6_f13i2_f37i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0330991000001
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/bordered_cosets_2876_c2_f359i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0374075
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_2876_c2_f359i2_split16_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0231101
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/bordered_cosets_2876_c2_f359i2_split4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.9274146000000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_3004_c2_f3i2_f125i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0356524
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_3004_c2_f3i2_f5i1_f5i1_f5i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.1536213
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_3004_c2_f3i2_f5i2_f5i1_f5i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.100088
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_4348_c6_f181i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01763640000001
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_4348_c6_f181i6_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.04174670000003
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_4348_c6_f181i9_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0401351
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5276_c2_f659i14_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0251246
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5276_c2_f659i7_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0006333
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5308_c6_f13i2_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0433676
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary2x2x2_f23i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.03780740000002
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary2x2x2_f23i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 450.0356535
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary3x3_f23i11_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.10034210000003
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary3x3_f23i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 150.019913
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary3x3_f23i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 330.0247081
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary4x2_f23i11_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.11943840000004
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary4x2_f23i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 290.0213994
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary6_f23i11_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0390764
+      },
+      {
+        "order": 5892,
+        "status": "INFEASIBLE",
+        "evidence": "results/bordered_cosets_5892_binary6_f23i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.917092
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_binary6_f23i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0185893
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_c64_f23i11_units_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0375813
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_5892_c64_f23i2_units_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01430950000002
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_7916_c2_f23i2_f43i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.01267090000005
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/bordered_cosets_7916_c2_f23i2_f43i6_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 600.0279735
+      }
+    ],
+    "bordered_goethals_seidel_pairs": [
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/exact_bordered_cosets_2876_c2_f359i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.3734542999882251
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/exact_bordered_cosets_2876_c2_f359i2_split4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.9485696000047028
+      },
+      {
+        "order": 3004,
+        "status": "EXCLUDED",
+        "evidence": "results/exact_bordered_cosets_3004_c2_f3i2_f125i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 6.3444717999664135
+      }
+    ],
+    "hanson_border": [
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/hanson_border_2876_f7i1_f17i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.14151460000000002
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i1_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.0081923
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i1_f17i4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0222218
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i2_f17i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.0121816
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i2_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0329304
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i3_f17i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0181144
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_2876_f7i3_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.0340079
+      },
+      {
+        "order": 5276,
+        "status": "INFEASIBLE",
+        "evidence": "results/hanson_border_5276_f3i1_f73i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.18846690000000002
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i1_f73i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.01339680000001
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i1_f73i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01733180000002
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i1_f73i4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0328318
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i2_f73i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.031535
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i2_f73i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.12936720000005
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_5276_f3i2_f73i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.0580163
+      },
+      {
+        "order": 7916,
+        "status": "INFEASIBLE",
+        "evidence": "results/hanson_border_7916_f7i1_f47i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.30992210000000003
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i1_f47i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.0093837
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i2_f47i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.01821840000001
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i2_f47i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.01662000000005
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i3_f47i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0180335
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i3_f47i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.0377174
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/hanson_border_7916_f7i6_f47i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 250.034569
+      }
+    ],
+    "quotient_border": [
+      {
+        "order": 11756,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_11756_f3i2_f163i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.03030740000003
+      },
+      {
+        "order": 4076,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_4076_f13i2_f13i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 220.061437
+      },
+      {
+        "order": 4076,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1388_4076_f169i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0950299
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_5276_f3i2_f73i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0169814
+      },
+      {
+        "order": 5276,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_5276_f3i2_f73i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 280.0383736
+      },
+      {
+        "order": 7148,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_7148_f27i2_f11i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.03471720000002
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_7916_f7i2_f47i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0288967
+      },
+      {
+        "order": 8684,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1388_8684_f19i2_f19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 220.0105273
+      },
+      {
+        "order": 8684,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1388_8684_f361i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.7256242
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1436_2876_f89i11_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i11_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 480.04935720000003
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i22_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 480.4075604
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i22_split1x88_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 139.9370263
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1436_2876_f89i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1436_2876_f89i2_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1436_2876_f89i4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1436_2876_f89i4_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.9042527
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i4_split1x88_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.0201223
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1436_2876_f89i8_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i8_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.1216605
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_2876_f89i8_split1x88_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.0540646
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_3004_f3i1_f31i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01816000000002
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_3004_f3i2_f31i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.07820460000005
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1436_4348_f5i2_f27i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.09601150000003
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_11548_f7i2_f103i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0206131
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_11548_f7i2_f103i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 320.0533421
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_11548_f7i3_f103i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0288317
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_2876_f179i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0072658
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1916_2876_f179i1_split1x178_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_2876_f179i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.012531700000000002
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1916_2876_f179i2_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1916_2876_f179i2_split1x178_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1916_2876_f179i2_split1x178x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_2876_f179i2_split1x178x2x177_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0180144
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/quotient_border_1916_2876_f179i2_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 3004,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_3004_f11i1_f17i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0022656
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_3004_f11i1_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.0194694
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_3004_f11i2_f17i1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.00770130000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_3004_f11i2_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.0225378
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_3004_f11i2_f17i4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 340.0627101
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_3004_f11i5_f17i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.08200270000003
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_4348_f271i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 90.00538560000001
+      },
+      {
+        "order": 4348,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_4348_f271i3_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.40833860000000005
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_4348_f271i5_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.01085550000002
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_4348_f271i5_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.031832
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_4348_f271i6_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.00730230000002
+      },
+      {
+        "order": 4348,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_4348_f271i6_split1x270_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 400.03267050000005
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_5308_f331i3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 90.00903980000001
+      },
+      {
+        "order": 5308,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_5308_f331i3_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.2846228
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_5308_f331i5_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.00751590000002
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_5308_f331i5_split1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.04326660000004
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_5308_f331i6_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.0614769
+      },
+      {
+        "order": 9004,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_1916_9004_f281i1_inner2x1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0019508000000000001
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_9004_f281i2_inner2x1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 120.0046059
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_9004_f281i4_inner2x1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.0392434
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_9004_f281i5_inner2x1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.02704420000003
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_1916_9004_f281i7_inner2x1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.054744
+      },
+      {
+        "order": 11756,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_2396_11756_f3i2_f163i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.05145560000003
+      },
+      {
+        "order": 4076,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_2396_4076_f13i2_f13i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 220.0175211
+      },
+      {
+        "order": 4076,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_2396_4076_f169i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.08725390000000001
+      },
+      {
+        "order": 7148,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_2396_7148_f27i2_f11i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.04231140000002
+      },
+      {
+        "order": 8684,
+        "status": "UNKNOWN",
+        "evidence": "results/quotient_border_2396_8684_f19i2_f19i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 220.01255600000002
+      },
+      {
+        "order": 8684,
+        "status": "INFEASIBLE",
+        "evidence": "results/quotient_border_2396_8684_f361i2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.9329751000000001
+      }
+    ],
+    "native_skew": [
+      {
+        "order": 10708,
+        "status": "UNKNOWN",
+        "evidence": "results/native_skew_core_10708_3x43x83_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.00511390000003
+      },
+      {
+        "order": 11548,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_11548_3x3x1283_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 11548,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_11548_9x1283_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 29692,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_29692_3x3x3299.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 29692,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_29692_9x3299.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 6652,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_6652_3x3x739_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.8733050000000001
+      },
+      {
+        "order": 6652,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_6652_9x739_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0479457
+      },
+      {
+        "order": 7948,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_7948_3x3x883_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 7948,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_7948_9x883_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": null
+      },
+      {
+        "order": 8108,
+        "status": "UNKNOWN",
+        "evidence": "results/native_skew_core_8108_11x11x67_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.00626290000002
+      },
+      {
+        "order": 8108,
+        "status": "EXCLUDED",
+        "evidence": "results/native_skew_core_8108_121x67_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 1.3560011
+      }
+    ],
+    "modular_t_matrix_product": [
+      {
+        "order": 11548,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_11548_2887i13w1_split1x2886_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.014553100000000001
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_11548_2887i26w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.001197
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_11548_2887i26w1_split1x2886x2x2885_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 69.4897196
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_11548_2887i26w1_split1x2886x2x2885_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 520.6735160000001
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_11548_2887i26w1_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 305.9359855
+      },
+      {
+        "order": 11548,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_11548_2887i26w1_split1x2_dec07_attempt4.json",
+        "modulus": 512,
+        "seconds": 235.0390776
+      },
+      {
+        "order": 11548,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_11548_2887i6w1_split1x2886_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 6.9221221
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_2876_719i2w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_2876_719i2w1_split1x2x717x718_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0020741
+      },
+      {
+        "order": 2876,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_2876_719i2w1_split1x718_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0012509
+      },
+      {
+        "order": 3004,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_3004_751i10w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_3004_751i10w1_split1x750_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 160.1006088
+      },
+      {
+        "order": 3004,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_3004_751i15w1_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0147807
+      },
+      {
+        "order": 3004,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_3004_751i25w1_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 11.460718
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_3004_751i30w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.0280943
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_3004_751i30w1_split1x750x2x749_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 3055.4539926
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_3004_751i50w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 480.0428087
+      },
+      {
+        "order": 3004,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_3004_751i6w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 3004,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_3004_751i6w1_split1x750_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 4.661639
+      },
+      {
+        "order": 3004,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_3004_751i6w1_split1x750x2x749_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 4348,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_4348_1087i6w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 4348,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_4348_1087i6w1_split1x1086_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 5.4705236
+      },
+      {
+        "order": 4348,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_4348_1087i6w1_split1x1086x2x1085_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 21.2393724
+      },
+      {
+        "order": 5276,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_5276_1319i2w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 5276,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5276_1319i2w1_split1x1318_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0017106
+      },
+      {
+        "order": 5308,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5308_1327i13w1_split1x1326_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0118537
+      },
+      {
+        "order": 5308,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5308_1327i17w1_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 21.920975900000002
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5308_1327i26w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0291209
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5308_1327i26w1_split1x1326_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 3054.1450515
+      },
+      {
+        "order": 5308,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5308_1327i34w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.3975904
+      },
+      {
+        "order": 5308,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5308_1327i6w1_split1x1326_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 4.3628334
+      },
+      {
+        "order": 5308,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5308_1327i6w1_split1x1326x2x1325_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 13.6023879
+      },
+      {
+        "order": 5892,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5892_491i10w3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 3.0811209
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5892_491i10w3_split1x490_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.00818740000005
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5892_491i14w3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 480.01036910000005
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5892_491i14w3_split1x490_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 300.0114765
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5892_491i14w3_split1x490x2x489_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 3052.6758895000003
+      },
+      {
+        "order": 5892,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_5892_491i2w3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 5892,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5892_491i2w3_split1x490_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0016955000000000002
+      },
+      {
+        "order": 5892,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_5892_491i5w3_split1x2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0031499
+      },
+      {
+        "order": 5892,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_5892_491i70w3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 540.0767419
+      },
+      {
+        "order": 7916,
+        "status": "INFEASIBLE",
+        "evidence": "results/modular_t_core_7916_1979i23w1_split1x1978_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.052212
+      },
+      {
+        "order": 7916,
+        "status": "EXCLUDED",
+        "evidence": "results/modular_t_core_7916_1979i23w1_split1x1978x2x1977_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_7916_1979i46w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 420.04636800000003
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_7916_1979i46w1_split1x1978_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 65.48705290000001
+      },
+      {
+        "order": 7916,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_7916_1979i46w1_split1x1978_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 510.10333610000004
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_9004_2251i18w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 260.0174026
+      },
+      {
+        "order": 9004,
+        "status": "UNKNOWN",
+        "evidence": "results/modular_t_core_9004_2251i30w1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 360.01666850000004
+      }
+    ],
+    "coupled_multiplier_inflation": [
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_9x3_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0248127
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_cyclic_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.01004060000002
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_cyclic_a2_b2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 3056.7415732000004
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_cyclic_a2_b3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0109151
+      },
+      {
+        "order": 2876,
+        "status": "EXCLUDED",
+        "evidence": "results/coupled_inflation_2876_mixed_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0026153000071644783
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_mixed_a2_b2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 150.0113607
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_mixed_a2_b4_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 65.4024831
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_mixed_a2_b4_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 356.9196164
+      },
+      {
+        "order": 2876,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_2876_mixed_a3_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 210.0091949
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_9x3_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0140948
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_cyclic_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 240.00849250000002
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_cyclic_a2_b2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 68.44045100000001
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_cyclic_a2_b2_dec07_attempt2.json",
+        "modulus": 512,
+        "seconds": 382.0900682
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_cyclic_a2_b3_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 180.0162329
+      },
+      {
+        "order": 3004,
+        "status": "EXCLUDED",
+        "evidence": "results/coupled_inflation_3004_mixed_a2_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 0.0024384999996982515
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_mixed_a2_b2_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 150.0157566
+      },
+      {
+        "order": 3004,
+        "status": "UNKNOWN",
+        "evidence": "results/coupled_inflation_3004_mixed_a3_b1_dec07_attempt1.json",
+        "modulus": 512,
+        "seconds": 210.01380160000002
+      }
     ]
   },
   "product_fibre_templates": {
@@ -12379,14 +14707,14 @@
   },
   "ordinary_theorem_proofs": {
     "evidence": "results/ordinary_theorem_proofs.json",
-    "base_count": 697,
+    "base_count": 376,
     "base_constructions": {
-      "miyamoto": 157,
-      "paley_block_product": 167,
-      "miyamoto_block_product": 153,
-      "cooper_wallis_product": 189,
-      "yamada_conference": 9,
-      "yamada_skew": 21,
+      "paley_block_product": 84,
+      "miyamoto": 88,
+      "miyamoto_block_product": 82,
+      "cooper_wallis_product": 100,
+      "yamada_conference": 5,
+      "yamada_skew": 16,
       "scarpis": 1
     }
   }

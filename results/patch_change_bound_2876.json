@@ -1,0 +1,25 @@
+{
+  "order": 2876,
+  "source": "data/sources/yum/M256_2876.packed",
+  "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0",
+  "clone_groups": 4,
+  "group_width": 513,
+  "patch_order": 2052,
+  "external_width": 824,
+  "contrast_dimension": 2048,
+  "modulus": 512,
+  "rows": {
+    "checked_pairs": 2104326,
+    "violations_within_clone_groups": 525312,
+    "outside_only_repair_possible": false,
+    "minimum_changed_patch_lines": 612,
+    "patch_line_orientation": "columns"
+  },
+  "columns": {
+    "checked_pairs": 2104326,
+    "violations_within_clone_groups": 525312,
+    "outside_only_repair_possible": false,
+    "minimum_changed_patch_lines": 612,
+    "patch_line_orientation": "rows"
+  }
+}

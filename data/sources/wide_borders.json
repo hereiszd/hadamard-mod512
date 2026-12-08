@@ -1,0 +1,194 @@
+{
+  "source": "https://hexagonmath.org/2611.00637v1",
+  "source_table": "A2",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source_tex_sha256": "b40d2420405ce96ac56f154cb36adb071c7f67fa2f6b7bd7a23e5ae3b485e15f",
+  "frames": [
+    {
+      "order": 1388,
+      "group": [
+        6,
+        57
+      ],
+      "quotient": [
+        6
+      ],
+      "words": [
+        "CB75096EA12DD4497A47D0345C95EB2BD8B60E302EB8B69914B7824CFA00BA3958CDB9F7FA12266EE31230",
+        "3A6E275CE0E90C63E4F188085CFCEA00E073E357E5CB3681ADBC816C98CA543CA398DBAD72DF43C8A39488",
+        "1E41D54A533D911C538AA4B325D8794BBC448CD75049EA1B2D4267A828C18FA7E93940D0C408BA6E345DE4",
+        "F11B3EB04AC0DA71A98D908375EC032F7E1E0C842C6AEE9B849E4608A4509F115961BD575E98D3401707C4"
+      ],
+      "left_columns": [
+        "6B8D34",
+        "4C79A6",
+        "68E4D3",
+        "4F169A",
+        "5B21CD",
+        "3691D6",
+        "58DA5C",
+        "356C9C",
+        "674A47",
+        "2E6378",
+        "64B70D",
+        "2D98E9",
+        "3A5D0B",
+        "393666",
+        "1EC6A5",
+        "1DAB13",
+        "71C3AA",
+        "723AB1",
+        "56AC6A",
+        "555571"
+      ],
+      "top_rows": [
+        "6AC64E",
+        "4E52F1",
+        "6938CB",
+        "4DA719",
+        "59CCB2",
+        "35CA69",
+        "587B2C",
+        "34769A",
+        "67499C",
+        "2E6D23",
+        "64BC74",
+        "2D93A6",
+        "7326A5",
+        "729B13",
+        "1F2A56",
+        "1E9C8D",
+        "3AA1F8",
+        "395555",
+        "54E1C7",
+        "57156A"
+      ]
+    },
+    {
+      "order": 1436,
+      "group": [
+        2,
+        2,
+        8,
+        11
+      ],
+      "quotient": [
+        2,
+        2,
+        2
+      ],
+      "words": [
+        "7FFB8A8EAE2A3BB8A006E2801B8B716E2DC5475FF91D800B8B7151DA3B475FFD1D801B8A8E91DDC5475FF91D",
+        "DC5B89712E25C44757111D23B4757111DA3A4757111D23A47571400DC4B888EBFF23AB8A8E91D5C4475712E2",
+        "DC54768ED1DDC5B8A8EEE2A3B4768ED1DA3BB8A8EEE2A3BB8A8ED1DDC5B8A8EEE2DC5B8B716E2A3B477712E2",
+        "FFF4757111D8014748EAE2DC5B888EEE2DC44748EAE2DC44748E91DDC5B888ED1D5C4B8A8E91D23AB8B712E2"
+      ],
+      "left_columns": [
+        "2EAA2DB8",
+        "4ECC56E4",
+        "36967293",
+        "4BC32B87",
+        "59995C9A",
+        "71F063E8",
+        "35A51DC5",
+        "6C63744B",
+        "3A5C394E",
+        "782D6A35",
+        "65564D36",
+        "471D2759",
+        "1B721E71",
+        "172B532E",
+        "72878E6A",
+        "5C93B174",
+        "56E8C953",
+        "2BC5D139",
+        "63B8B427",
+        "2D9ACA4D",
+        "1DE4A61E",
+        "66719A9C",
+        "5A36C58D",
+        "3C5987A3",
+        "692E93D2",
+        "0F35E8E2",
+        "334BE4D4",
+        "554EB8A9"
+      ],
+      "top_rows": [
+        "AC1D95A9",
+        "8EC94B87",
+        "D21747D1",
+        "9AA3B11B",
+        "6C272B4D",
+        "72593963",
+        "74E1C535",
+        "554EE18B",
+        "33B4598D",
+        "69B82793",
+        "C36A172D",
+        "99D4A365",
+        "0F3AC971",
+        "A5C61D53",
+        "C6F0ACC9",
+        "3A668EA3",
+        "B4AA72E1",
+        "6ACCD259",
+        "B85A6C1D",
+        "4E967427",
+        "D43C9A17",
+        "C96578B1",
+        "598B9CC5",
+        "2753B295",
+        "E193CA2B",
+        "178D2E39",
+        "1D71564B",
+        "A32DE447"
+      ]
+    },
+    {
+      "order": 1916,
+      "group": [
+        2,
+        2,
+        119
+      ],
+      "quotient": [
+        2,
+        2
+      ],
+      "words": [
+        "4AC6F042629D39ABBC82574D87EC1723E623B6D3B401DB49F32B2903C39EA7C86FF901526334A6C544D5773B147FD28EC4228076FF219B88F037873",
+        "8CF934D01EF85868FE6CD984A4A15F1DF12B85E862983CC76EBEDCEB000B831155C941D185329F566695EEB93BA86F516D781DB882CA453792D09DC",
+        "E2741AA6E0ACE53287A6042FD92E06A879D72A4E876688B2E34DC0A420F2EA0584842EF9209A597F42263ABC6C704C0296676AF3D354731A5C28EB0",
+        "F1C7BA6D8B13A7993008335608D3B5EB1B965A1B3F6248923224E3B51F029DE3EAB298161849418A9B7C287AF6982902CD5E51BBD1CA552DD6808FC"
+      ],
+      "left_columns": [
+        "5A53",
+        "5AAC",
+        "5569",
+        "5596",
+        "363A",
+        "36C5",
+        "3935",
+        "39CA",
+        "6C5C",
+        "6CA3",
+        "6366",
+        "6399"
+      ],
+      "top_rows": [
+        "55C9",
+        "5AC6",
+        "533C",
+        "5C33",
+        "3566",
+        "3A69",
+        "3393",
+        "3C9C",
+        "6655",
+        "66AA",
+        "695A",
+        "69A5"
+      ]
+    }
+  ]
+}

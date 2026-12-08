@@ -1,0 +1,33 @@
+{
+  "order": 2876,
+  "group": [
+    719,
+    1
+  ],
+  "modulus": 512,
+  "t_prime": 719,
+  "t_modulus": 128,
+  "index": 2,
+  "williamson_order": 1,
+  "orbit_size": 359,
+  "seconds_limit": 60.0,
+  "random_seed": 202628071,
+  "workers": 1,
+  "split": [
+    1,
+    718
+  ],
+  "orbit_sizes": [
+    1,
+    358,
+    358,
+    1,
+    1
+  ],
+  "distinct_nonzero_shift_forms": 5,
+  "status": "INFEASIBLE",
+  "elapsed_seconds": 0.0012509,
+  "conflicts": 0,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

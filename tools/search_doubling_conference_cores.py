@@ -83,7 +83,7 @@ def doubling_orbits(group, alternate):
     return coords, labels, signs, np.array(reps)
 
 
-def search(q, group, max_orbits):
+def search(q, group, max_orbits, stop=None):
     report = {"core_order": q, "group": group, "modulus": 256}
     if obstruction := doubled_obstruction(q):
         return {**report, "status": "EXCLUDED_BY_DOUBLING", **obstruction}
@@ -104,6 +104,9 @@ def search(q, group, max_orbits):
     support = 1 << (width-1)
     admissible = 0
     for start in range(0, support, 256):
+        if stop is not None and stop():
+            return {**report, "status": "INTERRUPTED", "masks_checked": start,
+                    "row_sum_compatible_masks": admissible}
         masks = np.arange(start, min(start+256, support), dtype=np.int64)
         words = np.column_stack((np.zeros(len(masks), dtype=np.int64), words_for(masks, np.arange(width-1))))
         keep = np.flatnonzero(words @ totals % 256 == 0)
@@ -125,13 +128,16 @@ def main():
     parser.add_argument("--cores", type=int, nargs="+", required=True)
     parser.add_argument("--max-orbits", type=int, default=16)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--stop-file", type=Path)
     args = parser.parse_args()
     if not 1 <= args.max_orbits <= 20 or any(q < 5 or q % 4 != 1 for q in args.cores):
         parser.error("require positive conference cores congruent to 1 modulo 4 and at most 20 variable orbits")
     rows = []
     for q in args.cores:
         for group in abelian_groups(q):
-            report = search(q, group, args.max_orbits)
+            if args.stop_file is not None and args.stop_file.exists():
+                break
+            report = search(q, group, args.max_orbits, args.stop_file.exists if args.stop_file else None)
             rows.append(report)
             print(json.dumps({k:v for k,v in report.items() if k != "word"}), flush=True)
     args.output.write_text(json.dumps(rows, indent=2)+"\n", encoding="utf-8")
