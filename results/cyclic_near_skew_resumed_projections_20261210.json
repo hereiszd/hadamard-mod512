@@ -1,0 +1,3120 @@
+[
+  {
+    "order": 4348,
+    "group": [
+      4347
+    ],
+    "modulus": 512,
+    "equal_opposite_pairs": [
+      9,
+      2160
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "projections": [
+      {
+        "first_pair_sign": 1,
+        "quotient_order": 63,
+        "fibre_size": 69,
+        "counts_from_mod8_to_mod512": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ],
+        "mod512_square_roots_checked": 128,
+        "bounded_roots": 0,
+        "root_failures": [
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 75,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 123,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 83,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          }
+        ],
+        "rows": "EXCLUDED",
+        "columns": "EXCLUDED"
+      },
+      {
+        "first_pair_sign": -1,
+        "quotient_order": 63,
+        "fibre_size": 69,
+        "counts_from_mod8_to_mod512": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ],
+        "mod512_square_roots_checked": 128,
+        "bounded_roots": 0,
+        "root_failures": [
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 73,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 109,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 109,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 109,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 109,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 73,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 5,
+            "least_absolute_residue": 81,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          }
+        ],
+        "rows": "EXCLUDED",
+        "columns": "EXCLUDED"
+      }
+    ]
+  },
+  {
+    "order": 4348,
+    "group": [
+      4347
+    ],
+    "modulus": 512,
+    "equal_opposite_pairs": [
+      27,
+      1431
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "projections": [
+      {
+        "first_pair_sign": 1,
+        "quotient_order": 63,
+        "fibre_size": 69,
+        "counts_from_mod8_to_mod512": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ],
+        "mod512_square_roots_checked": 128,
+        "bounded_roots": 0,
+        "root_failures": [
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 127,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 85,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 89,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 119,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 99,
+            "maximum_absolute_fibre_sum": 69
+          }
+        ],
+        "rows": "EXCLUDED",
+        "columns": "EXCLUDED"
+      },
+      {
+        "first_pair_sign": -1,
+        "quotient_order": 63,
+        "fibre_size": 69,
+        "counts_from_mod8_to_mod512": [
+          128,
+          128,
+          128,
+          128,
+          128,
+          128,
+          128
+        ],
+        "mod512_square_roots_checked": 128,
+        "bounded_roots": 0,
+        "root_failures": [
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 113,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 95,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 71,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 3,
+            "least_absolute_residue": 77,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 4,
+            "least_absolute_residue": 87,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 6,
+            "least_absolute_residue": 115,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 111,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 93,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 7,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 103,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 91,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 1,
+            "least_absolute_residue": 107,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 101,
+            "maximum_absolute_fibre_sum": 69
+          },
+          {
+            "coordinate": 2,
+            "least_absolute_residue": 105,
+            "maximum_absolute_fibre_sum": 69
+          }
+        ],
+        "rows": "EXCLUDED",
+        "columns": "EXCLUDED"
+      }
+    ]
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "equal_opposite_pairs": [
+      33,
+      66,
+      330
+    ],
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "sign_cases": [
+      {
+        "positive_pair": 33,
+        "projections": [
+          {
+            "quotient_order": 33,
+            "fibre_size": 91,
+            "counts_from_mod8_to_mod512": [
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "mod512_square_roots_checked": 16,
+            "bounded_roots": 4,
+            "root_failures": [
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              }
+            ],
+            "rows": "COMPATIBLE_PROJECTION",
+            "columns": "COMPATIBLE_PROJECTION"
+          },
+          {
+            "quotient_order": 39,
+            "fibre_size": 77,
+            "counts_from_mod8_to_mod512": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "mod512_square_roots_checked": 8,
+            "bounded_roots": 0,
+            "root_failures": [
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 99,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 99,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 99,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 99,
+                "maximum_absolute_fibre_sum": 77
+              }
+            ],
+            "rows": "EXCLUDED",
+            "columns": "EXCLUDED"
+          }
+        ]
+      },
+      {
+        "positive_pair": 66,
+        "projections": [
+          {
+            "quotient_order": 33,
+            "fibre_size": 91,
+            "counts_from_mod8_to_mod512": [
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "mod512_square_roots_checked": 16,
+            "bounded_roots": 4,
+            "root_failures": [
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              }
+            ],
+            "rows": "COMPATIBLE_PROJECTION",
+            "columns": "COMPATIBLE_PROJECTION"
+          },
+          {
+            "quotient_order": 39,
+            "fibre_size": 77,
+            "counts_from_mod8_to_mod512": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "mod512_square_roots_checked": 8,
+            "bounded_roots": 0,
+            "root_failures": [
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 101,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 2,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 2,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 101,
+                "maximum_absolute_fibre_sum": 77
+              }
+            ],
+            "rows": "EXCLUDED",
+            "columns": "EXCLUDED"
+          }
+        ]
+      },
+      {
+        "positive_pair": 330,
+        "projections": [
+          {
+            "quotient_order": 33,
+            "fibre_size": 91,
+            "counts_from_mod8_to_mod512": [
+              16,
+              16,
+              16,
+              16,
+              16,
+              16,
+              16
+            ],
+            "mod512_square_roots_checked": 16,
+            "bounded_roots": 4,
+            "root_failures": [
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 113,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 3,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 91
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 97,
+                "maximum_absolute_fibre_sum": 91
+              }
+            ],
+            "rows": "COMPATIBLE_PROJECTION",
+            "columns": "COMPATIBLE_PROJECTION"
+          },
+          {
+            "quotient_order": 39,
+            "fibre_size": 77,
+            "counts_from_mod8_to_mod512": [
+              8,
+              8,
+              8,
+              8,
+              8,
+              8,
+              8
+            ],
+            "mod512_square_roots_checked": 8,
+            "bounded_roots": 0,
+            "root_failures": [
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 109,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 95,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 1,
+                "least_absolute_residue": 105,
+                "maximum_absolute_fibre_sum": 77
+              },
+              {
+                "coordinate": 5,
+                "least_absolute_residue": 109,
+                "maximum_absolute_fibre_sum": 77
+              }
+            ],
+            "rows": "EXCLUDED",
+            "columns": "EXCLUDED"
+          }
+        ]
+      }
+    ]
+  }
+]

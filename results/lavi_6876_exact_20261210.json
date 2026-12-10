@@ -1,0 +1,38 @@
+{
+  "6876": {
+    "order": 6876,
+    "status": "verified_exact",
+    "source": "results/lavi_6876_exact_20261210.json",
+    "construction": "Lavi width-nine Golay lift",
+    "source_url": "https://raw.githubusercontent.com/yairlv/hadamard-6876/7af833ec1cea455833e73c657e8ae567ffd82167/H6876.txt.gz",
+    "publication": "https://doi.org/10.5281/zenodo.24990858",
+    "author": "Yair Lavi",
+    "license": "CC BY 4.0",
+    "archive_sha256": "a92c1afd969414551af6941048e630f2457dd0e8ae9d6b78726725b71db22d29",
+    "source_text_sha256": "a9f67047a301ba31ee78ad3d420bdf3a8e23a536dc9914403a182d30119d9708",
+    "rows_gcd": 0,
+    "columns_gcd": 0,
+    "matrix_sha256": "b9de89e87b638d40bcde1f3a9a1b9c9d4c1a3ac9aea04542d9fbd6cfd7408034",
+    "verification": {
+      "order": 6876,
+      "encoding": "row major, 1 for -1, least significant bit first, zero padding per row",
+      "sha256_packed_rows": "b9de89e87b638d40bcde1f3a9a1b9c9d4c1a3ac9aea04542d9fbd6cfd7408034",
+      "rows": {
+        "pairs_checked": 23636250,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      },
+      "columns": {
+        "pairs_checked": 23636250,
+        "gcd": 0,
+        "max_abs_off_diagonal": 0,
+        "mod512": true,
+        "bad_pairs_mod512": 0,
+        "first_failure_mod512": null
+      }
+    }
+  }
+}

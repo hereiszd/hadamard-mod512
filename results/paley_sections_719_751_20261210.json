@@ -1,0 +1,91 @@
+{
+  "source": "https://raw.githubusercontent.com/sashakolpakov/butson_towers/1b42adbc63a4162be951f5f4eb84203d863a0306/search/data/paley-twelve-primes-199-25999.csv",
+  "source_sha256": "3f10a8ac1ebf339e6b506867681695b545c9046e49c637dbc9cd88156453e0a3",
+  "source_reference": "Kolpakov, Hadamard sections of Paley matrices, v1, Appendix C",
+  "character": "chi(r-c)",
+  "sections": [
+    {
+      "field_size": 719,
+      "section_order": 12,
+      "row_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "column_labels": [
+        639,
+        169,
+        224,
+        248,
+        303,
+        14,
+        211,
+        255,
+        427,
+        569,
+        437,
+        519
+      ],
+      "rows": {
+        "pairs_checked": 66,
+        "max_abs_off_diagonal": 0
+      },
+      "columns": {
+        "pairs_checked": 66,
+        "max_abs_off_diagonal": 0
+      }
+    },
+    {
+      "field_size": 751,
+      "section_order": 12,
+      "row_labels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "column_labels": [
+        99,
+        60,
+        399,
+        63,
+        451,
+        48,
+        210,
+        535,
+        106,
+        18,
+        332,
+        353
+      ],
+      "rows": {
+        "pairs_checked": 66,
+        "max_abs_off_diagonal": 0
+      },
+      "columns": {
+        "pairs_checked": 66,
+        "max_abs_off_diagonal": 0
+      }
+    }
+  ],
+  "source_license": "CC BY-SA 4.0 (Hexagon v1)",
+  "matrix_rule": "For distinct r and c, entry +1 if pow((r-c)%p,(p-1)//2,p)==1 and -1 otherwise.",
+  "diagonal_target": 12
+}

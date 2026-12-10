@@ -407,7 +407,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 4388,292,verified_exact,results/small_exact_replay.json (order 4388),Math74 explicit ordinary Hadamard,,,,0,0,b15369f1136d6191ef0f540fec42d30e8d1a40833bfdc448bf9af868dfed6d25
 4396,300,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2197,,,,,
 4404,308,verified_exact,results/small_exact_replay.json (order 4404),Math74 explicit ordinary Hadamard,,,,0,0,4c8bfb6b79564d6e0fb90f3319da7de9ce7041480ce8f169e146908379743c36
-4412,316,unresolved,,,,,,,,
+4412,316,verified_exact,results/small_exact_replay.json (order 4412),Math74 explicit ordinary Hadamard,,,,0,0,99f64c58fd04e04b0f353e1b830a8cfd0a1c7a6263f90b52ae3b0770dd07f8db
 4420,324,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2209,,,,,
 4428,332,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2213,,,,,
 4436,340,verified_exact,results/small_exact_replay.json (order 4436),Math74 explicit ordinary Hadamard,,,,0,0,fc1bc99363134cc5ffcd5f44ad19b06a264ca6f5000e917a7ef06a2618f59175
@@ -582,7 +582,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 6812,156,verified_exact,results/small_exact_replay.json (order 6812),Math74 explicit ordinary Hadamard,,,,0,0,b1d2cb1347adba108370247b4e5cdf7cb13d6e7fd77a6d479ddcad5fb30b0653
 6820,164,verified_exact,results/small_exact_replay.json (order 6820),Math74 explicit ordinary Hadamard,,,,0,0,0f39fc1badefc3c24fcb5db13f6b6c762ba777ac24b130aaf0cdecf25e516527
 6860,204,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,6859,,,,,
-6876,220,verified_mod512_two_sided,results/marked_progressions.json,weight-11 marked progression,,732,6144,512,512,3abfcb5997eb18b4e88053bf150d967083913bad6aec12c26e134d0fc3db3c76
+6876,220,verified_exact,results/lavi_6876_exact_20261210.json,Lavi width-nine Golay lift,,,,0,0,b9de89e87b638d40bcde1f3a9a1b9c9d4c1a3ac9aea04542d9fbd6cfd7408034
 6884,228,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,6883,,,,,
 6892,236,verified_exact,results/classical_gs_replay.json (order 6892),group-developed Goethals-Seidel,,,,0,0,
 6900,244,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,6899,,,,,

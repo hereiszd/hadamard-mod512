@@ -18,10 +18,10 @@
   "largest_base": 56684,
   "status_counts": {
     "proved_exact": 1130,
-    "verified_exact": 403,
-    "verified_mod512_two_sided": 17,
+    "verified_exact": 405,
+    "verified_mod512_two_sided": 16,
     "proved_mod512_two_sided": 89,
-    "unresolved": 33,
+    "unresolved": 32,
     "witness_mod256": 22
   },
   "classes_with_all_bases_locally_proved": [
@@ -68,7 +68,7 @@
     452,
     484
   ],
-  "without_mod512_witness_count": 55,
+  "without_mod512_witness_count": 54,
   "smallest_without_mod512_witness": [
     2876,
     3004,
@@ -76,7 +76,6 @@
     3884,
     4076,
     4348,
-    4412,
     5036,
     5276,
     5308,
@@ -89,7 +88,8 @@
     7148,
     7484,
     7628,
-    7916
+    7916,
+    7948
   ],
   "rows": [
     {
@@ -4213,8 +4213,8 @@
         },
         "base_status_counts": {
           "proved_exact": 23,
-          "verified_exact": 11,
-          "verified_mod512_two_sided": 2,
+          "verified_exact": 12,
+          "verified_mod512_two_sided": 1,
           "proved_mod512_two_sided": 7
         },
         "without_mod512_witness": 0,
@@ -4239,8 +4239,8 @@
           },
           "base_status_counts": {
             "proved_exact": 23,
-            "verified_exact": 11,
-            "verified_mod512_two_sided": 2,
+            "verified_exact": 12,
+            "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 7
           },
           "without_mod512_witness": 0,
@@ -4264,8 +4264,8 @@
           },
           "base_status_counts": {
             "proved_exact": 183,
-            "verified_exact": 11,
-            "verified_mod512_two_sided": 2,
+            "verified_exact": 12,
+            "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 57,
             "unresolved": 8
           },
@@ -4290,8 +4290,8 @@
           },
           "base_status_counts": {
             "proved_exact": 410,
-            "verified_exact": 11,
-            "verified_mod512_two_sided": 2,
+            "verified_exact": 12,
+            "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 146,
             "unresolved": 19
           },
@@ -4316,8 +4316,8 @@
           },
           "base_status_counts": {
             "proved_exact": 486,
-            "verified_exact": 11,
-            "verified_mod512_two_sided": 2,
+            "verified_exact": 12,
+            "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 175,
             "unresolved": 23
           },
@@ -4342,8 +4342,8 @@
           },
           "base_status_counts": {
             "proved_exact": 872,
-            "verified_exact": 11,
-            "verified_mod512_two_sided": 2,
+            "verified_exact": 12,
+            "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 313,
             "unresolved": 44
           },
@@ -6298,13 +6298,13 @@
         "replay": "results/conference_progressions.json",
         "base_status_counts": {
           "proved_exact": 41,
-          "verified_exact": 9,
+          "verified_exact": 10,
           "witness_mod256": 1,
-          "unresolved": 6,
+          "unresolved": 5,
           "verified_mod512_two_sided": 1,
           "proved_mod512_two_sided": 8
         },
-        "without_mod512_witness": 7,
+        "without_mod512_witness": 6,
         "pending_independent_replay": 0
       },
       "candidates": [
@@ -6335,13 +6335,13 @@
           "replay": "results/conference_progressions.json",
           "base_status_counts": {
             "proved_exact": 41,
-            "verified_exact": 9,
+            "verified_exact": 10,
             "witness_mod256": 1,
-            "unresolved": 6,
+            "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 8
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 6,
           "pending_independent_replay": 0
         },
         {
@@ -6362,13 +6362,13 @@
           },
           "base_status_counts": {
             "proved_exact": 73,
-            "verified_exact": 10,
+            "verified_exact": 11,
             "witness_mod256": 1,
-            "unresolved": 6,
+            "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 20
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 6,
           "pending_independent_replay": 0
         },
         {
@@ -6389,13 +6389,13 @@
           },
           "base_status_counts": {
             "proved_exact": 218,
-            "verified_exact": 10,
+            "verified_exact": 11,
             "witness_mod256": 1,
-            "unresolved": 6,
+            "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 71
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 6,
           "pending_independent_replay": 0
         },
         {
@@ -6416,13 +6416,13 @@
           },
           "base_status_counts": {
             "proved_exact": 664,
-            "verified_exact": 10,
+            "verified_exact": 11,
             "witness_mod256": 1,
-            "unresolved": 6,
+            "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 255
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 6,
           "pending_independent_replay": 0
         },
         {
@@ -6443,13 +6443,13 @@
           },
           "base_status_counts": {
             "proved_exact": 859,
-            "verified_exact": 10,
+            "verified_exact": 11,
             "witness_mod256": 1,
-            "unresolved": 6,
+            "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 333
           },
-          "without_mod512_witness": 7,
+          "without_mod512_witness": 6,
           "pending_independent_replay": 0
         }
       ]
@@ -10819,6 +10819,36 @@
     "evidence": "results/t_pair_ratios_20261208.json",
     "case_status_counts": {
       "EQUIVALENT_TO_UNSPLIT": 3
+    }
+  },
+  "cyclic_near_skew_resumed_projections_20261210": {
+    "evidence": "results/cyclic_near_skew_resumed_projections_20261210.json",
+    "case_status_counts": {
+      "EXCLUDED": 3
+    }
+  },
+  "cyclic_near_skew_three_20261210": {
+    "evidence": "results/cyclic_near_skew_three_20261210.jsonl",
+    "case_status_counts": {
+      "EXCLUDED_BY_PARITY": 2897,
+      "EXCLUDED": 37
+    }
+  },
+  "cyclic_near_skew_two_resumed_20261210": {
+    "evidence": "results/cyclic_near_skew_two_resumed_20261210.jsonl",
+    "case_status_counts": {
+      "EXCLUDED_BY_PARITY": 2839,
+      "NOT_ENUMERATED": 2,
+      "EXCLUDED": 7
+    }
+  },
+  "cyclic_near_skew_three_doubling_20261210": {
+    "evidence": "results/cyclic_near_skew_three_doubling_20261210.jsonl",
+    "case_status_counts": {
+      "EXCLUDED_BY_QUOTIENT_PARITY": 25805,
+      "EXCLUDED": 1540,
+      "EXCLUDED_BY_PARITY": 751,
+      "NOT_ENUMERATED": 1
     }
   },
   "order_3004": {

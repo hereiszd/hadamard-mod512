@@ -6,6 +6,7 @@ from hashlib import sha256
 from math import prod
 from pathlib import Path
 from tempfile import NamedTemporaryFile, gettempdir
+from time import sleep
 
 
 QUEUES = ("coverage-20261207", "nearest-targets-20261207", "product-directed-20261207",
@@ -21,7 +22,12 @@ HANSON_BORDER = "hanson_border_"
 QUOTIENT_BORDER = "quotient_border_"
 NATIVE_SKEW = "native_skew_core_"
 MODULAR_T = "modular_t_core_"
+EQUIVARIANT_T = "equivariant_t_cp_"
 COUPLED = "coupled_inflation_"
+TRANSLATED_GS = "quadratic_translate_gs_cp_"
+ALIGNED_GOLAY = "aligned_golay_cp_"
+CYCLIC_ASYMMETRY = "cyclic_asymmetry_cp_"
+DYADIC_IDEMPOTENTS = "dyadic_257_idempotents_"
 
 
 def events(path):
@@ -33,7 +39,8 @@ def read_receipt(state, row, start):
     name = row["receipt"]
     if Path(name).name != name or not name.startswith(
         ("split_fibre_", "paley_two_coset_", CONFERENCE, OCTONION, BORDERED,
-         HANSON_BORDER, QUOTIENT_BORDER, NATIVE_SKEW, MODULAR_T, COUPLED)
+         HANSON_BORDER, QUOTIENT_BORDER, NATIVE_SKEW, MODULAR_T, COUPLED, TRANSLATED_GS, CYCLIC_ASYMMETRY,
+         DYADIC_IDEMPOTENTS, ALIGNED_GOLAY, EQUIVARIANT_T)
     ):
         raise ValueError(f"invalid receipt name {name}")
     file = state / "receipts" / name
@@ -84,6 +91,8 @@ def read_receipt(state, row, start):
         )
         if points := proof.get("split"):
             expected += "_split" + "x".join(map(str, points))
+        if anchors := proof.get("anchors"):
+            expected += "_anchors" + "x".join(map(str, anchors))
         binary = proof.get("inner_binary", 0)
         prefix = quotient + [2] * binary
         if binary:
@@ -104,11 +113,58 @@ def read_receipt(state, row, start):
             expected += "_split" + "x".join(map(str, points))
         if group != [prime, w] or order != 4*prime*w or start["case"] != expected:
             raise ValueError(f"modular T-matrix search scope differs for {name}")
+    elif name.startswith(EQUIVARIANT_T):
+        prime, w, index, twist = (proof[key] for key in ("t_prime", "williamson_order", "index", "twist"))
+        expected = f"{EQUIVARIANT_T}{order}_{prime}i{index}w{w}_{twist}"
+        if points := proof.get("anchors"):
+            expected += "_a" + "x".join(map(str, points))
+        if group != [prime, w] or order != 4*prime*w or start["case"] != expected:
+            raise ValueError(f"equivariant T-matrix search scope differs for {name}")
     elif name.startswith(COUPLED):
         inner, a, b = (proof[key] for key in ("inner_group", "outer_step", "inner_step"))
         expected = f"{COUPLED}{order}_{inner}_a{a}_b{b}"
         if prod(group) != 513 or proof["rank"] != 4 or order != proof["seed_order"] + 2048 or start["case"] != expected:
             raise ValueError(f"coupled multiplier scope differs for {name}")
+    elif name.startswith(TRANSLATED_GS):
+        p, anchors = proof["prime"], proof["anchors"]
+        expected = f"{TRANSLATED_GS}{order}_a" + "x".join(map(str, anchors))
+        if (group != [p] or order != 4*p or len(anchors) not in (4,5) or len(set(anchors)) != len(anchors)
+                or any(not 0 <= a < p for a in anchors) or start["case"] != expected):
+            raise ValueError(f"quadratic-character anchor scope differs for {name}")
+    elif name.startswith(ALIGNED_GOLAY):
+        width, fields, indices, cyclic, anchors = (
+            proof[key] for key in ("lift_width", "fields", "indices", "cyclic_factors", "anchors")
+        )
+        expected = f"{ALIGNED_GOLAY}{order}_w{width}_" + "_".join(
+            f"{'c' if q in cyclic else 'f'}{q}i{i}" for q, i in zip(fields, indices, strict=True)
+        )
+        if anchors:
+            expected += "_a" + "x".join(map(str, anchors))
+        if (width not in (1, 3) or order != 4*width*(2*prod(group)+1) or prod(group) != prod(fields)
+                or not set(cyclic) <= set(fields) or start["case"] != expected):
+            raise ValueError(f"aligned Golay base search scope differs for {name}")
+    elif name.startswith(CYCLIC_ASYMMETRY):
+        if "equal_opposite_pairs" in proof:
+            positions = proof["equal_opposite_pairs"]
+            suffix = "eq" + "x".join(map(str, positions))
+            valid = (1 <= len(positions) <= 2 and positions == sorted(set(positions))
+                     and all(0 < a <= (order - 1) // 2 for a in positions))
+        else:
+            a, b = proof["opposite_pair"]
+            suffix = f"a{a}"
+            valid = 0 < a < b and a + b == order - 1
+        if group != [order - 1] or not valid or start["case"] != f"{CYCLIC_ASYMMETRY}{order}_{suffix}":
+            raise ValueError(f"cyclic asymmetry scope differs for {name}")
+    elif name.startswith(DYADIC_IDEMPOTENTS):
+        shifts = proof["component_shifts"]
+        expected = f"{DYADIC_IDEMPOTENTS}{order}_s" + "x".join(map(str, shifts))
+        singleton = proof.get("singleton_shift")
+        if singleton is not None:
+            expected += f"_single{singleton}"
+        valid = len(shifts) in (2, 3) if singleton is None else len(shifts) == 4 and singleton in shifts
+        if (group != [257] or proof["rank"] != 8 or order != proof["seed_order"] + 2048
+                or not valid or len(set(shifts)) != len(shifts) or start["case"] != expected):
+            raise ValueError(f"dyadic idempotent scope differs for {name}")
     elif "seed_order" in proof:
         if order != proof["seed_order"] + proof["rank"]*(prod(group)-1):
             raise ValueError(f"inflation dimensions differ for {name}")
@@ -136,7 +192,14 @@ def write_atomic(target, raw):
         stream.write(raw)
         temp = Path(stream.name)
     try:
-        temp.replace(target)
+        for attempt in range(8):
+            try:
+                temp.replace(target)
+                break
+            except PermissionError:
+                if attempt == 7:
+                    raise
+                sleep(0.05)
     finally:
         temp.unlink(missing_ok=True)
 

@@ -1,0 +1,17 @@
+{
+  "finite_bases": 1694,
+  "without_witness": 54,
+  "complete_residues": 42,
+  "smallest_gap": 2876,
+  "source_hashes_checked": 384,
+  "optional_rasters_available_by_download": 284,
+  "replicated_conference_witnesses": 171,
+  "direct_inflation_witnesses": 107,
+  "realified_inflation_witnesses": 3,
+  "rank_four_corner_extensions": 3,
+  "t_orbit_norm_scopes": 50,
+  "t_double_point_scopes": 50,
+  "conference_progressions": 17,
+  "direct_inflation_progressions": 10,
+  "corner_progressions": 12
+}

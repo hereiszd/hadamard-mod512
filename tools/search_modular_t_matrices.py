@@ -151,6 +151,12 @@ def replay(receipt):
     if len(assignment) != int(labels.max()) + 1 or np.any((assignment < 0) | (assignment >= len(ALPHABET))):
         raise ValueError("an orbit is assigned an invalid signed colour")
     words = ALPHABET[assignment[labels]].T
+    return replay_words(words, p, w)
+
+
+def replay_words(words, p, w):
+    if words.shape != (4, p) or not np.all(np.abs(words).sum(axis=0) == 1):
+        raise ValueError("the T words must assign one signed unit vector to each point")
     t_shifts = np.arange(p)
     for sign in (1, -1):
         points = (t_shifts[None, :] + sign*t_shifts[:, None]) % p
@@ -166,7 +172,7 @@ def replay(receipt):
             if np.any(dots % 512):
                 raise ValueError(f"the sign product's {side} Gram fails at a shift")
     full = check_matrix(gos_array(binary, plus[inverse], inverse))
-    if full["order"] != receipt["order"] or not all(full[side]["mod512"] for side in ("rows", "columns")):
+    if full["order"] != 4*p*w or not all(full[side]["mod512"] for side in ("rows", "columns")):
         raise ValueError("the assembled sign matrix fails the full Gram check")
     return {"t_line_sums": words.sum(axis=1).tolist(), "full_matrix": full}
 

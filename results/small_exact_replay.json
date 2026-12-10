@@ -4800,5 +4800,19 @@
     "pairs_checked": 49955010,
     "rows_gcd": 0,
     "columns_gcd": 0
+  },
+  "4412": {
+    "order": 4412,
+    "status": "verified_exact",
+    "source": "results/small_exact_replay.json (order 4412)",
+    "construction": "Math74 explicit ordinary Hadamard",
+    "source_url": "https://www.math74.com/Hadamard/04/Hadamard_4412.png",
+    "local_source": "data/sources/math74/Hadamard_4412.png",
+    "source_png_sha256": "724f286e4c92d632d97509869f10d0c1437bfab2222bda1f164f4c896a2144d5",
+    "matrix_sha256": "99f64c58fd04e04b0f353e1b830a8cfd0a1c7a6263f90b52ae3b0770dd07f8db",
+    "pixels_per_entry": 1,
+    "pairs_checked": 9730666,
+    "rows_gcd": 0,
+    "columns_gcd": 0
   }
 }

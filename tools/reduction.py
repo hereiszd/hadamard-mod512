@@ -437,7 +437,12 @@ def timed_search_results(output, controls):
         "quotient_border": "quotient_border_[0-9]*_dec07_attempt[0-9]*.json",
         "native_skew": "native_skew_core_[0-9]*.json",
         "modular_t_matrix_product": "modular_t_core_[0-9]*.json",
+        "equivariant_t_matrix_product": "equivariant_t_cp_[0-9]*_dec07_attempt[0-9]*.json",
         "coupled_multiplier_inflation": "coupled_inflation_[0-9]*.json",
+        "translated_quadratic_gs_cpsat": "quadratic_translate_gs_cp_[0-9]*.json",
+        "aligned_golay_bases_cpsat": "aligned_golay_cp_[0-9]*_dec07_attempt[0-9]*.json",
+        "cyclic_core_asymmetry": "cyclic_asymmetry_cp_[0-9]*.json",
+        "dyadic_257_idempotents": "dyadic_257_idempotents_[0-9]*.json",
     }
     reports = {}
     for name, pattern in patterns.items():
@@ -449,7 +454,8 @@ def timed_search_results(output, controls):
             rows.append({"order":order, "status":status, "evidence":path.as_posix(),
                          "modulus":modulus, "seconds":item.get("elapsed_seconds")})
             if modulus != MODULUS or not (status in ("OPTIMAL","FEASIBLE")
-                                         or name == "native_skew" and status == "PROVED"):
+                                         or name in {"native_skew", "cyclic_core_asymmetry",
+                                                     "dyadic_257_idempotents"} and status == "PROVED"):
                 continue
             matrix = item["full_matrix"]
             if matrix["order"] != order or not all(matrix[side]["mod512"] for side in ("rows","columns")):
@@ -965,7 +971,10 @@ def write_ledger(output, controls, check_corner_covers=False):
                  "native_skew_doubling_20261208", "native_skew_projection_20261208",
                  "native_difference_cores_20261208", "coupled_513_projection_20261208",
                  "semidirect_difference_cores_20261208", "sparse_quadratic_t_20261208",
-                 "t_orbit_norm_20261208", "t_double_point_20261208", "t_pair_ratios_20261208"):
+                 "t_orbit_norm_20261208", "t_double_point_20261208", "t_pair_ratios_20261208",
+                 "t_opposite_points_20261209", "quadratic_t_radius_20261209",
+                 "quadratic_translate_gs_20261209", "cyclic_near_symmetric_3004_projection_20261210",
+                 "cyclic_near_skew_resumed_projections_20261210"):
         search_file = output / f"{name}.json"
         if search_file.exists():
             search = json.loads(search_file.read_text(encoding="utf-8"))
@@ -973,6 +982,31 @@ def write_ledger(output, controls, check_corner_covers=False):
                 "evidence": search_file.as_posix(),
                 "case_status_counts": dict(Counter(case["status"] for case in search)),
             }
+    for name in ("cyclic_asymmetry_20261209", "cyclic_near_skew_one_20261209", "cyclic_near_skew_two_20261209",
+                 "cyclic_near_skew_two_week_20261209", "cyclic_near_symmetric_two_week_20261209",
+                 "cyclic_near_skew_two_more_week_20261209", "cyclic_near_skew_three_20261210",
+                 "cyclic_near_symmetric_two_3004_20261210", "cyclic_near_skew_two_resumed_20261210",
+                 "cyclic_near_skew_three_doubling_20261210"):
+        search_file = output / f"{name}.jsonl"
+        if search_file.exists():
+            with search_file.open(encoding="utf-8") as stream:
+                counts = Counter(json.loads(line)["status"] for line in stream)
+            ledger[name] = {"evidence": search_file.as_posix(), "case_status_counts": dict(counts)}
+    for name in ("aligned_golay_bases_20261210", "aligned_golay_bases_extended_20261210"):
+        search_file = output / f"{name}.json"
+        if search_file.exists():
+            scopes = json.loads(search_file.read_bytes())["finished"]
+            ledger[name] = {
+                "evidence": search_file.as_posix(),
+                "case_status_counts": dict(Counter(scope["status"] for scope in scopes)),
+            }
+    near_skew_file = output / "cyclic_near_skew_3004_projection_20261209.json"
+    if near_skew_file.exists():
+        scope = json.loads(near_skew_file.read_bytes())
+        ledger["cyclic_near_skew_3004_projection_20261209"] = {
+            "evidence": near_skew_file.as_posix(), "order": scope["order"],
+            "equal_opposite_pairs": scope["equal_opposite_pairs"], "status": scope["status"],
+        }
     dyadic_file = output / "search_3004.json"
     if dyadic_file.exists():
         dyadic = json.loads(dyadic_file.read_text(encoding="utf-8"))
@@ -1040,7 +1074,7 @@ def read_controls(output):
     controls = {}
     for name in (
         "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
-        "small_exact_replay.json", "local_witnesses.json",
+        "small_exact_replay.json", "lavi_6876_exact_20261210.json", "local_witnesses.json",
     ):
         verified = output / name
         if verified.exists():
