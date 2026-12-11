@@ -1,0 +1,71 @@
+[
+  {
+    "order": 2876,
+    "source": "data/sources/yum/M256_2876.packed",
+    "sha256_packed_rows": "afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0",
+    "rows": {
+      "off_diagonal_pairs": 4134250,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 525312,
+      "defect_rank_mod2": 2048,
+      "defect_plus_identity_rank_mod2": 828,
+      "one_eigenspace_dimension_mod2": 2048,
+      "minimum_rational_rank_of_sign_matrix_change": 1024
+    },
+    "columns": {
+      "off_diagonal_pairs": 4134250,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 525312,
+      "defect_rank_mod2": 2048,
+      "defect_plus_identity_rank_mod2": 828,
+      "one_eigenspace_dimension_mod2": 2048,
+      "minimum_rational_rank_of_sign_matrix_change": 1024
+    }
+  },
+  {
+    "order": 3004,
+    "source": "data/sources/yum/dyadic_verified.json",
+    "sha256_packed_rows": "5f363607c83c2cb1cd4f3eedee84571684755296fbf136a3b2b85540e6f15fea",
+    "rows": {
+      "off_diagonal_pairs": 4510506,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 2059920,
+      "defect_rank_mod2": 1028,
+      "defect_plus_identity_rank_mod2": 1980,
+      "one_eigenspace_dimension_mod2": 1024,
+      "minimum_rational_rank_of_sign_matrix_change": 514
+    },
+    "columns": {
+      "off_diagonal_pairs": 4510506,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 2055760,
+      "defect_rank_mod2": 1028,
+      "defect_plus_identity_rank_mod2": 1980,
+      "one_eigenspace_dimension_mod2": 1024,
+      "minimum_rational_rank_of_sign_matrix_change": 514
+    }
+  },
+  {
+    "order": 5308,
+    "source": "data/sources/yum/dyadic_verified.json",
+    "sha256_packed_rows": "473da09bc731e2f1333cf7496003fb3f78ba50dc163fc59ac11c93172386dcb9",
+    "rows": {
+      "off_diagonal_pairs": 14084778,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 6775296,
+      "defect_rank_mod2": 4,
+      "defect_plus_identity_rank_mod2": 5308,
+      "one_eigenspace_dimension_mod2": 0,
+      "minimum_rational_rank_of_sign_matrix_change": 2
+    },
+    "columns": {
+      "off_diagonal_pairs": 14084778,
+      "input_gcd": 256,
+      "nonzero_defect_pairs": 6765072,
+      "defect_rank_mod2": 4,
+      "defect_plus_identity_rank_mod2": 5308,
+      "one_eigenspace_dimension_mod2": 0,
+      "minimum_rational_rank_of_sign_matrix_change": 2
+    }
+  }
+]

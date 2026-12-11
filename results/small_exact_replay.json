@@ -4814,5 +4814,33 @@
     "pairs_checked": 9730666,
     "rows_gcd": 0,
     "columns_gcd": 0
+  },
+  "2876": {
+    "order": 2876,
+    "status": "verified_exact",
+    "source": "results/small_exact_replay.json (order 2876)",
+    "construction": "Math74 explicit ordinary Hadamard",
+    "source_url": "https://www.math74.com/Hadamard/02/Hadamard_2876.png",
+    "local_source": "data/sources/math74/Hadamard_2876.png",
+    "source_png_sha256": "7342b2f51d456b439a47ce9e1956cd537f0d63b9fe452e6a214669e18400cddb",
+    "matrix_sha256": "3888b1d05a89d81235853c1cb33948385904ad1c79ec9fc60890b69b6cd52705",
+    "pixels_per_entry": 1,
+    "pairs_checked": 4134250,
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "2956": {
+    "order": 2956,
+    "status": "verified_exact",
+    "source": "results/small_exact_replay.json (order 2956)",
+    "construction": "Math74 explicit ordinary Hadamard",
+    "source_url": "https://www.math74.com/Hadamard/02/Hadamard_2956.png",
+    "local_source": "data/sources/math74/Hadamard_2956.png",
+    "source_png_sha256": "20137d3d9bbeda428857dfa8c0e44bef19a7378783b2544bcb2041d73ed418ec",
+    "matrix_sha256": "4c81c15cc1bdf7a565ebd3125324a0d6d453d689cd53b9551243e0bec97419bc",
+    "pixels_per_entry": 1,
+    "pairs_checked": 4367490,
+    "rows_gcd": 0,
+    "columns_gcd": 0
   }
 }

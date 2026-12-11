@@ -16,6 +16,25 @@ def skew_double(matrix):
     return np.block([[matrix, matrix], [-matrix.T, matrix.T]])
 
 
+def published_matrix(item):
+    order, seed_order, p, a, b, rank, ell = (item[k] for k in ("N", "s", "p", "a", "b", "t", "h"))
+    if (item["seed"] != ["I", seed_order - 1] or (a, ell, rank) != (3, 4, 8)
+            or p != a * b or order != seed_order + rank * (p - 1)):
+        raise ValueError("unexpected parameters for a published dyadic inflation")
+    labels = (3 * coset_labels(a, 2, 2)[:, None] + coset_labels(b, 3, 2)[None, :]).ravel()
+    plus, inversion = group_tables((a, b))
+    w, v, z = words_for(item["masks"], labels)[:, plus[inversion]]
+    skew = skew_double(skew_double(np.ones((1, 1), dtype=np.int8)))
+    identity = np.eye(ell, dtype=np.int8)
+    off_diag = skew - identity
+    patch = np.block([
+        [np.kron(skew, w), np.kron(off_diag, v) + np.kron(identity, z)],
+        [np.kron(off_diag, v) - np.kron(identity, z), np.kron(skew.T, w.T)],
+    ])
+    seed, operations = prescribed_corner(paley_skew_prime(seed_order - 1), skew_double(skew))
+    return inflate(seed, patch, p, rank), operations
+
+
 def search_p257():
     plus, inversion = group_tables((257,))
     cases = []
@@ -70,19 +89,8 @@ def main():
     original = 4 * paf[w] + 3 * paf[v] + paf[z]
     if np.any((original - target) % 256):
         raise ValueError("published mod-256 weighted autocorrelation failed")
-    skew = skew_double(skew_double(np.ones((1, 1), dtype=np.int8)))
-    corner = skew_double(skew)
-    identity = np.eye(ell, dtype=np.int8)
-    off_diag = skew - identity
-    W, V, Z = words[[w, v, z]][:, plus[inversion]]
-    patch = np.block([
-        [np.kron(skew, W), np.kron(off_diag, V) + np.kron(identity, Z)],
-        [np.kron(off_diag, V) - np.kron(identity, Z), np.kron(skew.T, W.T)],
-    ])
-    if item["seed"] != ["I", 1979]:
-        raise ValueError("unexpected Paley seed")
-    seed, operations = prescribed_corner(paley_skew_prime(1979), corner)
-    verification = check_matrix(inflate(seed, patch, p, t))
+    matrix, operations = published_matrix(item)
+    verification = check_matrix(matrix)
     if (verification["rows"]["gcd"], verification["columns"]["gcd"]) != (256, 256):
         raise ValueError("the 3004 reconstruction disagrees with published gcds")
     result = {

@@ -1,0 +1,601 @@
+{
+  "order": 5308,
+  "modulus": 512,
+  "seed": "data/sources/yum/dyadic_verified.json",
+  "seed_packed_sha256": "473da09bc731e2f1333cf7496003fb3f78ba50dc163fc59ac11c93172386dcb9",
+  "repair_rank_over_Q": 2,
+  "seed_defects": {
+    "rows": {
+      "defect_rank": 4,
+      "defect_pairs": 6775296,
+      "basis_columns": [
+        0,
+        516,
+        1033,
+        1035
+      ],
+      "type_sizes": {
+        "4": 1066,
+        "7": 1062,
+        "8": 516,
+        "9": 1082,
+        "10": 1066,
+        "12": 516
+      }
+    },
+    "columns": {
+      "defect_rank": 4,
+      "defect_pairs": 6765072,
+      "basis_columns": [
+        0,
+        516,
+        1032,
+        1033
+      ],
+      "type_sizes": {
+        "4": 516,
+        "5": 1060,
+        "6": 1080,
+        "8": 1080,
+        "11": 1056,
+        "12": 516
+      }
+    }
+  },
+  "coefficients_by_rank": {
+    "1": 225,
+    "2": 7350
+  },
+  "forbidden_flip_blocks": [
+    {
+      "row_type": 4,
+      "column_type": 4,
+      "form": 1024,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        0,
+        129,
+        258
+      ]
+    },
+    {
+      "row_type": 4,
+      "column_type": 5,
+      "form": 1280,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        1038,
+        1046,
+        1044
+      ]
+    },
+    {
+      "row_type": 4,
+      "column_type": 6,
+      "form": 1536,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        1033,
+        1045,
+        1041
+      ]
+    },
+    {
+      "row_type": 4,
+      "column_type": 8,
+      "form": 2048,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        1036,
+        1043,
+        1037
+      ]
+    },
+    {
+      "row_type": 4,
+      "column_type": 11,
+      "form": 2816,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        1032,
+        1034,
+        1039
+      ]
+    },
+    {
+      "row_type": 4,
+      "column_type": 12,
+      "form": 3072,
+      "minor_rows": [
+        1032,
+        1034,
+        1045
+      ],
+      "minor_columns": [
+        516,
+        645,
+        774
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 4,
+      "form": 1092,
+      "minor_rows": [
+        1035,
+        1041,
+        1052
+      ],
+      "minor_columns": [
+        0,
+        258,
+        129
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 5,
+      "form": 1365,
+      "minor_rows": [
+        1035,
+        1041,
+        1042
+      ],
+      "minor_columns": [
+        1038,
+        1046,
+        1050
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 6,
+      "form": 1638,
+      "minor_rows": [
+        1035,
+        1041,
+        1042
+      ],
+      "minor_columns": [
+        1033,
+        1035,
+        1045
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 8,
+      "form": 2184,
+      "minor_rows": [
+        1035,
+        1041,
+        1042
+      ],
+      "minor_columns": [
+        1036,
+        1043,
+        1037
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 11,
+      "form": 3003,
+      "minor_rows": [
+        1035,
+        1041,
+        1042
+      ],
+      "minor_columns": [
+        1032,
+        1039,
+        1034
+      ]
+    },
+    {
+      "row_type": 7,
+      "column_type": 12,
+      "form": 3276,
+      "minor_rows": [
+        1035,
+        1042,
+        1049
+      ],
+      "minor_columns": [
+        516,
+        645,
+        774
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 4,
+      "form": 16384,
+      "minor_rows": [
+        0,
+        1,
+        2
+      ],
+      "minor_columns": [
+        0,
+        44,
+        43
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 5,
+      "form": 20480,
+      "minor_rows": [
+        0,
+        129,
+        258
+      ],
+      "minor_columns": [
+        1038,
+        1046,
+        1044
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 6,
+      "form": 24576,
+      "minor_rows": [
+        0,
+        129,
+        258
+      ],
+      "minor_columns": [
+        1033,
+        1035,
+        1045
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 8,
+      "form": 32768,
+      "minor_rows": [
+        0,
+        129,
+        258
+      ],
+      "minor_columns": [
+        1036,
+        1037,
+        1043
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 11,
+      "form": 45056,
+      "minor_rows": [
+        0,
+        129,
+        258
+      ],
+      "minor_columns": [
+        1032,
+        1054,
+        1034
+      ]
+    },
+    {
+      "row_type": 8,
+      "column_type": 12,
+      "form": 49152,
+      "minor_rows": [
+        0,
+        1,
+        2
+      ],
+      "minor_columns": [
+        516,
+        645,
+        646
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 4,
+      "form": 16388,
+      "minor_rows": [
+        1036,
+        1056,
+        1069
+      ],
+      "minor_columns": [
+        0,
+        129,
+        258
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 5,
+      "form": 20485,
+      "minor_rows": [
+        1036,
+        1037,
+        1044
+      ],
+      "minor_columns": [
+        1038,
+        1044,
+        1062
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 6,
+      "form": 24582,
+      "minor_rows": [
+        1036,
+        1037,
+        1044
+      ],
+      "minor_columns": [
+        1033,
+        1035,
+        1041
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 8,
+      "form": 32776,
+      "minor_rows": [
+        1036,
+        1037,
+        1044
+      ],
+      "minor_columns": [
+        1036,
+        1037,
+        1043
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 11,
+      "form": 45067,
+      "minor_rows": [
+        1036,
+        1037,
+        1044
+      ],
+      "minor_columns": [
+        1032,
+        1042,
+        1040
+      ]
+    },
+    {
+      "row_type": 9,
+      "column_type": 12,
+      "form": 49164,
+      "minor_rows": [
+        1036,
+        1037,
+        1044
+      ],
+      "minor_columns": [
+        516,
+        774,
+        645
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 4,
+      "form": 16448,
+      "minor_rows": [
+        1033,
+        1038,
+        1039
+      ],
+      "minor_columns": [
+        0,
+        129,
+        258
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 5,
+      "form": 20560,
+      "minor_rows": [
+        1033,
+        1038,
+        1039
+      ],
+      "minor_columns": [
+        1038,
+        1044,
+        1046
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 6,
+      "form": 24672,
+      "minor_rows": [
+        1033,
+        1038,
+        1039
+      ],
+      "minor_columns": [
+        1033,
+        1045,
+        1035
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 8,
+      "form": 32896,
+      "minor_rows": [
+        1033,
+        1038,
+        1039
+      ],
+      "minor_columns": [
+        1036,
+        1058,
+        1057
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 11,
+      "form": 45232,
+      "minor_rows": [
+        1033,
+        1038,
+        1039
+      ],
+      "minor_columns": [
+        1032,
+        1034,
+        1040
+      ]
+    },
+    {
+      "row_type": 10,
+      "column_type": 12,
+      "form": 49344,
+      "minor_rows": [
+        1033,
+        1038,
+        1040
+      ],
+      "minor_columns": [
+        516,
+        645,
+        774
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 4,
+      "form": 17408,
+      "minor_rows": [
+        516,
+        517,
+        518
+      ],
+      "minor_columns": [
+        0,
+        129,
+        130
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 5,
+      "form": 21760,
+      "minor_rows": [
+        516,
+        645,
+        774
+      ],
+      "minor_columns": [
+        1038,
+        1050,
+        1046
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 6,
+      "form": 26112,
+      "minor_rows": [
+        516,
+        645,
+        774
+      ],
+      "minor_columns": [
+        1033,
+        1035,
+        1048
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 8,
+      "form": 34816,
+      "minor_rows": [
+        516,
+        645,
+        774
+      ],
+      "minor_columns": [
+        1036,
+        1037,
+        1057
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 11,
+      "form": 47872,
+      "minor_rows": [
+        516,
+        645,
+        774
+      ],
+      "minor_columns": [
+        1032,
+        1039,
+        1034
+      ]
+    },
+    {
+      "row_type": 12,
+      "column_type": 12,
+      "form": 52224,
+      "minor_rows": [
+        516,
+        517,
+        518
+      ],
+      "minor_columns": [
+        516,
+        602,
+        603
+      ]
+    }
+  ],
+  "constraint_rank": 16,
+  "potential_masks": 0,
+  "rejected_by_block_minors": 7575,
+  "surviving_coefficients": [],
+  "rank_rejections": [],
+  "gram_rejections": [],
+  "witnesses": [],
+  "status": "EXCLUDED",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

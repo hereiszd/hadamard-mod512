@@ -283,7 +283,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 2852,292,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,2851,,,,,
 2860,300,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1429,,,,,
 2868,308,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1433,,,,,
-2876,316,witness_mod256,https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/witnesses/results.jsonl,,,,,256,256,afe10d8701dbd8207ffba84c58e63938c7480a79e7fb3c33626bfa1d4e244ba0
+2876,316,verified_exact,results/small_exact_replay.json (order 2876),Math74 explicit ordinary Hadamard,,,,0,0,3888b1d05a89d81235853c1cb33948385904ad1c79ec9fc60890b69b6cd52705
 2884,324,verified_exact,results/classical_gs_replay.json (order 2884),group-developed Goethals-Seidel,,,,0,0,
 2892,332,verified_exact,results/small_exact_replay.json (order 2892),Math74 explicit ordinary Hadamard,,,,0,0,33bd1cb70d9dd9f7004062a547b2ac2870bf23f8a23b38a5025b6893dfd4d1d7
 2900,340,verified_exact,results/small_exact_replay.json (order 2900),Math74 explicit ordinary Hadamard,,,,0,0,305e26b6613cbb2a22b5f08b43012f122a615b3f696c2c4110c56208ff7605c8
@@ -291,7 +291,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 2924,364,verified_exact,results/classical_gs_replay.json (order 2924),group-developed Goethals-Seidel,,,,0,0,
 2940,380,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,2939,,,,,
 2948,388,verified_exact,results/classical_gs_replay.json (order 2948),group-developed Goethals-Seidel,,,,0,0,
-2956,396,verified_mod512_two_sided,results/prime_coset_witness_2956_18.json,prime_coset,,,,512,512,981983b4ec87170b6d4d6962f3a968cb0cf9b3a59b584c46168eaa56e26e3877
+2956,396,verified_exact,results/small_exact_replay.json (order 2956),Math74 explicit ordinary Hadamard,,,,0,0,4c81c15cc1bdf7a565ebd3125324a0d6d453d689cd53b9551243e0bec97419bc
 2980,420,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1489,,,,,
 2988,428,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1493,,,,,
 2996,436,verified_exact,results/classical_gs_replay.json (order 2996),group-developed Goethals-Seidel,,,,0,0,

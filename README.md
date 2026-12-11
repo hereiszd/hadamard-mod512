@@ -6,13 +6,13 @@ $$
 HH^\mathsf T \equiv H^\mathsf T H \equiv nI \pmod{512}.
 $$
 
-目前已覆盖 3004 以下除 2876 外的正四倍数阶。现有有限归约涉及 64 个余类及 1,694 个基例，其中 42 个余类已完整覆盖。共有 54 个基例缺少双侧模 512 见证，最小的是 2876 和 3004。普通 Hadamard 种子和 257 点八字阵列补上了 13604 阶，余类 292 由此完整覆盖。 [标记扩阶](results/marked_progressions.json) · [会议矩阵证书](results/conference_patches.json) · [直接扩阶](results/direct_inflation_witnesses.json) · [13604 阶证书](results/realified_inflation_witnesses.json) · [归约总账](results/mod512_research_ledger.json) · [基例表](results/gap_report.csv)
+目前已覆盖所有小于 3004 的正四倍数阶。现有有限归约涉及 64 个余类及 1,694 个基例，其中 42 个余类已完整覆盖。共有 53 个基例缺少双侧模 512 见证，最小的是 3004。普通 Hadamard 种子和 257 点八字阵列补上了 13604 阶，余类 292 由此完整覆盖。 [标记扩阶](results/marked_progressions.json) · [会议矩阵证书](results/conference_patches.json) · [直接扩阶](results/direct_inflation_witnesses.json) · [13604 阶证书](results/realified_inflation_witnesses.json) · [归约总账](results/mod512_research_ledger.json) · [基例表](results/gap_report.csv)
 
 研究记录计划每天北京时间 22:00 更新。
 
 | 内容 | 记录 |
 | --- | --- |
-| 每日研究简报 | [2026 年 12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
+| 每日研究简报 | [2026 年 12 月 11 日](updates/2026-12-11.md) · [12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
 | 研究目标与下一批检查点 | [研究计划](PLAN.md) |
 | 拼接归约、2676 阶双侧证书、2876 阶公开模 256 对照 | [初版阶段报告](RESEARCH_REPORT.md) |
 | 新的斜输入、会议矩阵、序列配对及扩大搜索范围 | [12 月 5 日续研记录](CONTINUATION_2026-12-05.md) |

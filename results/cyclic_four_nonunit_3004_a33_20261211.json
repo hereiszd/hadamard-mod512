@@ -1,0 +1,36 @@
+{
+  "order": 3004,
+  "group": [
+    3003
+  ],
+  "first_second": 39,
+  "last_second": 1463,
+  "scope": "four equal opposite pairs with minimum gcd equal to the anchor",
+  "previous_unit_doubling_receipt": "results/cyclic_four_unit_doubling_20261210.jsonl",
+  "anchor": 33,
+  "previous_two_doublings_receipt": "results/cyclic_four_two_doublings_hour_20261210.jsonl",
+  "state": "complete",
+  "next_second": null,
+  "completed_seconds": 106,
+  "counts": {
+    "raw_normalized_tuples": 204156,
+    "accepted_by_quotients": 830,
+    "EXCLUDED_BY_PARITY": 63,
+    "noncanonical_after_quotients": 647,
+    "NOT_ENUMERATED": 116,
+    "previously_excluded_two_doublings": 4
+  },
+  "quotient_exclusions": {
+    "3": 0,
+    "7": 106456,
+    "11": 59225,
+    "13": 25981,
+    "21": 624,
+    "33": 1160,
+    "39": 1858,
+    "77": 1520,
+    "91": 6502,
+    "143": 0
+  },
+  "receipt": "results/cyclic_four_nonunit_3004_a33_20261211.jsonl"
+}

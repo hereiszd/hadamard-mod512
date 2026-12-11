@@ -1,0 +1,33 @@
+{
+  "order": 3004,
+  "group": [
+    3003
+  ],
+  "first_second": 2,
+  "last_second": 1499,
+  "scope": "four equal opposite pairs including a unit, with the unit normalized to 1",
+  "previous_unit_doubling_receipt": "results/cyclic_four_unit_doubling_20261210.jsonl",
+  "state": "complete",
+  "next_second": 1500,
+  "completed_seconds": 1498,
+  "counts": {
+    "raw_normalized_tuples": 561375500,
+    "accepted_by_quotients": 150182,
+    "previously_excluded_unit_doubling": 348,
+    "EXCLUDED_BY_PARITY": 69706,
+    "noncanonical_after_quotients": 80128
+  },
+  "quotient_exclusions": {
+    "3": 0,
+    "7": 240360520,
+    "11": 142940824,
+    "13": 101791404,
+    "21": 43526746,
+    "33": 23421422,
+    "39": 4665430,
+    "77": 2290988,
+    "91": 2085412,
+    "143": 142572
+  },
+  "receipt": "results/cyclic_four_unit_3004_20261211.jsonl"
+}

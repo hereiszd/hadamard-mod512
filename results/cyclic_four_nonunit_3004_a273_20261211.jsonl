@@ -1,0 +1,6 @@
+{"second": 429, "counts": {"raw_normalized_tuples": 21, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 10, "11": 7, "13": 4}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}
+{"second": 546, "counts": {"raw_normalized_tuples": 15, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 14, "11": 0, "13": 1}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}
+{"second": 819, "counts": {"raw_normalized_tuples": 10, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 9, "11": 1}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}
+{"second": 858, "counts": {"raw_normalized_tuples": 6, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 3, "11": 2, "13": 1}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}
+{"second": 1001, "counts": {"raw_normalized_tuples": 3, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 3}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}
+{"second": 1092, "counts": {"raw_normalized_tuples": 1, "accepted_by_quotients": 0}, "quotient_exclusions": {"3": 0, "7": 1}, "parity_supports_examined": 0, "weight_compatible_supports": 0, "residual": []}

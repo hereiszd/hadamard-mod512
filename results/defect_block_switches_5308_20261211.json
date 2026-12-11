@@ -1,0 +1,966 @@
+{
+  "order": 5308,
+  "modulus": 512,
+  "seed": "data/sources/yum/dyadic_verified.json",
+  "seed_packed_sha256": "473da09bc731e2f1333cf7496003fb3f78ba50dc163fc59ac11c93172386dcb9",
+  "defect_basis_receipt": "results/rank_two_repair_5308_20261211.json",
+  "shape": [
+    6,
+    6
+  ],
+  "normalized_boolean_variables": 25,
+  "row_constraints": [
+    {
+      "line_types": [
+        0,
+        1
+      ],
+      "indices": [
+        1032,
+        1035
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -258,
+        -42,
+        70,
+        2,
+        -30,
+        258
+      ],
+      "remaining_differences": [
+        0,
+        30,
+        54
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        1
+      ],
+      "indices": [
+        1032,
+        1425
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        258,
+        -24,
+        36,
+        -44,
+        28,
+        258
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        2
+      ],
+      "indices": [
+        1032,
+        0
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -4,
+        -18,
+        -40,
+        40,
+        20,
+        2
+      ],
+      "remaining_differences": [
+        0,
+        12
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        2
+      ],
+      "indices": [
+        1032,
+        140
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        0,
+        -56,
+        54,
+        22,
+        -18,
+        510
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        3
+      ],
+      "indices": [
+        1032,
+        1036
+      ],
+      "old_dot": 768,
+      "block_dots": [
+        516,
+        -26,
+        -10,
+        22,
+        8,
+        258
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        0,
+        4
+      ],
+      "indices": [
+        1032,
+        1033
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        258,
+        40,
+        -36,
+        -48,
+        42,
+        0
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        0,
+        5
+      ],
+      "indices": [
+        1032,
+        516
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        510,
+        -6,
+        12,
+        6,
+        -10,
+        0
+      ],
+      "remaining_differences": [
+        0,
+        10,
+        32,
+        42
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        5
+      ],
+      "indices": [
+        1032,
+        656
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        2,
+        -46,
+        36,
+        6,
+        -2,
+        4
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        1,
+        2
+      ],
+      "indices": [
+        1035,
+        0
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        2,
+        20,
+        14,
+        -14,
+        -22,
+        256
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        1,
+        3
+      ],
+      "indices": [
+        1035,
+        1036
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -258,
+        -8,
+        56,
+        -4,
+        -42,
+        0
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        1,
+        4
+      ],
+      "indices": [
+        1035,
+        1033
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        0,
+        74,
+        -14,
+        -26,
+        -32,
+        -258
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        1,
+        5
+      ],
+      "indices": [
+        1035,
+        516
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -252,
+        20,
+        -18,
+        -24,
+        16,
+        2
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        2,
+        3
+      ],
+      "indices": [
+        0,
+        1036
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -4,
+        -28,
+        -14,
+        46,
+        -4,
+        -252
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        2,
+        4
+      ],
+      "indices": [
+        0,
+        1033
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -2,
+        10,
+        4,
+        -16,
+        2,
+        2
+      ],
+      "remaining_differences": [
+        0,
+        30,
+        46
+      ]
+    },
+    {
+      "line_types": [
+        2,
+        4
+      ],
+      "indices": [
+        0,
+        1431
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -2,
+        -16,
+        102,
+        -50,
+        -36,
+        2
+      ],
+      "remaining_differences": [
+        0,
+        30
+      ]
+    },
+    {
+      "line_types": [
+        2,
+        4
+      ],
+      "indices": [
+        0,
+        1795
+      ],
+      "old_dot": -512,
+      "block_dots": [
+        2,
+        0,
+        -30,
+        30,
+        -4,
+        -510
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        2,
+        5
+      ],
+      "indices": [
+        0,
+        516
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -10,
+        -12,
+        8,
+        -6,
+        10,
+        10
+      ],
+      "remaining_differences": [
+        0,
+        30,
+        46
+      ]
+    },
+    {
+      "line_types": [
+        2,
+        5
+      ],
+      "indices": [
+        0,
+        562
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        2,
+        -12,
+        8,
+        -6,
+        10,
+        -2
+      ],
+      "remaining_differences": [
+        0,
+        30
+      ]
+    },
+    {
+      "line_types": [
+        3,
+        4
+      ],
+      "indices": [
+        1036,
+        1033
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        258,
+        22,
+        -6,
+        -26,
+        6,
+        258
+      ],
+      "remaining_differences": [
+        0,
+        20
+      ]
+    },
+    {
+      "line_types": [
+        3,
+        4
+      ],
+      "indices": [
+        1036,
+        1431
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        258,
+        36,
+        16,
+        -60,
+        4,
+        258
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        3,
+        5
+      ],
+      "indices": [
+        1036,
+        516
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        510,
+        32,
+        -2,
+        -20,
+        -6,
+        -2
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        4,
+        5
+      ],
+      "indices": [
+        1033,
+        516
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        256,
+        -42,
+        32,
+        10,
+        0,
+        0
+      ],
+      "remaining_differences": []
+    }
+  ],
+  "column_constraints": [
+    {
+      "line_types": [
+        0,
+        1
+      ],
+      "indices": [
+        0,
+        1038
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        -4,
+        30,
+        2,
+        -4,
+        -24,
+        256
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        0,
+        2
+      ],
+      "indices": [
+        0,
+        1033
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        44,
+        22,
+        0,
+        -38,
+        -30,
+        2
+      ],
+      "remaining_differences": [
+        0,
+        4
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        2
+      ],
+      "indices": [
+        140,
+        1445
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -36,
+        42,
+        4,
+        -2,
+        -10,
+        2
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        3
+      ],
+      "indices": [
+        0,
+        1036
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        6,
+        -12,
+        2,
+        22,
+        -16,
+        -2
+      ],
+      "remaining_differences": [
+        0,
+        36
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        3
+      ],
+      "indices": [
+        0,
+        2441
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        16,
+        18,
+        -2,
+        -20,
+        -10,
+        -2
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        4
+      ],
+      "indices": [
+        0,
+        1032
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -38,
+        44,
+        0,
+        8,
+        -14,
+        -256
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        0,
+        5
+      ],
+      "indices": [
+        0,
+        516
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -36,
+        36,
+        -8,
+        18,
+        -18,
+        8
+      ],
+      "remaining_differences": [
+        0,
+        24,
+        36,
+        60
+      ]
+    },
+    {
+      "line_types": [
+        0,
+        5
+      ],
+      "indices": [
+        0,
+        656
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        24,
+        -32,
+        -4,
+        14,
+        -6,
+        4
+      ],
+      "remaining_differences": [
+        0,
+        36
+      ]
+    },
+    {
+      "line_types": [
+        1,
+        2
+      ],
+      "indices": [
+        1038,
+        1033
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        18,
+        -10,
+        258,
+        -4,
+        -8,
+        258
+      ],
+      "remaining_differences": [
+        0,
+        44
+      ]
+    },
+    {
+      "line_types": [
+        1,
+        2
+      ],
+      "indices": [
+        1038,
+        1445
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -42,
+        -10,
+        258,
+        36,
+        16,
+        -258
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        1,
+        3
+      ],
+      "indices": [
+        1038,
+        1036
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -44,
+        -20,
+        0,
+        36,
+        30,
+        -258
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        1,
+        4
+      ],
+      "indices": [
+        1038,
+        1032
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        48,
+        -56,
+        258,
+        -26,
+        36,
+        -516
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        1,
+        5
+      ],
+      "indices": [
+        1038,
+        516
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        38,
+        -20,
+        2,
+        -28,
+        8,
+        0
+      ],
+      "remaining_differences": [
+        0,
+        32
+      ]
+    },
+    {
+      "line_types": [
+        1,
+        5
+      ],
+      "indices": [
+        1038,
+        796
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -44,
+        -26,
+        2,
+        18,
+        46,
+        4
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        2,
+        3
+      ],
+      "indices": [
+        1033,
+        1036
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -4,
+        4,
+        258,
+        34,
+        -32,
+        -516
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        2,
+        4
+      ],
+      "indices": [
+        1033,
+        1032
+      ],
+      "old_dot": -256,
+      "block_dots": [
+        -20,
+        24,
+        0,
+        -12,
+        10,
+        -258
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        2,
+        5
+      ],
+      "indices": [
+        1033,
+        516
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        10,
+        -12,
+        256,
+        18,
+        -14,
+        -2
+      ],
+      "remaining_differences": []
+    },
+    {
+      "line_types": [
+        3,
+        4
+      ],
+      "indices": [
+        1036,
+        1032
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        -14,
+        -18,
+        -258,
+        36,
+        -4,
+        258
+      ],
+      "remaining_differences": [
+        0,
+        36
+      ]
+    },
+    {
+      "line_types": [
+        3,
+        4
+      ],
+      "indices": [
+        1036,
+        1440
+      ],
+      "old_dot": 512,
+      "block_dots": [
+        -42,
+        -22,
+        258,
+        36,
+        24,
+        258
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        3,
+        5
+      ],
+      "indices": [
+        1036,
+        516
+      ],
+      "old_dot": 0,
+      "block_dots": [
+        4,
+        42,
+        2,
+        -62,
+        12,
+        2
+      ],
+      "remaining_differences": [
+        0
+      ]
+    },
+    {
+      "line_types": [
+        4,
+        5
+      ],
+      "indices": [
+        1032,
+        516
+      ],
+      "old_dot": 256,
+      "block_dots": [
+        16,
+        -22,
+        256,
+        32,
+        -26,
+        0
+      ],
+      "remaining_differences": []
+    }
+  ],
+  "nodes_by_depth": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "whole_candidates": [],
+  "status": "EXCLUDED",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED",
+  "full_matrix": null
+}

@@ -128,6 +128,15 @@ def read_receipt(state, row, start):
     elif name.startswith(TRANSLATED_GS):
         p, anchors = proof["prime"], proof["anchors"]
         expected = f"{TRANSLATED_GS}{order}_a" + "x".join(map(str, anchors))
+        if source := proof.get("paley_section"):
+            section_path = RESULTS / "paley_sections_719_751_20261210.json"
+            if (source != section_path.as_posix() or len(anchors) != 4
+                    or proof["paley_section_sha256"] != sha256(section_path.read_bytes()).hexdigest()):
+                raise ValueError(f"Paley section scope differs for {name}")
+            section = next(row for row in json.loads(section_path.read_bytes())["sections"] if row["field_size"] == p)
+            if not set(anchors) <= set(section["row_labels"]):
+                raise ValueError(f"Paley section anchors differ for {name}")
+            expected += "_paley12"
         if (group != [p] or order != 4*p or len(anchors) not in (4,5) or len(set(anchors)) != len(anchors)
                 or any(not 0 <= a < p for a in anchors) or start["case"] != expected):
             raise ValueError(f"quadratic-character anchor scope differs for {name}")

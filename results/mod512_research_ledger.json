@@ -18,11 +18,11 @@
   "largest_base": 56684,
   "status_counts": {
     "proved_exact": 1130,
-    "verified_exact": 405,
-    "verified_mod512_two_sided": 16,
+    "verified_exact": 407,
+    "verified_mod512_two_sided": 15,
     "proved_mod512_two_sided": 89,
     "unresolved": 32,
-    "witness_mod256": 22
+    "witness_mod256": 21
   },
   "classes_with_all_bases_locally_proved": [
     4,
@@ -68,9 +68,8 @@
     452,
     484
   ],
-  "without_mod512_witness_count": 54,
+  "without_mod512_witness_count": 53,
   "smallest_without_mod512_witness": [
-    2876,
     3004,
     3452,
     3884,
@@ -89,7 +88,8 @@
     7484,
     7628,
     7916,
-    7948
+    7948,
+    8108
   ],
   "rows": [
     {
@@ -6270,7 +6270,7 @@
     {
       "residue": 316,
       "base_count": 66,
-      "smallest_without_mod512_witness": 2876,
+      "smallest_without_mod512_witness": 5948,
       "selected": {
         "method": "conference_progression_cover",
         "T": 34108,
@@ -6298,13 +6298,12 @@
         "replay": "results/conference_progressions.json",
         "base_status_counts": {
           "proved_exact": 41,
-          "verified_exact": 10,
-          "witness_mod256": 1,
+          "verified_exact": 11,
           "unresolved": 5,
           "verified_mod512_two_sided": 1,
           "proved_mod512_two_sided": 8
         },
-        "without_mod512_witness": 6,
+        "without_mod512_witness": 5,
         "pending_independent_replay": 0
       },
       "candidates": [
@@ -6335,13 +6334,12 @@
           "replay": "results/conference_progressions.json",
           "base_status_counts": {
             "proved_exact": 41,
-            "verified_exact": 10,
-            "witness_mod256": 1,
+            "verified_exact": 11,
             "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 8
           },
-          "without_mod512_witness": 6,
+          "without_mod512_witness": 5,
           "pending_independent_replay": 0
         },
         {
@@ -6362,13 +6360,12 @@
           },
           "base_status_counts": {
             "proved_exact": 73,
-            "verified_exact": 11,
-            "witness_mod256": 1,
+            "verified_exact": 12,
             "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 20
           },
-          "without_mod512_witness": 6,
+          "without_mod512_witness": 5,
           "pending_independent_replay": 0
         },
         {
@@ -6389,13 +6386,12 @@
           },
           "base_status_counts": {
             "proved_exact": 218,
-            "verified_exact": 11,
-            "witness_mod256": 1,
+            "verified_exact": 12,
             "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 71
           },
-          "without_mod512_witness": 6,
+          "without_mod512_witness": 5,
           "pending_independent_replay": 0
         },
         {
@@ -6416,13 +6412,12 @@
           },
           "base_status_counts": {
             "proved_exact": 664,
-            "verified_exact": 11,
-            "witness_mod256": 1,
+            "verified_exact": 12,
             "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 255
           },
-          "without_mod512_witness": 6,
+          "without_mod512_witness": 5,
           "pending_independent_replay": 0
         },
         {
@@ -6443,13 +6438,12 @@
           },
           "base_status_counts": {
             "proved_exact": 859,
-            "verified_exact": 11,
-            "witness_mod256": 1,
+            "verified_exact": 12,
             "unresolved": 5,
             "verified_mod512_two_sided": 1,
             "proved_mod512_two_sided": 333
           },
-          "without_mod512_witness": 6,
+          "without_mod512_witness": 5,
           "pending_independent_replay": 0
         }
       ]
@@ -7969,8 +7963,7 @@
         },
         "base_status_counts": {
           "proved_exact": 6,
-          "verified_exact": 3,
-          "verified_mod512_two_sided": 1
+          "verified_exact": 4
         },
         "without_mod512_witness": 0,
         "pending_independent_replay": 0
@@ -7992,8 +7985,7 @@
           },
           "base_status_counts": {
             "proved_exact": 6,
-            "verified_exact": 3,
-            "verified_mod512_two_sided": 1
+            "verified_exact": 4
           },
           "without_mod512_witness": 0,
           "pending_independent_replay": 0
@@ -8016,8 +8008,7 @@
           },
           "base_status_counts": {
             "proved_exact": 160,
-            "verified_exact": 3,
-            "verified_mod512_two_sided": 1,
+            "verified_exact": 4,
             "unresolved": 38,
             "proved_mod512_two_sided": 5
           },
@@ -8042,8 +8033,7 @@
           },
           "base_status_counts": {
             "proved_exact": 330,
-            "verified_exact": 3,
-            "verified_mod512_two_sided": 1,
+            "verified_exact": 4,
             "unresolved": 81,
             "proved_mod512_two_sided": 7
           },
@@ -8068,8 +8058,7 @@
           },
           "base_status_counts": {
             "proved_exact": 874,
-            "verified_exact": 3,
-            "verified_mod512_two_sided": 1,
+            "verified_exact": 4,
             "unresolved": 291,
             "proved_mod512_two_sided": 23
           },
@@ -8094,8 +8083,7 @@
           },
           "base_status_counts": {
             "proved_exact": 885,
-            "verified_exact": 3,
-            "verified_mod512_two_sided": 1,
+            "verified_exact": 4,
             "unresolved": 300,
             "proved_mod512_two_sided": 23
           },
