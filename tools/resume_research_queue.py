@@ -48,6 +48,13 @@ def save(path, record):
     write_atomic(path, (json.dumps(record, indent=2, ensure_ascii=False) + "\n").encode("utf-8"))
 
 
+def reproduces(record, path, *, ignore=()):
+    def comparable(value):
+        return json.dumps({key:item for key,item in value.items() if key not in ignore}, sort_keys=True)
+
+    return comparable(record) == comparable(load(path))
+
+
 def receipt_paths(results, case):
     return sorted(results.glob(f"{case}_dec07_attempt*.json"))
 

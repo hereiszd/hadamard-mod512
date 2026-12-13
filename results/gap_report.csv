@@ -48,7 +48,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 420,420,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,419,,,,,
 428,428,verified_exact,results/small_exact_replay.json (order 428),Math74 explicit ordinary Hadamard,,,,0,0,7e23cad57a71ab5c9f0cb9b145f876d779e7051a0586a36af22d81a684cd1610
 436,436,verified_exact,results/small_exact_replay.json (order 436),Math74 explicit ordinary Hadamard,,,,0,0,be1c4188274bc2233725c97a5545e2f45a06f8b62a40301f2e91aa802f7056f4
-444,444,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,443,,,,,
 452,452,verified_exact,results/small_exact_replay.json (order 452),Math74 explicit ordinary Hadamard,,,,0,0,9b1075e896381565c3ebf5f48ae1983d2793b0b62fbebd90065d76d8531b0a1c
 460,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,229,,,,,
 468,468,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,467,,,,,
@@ -103,7 +102,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 932,420,verified_exact,results/small_exact_replay.json (order 932),Math74 explicit ordinary Hadamard,,,,0,0,1cd16b163bd1ec1c57e2bcbcf1f4f1e5f175a19d8ae1e8d4e78aee739f7f311d
 940,428,verified_exact,results/small_exact_replay.json (order 940),Math74 explicit ordinary Hadamard,,,,0,0,4c97b69727fe28bc5b8b05c83674339b1f34622dcb29726985700afadc2448b9
 948,436,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,947,,,,,
-956,444,verified_exact,results/small_exact_replay.json (order 956),Math74 explicit ordinary Hadamard,,,,0,0,a230ae242a34715d04c27414f4d80fe4c57744858446686a57c4992f100b8b69
 964,452,verified_exact,results/small_exact_replay.json (order 964),Math74 explicit ordinary Hadamard,,,,0,0,8a36b313c51be8aaebd983e81c154162625151b519d52d5d667e0407fb1dfaec
 972,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,971,,,,,
 980,468,verified_exact,results/small_exact_replay.json (order 980),Math74 explicit ordinary Hadamard,,,,0,0,e0d77845d11255ddd48d6a9482501cff362c4e6a6900fc8216f44946b4edf2cd
@@ -155,7 +153,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 1444,420,verified_exact,results/small_exact_replay.json (order 1444),Math74 explicit ordinary Hadamard,,,,0,0,8ce8ed88df34c4c4ce26556b15269609b8b97b2af60bdcab8132aee9fc180bdf
 1452,428,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,1451,,,,,
 1460,436,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,1459,,,,,
-1468,444,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,733,,,,,
 1476,452,verified_exact,results/small_exact_replay.json (order 1476),Math74 explicit ordinary Hadamard,,,,0,0,bcf2c1486c3808eb9926439d5026b0ed2008b325a9c71201be66fc6fd769d0c8
 1484,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,1483,,,,,
 1492,468,verified_exact,results/small_exact_replay.json (order 1492),Math74 explicit ordinary Hadamard,,,,0,0,4f1b923669ba47d53e994cd6cae2c1a18bb6a73769162185f0dbaeae8ad189f1
@@ -205,7 +202,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 1956,420,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,977,,,,,
 1964,428,verified_exact,results/small_exact_replay.json (order 1964),Math74 explicit ordinary Hadamard,,,,0,0,1e6362b1a4060045002309708a859f6bf420561285971c5b4912fb9d5f1d6d86
 1972,436,verified_exact,results/small_exact_replay.json (order 1972),Math74 explicit ordinary Hadamard,,,,0,0,b19d95ff19962591b187a835f26320b75d5ab360fe6a437b44c9fc2d74e202cd
-1980,444,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,1979,,,,,
 1988,452,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,1987,,,,,
 1996,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,997,,,,,
 2004,468,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,2003,,,,,
@@ -251,7 +247,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 2468,420,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,2467,,,,,
 2476,428,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1237,,,,,
 2484,436,verified_exact,results/small_exact_replay.json (order 2484),Math74 explicit ordinary Hadamard,,,,0,0,792ed9cacc7f3f87dfcafc71718ebf2a2e9497ed9fd284581d2feab34402c80d
-2492,444,verified_exact,results/small_exact_replay.json (order 2492),Math74 explicit ordinary Hadamard,,,,0,0,32dd8386cce587d9bdae40519cd61cfc05bd1282d35d131e6a98682c212ead4e
 2500,452,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1249,,,,,
 2508,460,verified_exact,results/small_exact_replay.json (order 2508),Math74 explicit ordinary Hadamard,,,,0,0,d9d02e6873ada54407cf5d78e05e38a38bd8204b38a7b34a0045999f7f2805ba
 2516,468,verified_exact,results/small_exact_replay.json (order 2516),Math74 explicit ordinary Hadamard,,,,0,0,821a33701648e271aa4e44175ef4c2143c1c5d423ed8c229e2ed37a4da86c323
@@ -295,7 +290,6 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 2980,420,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1489,,,,,
 2988,428,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1493,,,,,
 2996,436,verified_exact,results/classical_gs_replay.json (order 2996),group-developed Goethals-Seidel,,,,0,0,
-3004,444,witness_mod256,https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/witnesses/results.jsonl,,,,,256,256,5f363607c83c2cb1cd4f3eedee84571684755296fbf136a3b2b85540e6f15fea
 3012,452,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,3011,,,,,
 3020,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,3019,,,,,
 3028,468,verified_exact,results/small_exact_replay.json (order 3028),Math74 explicit ordinary Hadamard,,,,0,0,1f151fca75e6a3f5fa9f092279cbf0c7944f1b14b4a9c0403c1a4ecdef5d3972
@@ -443,7 +437,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 4868,260,verified_exact,results/small_exact_replay.json (order 4868),Math74 explicit ordinary Hadamard,,,,0,0,0deb54cc2554e5d7f8fe4da7e72bff45fb686bc294f203793d624149be6a1878
 4876,268,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2437,,,,,
 4884,276,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2441,,,,,
-4892,284,proved_mod512_two_sided,results/conference_patches.json,replicated Paley conference,397,796,,,,
+4892,284,verified_exact,results/verma_nine_exact_20261213.json (order 4892),"Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",,,,0,0,411893a32c02346da6131c9b421706876a9df79e28ba7042bbcd905091b9fefa
 4900,292,verified_exact,results/small_exact_replay.json (order 4900),Math74 explicit ordinary Hadamard,,,,0,0,11cd830c419cfd4de9663bdc703b4bac1f22d76687aa8677360a9d71f7e73893
 4908,300,verified_exact,results/small_exact_replay.json (order 4908),Math74 explicit ordinary Hadamard,,,,0,0,4fdb5b98caf4dbc2d42ba75186d8dd022bfa1e35ae5efd0eb9410b59276b75d4
 4916,308,verified_exact,results/small_exact_replay.json (order 4916),Math74 explicit ordinary Hadamard,,,,0,0,969b0af908d155f191659e58dcc22be554914594e7b4846b676d9e0c814f3813
@@ -515,7 +509,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 5868,236,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,5867,,,,,
 5876,244,verified_exact,results/classical_gs_replay.json (order 5876),group-developed Goethals-Seidel,,,,0,0,
 5884,252,verified_mod512_two_sided,results/marked_progressions.json,weight-9 marked progression,,764,5120,512,512,ea493bc469ec38e0db7027a67303b7a71602a762c910d29f07d905aff10a53dd
-5892,260,unresolved,,,,,,,,
+5892,260,verified_exact,results/verma_nine_exact_20261213.json (order 5892),"Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",,,,0,0,197e81b413dac99cdd8e0f08c9adf2c750f5c0758721245bd8fab918edb31a7d
 5900,268,verified_exact,results/small_exact_replay.json (order 5900),Math74 explicit ordinary Hadamard,,,,0,0,874d29b7140eb0e3c44ad631615b5d7e550ac6cec6ebd10c4fa32fb2a404a567
 5908,276,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2953,,,,,
 5916,284,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2957,,,,,
@@ -607,7 +601,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 7108,452,verified_exact,results/small_exact_replay.json (order 7108),Math74 explicit ordinary Hadamard,,,,0,0,696c6b887a7dc01522245183c79af2f6f11f2d718215b525ffc435e5dda2ef2c
 7116,460,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,3557,,,,,
 7124,468,verified_exact,results/classical_gs_replay.json (order 7124),group-developed Goethals-Seidel,,,,0,0,
-7132,476,witness_mod256,https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/witnesses/results.jsonl,,,,,768,768,ebd1ef209a12e0d851b27770f1d70e0ad63350a35805cb3f56ec8474e5032ca3
+7132,476,verified_exact,results/verma_nine_exact_20261213.json (order 7132),"Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",,,,0,0,c81bf8fa705c11e239788d6aaf79822e9bbda2c4dd768d801d7a0626b29c7de7
 7140,484,verified_exact,results/small_exact_replay.json (order 7140),Math74 explicit ordinary Hadamard,,,,0,0,dda9fe78ddbec7acd96051272fbfecde1234739b7203ab0543a1c8fc8ed450f2
 7148,492,witness_mod256,https://github.com/syumdev/hadamard-mod256/blob/76f228771f04fbf4e9e55e0a1e58b6225d49d74f/m256/reports/witnesses/results.jsonl,,,,,256,256,021f3f7a0be7b64e16e478913a8b0543e441ca6ae9c87c23412d0eeb32cdda80
 7156,500,verified_exact,results/small_exact_replay.json (order 7156),Math74 explicit ordinary Hadamard,,,,0,0,0f469541ed9bbbf4b7bcfd2a12863ebd42cfd8339f23e725ba2efcd4e7b806d5

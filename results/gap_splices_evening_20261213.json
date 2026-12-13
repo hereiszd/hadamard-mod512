@@ -1,0 +1,4306 @@
+{
+  "state": "complete",
+  "scope": "ledger candidates and mixed splice arithmetic only",
+  "classes": [
+    {
+      "residue": 380,
+      "orders": [
+        3452,
+        9596
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 10108,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          10108
+        ],
+        [
+          "direct_inflation_cover",
+          22396
+        ],
+        [
+          "splice",
+          56700
+        ],
+        [
+          "splice",
+          250236
+        ],
+        [
+          "splice",
+          359292
+        ]
+      ]
+    },
+    {
+      "residue": 300,
+      "orders": [
+        3884,
+        9004,
+        21292
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 21804,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          21804
+        ],
+        [
+          "conference_progression_cover",
+          47404
+        ],
+        [
+          "splice",
+          116012
+        ],
+        [
+          "splice",
+          209196
+        ],
+        [
+          "splice",
+          361772
+        ]
+      ]
+    },
+    {
+      "residue": 492,
+      "orders": [
+        4076,
+        7148,
+        8684,
+        11756
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 12268,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          12268
+        ],
+        [
+          "direct_inflation_cover",
+          58348
+        ],
+        [
+          "splice",
+          96236
+        ],
+        [
+          "splice",
+          171500
+        ],
+        [
+          "splice",
+          547820
+        ]
+      ]
+    },
+    {
+      "residue": 252,
+      "orders": [
+        4348
+      ],
+      "selected": "splice",
+      "threshold": 13052,
+      "recorded_alternatives": [
+        [
+          "splice",
+          13052
+        ],
+        [
+          "splice",
+          141564
+        ],
+        [
+          "splice",
+          309500
+        ],
+        [
+          "splice",
+          373500
+        ],
+        [
+          "splice",
+          527100
+        ]
+      ]
+    },
+    {
+      "residue": 428,
+      "orders": [
+        5036,
+        8108,
+        13228
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 13740,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          13740
+        ],
+        [
+          "direct_inflation_cover",
+          32172
+        ],
+        [
+          "splice",
+          53676
+        ],
+        [
+          "splice",
+          548268
+        ],
+        [
+          "splice",
+          1204140
+        ]
+      ]
+    },
+    {
+      "residue": 156,
+      "orders": [
+        5276
+      ],
+      "selected": "direct_inflation_cover",
+      "threshold": 7836,
+      "recorded_alternatives": [
+        [
+          "direct_inflation_cover",
+          7836
+        ],
+        [
+          "weight_three_enlargement",
+          51356
+        ],
+        [
+          "splice",
+          60060
+        ],
+        [
+          "splice",
+          221340
+        ],
+        [
+          "splice",
+          257180
+        ]
+      ]
+    },
+    {
+      "residue": 188,
+      "orders": [
+        5308
+      ],
+      "selected": "conference_progression_cover",
+      "threshold": 5820,
+      "recorded_alternatives": [
+        [
+          "conference_progression_cover",
+          5820
+        ],
+        [
+          "splice",
+          21692
+        ],
+        [
+          "splice",
+          140988
+        ],
+        [
+          "splice",
+          188604
+        ],
+        [
+          "splice",
+          426684
+        ]
+      ]
+    },
+    {
+      "residue": 316,
+      "orders": [
+        5948,
+        7484,
+        9532,
+        11068,
+        15164
+      ],
+      "selected": "conference_progression_cover",
+      "threshold": 34108,
+      "recorded_alternatives": [
+        [
+          "conference_progression_cover",
+          34108
+        ],
+        [
+          "splice",
+          57148
+        ],
+        [
+          "splice",
+          157500
+        ],
+        [
+          "splice",
+          480060
+        ],
+        [
+          "splice",
+          619836
+        ]
+      ]
+    },
+    {
+      "residue": 332,
+      "orders": [
+        6476,
+        6988
+      ],
+      "selected": "direct_inflation_cover",
+      "threshold": 7500,
+      "recorded_alternatives": [
+        [
+          "direct_inflation_cover",
+          7500
+        ],
+        [
+          "splice",
+          15180
+        ],
+        [
+          "splice",
+          184140
+        ],
+        [
+          "splice",
+          353100
+        ],
+        [
+          "splice",
+          372044
+        ]
+      ]
+    },
+    {
+      "residue": 508,
+      "orders": [
+        6652,
+        10748,
+        20476,
+        23036,
+        27644,
+        28156,
+        29692
+      ],
+      "selected": "splice",
+      "threshold": 43516,
+      "recorded_alternatives": [
+        [
+          "splice",
+          43516
+        ],
+        [
+          "splice",
+          156156
+        ],
+        [
+          "splice",
+          432124
+        ],
+        [
+          "splice",
+          561660
+        ],
+        [
+          "splice",
+          675324
+        ]
+      ]
+    },
+    {
+      "residue": 460,
+      "orders": [
+        7628,
+        11212
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 11724,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          11724
+        ],
+        [
+          "direct_inflation_cover",
+          24012
+        ],
+        [
+          "conference_progression_cover",
+          89548
+        ],
+        [
+          "splice",
+          222156
+        ],
+        [
+          "splice",
+          457164
+        ]
+      ]
+    },
+    {
+      "residue": 236,
+      "orders": [
+        7916
+      ],
+      "selected": "direct_inflation_cover",
+      "threshold": 8428,
+      "recorded_alternatives": [
+        [
+          "direct_inflation_cover",
+          8428
+        ],
+        [
+          "weight_three_enlargement",
+          18668
+        ],
+        [
+          "splice",
+          106220
+        ],
+        [
+          "splice",
+          171756
+        ],
+        [
+          "splice",
+          467180
+        ]
+      ]
+    },
+    {
+      "residue": 268,
+      "orders": [
+        7948,
+        18188
+      ],
+      "selected": "splice",
+      "threshold": 20748,
+      "recorded_alternatives": [
+        [
+          "splice",
+          20748
+        ],
+        [
+          "splice",
+          43788
+        ],
+        [
+          "splice",
+          317196
+        ],
+        [
+          "splice",
+          429324
+        ],
+        [
+          "splice",
+          453900
+        ]
+      ]
+    },
+    {
+      "residue": 476,
+      "orders": [
+        8156,
+        9692,
+        23516
+      ],
+      "selected": "splice",
+      "threshold": 39900,
+      "recorded_alternatives": [
+        [
+          "splice",
+          39900
+        ],
+        [
+          "splice",
+          109020
+        ],
+        [
+          "splice",
+          473052
+        ],
+        [
+          "splice",
+          769500
+        ],
+        [
+          "splice",
+          1012700
+        ]
+      ]
+    },
+    {
+      "residue": 204,
+      "orders": [
+        8396,
+        20684
+      ],
+      "selected": "splice",
+      "threshold": 22220,
+      "recorded_alternatives": [
+        [
+          "splice",
+          22220
+        ],
+        [
+          "splice",
+          46284
+        ],
+        [
+          "splice",
+          150220
+        ],
+        [
+          "splice",
+          177356
+        ],
+        [
+          "splice",
+          384204
+        ]
+      ]
+    },
+    {
+      "residue": 468,
+      "orders": [
+        10708,
+        12756
+      ],
+      "selected": "splice",
+      "threshold": 41940,
+      "recorded_alternatives": [
+        [
+          "splice",
+          41940
+        ],
+        [
+          "splice",
+          280532
+        ],
+        [
+          "splice",
+          399828
+        ],
+        [
+          "splice",
+          638420
+        ],
+        [
+          "splice",
+          760276
+        ]
+      ]
+    },
+    {
+      "residue": 284,
+      "orders": [
+        11548
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 12060,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          12060
+        ],
+        [
+          "conference_progression_cover",
+          41756
+        ],
+        [
+          "splice",
+          78108
+        ],
+        [
+          "splice",
+          223004
+        ],
+        [
+          "splice",
+          308508
+        ]
+      ]
+    },
+    {
+      "residue": 388,
+      "orders": [
+        11652,
+        17796
+      ],
+      "selected": "splice",
+      "threshold": 25476,
+      "recorded_alternatives": [
+        [
+          "splice",
+          25476
+        ],
+        [
+          "splice",
+          116100
+        ],
+        [
+          "splice",
+          223108
+        ],
+        [
+          "splice",
+          314244
+        ],
+        [
+          "splice",
+          618372
+        ]
+      ]
+    },
+    {
+      "residue": 436,
+      "orders": [
+        13236,
+        15796
+      ],
+      "selected": "corner_progression_cover",
+      "threshold": 16308,
+      "recorded_alternatives": [
+        [
+          "corner_progression_cover",
+          16308
+        ],
+        [
+          "conference_progression_cover",
+          115636
+        ],
+        [
+          "splice",
+          157108
+        ],
+        [
+          "splice",
+          165300
+        ],
+        [
+          "splice",
+          268212
+        ]
+      ]
+    },
+    {
+      "residue": 500,
+      "orders": [
+        17396,
+        19956,
+        25076,
+        26612
+      ],
+      "selected": "splice",
+      "threshold": 36852,
+      "recorded_alternatives": [
+        [
+          "splice",
+          36852
+        ],
+        [
+          "splice",
+          413172
+        ],
+        [
+          "splice",
+          419316
+        ],
+        [
+          "splice",
+          546804
+        ],
+        [
+          "splice",
+          801780
+        ]
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "order": 3452,
+      "residue": 380,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        380,
+        892,
+        1404,
+        1916,
+        2428,
+        2940
+      ],
+      "nearest_seed": 2940,
+      "splices": []
+    },
+    {
+      "order": 3884,
+      "residue": 300,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        300,
+        812,
+        1324,
+        1836,
+        2348,
+        2860,
+        3372
+      ],
+      "nearest_seed": 3372,
+      "splices": [
+        {
+          "single": 10,
+          "double": 3,
+          "minimum": 3884,
+          "additional_steps": 0,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "24",
+          "double_diagonal": "24"
+        }
+      ]
+    },
+    {
+      "order": 4076,
+      "residue": 492,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        492,
+        1004,
+        1516,
+        2028,
+        2540,
+        3052,
+        3564
+      ],
+      "nearest_seed": 3564,
+      "splices": []
+    },
+    {
+      "order": 4348,
+      "residue": 252,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        252,
+        764,
+        1276,
+        1788,
+        2300,
+        2812,
+        3324,
+        3836
+      ],
+      "nearest_seed": 3836,
+      "splices": []
+    },
+    {
+      "order": 5036,
+      "residue": 428,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        428,
+        940,
+        1452,
+        1964,
+        2476,
+        2988,
+        3500,
+        4012,
+        4524
+      ],
+      "nearest_seed": 4524,
+      "splices": [
+        {
+          "single": 6,
+          "double": 1,
+          "minimum": 2988,
+          "additional_steps": 4,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "status": "EXCLUDED",
+          "case": "within_cross_block"
+        }
+      ]
+    },
+    {
+      "order": 5276,
+      "residue": 156,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        156,
+        668,
+        1180,
+        1692,
+        2204,
+        2716,
+        3228,
+        3740,
+        4252,
+        4764
+      ],
+      "nearest_seed": 4764,
+      "splices": []
+    },
+    {
+      "order": 5308,
+      "residue": 188,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        188,
+        700,
+        1212,
+        1724,
+        2236,
+        2748,
+        3260,
+        3772,
+        4284,
+        4796
+      ],
+      "nearest_seed": 4796,
+      "splices": [
+        {
+          "single": 4,
+          "double": 8,
+          "minimum": 2236,
+          "additional_steps": 6,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "22",
+          "double_diagonal": "22"
+        },
+        {
+          "single": 6,
+          "double": 17,
+          "minimum": 4284,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "11"
+          ],
+          "status": "EXCLUDED",
+          "case": "scalar_corners_188",
+          "single_corrected_pairs": [
+            [
+              -2,
+              -18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "k": "11",
+          "weight": "-9",
+          "single_diagonal": "-220/9",
+          "double_diagonal": "220"
+        }
+      ]
+    },
+    {
+      "order": 5948,
+      "residue": 316,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        316,
+        828,
+        1340,
+        1852,
+        2364,
+        2876,
+        3388,
+        3900,
+        4412,
+        4924,
+        5436
+      ],
+      "nearest_seed": 5436,
+      "splices": []
+    },
+    {
+      "order": 6476,
+      "residue": 332,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        332,
+        844,
+        1356,
+        1868,
+        2380,
+        2892,
+        3404,
+        3916,
+        4428,
+        4940,
+        5452,
+        5964
+      ],
+      "nearest_seed": 5964,
+      "splices": []
+    },
+    {
+      "order": 6652,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140
+      ],
+      "nearest_seed": 6140,
+      "splices": []
+    },
+    {
+      "order": 6988,
+      "residue": 332,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        332,
+        844,
+        1356,
+        1868,
+        2380,
+        2892,
+        3404,
+        3916,
+        4428,
+        4940,
+        5452,
+        5964
+      ],
+      "nearest_seed": 5964,
+      "splices": []
+    },
+    {
+      "order": 7148,
+      "residue": 492,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        492,
+        1004,
+        1516,
+        2028,
+        2540,
+        3052,
+        3564,
+        4588,
+        5100,
+        5612,
+        6124,
+        6636
+      ],
+      "nearest_seed": 6636,
+      "splices": []
+    },
+    {
+      "order": 7484,
+      "residue": 316,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        316,
+        828,
+        1340,
+        1852,
+        2364,
+        2876,
+        3388,
+        3900,
+        4412,
+        4924,
+        5436,
+        6460,
+        6972
+      ],
+      "nearest_seed": 6972,
+      "splices": []
+    },
+    {
+      "order": 7628,
+      "residue": 460,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        460,
+        972,
+        1484,
+        1996,
+        2508,
+        3020,
+        3532,
+        4044,
+        4556,
+        5068,
+        5580,
+        6092,
+        6604,
+        7116
+      ],
+      "nearest_seed": 7116,
+      "splices": []
+    },
+    {
+      "order": 7916,
+      "residue": 236,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        236,
+        748,
+        1260,
+        1772,
+        2284,
+        2796,
+        3308,
+        3820,
+        4332,
+        4844,
+        5356,
+        5868,
+        6380,
+        6892,
+        7404
+      ],
+      "nearest_seed": 7404,
+      "splices": [
+        {
+          "single": 18,
+          "double": 7,
+          "minimum": 5868,
+          "additional_steps": 4,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "48",
+          "double_diagonal": "48"
+        }
+      ]
+    },
+    {
+      "order": 7948,
+      "residue": 268,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        268,
+        780,
+        1292,
+        1804,
+        2316,
+        2828,
+        3340,
+        3852,
+        4364,
+        4876,
+        5388,
+        5900,
+        6412,
+        6924,
+        7436
+      ],
+      "nearest_seed": 7436,
+      "splices": [
+        {
+          "single": 8,
+          "double": 18,
+          "minimum": 6924,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "50",
+          "double_diagonal": "50"
+        }
+      ]
+    },
+    {
+      "order": 8108,
+      "residue": 428,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        428,
+        940,
+        1452,
+        1964,
+        2476,
+        2988,
+        3500,
+        4012,
+        4524,
+        5548,
+        6060,
+        6572,
+        7084,
+        7596
+      ],
+      "nearest_seed": 7596,
+      "splices": [
+        {
+          "single": 6,
+          "double": 1,
+          "minimum": 2988,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "status": "EXCLUDED",
+          "case": "within_cross_block"
+        },
+        {
+          "single": 10,
+          "double": 3,
+          "minimum": 5548,
+          "additional_steps": 5,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            6,
+            3,
+            7,
+            3
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 14,
+          "double": 5,
+          "minimum": 8108,
+          "additional_steps": 0,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            14,
+            5,
+            13,
+            13
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -8,
+              -8
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        }
+      ]
+    },
+    {
+      "order": 8156,
+      "residue": 476,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        476,
+        988,
+        1500,
+        2012,
+        2524,
+        3036,
+        3548,
+        4060,
+        4572,
+        5084,
+        5596,
+        6108,
+        6620,
+        7132,
+        7644
+      ],
+      "nearest_seed": 7644,
+      "splices": []
+    },
+    {
+      "order": 8396,
+      "residue": 204,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        204,
+        716,
+        1228,
+        1740,
+        2252,
+        2764,
+        3276,
+        3788,
+        4300,
+        4812,
+        5324,
+        5836,
+        6348,
+        6860,
+        7372,
+        7884
+      ],
+      "nearest_seed": 7884,
+      "splices": [
+        {
+          "single": 6,
+          "double": 33,
+          "minimum": 7884,
+          "additional_steps": 1,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "76",
+          "double_diagonal": "76"
+        }
+      ]
+    },
+    {
+      "order": 8684,
+      "residue": 492,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        492,
+        1004,
+        1516,
+        2028,
+        2540,
+        3052,
+        3564,
+        4588,
+        5100,
+        5612,
+        6124,
+        6636,
+        7660,
+        8172
+      ],
+      "nearest_seed": 8172,
+      "splices": []
+    },
+    {
+      "order": 9004,
+      "residue": 300,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        300,
+        812,
+        1324,
+        1836,
+        2348,
+        2860,
+        3372,
+        4396,
+        4908,
+        5420,
+        5932,
+        6444,
+        6956,
+        7468,
+        7980,
+        8492
+      ],
+      "nearest_seed": 8492,
+      "splices": [
+        {
+          "single": 10,
+          "double": 3,
+          "minimum": 3884,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "24",
+          "double_diagonal": "24"
+        },
+        {
+          "single": 18,
+          "double": 7,
+          "minimum": 7468,
+          "additional_steps": 3,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            10,
+            3,
+            9,
+            11
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -8,
+              -8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        }
+      ]
+    },
+    {
+      "order": 9532,
+      "residue": 316,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        316,
+        828,
+        1340,
+        1852,
+        2364,
+        2876,
+        3388,
+        3900,
+        4412,
+        4924,
+        5436,
+        6460,
+        6972,
+        7996,
+        8508,
+        9020
+      ],
+      "nearest_seed": 9020,
+      "splices": []
+    },
+    {
+      "order": 9596,
+      "residue": 380,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        380,
+        892,
+        1404,
+        1916,
+        2428,
+        2940,
+        3964,
+        4476,
+        4988,
+        5500,
+        6012,
+        6524,
+        7036,
+        7548,
+        8060,
+        8572,
+        9084
+      ],
+      "nearest_seed": 9084,
+      "splices": [
+        {
+          "single": 12,
+          "double": 12,
+          "minimum": 9084,
+          "additional_steps": 1,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "46",
+          "double_diagonal": "46"
+        }
+      ]
+    },
+    {
+      "order": 9692,
+      "residue": 476,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        476,
+        988,
+        1500,
+        2012,
+        2524,
+        3036,
+        3548,
+        4060,
+        4572,
+        5084,
+        5596,
+        6108,
+        6620,
+        7132,
+        7644,
+        8668,
+        9180
+      ],
+      "nearest_seed": 9180,
+      "splices": []
+    },
+    {
+      "order": 10708,
+      "residue": 468,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        468,
+        980,
+        1492,
+        2004,
+        2516,
+        3028,
+        3540,
+        4052,
+        4564,
+        5076,
+        5588,
+        6100,
+        6612,
+        7124,
+        7636,
+        8148,
+        8660,
+        9172,
+        9684,
+        10196
+      ],
+      "nearest_seed": 10196,
+      "splices": []
+    },
+    {
+      "order": 10748,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236
+      ],
+      "nearest_seed": 10236,
+      "splices": []
+    },
+    {
+      "order": 11068,
+      "residue": 316,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        316,
+        828,
+        1340,
+        1852,
+        2364,
+        2876,
+        3388,
+        3900,
+        4412,
+        4924,
+        5436,
+        6460,
+        6972,
+        7996,
+        8508,
+        9020,
+        10044,
+        10556
+      ],
+      "nearest_seed": 10556,
+      "splices": []
+    },
+    {
+      "order": 11212,
+      "residue": 460,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        460,
+        972,
+        1484,
+        1996,
+        2508,
+        3020,
+        3532,
+        4044,
+        4556,
+        5068,
+        5580,
+        6092,
+        6604,
+        7116,
+        8140,
+        8652,
+        9164,
+        9676,
+        10188,
+        10700
+      ],
+      "nearest_seed": 10700,
+      "splices": [
+        {
+          "single": 4,
+          "double": 16,
+          "minimum": 9164,
+          "additional_steps": 4,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "38",
+          "double_diagonal": "38"
+        }
+      ]
+    },
+    {
+      "order": 11548,
+      "residue": 284,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        284,
+        796,
+        1308,
+        1820,
+        2332,
+        2844,
+        3356,
+        3868,
+        4380,
+        4892,
+        5404,
+        5916,
+        6428,
+        6940,
+        7452,
+        7964,
+        8476,
+        8988,
+        9500,
+        10012,
+        10524,
+        11036
+      ],
+      "nearest_seed": 11036,
+      "splices": [
+        {
+          "single": 16,
+          "double": 14,
+          "minimum": 8476,
+          "additional_steps": 6,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "58",
+          "double_diagonal": "58"
+        },
+        {
+          "single": 38,
+          "double": 1,
+          "minimum": 11036,
+          "additional_steps": 1,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "status": "EXCLUDED",
+          "case": "within_cross_block"
+        }
+      ]
+    },
+    {
+      "order": 11652,
+      "residue": 388,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        388,
+        900,
+        1412,
+        1924,
+        2436,
+        2948,
+        3460,
+        3972,
+        4484,
+        4996,
+        5508,
+        6020,
+        6532,
+        7044,
+        7556,
+        8068,
+        8580,
+        9092,
+        9604,
+        10116,
+        10628,
+        11140
+      ],
+      "nearest_seed": 11140,
+      "splices": []
+    },
+    {
+      "order": 11756,
+      "residue": 492,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        492,
+        1004,
+        1516,
+        2028,
+        2540,
+        3052,
+        3564,
+        4588,
+        5100,
+        5612,
+        6124,
+        6636,
+        7660,
+        8172,
+        9196,
+        9708,
+        10220,
+        10732,
+        11244
+      ],
+      "nearest_seed": 11244,
+      "splices": []
+    },
+    {
+      "order": 12756,
+      "residue": 468,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        468,
+        980,
+        1492,
+        2004,
+        2516,
+        3028,
+        3540,
+        4052,
+        4564,
+        5076,
+        5588,
+        6100,
+        6612,
+        7124,
+        7636,
+        8148,
+        8660,
+        9172,
+        9684,
+        10196,
+        11220,
+        11732,
+        12244
+      ],
+      "nearest_seed": 12244,
+      "splices": []
+    },
+    {
+      "order": 13228,
+      "residue": 428,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        428,
+        940,
+        1452,
+        1964,
+        2476,
+        2988,
+        3500,
+        4012,
+        4524,
+        5548,
+        6060,
+        6572,
+        7084,
+        7596,
+        8620,
+        9132,
+        9644,
+        10156,
+        10668,
+        11180,
+        11692,
+        12204,
+        12716
+      ],
+      "nearest_seed": 12716,
+      "splices": [
+        {
+          "single": 6,
+          "double": 1,
+          "minimum": 2988,
+          "additional_steps": 20,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "status": "EXCLUDED",
+          "case": "within_cross_block"
+        },
+        {
+          "single": 10,
+          "double": 3,
+          "minimum": 5548,
+          "additional_steps": 15,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            6,
+            3,
+            7,
+            3
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 14,
+          "double": 5,
+          "minimum": 8108,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            14,
+            5,
+            13,
+            13
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -8,
+              -8
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 18,
+          "double": 7,
+          "minimum": 10668,
+          "additional_steps": 5,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            22,
+            7,
+            19,
+            23
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -12,
+              -12
+            ],
+            [
+              -8,
+              -8
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 22,
+          "double": 9,
+          "minimum": 13228,
+          "additional_steps": 0,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            30,
+            9,
+            25,
+            33
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -16,
+              -16
+            ],
+            [
+              -12,
+              -12
+            ],
+            [
+              -8,
+              -8
+            ],
+            [
+              -4,
+              -4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              4
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        }
+      ]
+    },
+    {
+      "order": 13236,
+      "residue": 436,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        436,
+        948,
+        1460,
+        1972,
+        2484,
+        2996,
+        3508,
+        4020,
+        4532,
+        5044,
+        5556,
+        6068,
+        6580,
+        7092,
+        7604,
+        8116,
+        8628,
+        9140,
+        9652,
+        10164,
+        10676,
+        11188,
+        11700,
+        12212,
+        12724
+      ],
+      "nearest_seed": 12724,
+      "splices": []
+    },
+    {
+      "order": 15164,
+      "residue": 316,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        316,
+        828,
+        1340,
+        1852,
+        2364,
+        2876,
+        3388,
+        3900,
+        4412,
+        4924,
+        5436,
+        6460,
+        6972,
+        7996,
+        8508,
+        9020,
+        10044,
+        10556,
+        11580,
+        12092,
+        12604,
+        13116,
+        13628,
+        14140,
+        14652
+      ],
+      "nearest_seed": 14652,
+      "splices": [
+        {
+          "single": 10,
+          "double": 35,
+          "minimum": 14140,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            6,
+            1,
+            5,
+            9
+          ],
+          "slopes": [
+            "-31/3",
+            "13/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "parallel_double_rows",
+          "single_corrected_pairs": [
+            [
+              -6,
+              74
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -74
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15796,
+      "residue": 436,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        436,
+        948,
+        1460,
+        1972,
+        2484,
+        2996,
+        3508,
+        4020,
+        4532,
+        5044,
+        5556,
+        6068,
+        6580,
+        7092,
+        7604,
+        8116,
+        8628,
+        9140,
+        9652,
+        10164,
+        10676,
+        11188,
+        11700,
+        12212,
+        12724,
+        13748,
+        14260,
+        14772,
+        15284
+      ],
+      "nearest_seed": 15284,
+      "splices": [
+        {
+          "single": 16,
+          "double": 18,
+          "minimum": 14772,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "66",
+          "double_diagonal": "66"
+        }
+      ]
+    },
+    {
+      "order": 17396,
+      "residue": 500,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        500,
+        1012,
+        1524,
+        2036,
+        2548,
+        3060,
+        3572,
+        4084,
+        4596,
+        5108,
+        5620,
+        6132,
+        6644,
+        7156,
+        7668,
+        8180,
+        8692,
+        9204,
+        9716,
+        10228,
+        10740,
+        11252,
+        11764,
+        12276,
+        12788,
+        13300,
+        13812,
+        14324,
+        14836,
+        15348,
+        15860,
+        16372,
+        16884
+      ],
+      "nearest_seed": 16884,
+      "splices": []
+    },
+    {
+      "order": 17796,
+      "residue": 388,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        388,
+        900,
+        1412,
+        1924,
+        2436,
+        2948,
+        3460,
+        3972,
+        4484,
+        4996,
+        5508,
+        6020,
+        6532,
+        7044,
+        7556,
+        8068,
+        8580,
+        9092,
+        9604,
+        10116,
+        10628,
+        11140,
+        12164,
+        12676,
+        13188,
+        13700,
+        14212,
+        14724,
+        15236,
+        15748,
+        16260,
+        16772,
+        17284
+      ],
+      "nearest_seed": 17284,
+      "splices": [
+        {
+          "single": 40,
+          "double": 6,
+          "minimum": 17796,
+          "additional_steps": 0,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "90",
+          "double_diagonal": "90"
+        }
+      ]
+    },
+    {
+      "order": 18188,
+      "residue": 268,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        268,
+        780,
+        1292,
+        1804,
+        2316,
+        2828,
+        3340,
+        3852,
+        4364,
+        4876,
+        5388,
+        5900,
+        6412,
+        6924,
+        7436,
+        8460,
+        8972,
+        9484,
+        9996,
+        10508,
+        11020,
+        11532,
+        12044,
+        12556,
+        13068,
+        13580,
+        14092,
+        14604,
+        15116,
+        15628,
+        16140,
+        16652,
+        17164,
+        17676
+      ],
+      "nearest_seed": 17676,
+      "splices": [
+        {
+          "single": 8,
+          "double": 18,
+          "minimum": 6924,
+          "additional_steps": 22,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "50",
+          "double_diagonal": "50"
+        },
+        {
+          "single": 14,
+          "double": 37,
+          "minimum": 13580,
+          "additional_steps": 9,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "25/3"
+          ],
+          "status": "EXCLUDED",
+          "case": "projection_scores_268",
+          "single_corrected_pairs": [
+            [
+              -6,
+              -38
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              38
+            ]
+          ],
+          "k": "25/3",
+          "weight": "-19/3",
+          "single_diagonal": "-1100/57",
+          "double_diagonal": "1100/9"
+        },
+        {
+          "single": 34,
+          "double": 15,
+          "minimum": 13068,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "23/13"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -26,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              26,
+              -6
+            ]
+          ],
+          "k": "23/13",
+          "weight": "3/13",
+          "single_diagonal": "1996/39",
+          "double_diagonal": "7116/169"
+        }
+      ]
+    },
+    {
+      "order": 19956,
+      "residue": 500,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        500,
+        1012,
+        1524,
+        2036,
+        2548,
+        3060,
+        3572,
+        4084,
+        4596,
+        5108,
+        5620,
+        6132,
+        6644,
+        7156,
+        7668,
+        8180,
+        8692,
+        9204,
+        9716,
+        10228,
+        10740,
+        11252,
+        11764,
+        12276,
+        12788,
+        13300,
+        13812,
+        14324,
+        14836,
+        15348,
+        15860,
+        16372,
+        16884,
+        17908,
+        18420,
+        18932,
+        19444
+      ],
+      "nearest_seed": 19444,
+      "splices": [
+        {
+          "single": 8,
+          "double": 30,
+          "minimum": 18932,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "74",
+          "double_diagonal": "74"
+        },
+        {
+          "single": 22,
+          "double": 17,
+          "minimum": 19444,
+          "additional_steps": 1,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            13
+          ],
+          "slopes": [
+            "1/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -14,
+              26
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -26
+            ]
+          ],
+          "k": "1/7",
+          "weight": "13/7",
+          "single_diagonal": "6644/91",
+          "double_diagonal": "3572/49"
+        },
+        {
+          "single": 36,
+          "double": 4,
+          "minimum": 19956,
+          "additional_steps": 0,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            3
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "78",
+          "double_diagonal": "78"
+        }
+      ]
+    },
+    {
+      "order": 20476,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236,
+        11260,
+        11772,
+        12284,
+        12796,
+        13308,
+        13820,
+        14332,
+        14844,
+        15356,
+        15868,
+        16380,
+        16892,
+        17404,
+        17916,
+        18428,
+        18940,
+        19452,
+        19964
+      ],
+      "nearest_seed": 19964,
+      "splices": []
+    },
+    {
+      "order": 20684,
+      "residue": 204,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        204,
+        716,
+        1228,
+        1740,
+        2252,
+        2764,
+        3276,
+        3788,
+        4300,
+        4812,
+        5324,
+        5836,
+        6348,
+        6860,
+        7372,
+        7884,
+        8908,
+        9420,
+        9932,
+        10444,
+        10956,
+        11468,
+        11980,
+        12492,
+        13004,
+        13516,
+        14028,
+        14540,
+        15052,
+        15564,
+        16076,
+        16588,
+        17100,
+        17612,
+        18124,
+        18636,
+        19148,
+        19660,
+        20172
+      ],
+      "nearest_seed": 20172,
+      "splices": [
+        {
+          "single": 6,
+          "double": 33,
+          "minimum": 7884,
+          "additional_steps": 25,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "76",
+          "double_diagonal": "76"
+        },
+        {
+          "single": 10,
+          "double": 67,
+          "minimum": 15564,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            16,
+            5,
+            11,
+            23
+          ],
+          "slopes": [
+            "-33/5",
+            "19",
+            "5/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "parallel_single_rows",
+          "single_corrected_pairs": [
+            [
+              -10,
+              86
+            ],
+            [
+              -4,
+              -68
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              68
+            ],
+            [
+              10,
+              -86
+            ]
+          ]
+        },
+        {
+          "single": 20,
+          "double": 24,
+          "minimum": 8908,
+          "additional_steps": 23,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "5/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -14,
+              18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -18
+            ]
+          ],
+          "k": "5/7",
+          "weight": "9/7",
+          "single_diagonal": "4588/63",
+          "double_diagonal": "3564/49"
+        },
+        {
+          "single": 24,
+          "double": 58,
+          "minimum": 16588,
+          "additional_steps": 8,
+          "rows": "UNKNOWN",
+          "columns": "UNKNOWN",
+          "overlap_counts": [
+            40,
+            11,
+            29,
+            53
+          ],
+          "slopes": [
+            "-33/5",
+            "-7/3",
+            "19",
+            "43/9",
+            "5/7"
+          ],
+          "status": "UNKNOWN",
+          "case": "undetermined",
+          "single_corrected_pairs": [
+            [
+              -24,
+              104
+            ],
+            [
+              -18,
+              -50
+            ],
+            [
+              -14,
+              18
+            ],
+            [
+              -10,
+              86
+            ],
+            [
+              -4,
+              -68
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              68
+            ],
+            [
+              10,
+              -86
+            ],
+            [
+              14,
+              -18
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              24,
+              -104
+            ]
+          ]
+        },
+        {
+          "single": 34,
+          "double": 15,
+          "minimum": 9932,
+          "additional_steps": 21,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "5/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -14,
+              18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -18
+            ]
+          ],
+          "k": "5/7",
+          "weight": "9/7",
+          "single_diagonal": "4588/63",
+          "double_diagonal": "3564/49"
+        },
+        {
+          "single": 38,
+          "double": 49,
+          "minimum": 17612,
+          "additional_steps": 6,
+          "rows": "UNKNOWN",
+          "columns": "UNKNOWN",
+          "overlap_counts": [
+            52,
+            13,
+            39,
+            67
+          ],
+          "slopes": [
+            "-33/5",
+            "19",
+            "3",
+            "43/9",
+            "5/7"
+          ],
+          "status": "UNKNOWN",
+          "case": "undetermined",
+          "single_corrected_pairs": [
+            [
+              -32,
+              -32
+            ],
+            [
+              -28,
+              36
+            ],
+            [
+              -18,
+              -50
+            ],
+            [
+              -14,
+              18
+            ],
+            [
+              -10,
+              86
+            ],
+            [
+              -4,
+              -68
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              68
+            ],
+            [
+              10,
+              -86
+            ],
+            [
+              14,
+              -18
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              28,
+              -36
+            ],
+            [
+              32,
+              32
+            ]
+          ]
+        },
+        {
+          "single": 48,
+          "double": 6,
+          "minimum": 10956,
+          "additional_steps": 19,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "106",
+          "double_diagonal": "106"
+        },
+        {
+          "single": 52,
+          "double": 40,
+          "minimum": 18636,
+          "additional_steps": 4,
+          "rows": "UNKNOWN",
+          "columns": "UNKNOWN",
+          "overlap_counts": [
+            60,
+            15,
+            45,
+            77
+          ],
+          "slopes": [
+            "19",
+            "3",
+            "43/9",
+            "5/7",
+            "53/23"
+          ],
+          "status": "UNKNOWN",
+          "case": "undetermined",
+          "single_corrected_pairs": [
+            [
+              -46,
+              -14
+            ],
+            [
+              -42,
+              54
+            ],
+            [
+              -32,
+              -32
+            ],
+            [
+              -28,
+              36
+            ],
+            [
+              -18,
+              -50
+            ],
+            [
+              -14,
+              18
+            ],
+            [
+              -4,
+              -68
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              68
+            ],
+            [
+              14,
+              -18
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              28,
+              -36
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              42,
+              -54
+            ],
+            [
+              46,
+              14
+            ]
+          ]
+        },
+        {
+          "single": 66,
+          "double": 31,
+          "minimum": 19660,
+          "additional_steps": 2,
+          "rows": "UNKNOWN",
+          "columns": "UNKNOWN",
+          "overlap_counts": [
+            60,
+            15,
+            45,
+            73
+          ],
+          "slopes": [
+            "29/15",
+            "3",
+            "43/9",
+            "5/7",
+            "53/23"
+          ],
+          "status": "UNKNOWN",
+          "case": "undetermined",
+          "single_corrected_pairs": [
+            [
+              -60,
+              4
+            ],
+            [
+              -46,
+              -14
+            ],
+            [
+              -42,
+              54
+            ],
+            [
+              -32,
+              -32
+            ],
+            [
+              -28,
+              36
+            ],
+            [
+              -18,
+              -50
+            ],
+            [
+              -14,
+              18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -18
+            ],
+            [
+              18,
+              50
+            ],
+            [
+              28,
+              -36
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              42,
+              -54
+            ],
+            [
+              46,
+              14
+            ],
+            [
+              60,
+              -4
+            ]
+          ]
+        },
+        {
+          "single": 80,
+          "double": 22,
+          "minimum": 20684,
+          "additional_steps": 0,
+          "rows": "UNKNOWN",
+          "columns": "UNKNOWN",
+          "overlap_counts": [
+            52,
+            13,
+            39,
+            63
+          ],
+          "slopes": [
+            "29/15",
+            "3",
+            "5/7",
+            "53/23",
+            "63/37"
+          ],
+          "status": "UNKNOWN",
+          "case": "undetermined",
+          "single_corrected_pairs": [
+            [
+              -74,
+              22
+            ],
+            [
+              -60,
+              4
+            ],
+            [
+              -46,
+              -14
+            ],
+            [
+              -32,
+              -32
+            ],
+            [
+              -28,
+              36
+            ],
+            [
+              -14,
+              18
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -18
+            ],
+            [
+              28,
+              -36
+            ],
+            [
+              32,
+              32
+            ],
+            [
+              46,
+              14
+            ],
+            [
+              60,
+              -4
+            ],
+            [
+              74,
+              -22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21292,
+      "residue": 300,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        300,
+        812,
+        1324,
+        1836,
+        2348,
+        2860,
+        3372,
+        4396,
+        4908,
+        5420,
+        5932,
+        6444,
+        6956,
+        7468,
+        7980,
+        8492,
+        9516,
+        10028,
+        10540,
+        11052,
+        11564,
+        12076,
+        12588,
+        13100,
+        13612,
+        14124,
+        14636,
+        15148,
+        15660,
+        16172,
+        16684,
+        17196,
+        17708,
+        18220,
+        18732,
+        19244,
+        19756,
+        20268,
+        20780
+      ],
+      "nearest_seed": 20780,
+      "splices": [
+        {
+          "single": 4,
+          "double": 64,
+          "minimum": 20268,
+          "additional_steps": 2,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            6,
+            1,
+            3,
+            11
+          ],
+          "slopes": [
+            "-55/3",
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "cross_triangle",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_corrected_pairs": [
+            [
+              -6,
+              122
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              -122
+            ]
+          ],
+          "within": [
+            0
+          ]
+        },
+        {
+          "single": 10,
+          "double": 3,
+          "minimum": 3884,
+          "additional_steps": 34,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            2,
+            1,
+            3,
+            1
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "24",
+          "double_diagonal": "24"
+        },
+        {
+          "single": 18,
+          "double": 7,
+          "minimum": 7468,
+          "additional_steps": 27,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            10,
+            3,
+            9,
+            11
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -8,
+              -8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              8
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 26,
+          "double": 11,
+          "minimum": 11052,
+          "additional_steps": 20,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            18,
+            5,
+            15,
+            21
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -16,
+              -16
+            ],
+            [
+              -8,
+              -8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 34,
+          "double": 15,
+          "minimum": 14636,
+          "additional_steps": 13,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            26,
+            7,
+            21,
+            31
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -24,
+              -24
+            ],
+            [
+              -16,
+              -16
+            ],
+            [
+              -8,
+              -8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              24,
+              24
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        },
+        {
+          "single": 42,
+          "double": 19,
+          "minimum": 18220,
+          "additional_steps": 6,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            34,
+            9,
+            27,
+            41
+          ],
+          "slopes": [
+            "3"
+          ],
+          "status": "EXCLUDED",
+          "case": "single_parity",
+          "single_corrected_pairs": [
+            [
+              -32,
+              -32
+            ],
+            [
+              -24,
+              -24
+            ],
+            [
+              -16,
+              -16
+            ],
+            [
+              -8,
+              -8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              8
+            ],
+            [
+              16,
+              16
+            ],
+            [
+              24,
+              24
+            ],
+            [
+              32,
+              32
+            ]
+          ],
+          "k": "3",
+          "weight": "-1",
+          "single_diagonal": "-12",
+          "double_diagonal": "12"
+        }
+      ]
+    },
+    {
+      "order": 23036,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236,
+        11260,
+        11772,
+        12284,
+        12796,
+        13308,
+        13820,
+        14332,
+        14844,
+        15356,
+        15868,
+        16380,
+        16892,
+        17404,
+        17916,
+        18428,
+        18940,
+        19452,
+        19964,
+        20988,
+        21500,
+        22012,
+        22524
+      ],
+      "nearest_seed": 22524,
+      "splices": []
+    },
+    {
+      "order": 23516,
+      "residue": 476,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        476,
+        988,
+        1500,
+        2012,
+        2524,
+        3036,
+        3548,
+        4060,
+        4572,
+        5084,
+        5596,
+        6108,
+        6620,
+        7132,
+        7644,
+        8668,
+        9180,
+        10204,
+        10716,
+        11228,
+        11740,
+        12252,
+        12764,
+        13276,
+        13788,
+        14300,
+        14812,
+        15324,
+        15836,
+        16348,
+        16860,
+        17372,
+        17884,
+        18396,
+        18908,
+        19420,
+        19932,
+        20444,
+        20956,
+        21468,
+        21980,
+        22492,
+        23004
+      ],
+      "nearest_seed": 23004,
+      "splices": [
+        {
+          "single": 4,
+          "double": 24,
+          "minimum": 13276,
+          "additional_steps": 20,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "54",
+          "double_diagonal": "54"
+        },
+        {
+          "single": 24,
+          "double": 18,
+          "minimum": 19932,
+          "additional_steps": 7,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            15
+          ],
+          "slopes": [
+            "7/5"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -20,
+              12
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              -12
+            ]
+          ],
+          "k": "7/5",
+          "weight": "3/5",
+          "single_diagonal": "796/15",
+          "double_diagonal": "1308/25"
+        }
+      ]
+    },
+    {
+      "order": 25076,
+      "residue": 500,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        500,
+        1012,
+        1524,
+        2036,
+        2548,
+        3060,
+        3572,
+        4084,
+        4596,
+        5108,
+        5620,
+        6132,
+        6644,
+        7156,
+        7668,
+        8180,
+        8692,
+        9204,
+        9716,
+        10228,
+        10740,
+        11252,
+        11764,
+        12276,
+        12788,
+        13300,
+        13812,
+        14324,
+        14836,
+        15348,
+        15860,
+        16372,
+        16884,
+        17908,
+        18420,
+        18932,
+        19444,
+        20468,
+        20980,
+        21492,
+        22004,
+        22516,
+        23028,
+        23540,
+        24052,
+        24564
+      ],
+      "nearest_seed": 24564,
+      "splices": [
+        {
+          "single": 8,
+          "double": 30,
+          "minimum": 18932,
+          "additional_steps": 12,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "74",
+          "double_diagonal": "74"
+        },
+        {
+          "single": 22,
+          "double": 17,
+          "minimum": 19444,
+          "additional_steps": 11,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            13
+          ],
+          "slopes": [
+            "1/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -14,
+              26
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -26
+            ]
+          ],
+          "k": "1/7",
+          "weight": "13/7",
+          "single_diagonal": "6644/91",
+          "double_diagonal": "3572/49"
+        },
+        {
+          "single": 36,
+          "double": 4,
+          "minimum": 19956,
+          "additional_steps": 10,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            3
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "78",
+          "double_diagonal": "78"
+        }
+      ]
+    },
+    {
+      "order": 26612,
+      "residue": 500,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        500,
+        1012,
+        1524,
+        2036,
+        2548,
+        3060,
+        3572,
+        4084,
+        4596,
+        5108,
+        5620,
+        6132,
+        6644,
+        7156,
+        7668,
+        8180,
+        8692,
+        9204,
+        9716,
+        10228,
+        10740,
+        11252,
+        11764,
+        12276,
+        12788,
+        13300,
+        13812,
+        14324,
+        14836,
+        15348,
+        15860,
+        16372,
+        16884,
+        17908,
+        18420,
+        18932,
+        19444,
+        20468,
+        20980,
+        21492,
+        22004,
+        22516,
+        23028,
+        23540,
+        24052,
+        24564,
+        25588,
+        26100
+      ],
+      "nearest_seed": 26100,
+      "splices": [
+        {
+          "single": 8,
+          "double": 30,
+          "minimum": 18932,
+          "additional_steps": 15,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            5
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "74",
+          "double_diagonal": "74"
+        },
+        {
+          "single": 22,
+          "double": 17,
+          "minimum": 19444,
+          "additional_steps": 14,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            12,
+            3,
+            9,
+            13
+          ],
+          "slopes": [
+            "1/7"
+          ],
+          "status": "EXCLUDED",
+          "case": "diagonal_mismatch",
+          "single_corrected_pairs": [
+            [
+              -14,
+              26
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              14,
+              -26
+            ]
+          ],
+          "k": "1/7",
+          "weight": "13/7",
+          "single_diagonal": "6644/91",
+          "double_diagonal": "3572/49"
+        },
+        {
+          "single": 36,
+          "double": 4,
+          "minimum": 19956,
+          "additional_steps": 13,
+          "rows": "EXCLUDED",
+          "columns": "EXCLUDED",
+          "overlap_counts": [
+            4,
+            1,
+            3,
+            3
+          ],
+          "slopes": [],
+          "status": "EXCLUDED",
+          "case": "weighted_real",
+          "single_corrected_pairs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "k": "0",
+          "weight": "2",
+          "single_diagonal": "78",
+          "double_diagonal": "78"
+        }
+      ]
+    },
+    {
+      "order": 27644,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236,
+        11260,
+        11772,
+        12284,
+        12796,
+        13308,
+        13820,
+        14332,
+        14844,
+        15356,
+        15868,
+        16380,
+        16892,
+        17404,
+        17916,
+        18428,
+        18940,
+        19452,
+        19964,
+        20988,
+        21500,
+        22012,
+        22524,
+        23548,
+        24060,
+        24572,
+        25084,
+        25596,
+        26108,
+        26620,
+        27132
+      ],
+      "nearest_seed": 27132,
+      "splices": []
+    },
+    {
+      "order": 28156,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236,
+        11260,
+        11772,
+        12284,
+        12796,
+        13308,
+        13820,
+        14332,
+        14844,
+        15356,
+        15868,
+        16380,
+        16892,
+        17404,
+        17916,
+        18428,
+        18940,
+        19452,
+        19964,
+        20988,
+        21500,
+        22012,
+        22524,
+        23548,
+        24060,
+        24572,
+        25084,
+        25596,
+        26108,
+        26620,
+        27132
+      ],
+      "nearest_seed": 27132,
+      "splices": []
+    },
+    {
+      "order": 29692,
+      "residue": 508,
+      "ordinary_paley_I": null,
+      "ordinary_paley_II": null,
+      "known_lower_seeds": [
+        508,
+        1020,
+        1532,
+        2044,
+        2556,
+        3068,
+        3580,
+        4092,
+        4604,
+        5116,
+        5628,
+        6140,
+        7164,
+        7676,
+        8188,
+        8700,
+        9212,
+        9724,
+        10236,
+        11260,
+        11772,
+        12284,
+        12796,
+        13308,
+        13820,
+        14332,
+        14844,
+        15356,
+        15868,
+        16380,
+        16892,
+        17404,
+        17916,
+        18428,
+        18940,
+        19452,
+        19964,
+        20988,
+        21500,
+        22012,
+        22524,
+        23548,
+        24060,
+        24572,
+        25084,
+        25596,
+        26108,
+        26620,
+        27132,
+        28668,
+        29180
+      ],
+      "nearest_seed": 29180,
+      "splices": []
+    }
+  ],
+  "layout_counts": {
+    "weighted_real": 22,
+    "within_cross_block": 4,
+    "scalar_corners_188": 1,
+    "single_parity": 11,
+    "parallel_double_rows": 1,
+    "projection_scores_268": 1,
+    "diagonal_mismatch": 7,
+    "parallel_single_rows": 1,
+    "undetermined": 5,
+    "cross_triangle": 1
+  },
+  "layout_total": 54
+}

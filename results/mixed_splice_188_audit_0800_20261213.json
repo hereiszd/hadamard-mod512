@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "source": "results/mixed_splice_188_exclusion_0800_20261213.json",
+  "normalized_tested": 6291456,
+  "covered": 1842,
+  "records": 37,
+  "ordered_pairs_per_record": 1024,
+  "nonempty_gram_lists": 6,
+  "compatible": 0
+}

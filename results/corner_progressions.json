@@ -899,11 +899,12 @@
       },
       "4892": {
         "order": 4892,
-        "status": "proved_mod512_two_sided",
-        "source": "results/conference_patches.json",
-        "construction": "replicated Paley conference",
-        "prime_power_q": 397,
-        "proof_seed_order": 796
+        "status": "verified_exact",
+        "source": "results/verma_nine_exact_20261213.json (order 4892)",
+        "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "411893a32c02346da6131c9b421706876a9df79e28ba7042bbcd905091b9fefa"
       },
       "5404": {
         "order": 5404,
@@ -3025,6 +3026,15 @@
         "columns_gcd": 0,
         "matrix_sha256": "32dd8386cce587d9bdae40519cd61cfc05bd1282d35d131e6a98682c212ead4e"
       },
+      "3004": {
+        "order": 3004,
+        "status": "verified_exact",
+        "source": "results/verma_nine_exact_20261213.json (order 3004)",
+        "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "c0f98c4e6193ba1dbbf11d6cedb9802ba594467b3f2238a9b90c7d8141b4e5e5"
+      },
       "3516": {
         "order": 3516,
         "status": "verified_exact",
@@ -3067,30 +3077,23 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_II",
         "prime_power_q": 3037
-      },
-      "3004": {
-        "order": 9148,
-        "status": "verified_mod512_two_sided",
-        "source": "results/yum_gs_replay.json (order 9148)",
-        "rows_gcd": 3072,
-        "columns_gcd": 3072
       }
     },
     "certificate": {
-      "T": 3516,
+      "T": 444,
       "phase_seeds": {
         "444": 444,
         "956": 956,
         "1468": 1468,
         "1980": 1980,
         "2492": 2492,
+        "3004": 3004,
         "3516": 3516,
         "4028": 4028,
         "4540": 4540,
         "5052": 5052,
         "5564": 5564,
-        "6076": 6076,
-        "3004": 9148
+        "6076": 6076
       },
       "rows": {
         "shift_count": 3073,

@@ -1075,6 +1075,7 @@ def read_controls(output):
     for name in (
         "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
         "small_exact_replay.json", "lavi_6876_exact_20261210.json", "local_witnesses.json",
+        "verma_nine_exact_20261213.json",
     ):
         verified = output / name
         if verified.exists():

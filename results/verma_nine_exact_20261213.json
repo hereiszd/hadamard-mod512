@@ -1,0 +1,245 @@
+{
+  "3004": {
+    "order": 3004,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 3004)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H3004.txt.gz",
+    "ascii_sha256": "b908185f5f19934b65ffc477010e02ee62dfd2bd1a49d08f35c204884061c804",
+    "matrix_sha256": "c0f98c4e6193ba1dbbf11d6cedb9802ba594467b3f2238a9b90c7d8141b4e5e5",
+    "rows": {
+      "pairs_checked": 4510506,
+      "diagonal": 3004,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 4510506,
+      "diagonal": 3004,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4124": {
+    "order": 4124,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 4124)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H4124.txt.gz",
+    "ascii_sha256": "633766612f2fbae63dd732b1d152623f1cf071ba4a337bcf0fa3d3ebd1bd0666",
+    "matrix_sha256": "c97bab0efe1b761afbf1df26ebb7e03524ee3d3f03efc837408396ac955c67a0",
+    "rows": {
+      "pairs_checked": 8501626,
+      "diagonal": 4124,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 8501626,
+      "diagonal": 4124,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "4892": {
+    "order": 4892,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 4892)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H4892.txt.gz",
+    "ascii_sha256": "cb2da80b8b0d88e8b29ab3c047776aa06ec0c547cdf447952f8cb4fc5080aa8e",
+    "matrix_sha256": "411893a32c02346da6131c9b421706876a9df79e28ba7042bbcd905091b9fefa",
+    "rows": {
+      "pairs_checked": 11963386,
+      "diagonal": 4892,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 11963386,
+      "diagonal": 4892,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5132": {
+    "order": 5132,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 5132)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H5132.txt.gz",
+    "ascii_sha256": "af89b9a8cbdfceb11cba6386245ca518dc8e16fa231c06f04cb806d2ce2a9c38",
+    "matrix_sha256": "da86ebdce887c809c5f0b8601f79e313ac876013861a43d7f005b4b0df8f132f",
+    "rows": {
+      "pairs_checked": 13166146,
+      "diagonal": 5132,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 13166146,
+      "diagonal": 5132,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "5892": {
+    "order": 5892,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 5892)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H5892.txt.gz",
+    "ascii_sha256": "3af4d50070b3f627363e70fbf080da15a17401cff9115adfdf4030a3b44b5321",
+    "matrix_sha256": "197e81b413dac99cdd8e0f08c9adf2c750f5c0758721245bd8fab918edb31a7d",
+    "rows": {
+      "pairs_checked": 17354886,
+      "diagonal": 5892,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 17354886,
+      "diagonal": 5892,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "6172": {
+    "order": 6172,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 6172)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H6172.txt.gz",
+    "ascii_sha256": "be31b5e4391c83228c6e0c9e44ac118ebb9053052dbe008c0ba4c208f9dce60f",
+    "matrix_sha256": "4fd7ea7a4d76dc37ba13101eafb2ea9d409c03a012b4429e8e0b2443cf2c7233",
+    "rows": {
+      "pairs_checked": 19043706,
+      "diagonal": 6172,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 19043706,
+      "diagonal": 6172,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7132": {
+    "order": 7132,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 7132)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H7132.txt.gz",
+    "ascii_sha256": "40aafbb012bfe7f0dca392a87713302a42f388b4952d9e7c8e64f5a07eb4a579",
+    "matrix_sha256": "c81bf8fa705c11e239788d6aaf79822e9bbda2c4dd768d801d7a0626b29c7de7",
+    "rows": {
+      "pairs_checked": 25429146,
+      "diagonal": 7132,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 25429146,
+      "diagonal": 7132,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "7180": {
+    "order": 7180,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 7180)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H7180.txt.gz",
+    "ascii_sha256": "d11325dd2630b9ee699206f6b907477877693c5cb9563bcadf36594b26a4ecd0",
+    "matrix_sha256": "662a0d1d3b97d3400c0a70dbb8e1f5bc9c05d4672ee94687f80822e7e2b15d3f",
+    "rows": {
+      "pairs_checked": 25772610,
+      "diagonal": 7180,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 25772610,
+      "diagonal": 7180,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "8860": {
+    "order": 8860,
+    "status": "verified_exact",
+    "source": "results/verma_nine_exact_20261213.json (order 8860)",
+    "construction": "Harshit Verma, Hadamard Matrices for Nine Open Orders v1.0",
+    "doi": "10.5281/zenodo.25129031",
+    "license": "CC BY 4.0",
+    "source_url": "https://raw.githubusercontent.com/harshit5674/hadamard-nine-orders/6833f0566df5f98cd3a42c72cd2615e1fc66420c/matrices/H8860.txt.gz",
+    "ascii_sha256": "17097ef1bdea14aedaaf323929bdb64c721d0f23f0ee6470247039180b8e655d",
+    "matrix_sha256": "7149a2882c967f799420ecbd0469a8e31e79ca1da3aec978b147ffbbcb77340d",
+    "rows": {
+      "pairs_checked": 39245370,
+      "diagonal": 8860,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 39245370,
+      "diagonal": 8860,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  }
+}
