@@ -1377,6 +1377,15 @@
         "construction": "paley_I",
         "prime_power_q": 3371
       },
+      "3884": {
+        "order": 3884,
+        "status": "verified_exact",
+        "source": "results/hanson_exact_20261214.json (order 3884)",
+        "construction": "Robert John Hanson, bordered Goethals-Seidel v1",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "89dde8f767dac8064335d1efc86f01985cf3ef530a2c44e8dd5144978619275c"
+      },
       "4396": {
         "order": 4396,
         "status": "proved_exact",
@@ -1489,14 +1498,6 @@
         "construction": "paley_II",
         "prime_power_q": 6037
       },
-      "3884": {
-        "order": 16172,
-        "status": "proved_mod512_two_sided",
-        "source": "results/conference_patches.json",
-        "construction": "replicated Paley conference",
-        "prime_power_q": 3989,
-        "proof_seed_order": 7980
-      },
       "9004": {
         "order": 33580,
         "status": "proved_exact",
@@ -1515,6 +1516,7 @@
         "2348": 2348,
         "2860": 2860,
         "3372": 3372,
+        "3884": 3884,
         "4396": 4396,
         "4908": 4908,
         "5420": 5420,
@@ -1530,7 +1532,6 @@
         "11052": 11052,
         "11564": 11564,
         "12076": 12076,
-        "3884": 16172,
         "9004": 33580
       },
       "rows": {

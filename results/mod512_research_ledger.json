@@ -18,10 +18,10 @@
   "largest_base": 56684,
   "status_counts": {
     "proved_exact": 1127,
-    "verified_exact": 408,
+    "verified_exact": 409,
     "verified_mod512_two_sided": 15,
     "proved_mod512_two_sided": 88,
-    "unresolved": 31,
+    "unresolved": 30,
     "witness_mod256": 19
   },
   "classes_with_all_bases_locally_proved": [
@@ -70,10 +70,9 @@
     452,
     484
   ],
-  "without_mod512_witness_count": 50,
+  "without_mod512_witness_count": 49,
   "smallest_without_mod512_witness": [
     3452,
-    3884,
     4076,
     4348,
     5036,
@@ -91,7 +90,8 @@
     8108,
     8156,
     8396,
-    8684
+    8684,
+    9004
   ],
   "rows": [
     {
@@ -5910,7 +5910,7 @@
     {
       "residue": 300,
       "base_count": 42,
-      "smallest_without_mod512_witness": 3884,
+      "smallest_without_mod512_witness": 9004,
       "selected": {
         "method": "corner_progression_cover",
         "T": 21804,
@@ -5925,6 +5925,7 @@
           "2348": 2348,
           "2860": 2860,
           "3372": 3372,
+          "3884": 3884,
           "4396": 4396,
           "4908": 4908,
           "5420": 5420,
@@ -5940,17 +5941,16 @@
           "11052": 11052,
           "11564": 11564,
           "12076": 12076,
-          "3884": 16172,
           "9004": 33580
         },
         "replay": "results/corner_progressions.json",
         "base_status_counts": {
           "proved_exact": 29,
-          "verified_exact": 6,
-          "unresolved": 3,
+          "verified_exact": 7,
+          "unresolved": 2,
           "proved_mod512_two_sided": 4
         },
-        "without_mod512_witness": 3,
+        "without_mod512_witness": 2,
         "pending_independent_replay": 0
       },
       "candidates": [
@@ -5968,6 +5968,7 @@
             "2348": 2348,
             "2860": 2860,
             "3372": 3372,
+            "3884": 3884,
             "4396": 4396,
             "4908": 4908,
             "5420": 5420,
@@ -5983,17 +5984,16 @@
             "11052": 11052,
             "11564": 11564,
             "12076": 12076,
-            "3884": 16172,
             "9004": 33580
           },
           "replay": "results/corner_progressions.json",
           "base_status_counts": {
             "proved_exact": 29,
-            "verified_exact": 6,
-            "unresolved": 3,
+            "verified_exact": 7,
+            "unresolved": 2,
             "proved_mod512_two_sided": 4
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -6023,11 +6023,11 @@
           "replay": "results/conference_progressions.json",
           "base_status_counts": {
             "proved_exact": 64,
-            "verified_exact": 8,
-            "unresolved": 3,
+            "verified_exact": 9,
+            "unresolved": 2,
             "proved_mod512_two_sided": 17
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -6047,11 +6047,11 @@
           },
           "base_status_counts": {
             "proved_exact": 158,
-            "verified_exact": 8,
-            "unresolved": 3,
+            "verified_exact": 9,
+            "unresolved": 2,
             "proved_mod512_two_sided": 57
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -6072,11 +6072,11 @@
           },
           "base_status_counts": {
             "proved_exact": 293,
-            "verified_exact": 8,
-            "unresolved": 3,
+            "verified_exact": 9,
+            "unresolved": 2,
             "proved_mod512_two_sided": 104
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -6097,11 +6097,11 @@
           },
           "base_status_counts": {
             "proved_exact": 508,
-            "verified_exact": 8,
-            "unresolved": 3,
+            "verified_exact": 9,
+            "unresolved": 2,
             "proved_mod512_two_sided": 187
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         }
       ]

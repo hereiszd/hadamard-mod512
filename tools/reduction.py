@@ -1080,6 +1080,19 @@ def read_controls(output):
         verified = output / name
         if verified.exists():
             controls.update({int(order): item for order, item in json.loads(verified.read_text(encoding="utf-8")).items()})
+    hanson = output / "hanson_exact_20261214.json"
+    if hanson.exists():
+        records = json.loads(hanson.read_bytes())
+        for n in (3884, 3004):
+            item = records[str(n)]
+            if (item["order"] != n or item["status"] != "verified_exact"
+                    or not item["structure"]["matches_ascii"]
+                    or any(item[side] != dict(pairs_checked=n*(n-1)//2, diagonal=n,
+                                              max_abs_off_diagonal=0, bad_pairs_mod512=0, mod512=True)
+                           or item[side + "_gcd"] != 0 for side in ("rows", "columns"))):
+                raise ValueError(f"invalid Hanson Gram receipt at {n}")
+            # Keep the original Verma witness for the 3004 corner phase.
+            controls.setdefault(n, item)
     return controls
 
 

@@ -1,0 +1,1229 @@
+[
+  {
+    "order": 3452,
+    "group": [
+      2,
+      431
+    ],
+    "linear_action": {
+      "orders": [
+        43
+      ],
+      "multipliers": [
+        2
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 55,
+    "nonzero_lag_orbits": 11,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 3452,
+    "group": [
+      2,
+      431
+    ],
+    "linear_action": {
+      "orders": [
+        10
+      ],
+      "multipliers": [
+        26
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 349,
+    "nonzero_lag_orbits": 87,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 3452,
+    "group": [
+      2,
+      431
+    ],
+    "linear_action": {
+      "orders": [
+        5
+      ],
+      "multipliers": [
+        95
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 435,
+    "nonzero_lag_orbits": 87,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 3452,
+    "group": [
+      2,
+      431
+    ],
+    "linear_action": {
+      "orders": [
+        2
+      ],
+      "multipliers": [
+        430
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 1725,
+    "nonzero_lag_orbits": 431,
+    "absolute_profiles": 21,
+    "after_swap_bound": 21,
+    "first_survivor": [
+      2,
+      3,
+      3,
+      29
+    ]
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        36
+      ],
+      "multipliers": [
+        2,
+        17
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 133,
+    "nonzero_lag_orbits": 23,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        30
+      ],
+      "multipliers": [
+        2,
+        36
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 157,
+    "nonzero_lag_orbits": 39,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        15
+      ],
+      "multipliers": [
+        2,
+        5
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 169,
+    "nonzero_lag_orbits": 27,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        20
+      ],
+      "multipliers": [
+        2,
+        22
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 229,
+    "nonzero_lag_orbits": 39,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        18
+      ],
+      "multipliers": [
+        2,
+        101
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 253,
+    "nonzero_lag_orbits": 63,
+    "absolute_profiles": 1,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        12
+      ],
+      "multipliers": [
+        2,
+        7
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 373,
+    "nonzero_lag_orbits": 63,
+    "absolute_profiles": 3,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 4348,
+    "group": [
+      2,
+      3,
+      181
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        10
+      ],
+      "multipliers": [
+        2,
+        46
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 445,
+    "nonzero_lag_orbits": 111,
+    "absolute_profiles": 5,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      2,
+      1,
+      11,
+      31
+    ]
+  },
+  {
+    "order": 5276,
+    "group": [
+      2,
+      659
+    ],
+    "linear_action": {
+      "orders": [
+        47
+      ],
+      "multipliers": [
+        14
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 75,
+    "nonzero_lag_orbits": 15,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 5276,
+    "group": [
+      2,
+      659
+    ],
+    "linear_action": {
+      "orders": [
+        14
+      ],
+      "multipliers": [
+        249
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 381,
+    "nonzero_lag_orbits": 95,
+    "absolute_profiles": 1,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 5276,
+    "group": [
+      2,
+      659
+    ],
+    "linear_action": {
+      "orders": [
+        7
+      ],
+      "multipliers": [
+        12
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 475,
+    "nonzero_lag_orbits": 95,
+    "absolute_profiles": 1,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 5276,
+    "group": [
+      2,
+      659
+    ],
+    "linear_action": {
+      "orders": [
+        2
+      ],
+      "multipliers": [
+        658
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 2637,
+    "nonzero_lag_orbits": 659,
+    "absolute_profiles": 30,
+    "after_swap_bound": 30,
+    "first_survivor": [
+      2,
+      1,
+      15,
+      33
+    ]
+  },
+  {
+    "order": 5308,
+    "group": [
+      2,
+      3,
+      13,
+      17
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        12,
+        16
+      ],
+      "multipliers": [
+        2,
+        2,
+        3
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 157,
+    "nonzero_lag_orbits": 23,
+    "absolute_profiles": 34,
+    "after_swap_bound": 34,
+    "first_survivor": [
+      2,
+      1,
+      19,
+      31
+    ]
+  },
+  {
+    "order": 5308,
+    "group": [
+      2,
+      3,
+      13,
+      17
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        6,
+        16
+      ],
+      "multipliers": [
+        2,
+        4,
+        3
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 181,
+    "nonzero_lag_orbits": 31,
+    "absolute_profiles": 34,
+    "after_swap_bound": 34,
+    "first_survivor": [
+      2,
+      1,
+      19,
+      31
+    ]
+  },
+  {
+    "order": 5308,
+    "group": [
+      2,
+      3,
+      13,
+      17
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        12,
+        8
+      ],
+      "multipliers": [
+        2,
+        2,
+        2
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 277,
+    "nonzero_lag_orbits": 39,
+    "absolute_profiles": 34,
+    "after_swap_bound": 34,
+    "first_survivor": [
+      2,
+      1,
+      19,
+      31
+    ]
+  },
+  {
+    "order": 5308,
+    "group": [
+      2,
+      3,
+      13,
+      17
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        3,
+        8
+      ],
+      "multipliers": [
+        2,
+        3,
+        2
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 305,
+    "nonzero_lag_orbits": 43,
+    "absolute_profiles": 34,
+    "after_swap_bound": 34,
+    "first_survivor": [
+      2,
+      1,
+      19,
+      31
+    ]
+  },
+  {
+    "order": 5308,
+    "group": [
+      2,
+      3,
+      13,
+      17
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        4,
+        8
+      ],
+      "multipliers": [
+        2,
+        5,
+        2
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 709,
+    "nonzero_lag_orbits": 95,
+    "absolute_profiles": 34,
+    "after_swap_bound": 34,
+    "first_survivor": [
+      2,
+      1,
+      19,
+      31
+    ]
+  },
+  {
+    "order": 7916,
+    "group": [
+      2,
+      23,
+      43
+    ],
+    "linear_action": {
+      "orders": [
+        11,
+        21
+      ],
+      "multipliers": [
+        2,
+        9
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 36,
+    "nonzero_lag_orbits": 9,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 7916,
+    "group": [
+      2,
+      23,
+      43
+    ],
+    "linear_action": {
+      "orders": [
+        11,
+        7
+      ],
+      "multipliers": [
+        2,
+        4
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 84,
+    "nonzero_lag_orbits": 21,
+    "absolute_profiles": 5,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 7916,
+    "group": [
+      2,
+      23,
+      43
+    ],
+    "linear_action": {
+      "orders": [
+        11,
+        3
+      ],
+      "multipliers": [
+        2,
+        6
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 180,
+    "nonzero_lag_orbits": 45,
+    "absolute_profiles": 12,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 7916,
+    "group": [
+      2,
+      23,
+      43
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        21
+      ],
+      "multipliers": [
+        22,
+        9
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 276,
+    "nonzero_lag_orbits": 47,
+    "absolute_profiles": 12,
+    "after_swap_bound": 12,
+    "first_survivor": [
+      0,
+      3,
+      11,
+      43
+    ]
+  },
+  {
+    "order": 7916,
+    "group": [
+      2,
+      23,
+      43
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        7
+      ],
+      "multipliers": [
+        22,
+        4
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 644,
+    "nonzero_lag_orbits": 95,
+    "absolute_profiles": 12,
+    "after_swap_bound": 12,
+    "first_survivor": [
+      0,
+      3,
+      11,
+      43
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "multiplier5": 2,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 452,
+    "nonzero_lag_orbits": 69,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "multiplier5": 1,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 460,
+    "nonzero_lag_orbits": 63,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "multiplier5": 4,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 460,
+    "nonzero_lag_orbits": 63,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "multiplier5": 2,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 812,
+    "nonzero_lag_orbits": 203,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "multiplier5": 1,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 820,
+    "nonzero_lag_orbits": 125,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "multiplier5": 4,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 820,
+    "nonzero_lag_orbits": 125,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "multiplier5": 2,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 828,
+    "nonzero_lag_orbits": 119,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "multiplier5": 1,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 900,
+    "nonzero_lag_orbits": 121,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 9004,
+    "group": [
+      2,
+      3,
+      3,
+      5,
+      5,
+      5
+    ],
+    "linear_action": {
+      "matrix3": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "multiplier5": 4,
+      "matrix5": [
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          4
+        ]
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 900,
+    "nonzero_lag_orbits": 137,
+    "absolute_profiles": 4,
+    "after_swap_bound": 4,
+    "first_survivor": [
+      0,
+      1,
+      15,
+      45
+    ]
+  },
+  {
+    "order": 11548,
+    "group": [
+      2,
+      3,
+      13,
+      37
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        12,
+        36
+      ],
+      "multipliers": [
+        2,
+        2,
+        2
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 349,
+    "nonzero_lag_orbits": 59,
+    "absolute_profiles": 6,
+    "after_swap_bound": 3,
+    "first_survivor": [
+      22,
+      1,
+      1,
+      49
+    ]
+  },
+  {
+    "order": 11548,
+    "group": [
+      2,
+      3,
+      13,
+      37
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        12,
+        18
+      ],
+      "multipliers": [
+        2,
+        2,
+        3
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 373,
+    "nonzero_lag_orbits": 55,
+    "absolute_profiles": 55,
+    "after_swap_bound": 20,
+    "first_survivor": [
+      10,
+      5,
+      19,
+      49
+    ]
+  },
+  {
+    "order": 11548,
+    "group": [
+      2,
+      3,
+      13,
+      37
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        4,
+        9
+      ],
+      "multipliers": [
+        2,
+        5,
+        7
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 425,
+    "nonzero_lag_orbits": 59,
+    "absolute_profiles": 72,
+    "after_swap_bound": 72,
+    "first_survivor": [
+      2,
+      5,
+      7,
+      53
+    ]
+  },
+  {
+    "order": 11548,
+    "group": [
+      2,
+      3,
+      13,
+      37
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        3,
+        12
+      ],
+      "multipliers": [
+        2,
+        3,
+        8
+      ]
+    },
+    "family": "X invariant without swap",
+    "signs": 1001,
+    "nonzero_lag_orbits": 131,
+    "absolute_profiles": 72,
+    "after_swap_bound": 72,
+    "first_survivor": [
+      2,
+      5,
+      7,
+      53
+    ]
+  },
+  {
+    "order": 21292,
+    "group": [
+      2,
+      3,
+      887
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        443
+      ],
+      "multipliers": [
+        2,
+        2
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 36,
+    "nonzero_lag_orbits": 7,
+    "absolute_profiles": 0,
+    "after_swap_bound": 0,
+    "first_survivor": null
+  },
+  {
+    "order": 21292,
+    "group": [
+      2,
+      3,
+      887
+    ],
+    "linear_action": {
+      "orders": [
+        2,
+        2
+      ],
+      "multipliers": [
+        2,
+        886
+      ]
+    },
+    "family": "X antisymmetric under swap",
+    "signs": 10644,
+    "nonzero_lag_orbits": 2661,
+    "absolute_profiles": 8,
+    "after_swap_bound": 8,
+    "first_survivor": [
+      0,
+      3,
+      33,
+      65
+    ]
+  }
+]

@@ -6,13 +6,17 @@ $$
 HH^\mathsf T \equiv H^\mathsf T H \equiv nI \pmod{512}.
 $$
 
-目前已覆盖所有小于 3452 的正四倍数阶。现有有限归约涉及 64 个余类及 1,688 个基例，其中 44 个余类已完整覆盖。共有 50 个基例缺少双侧模 512 见证，最小的是 3452。普通 Hadamard 种子和 257 点八字阵列补上了 13604 阶，余类 292 由此完整覆盖。 [标记扩阶](results/marked_progressions.json) · [会议矩阵证书](results/conference_patches.json) · [直接扩阶](results/direct_inflation_witnesses.json) · [13604 阶证书](results/realified_inflation_witnesses.json) · [归约总账](results/mod512_research_ledger.json) · [基例表](results/gap_report.csv)
+截至北京时间 2026 年 12 月 14 日，已覆盖所有小于 3452 的正四倍数阶。当前有限归约覆盖 **1639/1688** 个基例，完整余类 **44/64**，缺 **49** 阶，最小 **3452**。[本期审计](results/audit_20261214_brief.json)
+
+[Hanson 的 3884 阶构造](updates/2026-12-14.md)已通过行、列整数正交复算。3004 阶保留 Verma 的原证书。余类 300 尚缺 9004 和 21292，二者相差一个递推周期。下一批先筛 5308 的小商，再查 9004 的分层提升，并跟踪 3452 的新证据。[接续入口](PLAN.md#当前检查点) · [八个目标阶的参数与边界](updates/2026-12-14-projections.md)
+
+[角块递推](results/corner_progressions.json) · [标记扩阶](results/marked_progressions.json) · [会议矩阵证书](results/conference_patches.json) · [直接扩阶](results/direct_inflation_witnesses.json) · [13604 阶证书](results/realified_inflation_witnesses.json) · [归约总账](results/mod512_research_ledger.json) · [基例表](results/gap_report.csv)
 
 研究记录计划每天北京时间 22:00 更新。
 
 | 内容 | 记录 |
 | --- | --- |
-| 每日研究简报 | [2026 年 12 月 13 日](updates/2026-12-13.md) · [12 月 11 日](updates/2026-12-11.md) · [12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
+| 每日研究简报 | [2026 年 12 月 14 日](updates/2026-12-14.md) · [2026 年 12 月 13 日](updates/2026-12-13.md) · [12 月 11 日](updates/2026-12-11.md) · [12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
 | 研究目标与下一批检查点 | [研究计划](PLAN.md) |
 | 拼接归约、2676 阶双侧证书、2876 阶公开模 256 对照 | [初版阶段报告](RESEARCH_REPORT.md) |
 | 新的斜输入、会议矩阵、序列配对及扩大搜索范围 | [12 月 5 日续研记录](CONTINUATION_2026-12-05.md) |
@@ -23,7 +27,7 @@ $$
 
 ## 独立复算
 
-在仓库根目录使用 Python 3.11 或更新版本。基本回执需 NumPy，图像证书另需 Pillow，约束搜索与分纤复算脚本使用 OR-Tools。本项目使用 Python 3.14、NumPy 2.3、Pillow 12 和 OR-Tools 9.15 核验。以下命令重放紧凑证书、重新生成总账，并检查夜间结果。
+在仓库根目录使用 Python 3.11 或更新版本。基本回执需 NumPy，图像证书另需 Pillow，约束搜索与分纤复算脚本使用 OR-Tools。本项目使用 Python 3.14、NumPy 2.3、Pillow 12 和 OR-Tools 9.15 核验。以下命令中 Hanson 和 Verma 两项需联网读取作者的固定版本。仅复核本期可用[简报中的六步流程](updates/2026-12-14.md)。
 
 ~~~text
 python -m pip install -r requirements.txt
@@ -42,7 +46,11 @@ python -B tools/search_product_fibres.py --replay results/split_fibre_14660_quad
 python -B tools/search_prime_cosets.py --verify-matrices --orders 2956 --output results/prime_coset_sparse.json
 python -B tools/search_product_templates.py --replay
 python -B tools/replay_modular_cw.py --output results/modular_cw_1548_control.json
+python -B tools/replay_hanson_exact.py
+python -B tools/replay_verma_nine.py
 python -B tools/reduction.py
+python -B tools/screen_hanson_projections.py
+python -B tools/screen_gap_splices_512.py --replay results/gap_splices_20261214.json
 python -B tools/audit_research.py
 ~~~
 

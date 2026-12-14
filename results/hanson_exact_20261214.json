@@ -1,0 +1,142 @@
+{
+  "3884": {
+    "order": 3884,
+    "status": "verified_exact",
+    "source": "results/hanson_exact_20261214.json (order 3884)",
+    "construction": "Robert John Hanson, bordered Goethals-Seidel v1",
+    "doi": "10.5281/zenodo.25160673",
+    "license": "CC BY 4.0",
+    "commit": "40fcf0d04ca81f36e0f8ec1744e17beb1ecb1a84",
+    "source_url": "https://raw.githubusercontent.com/roberthansonco/hadamard-3884/40fcf0d04ca81f36e0f8ec1744e17beb1ecb1a84/H_3884.txt.gz",
+    "solution_url": "https://raw.githubusercontent.com/roberthansonco/hadamard-3884/40fcf0d04ca81f36e0f8ec1744e17beb1ecb1a84/VERIFIED_3884_SOLUTION.json",
+    "manifest_sha256": "cdc22fffeaf357d1aedd705a00f4c71e8b7d84d15ad1413b6d95db16e426dbe8",
+    "gzip_sha256": "b2e68fd088932cf944cf9f238ba602bfd02d54326bb05803facb2fbf8813cdf4",
+    "ascii_sha256": "aa0e19308054b5040f1748c75a9546e8b60f17541c91cdefeede59bc9eb56724",
+    "solution_sha256": "4a29261d72dd1da5324c44c9bbd4681074bb69d5c565d14cbe931c14787b0196",
+    "structure": {
+      "group": [
+        2,
+        5,
+        97
+      ],
+      "fibre_sums": [
+        [
+          1,
+          -1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          21,
+          21
+        ],
+        [
+          23,
+          23
+        ]
+      ],
+      "border": 4,
+      "index": 2,
+      "signs_by_sequence": [
+        43,
+        43,
+        43,
+        43
+      ],
+      "orbit_signs": 172,
+      "nonzero_lag_orbits": 27,
+      "matches_ascii": true
+    },
+    "matrix_sha256": "89dde8f767dac8064335d1efc86f01985cf3ef530a2c44e8dd5144978619275c",
+    "columns_sha256": "4cab6e24458463c25f21ea67ab847d321ebbcbf6e5e67bff0684830cd44ce6e8",
+    "rows": {
+      "pairs_checked": 7540786,
+      "diagonal": 3884,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 7540786,
+      "diagonal": 3884,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  },
+  "3004": {
+    "order": 3004,
+    "status": "verified_exact",
+    "source": "results/hanson_exact_20261214.json (order 3004)",
+    "construction": "Robert John Hanson, bordered Goethals-Seidel v1",
+    "doi": "10.5281/zenodo.25160673",
+    "license": "CC BY 4.0",
+    "commit": "e5cec39b22ca667086918e14f1f07a66ac236ea3",
+    "source_url": "https://raw.githubusercontent.com/roberthansonco/hadamard-3004/e5cec39b22ca667086918e14f1f07a66ac236ea3/H_3004.txt.gz",
+    "solution_url": "https://raw.githubusercontent.com/roberthansonco/hadamard-3004/e5cec39b22ca667086918e14f1f07a66ac236ea3/VERIFIED_3004_SOLUTION.json",
+    "manifest_sha256": "04510ac5a1344750232929114af8e257c8c20ce360ef6f7e546d0bfc97e63de9",
+    "gzip_sha256": "c3cee23995b4aa80ce2f27da3d90f5594ef12184f25cc22e7a8fabb8f7aabfb4",
+    "ascii_sha256": "1a62736627984470f1c0302d9eb9e6fd68e602c64787251314c585c7c618603e",
+    "solution_sha256": "72dd5fd1e5c8492855da7b230e2ea4e8c320f8ba9650e483cf1ceef1a597e353",
+    "structure": {
+      "group": [
+        2,
+        3,
+        5,
+        5,
+        5
+      ],
+      "fibre_sums": [
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          27,
+          27
+        ]
+      ],
+      "border": 4,
+      "index": 2,
+      "signs_by_sequence": [
+        80,
+        75,
+        75,
+        75
+      ],
+      "orbit_signs": 305,
+      "nonzero_lag_orbits": 43,
+      "matches_ascii": true
+    },
+    "matrix_sha256": "0fe0f929537d8dcc8047821595f103bbcbc0d2178fe6d7f8e94ea11d453d2e1d",
+    "columns_sha256": "5adf0c5a962904e4e2f95560df0cc7be32101aa202d05d25131edf99bd55d56c",
+    "rows": {
+      "pairs_checked": 4510506,
+      "diagonal": 3004,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "columns": {
+      "pairs_checked": 4510506,
+      "diagonal": 3004,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "rows_gcd": 0,
+    "columns_gcd": 0
+  }
+}

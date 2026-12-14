@@ -359,7 +359,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 3860,276,verified_exact,results/small_exact_replay.json (order 3860),Math74 explicit ordinary Hadamard,,,,0,0,28f51ac775982f696985ad81f607e9dba10c933bfc9981b18016f00412bb4e7f
 3868,284,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1933,,,,,
 3876,292,verified_exact,results/small_exact_replay.json (order 3876),Math74 explicit ordinary Hadamard,,,,0,0,f60076bb7191e8b7612a823fe2fd1577144ed2d1c1ad4563869f172d75fdc300
-3884,300,unresolved,,,,,,,,
+3884,300,verified_exact,results/hanson_exact_20261214.json (order 3884),"Robert John Hanson, bordered Goethals-Seidel v1",,,,0,0,89dde8f767dac8064335d1efc86f01985cf3ef530a2c44e8dd5144978619275c
 3892,308,verified_exact,results/small_exact_replay.json (order 3892),Math74 explicit ordinary Hadamard,,,,0,0,c66b73066e8db51e903d33754b32139f50bcfb30fdb1cbec6086314d9b66a968
 3900,316,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,1949,,,,,
 3908,324,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,3907,,,,,
