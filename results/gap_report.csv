@@ -450,7 +450,7 @@ order,residue,status,source,construction,prime_power_q,proof_seed_order,proof_st
 4988,380,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,4987,,,,,
 4996,388,verified_exact,results/small_exact_replay.json (order 4996),Math74 explicit ordinary Hadamard,,,,0,0,66ff1db89ab9e2b9667b34bbc9a1d56844cf4b0fdf69af31727bed1315239e5c
 5004,396,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,5003,,,,,
-5036,428,unresolved,,,,,,,,
+5036,428,verified_exact,results/matveev_5036_exact_20261217.json,"Yuriy Matveev, Hadamard Matrix of Order 5036",,,,0,0,416995c490a3d99a7eb452e880c08e07981eeb7be5814d0d6506fa8095d0520d
 5044,436,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_II,2521,,,,,
 5060,452,proved_exact,https://arxiv.org/html/2610.27175v2#S2,paley_I,5059,,,,,
 5068,460,verified_exact,results/classical_gs_replay.json (order 5068),group-developed Goethals-Seidel,,,,0,0,

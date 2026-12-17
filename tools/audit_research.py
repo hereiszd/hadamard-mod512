@@ -142,6 +142,12 @@ def main():
     with (RESULTS/"gap_report.csv").open(encoding="utf-8",newline="") as stream:
         records=list(csv.DictReader(stream))
     bases={int(record["order"]):record for record in records}
+    from replay_matveev_5036 import OUT as matveev_record, study as replay_matveev
+    matveev = replay_matveev()
+    assert matveev == read_json(matveev_record)
+    if 5036 in bases:
+        assert bases[5036]["status"] == "verified_exact"
+        assert bases[5036]["matrix_sha256"] == matveev["matrix_sha256"]
     assert list(bases)==sorted(bases) and len(records)==len(bases)
     mark_file=RESULTS/"marked_progressions.json"
     marks={(case["seed_order"],case["step"]) for case in read_json(mark_file)} if mark_file.exists() else set()
@@ -182,6 +188,7 @@ def main():
         "finite_bases":len(bases),"without_witness":ledger["without_mod512_witness_count"],
         "complete_residues":closed, "smallest_gap":minimum,
         "source_hashes_checked":checked,"optional_rasters_available_by_download":downloadable,
+        "matveev_5036":{side:matveev[side] for side in ("rows","columns")},
         "replicated_conference_witnesses":conference_count,
         "direct_inflation_witnesses":direct_count,
         "realified_inflation_witnesses":realified_count,

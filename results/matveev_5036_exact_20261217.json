@@ -1,0 +1,29 @@
+{
+  "order": 5036,
+  "status": "verified_exact",
+  "source": "results/matveev_5036_exact_20261217.json",
+  "construction": "Yuriy Matveev, Hadamard Matrix of Order 5036",
+  "doi": "10.5281/zenodo.25303706",
+  "license": "CC BY 4.0",
+  "source_url": "https://zenodo.org/records/25303706/files/H_5036.npz",
+  "npz_sha256": "9a228c7f6ad5e145d7d51ddd7486b06b25df9e37ea89f19e47c9880bf8b4c4f9",
+  "ascii_sha256": "28bb4a4ca2b51666e6a71e9f6e9b11d303c691c83666e68a0ab4c5db2daa63e1",
+  "normalized": true,
+  "matrix_sha256": "416995c490a3d99a7eb452e880c08e07981eeb7be5814d0d6506fa8095d0520d",
+  "rows": {
+    "pairs_checked": 12678130,
+    "diagonal": 5036,
+    "max_abs_off_diagonal": 0,
+    "bad_pairs_mod512": 0,
+    "mod512": true
+  },
+  "columns": {
+    "pairs_checked": 12678130,
+    "diagonal": 5036,
+    "max_abs_off_diagonal": 0,
+    "bad_pairs_mod512": 0,
+    "mod512": true
+  },
+  "rows_gcd": 0,
+  "columns_gcd": 0
+}

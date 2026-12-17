@@ -18,10 +18,10 @@
   "largest_base": 56684,
   "status_counts": {
     "proved_exact": 1127,
-    "verified_exact": 409,
+    "verified_exact": 410,
     "verified_mod512_two_sided": 15,
     "proved_mod512_two_sided": 88,
-    "unresolved": 30,
+    "unresolved": 29,
     "witness_mod256": 19
   },
   "classes_with_all_bases_locally_proved": [
@@ -70,12 +70,11 @@
     452,
     484
   ],
-  "without_mod512_witness_count": 49,
+  "without_mod512_witness_count": 48,
   "smallest_without_mod512_witness": [
     3452,
     4076,
     4348,
-    5036,
     5276,
     5308,
     5948,
@@ -91,7 +90,8 @@
     8156,
     8396,
     8684,
-    9004
+    9004,
+    9532
   ],
   "rows": [
     {
@@ -8575,7 +8575,7 @@
     {
       "residue": 428,
       "base_count": 26,
-      "smallest_without_mod512_witness": 5036,
+      "smallest_without_mod512_witness": 8108,
       "selected": {
         "method": "corner_progression_cover",
         "T": 13740,
@@ -8592,6 +8592,7 @@
           "3500": 3500,
           "4012": 4012,
           "4524": 4524,
+          "5036": 5036,
           "5548": 5548,
           "6060": 6060,
           "6572": 6572,
@@ -8616,17 +8617,16 @@
           "17324": 17324,
           "17836": 17836,
           "18348": 18348,
-          "5036": 23468,
           "8108": 26540,
           "13228": 31660
         },
         "replay": "results/corner_progressions.json",
         "base_status_counts": {
-          "verified_exact": 8,
+          "verified_exact": 9,
           "proved_exact": 15,
-          "unresolved": 3
+          "unresolved": 2
         },
-        "without_mod512_witness": 3,
+        "without_mod512_witness": 2,
         "pending_independent_replay": 0
       },
       "candidates": [
@@ -8646,6 +8646,7 @@
             "3500": 3500,
             "4012": 4012,
             "4524": 4524,
+            "5036": 5036,
             "5548": 5548,
             "6060": 6060,
             "6572": 6572,
@@ -8670,17 +8671,16 @@
             "17324": 17324,
             "17836": 17836,
             "18348": 18348,
-            "5036": 23468,
             "8108": 26540,
             "13228": 31660
           },
           "replay": "results/corner_progressions.json",
           "base_status_counts": {
-            "verified_exact": 8,
+            "verified_exact": 9,
             "proved_exact": 15,
-            "unresolved": 3
+            "unresolved": 2
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -8729,12 +8729,12 @@
           },
           "replay": "results/direct_inflation_progressions.json",
           "base_status_counts": {
-            "verified_exact": 9,
+            "verified_exact": 10,
             "proved_exact": 42,
-            "unresolved": 3,
+            "unresolved": 2,
             "proved_mod512_two_sided": 8
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -8754,12 +8754,12 @@
             "source": "https://arxiv.org/html/2610.27175v2#S2"
           },
           "base_status_counts": {
-            "verified_exact": 10,
+            "verified_exact": 11,
             "proved_exact": 72,
-            "unresolved": 3,
+            "unresolved": 2,
             "proved_mod512_two_sided": 19
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -8779,12 +8779,12 @@
             "source": "https://arxiv.org/html/2610.27175v2#S2"
           },
           "base_status_counts": {
-            "verified_exact": 10,
+            "verified_exact": 11,
             "proved_exact": 771,
-            "unresolved": 3,
+            "unresolved": 2,
             "proved_mod512_two_sided": 286
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         },
         {
@@ -8804,12 +8804,12 @@
             "source": "https://arxiv.org/html/2610.27175v2#S2"
           },
           "base_status_counts": {
-            "verified_exact": 10,
+            "verified_exact": 11,
             "proved_exact": 1643,
-            "unresolved": 3,
+            "unresolved": 2,
             "proved_mod512_two_sided": 695
           },
-          "without_mod512_witness": 3,
+          "without_mod512_witness": 2,
           "pending_independent_replay": 0
         }
       ]

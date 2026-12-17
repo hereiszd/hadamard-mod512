@@ -2374,6 +2374,15 @@
         "construction": "paley_I",
         "prime_power_q": 4523
       },
+      "5036": {
+        "order": 5036,
+        "status": "verified_exact",
+        "source": "results/matveev_5036_exact_20261217.json",
+        "construction": "Yuriy Matveev, Hadamard Matrix of Order 5036",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "416995c490a3d99a7eb452e880c08e07981eeb7be5814d0d6506fa8095d0520d"
+      },
       "5548": {
         "order": 5548,
         "status": "verified_exact",
@@ -2546,13 +2555,6 @@
         "construction": "paley_II",
         "prime_power_q": 9173
       },
-      "5036": {
-        "order": 23468,
-        "status": "proved_mod512_two_sided",
-        "source": "results/direct_inflation_witnesses.json",
-        "construction": "direct octonion inflation",
-        "proof_seed_order": 2988
-      },
       "8108": {
         "order": 26540,
         "status": "proved_exact",
@@ -2580,6 +2582,7 @@
         "3500": 3500,
         "4012": 4012,
         "4524": 4524,
+        "5036": 5036,
         "5548": 5548,
         "6060": 6060,
         "6572": 6572,
@@ -2604,7 +2607,6 @@
         "17324": 17324,
         "17836": 17836,
         "18348": 18348,
-        "5036": 23468,
         "8108": 26540,
         "13228": 31660
       },

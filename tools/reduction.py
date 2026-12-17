@@ -1093,6 +1093,17 @@ def read_controls(output):
                 raise ValueError(f"invalid Hanson Gram receipt at {n}")
             # Keep the original Verma witness for the 3004 corner phase.
             controls.setdefault(n, item)
+    matveev = output / "matveev_5036_exact_20261217.json"
+    if matveev.exists():
+        item = json.loads(matveev.read_bytes())
+        n = 5036
+        if (item["order"] != n or item["status"] != "verified_exact"
+                or item["matrix_sha256"] != "416995c490a3d99a7eb452e880c08e07981eeb7be5814d0d6506fa8095d0520d"
+                or any(item[side] != dict(pairs_checked=n*(n-1)//2, diagonal=n,
+                                          max_abs_off_diagonal=0, bad_pairs_mod512=0, mod512=True)
+                       or item[side + "_gcd"] != 0 for side in ("rows", "columns"))):
+            raise ValueError("invalid Matveev Gram receipt at 5036")
+        controls[n] = item
     return controls
 
 

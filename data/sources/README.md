@@ -11,3 +11,4 @@
 - gsi/ 保存 Kishan Kumar 的 GSI 档案中的紧凑证书、周期 T 矩阵和斜种子。数据固定在同一提交，原许可与 `skew/LICENSE` 相同。 [固定提交](https://github.com/vatskishan03/Hadamard/tree/d885022144ba6bf4efa8315e14871a3736947527) · [矩阵复算](../../results/gsi_exact_replay.json) · [结构化输入复算](../../results/gsi_ingredients_replay.json)
 
 研究输入文件的散列见 [SHA256SUMS.txt](SHA256SUMS.txt)。Math74 图像可按复算回执内的 URL 取得。Hanson 的压缩矩阵按发布版原样保存，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。
+- matveev5036/ 保存 Yuriy Matveev 发布的 [Hadamard Matrix of Order 5036](https://doi.org/10.5281/zenodo.25303706) 中的原始 NPZ 和 README，未改动。许可为 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[双侧复算](../../results/matveev_5036_exact_20261217.json)
