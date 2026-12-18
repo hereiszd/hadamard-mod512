@@ -1,0 +1,254 @@
+{
+  "order": 3004,
+  "group": [
+    3003
+  ],
+  "equal_opposite_pairs": [
+    33,
+    99
+  ],
+  "modulus": 512,
+  "status": "EXCLUDED",
+  "quotient_projections": [
+    {
+      "quotient_order": 39,
+      "fibre_size": 77,
+      "first_pair_sign": 1,
+      "counts_from_mod8_to_mod512": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mod512_square_roots_checked": 8,
+      "bounded_roots": 0,
+      "root_failures": [
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 99,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 3,
+          "least_absolute_residue": 117,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 3,
+          "least_absolute_residue": 117,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 99,
+          "maximum_absolute_fibre_sum": 77
+        }
+      ],
+      "rows": "EXCLUDED",
+      "columns": "EXCLUDED"
+    },
+    {
+      "quotient_order": 39,
+      "fibre_size": 77,
+      "first_pair_sign": -1,
+      "counts_from_mod8_to_mod512": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mod512_square_roots_checked": 8,
+      "bounded_roots": 0,
+      "root_failures": [
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 89,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 101,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 95,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 101,
+          "maximum_absolute_fibre_sum": 77
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 89,
+          "maximum_absolute_fibre_sum": 77
+        }
+      ],
+      "rows": "EXCLUDED",
+      "columns": "EXCLUDED"
+    },
+    {
+      "quotient_order": 77,
+      "fibre_size": 39,
+      "first_pair_sign": 1,
+      "counts_from_mod8_to_mod512": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mod512_square_roots_checked": 8,
+      "bounded_roots": 0,
+      "root_failures": [
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 57,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 87,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 87,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 1,
+          "least_absolute_residue": 57,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        }
+      ],
+      "rows": "EXCLUDED",
+      "columns": "EXCLUDED"
+    },
+    {
+      "quotient_order": 77,
+      "fibre_size": 39,
+      "first_pair_sign": -1,
+      "counts_from_mod8_to_mod512": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "mod512_square_roots_checked": 8,
+      "bounded_roots": 0,
+      "root_failures": [
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 87,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 57,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 57,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 2,
+          "least_absolute_residue": 87,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        },
+        {
+          "coordinate": 11,
+          "least_absolute_residue": 41,
+          "maximum_absolute_fibre_sum": 39
+        }
+      ],
+      "rows": "EXCLUDED",
+      "columns": "EXCLUDED"
+    }
+  ]
+}

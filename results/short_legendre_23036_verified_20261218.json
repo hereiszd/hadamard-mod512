@@ -1,0 +1,71 @@
+{
+  "source": "results/short_legendre_23036_i2_20261218.jsonl",
+  "order": 23036,
+  "prime": 443,
+  "layers": 13,
+  "generator": 2,
+  "index": 2,
+  "masks": [
+    58219556933,
+    78133857676,
+    497110704240,
+    496987759104
+  ],
+  "modulus": 512,
+  "sums": [
+    883,
+    2653,
+    -1321,
+    -437
+  ],
+  "correlation_counts": [
+    [
+      0,
+      5316
+    ],
+    [
+      22016,
+      442
+    ]
+  ],
+  "full_matrix": {
+    "order": 23036,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "a6a3f916419a4b30d66e042ce4e6833995f8c7d42f4a5a3dc5fe041600b4a723",
+    "rows": {
+      "diagonal": 23036,
+      "pairs_checked": 265317130,
+      "off_diagonal": [
+        [
+          0,
+          260226174
+        ],
+        [
+          22016,
+          5090956
+        ]
+      ],
+      "gcd": 22016,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "2935679d53fb0975d7e97ebf73fa40e5b270f54f8fe06357538dd424b3d1a3d6",
+    "columns": {
+      "diagonal": 23036,
+      "pairs_checked": 265317130,
+      "off_diagonal": [
+        [
+          0,
+          260226174
+        ],
+        [
+          22016,
+          5090956
+        ]
+      ],
+      "gcd": 22016,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

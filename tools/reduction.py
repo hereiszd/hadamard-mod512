@@ -572,10 +572,11 @@ def corner_templates(output):
     templates = defaultdict(dict)
     progressions = output / "direct_inflation_progressions.json"
     witnesses = output / "direct_inflation_witnesses.json"
-    for source in (progressions, witnesses):
+    for source in (progressions, witnesses, output / "extend_2876_15164_20261218.json"):
         if not source.exists():
             continue
-        for case in json.loads(source.read_bytes()):
+        content = json.loads(source.read_bytes())
+        for case in ([content] if isinstance(content,dict) else content):
             residue = case["residue"] if "templates" in case else case["order"] % MODULUS
             for word_spec in case.get("templates", [case]):
                 rank = len(word_spec.get("masks", ()))
@@ -633,11 +634,13 @@ def write_ledger(output, controls, check_corner_covers=False):
                 proof.update(status="verified_mod512_two_sided", rows_gcd=full["rows"]["gcd"],
                              columns_gcd=full["columns"]["gcd"], matrix_sha256=full["sha256_packed_rows"])
             controls.setdefault(order, proof)
-    for filename in ("direct_inflation_witnesses.json", "realified_inflation_witnesses.json"):
+    for filename in ("direct_inflation_witnesses.json", "realified_inflation_witnesses.json",
+                     "extend_2876_15164_20261218.json"):
         direct_inflations = output / filename
         if not direct_inflations.exists():
             continue
-        for case in json.loads(direct_inflations.read_bytes()):
+        content = json.loads(direct_inflations.read_bytes())
+        for case in ([content] if isinstance(content,dict) else content):
             order, gram = case["order"], case["structured_gram"]
             if gram["modulus"] != MODULUS or not all(gram[k]["mod512"] for k in ("rows", "columns")):
                 raise ValueError(f"invalid direct inflation Gram for order {order}")
@@ -1044,6 +1047,12 @@ def write_ledger(output, controls, check_corner_covers=False):
             proof_nodes[n] = node
             remaining.update(node.get("ordinary_inputs", ()))
     proof_file = output / "ordinary_theorem_proofs.json"
+    if 5308 in controls and "independent_modular_witness" in controls[5308]:
+        item = controls[5308]
+        ledger["alternative_witnesses"] = {"5308": {
+            "external_exact": {k: item[k] for k in ("source", "doi", "matrix_sha256", "status")},
+            "project_modular": item["independent_modular_witness"],
+        }}
     ledger["ordinary_theorem_proofs"] = {
         "evidence": proof_file.as_posix(),
         "base_count": len(theorem_bases),
@@ -1065,12 +1074,13 @@ def write_ledger(output, controls, check_corner_covers=False):
                                       "corner_phase_seed_orders": sorted(phase_theorem_seeds), "orders": proof_nodes},
                                       indent=2, sort_keys=True) + "\n", encoding="utf-8")
     (output / "mod512_research_ledger.json").write_text(
-        json.dumps(ledger, indent=2) + "\n", encoding="utf-8"
+        json.dumps(ledger, indent=2) + "\n", encoding="utf-8", newline="\r\n"
     )
     return {key: value for key, value in ledger.items() if key != "rows"}
 
 
 def read_controls(output):
+    from certified_cyclotomic import records as cyclic_records
     controls = {}
     for name in (
         "yum_gs_replay.json", "yum_inflation_replay.json", "classical_gs_replay.json", "gsi_exact_replay.json",
@@ -1103,6 +1113,21 @@ def read_controls(output):
                                           max_abs_off_diagonal=0, bad_pairs_mod512=0, mod512=True)
                        or item[side + "_gcd"] != 0 for side in ("rows", "columns"))):
             raise ValueError("invalid Matveev Gram receipt at 5036")
+        controls[n] = item
+    controls.update(cyclic_records(output))
+    extra = output / "matveev_5308_exact_20261218.json"
+    if extra.exists():
+        item = json.loads(extra.read_bytes())
+        n = 5308
+        if (item["order"] != n or item["status"] != "verified_exact"
+                or item["matrix_sha256"] != "db37d89bc5d11bf90da2f75dc7e838f58d1e55183491d5aabb8a2f496906d1fb"
+                or any(item[side] != dict(pairs_checked=n*(n-1)//2, diagonal=n,
+                                          max_abs_off_diagonal=0, bad_pairs_mod512=0, mod512=True)
+                       or item[side + "_gcd"] != 0 for side in ("rows", "columns"))):
+            raise ValueError("invalid Matveev Gram receipt at 5308")
+        # The ordinary certificate takes precedence in the table. The
+        # cyclotomic proof remains a standalone, independently audited input.
+        item["independent_modular_witness"] = controls[n]
         controls[n] = item
     return controls
 

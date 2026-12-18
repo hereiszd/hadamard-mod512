@@ -1,35 +1,24 @@
 {
   "base_orders": [
     10004,
-    10028,
     10036,
     10116,
-    10188,
     10196,
-    10220,
     10236,
     10388,
     10404,
     10484,
     10508,
-    10540,
-    10556,
     10580,
     10604,
-    10676,
-    10700,
     10716,
     10916,
     10972,
     10996,
     11012,
     11020,
-    11036,
-    11052,
     11076,
     11092,
-    11180,
-    11188,
     11204,
     11220,
     11228,
@@ -39,8 +28,6 @@
     11532,
     11540,
     11556,
-    11564,
-    11692,
     11772,
     12004,
     12020,
@@ -55,9 +42,7 @@
     12532,
     12564,
     12580,
-    12588,
     12628,
-    12716,
     12788,
     13020,
     13028,
@@ -71,7 +56,6 @@
     13556,
     13572,
     13580,
-    13612,
     13652,
     13700,
     13788,
@@ -79,7 +63,6 @@
     13972,
     14092,
     14100,
-    14124,
     14132,
     14148,
     14164,
@@ -93,17 +76,14 @@
     14540,
     14604,
     14612,
-    14652,
     14804,
     15012,
     15172,
-    15284,
     15316,
     15356,
     15524,
     15564,
     15652,
-    15676,
     15700,
     15836,
     16100,
@@ -119,13 +99,11 @@
     16612,
     16644,
     16676,
-    16684,
     16724,
     17116,
     17156,
     17172,
     17188,
-    17212,
     17236,
     17372,
     17404,
@@ -143,7 +121,6 @@
     18180,
     18196,
     18228,
-    18236,
     18244,
     18260,
     18388,
@@ -152,7 +129,6 @@
     18596,
     18660,
     18740,
-    18748,
     18772,
     18932,
     19092,
@@ -167,7 +143,6 @@
     19620,
     19732,
     19748,
-    19756,
     19780,
     19796,
     20172,
@@ -191,7 +166,6 @@
     21252,
     21268,
     21300,
-    21308,
     21332,
     21356,
     21652,
@@ -207,7 +181,6 @@
     22012,
     22244,
     22276,
-    22332,
     22340,
     22380,
     22404,
@@ -240,21 +213,18 @@
     24532,
     24740,
     24884,
-    24892,
     24900,
     24940,
     24964,
     25252,
     25316,
     25348,
-    25404,
     25452,
     25556,
     25588,
     25596,
     25876,
     25892,
-    25916,
     25924,
     26276,
     26404,
@@ -283,7 +253,6 @@
     28324,
     28420,
     28436,
-    28476,
     28484,
     28524,
     28660,
@@ -296,7 +265,6 @@
     29140,
     29172,
     29460,
-    29500,
     29524,
     29548,
     29652,
@@ -331,7 +299,6 @@
     33132,
     33276,
     33444,
-    33596,
     33748,
     33756,
     34132,
@@ -382,6 +349,8 @@
     212,
     284,
     300,
+    316,
+    332,
     380,
     444,
     460,
@@ -390,6 +359,8 @@
     724,
     796,
     812,
+    828,
+    844,
     884,
     916,
     948,
@@ -397,6 +368,7 @@
     1236,
     1308,
     1324,
+    1356,
     1404,
     1428,
     1452,
@@ -405,12 +377,14 @@
     1484,
     1516,
     1748,
+    1868,
     1908,
     1980,
     1996,
     2028,
     2260,
     2348,
+    2364,
     2428,
     2476,
     2540,
@@ -421,15 +395,18 @@
     2988,
     3020,
     3372,
+    3388,
     3444,
     3500,
     3508,
     3868,
+    3900,
     3988,
     4020,
     4028,
     4308,
     4396,
+    4428,
     4476,
     4524,
     4540,
@@ -454,12 +431,14 @@
     6124,
     6428,
     6444,
+    6460,
     6516,
     6548,
     6572,
     6604,
     6868,
     6940,
+    6972,
     7028,
     7036,
     7060,
@@ -477,6 +456,7 @@
     8116,
     8172,
     8404,
+    8508,
     8564,
     8596,
     8628,
@@ -488,6 +468,7 @@
     9644,
     9940,
     10028,
+    10044,
     10100,
     10108,
     10132,
@@ -498,6 +479,7 @@
     10452,
     10524,
     10540,
+    10556,
     10612,
     10620,
     10668,
@@ -513,6 +495,7 @@
     11244,
     11476,
     11564,
+    11580,
     11636,
     11644,
     11692,
@@ -551,7 +534,6 @@
     15340,
     15572,
     15644,
-    15740,
     15788,
     16084,
     16156,
@@ -577,7 +559,6 @@
     19740,
     20180,
     20252,
-    20460,
     21204,
     21276,
     21716,
@@ -588,39 +569,31 @@
     22812,
     23252,
     23324,
-    23500,
-    23532,
     23764,
     23836,
     24276,
     24348,
     24788,
     24860,
-    25068,
     25300,
     25812,
     25884,
     26324,
-    26540,
     26836,
     26908,
     27348,
     27420,
     27860,
-    28140,
     28444,
     28884,
     29396,
     29908,
     30420,
     30932,
-    31668,
     32468,
     32980,
     33492,
-    33580,
     34004,
-    34228,
     34516,
     35028,
     35540,
@@ -633,7 +606,6 @@
     39124,
     39636,
     40148,
-    40220,
     40660,
     41172,
     42196,
@@ -674,6 +646,16 @@
     "300": {
       "construction": "paley_II",
       "prime_power_q": 149,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "316": {
+      "construction": "paley_II",
+      "prime_power_q": 157,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "332": {
+      "construction": "paley_I",
+      "prime_power_q": 331,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "344": {
@@ -762,6 +744,11 @@
       "prime_power_q": 827,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
+    "844": {
+      "construction": "paley_II",
+      "prime_power_q": 421,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "872": {
       "construction": "sylvester_doubling",
       "ordinary_inputs": [
@@ -811,6 +798,11 @@
     "1324": {
       "construction": "paley_II",
       "prime_power_q": 661,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "1356": {
+      "construction": "paley_II",
+      "prime_power_q": 677,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "1364": {
@@ -917,6 +909,11 @@
       "prime_power_q": 1747,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
+    "1868": {
+      "construction": "paley_I",
+      "prime_power_q": 1867,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "1896": {
       "construction": "sylvester_doubling",
       "ordinary_inputs": [
@@ -995,6 +992,11 @@
     "2348": {
       "construction": "paley_I",
       "prime_power_q": 2347,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "2364": {
+      "construction": "paley_II",
+      "prime_power_q": 1181,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "2396": {
@@ -1311,6 +1313,11 @@
       ],
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
+    "3900": {
+      "construction": "paley_II",
+      "prime_power_q": 1949,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "3988": {
       "construction": "paley_II",
       "prime_power_q": 1993,
@@ -1383,6 +1390,11 @@
       "ordinary_inputs": [
         2204
       ],
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "4428": {
+      "construction": "paley_II",
+      "prime_power_q": 2213,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "4476": {
@@ -1724,6 +1736,11 @@
       "prime_power_q": 3221,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
+    "6460": {
+      "construction": "paley_II",
+      "prime_power_q": 3229,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "6468": {
       "construction": "independent_exact_replay",
       "source": "results/small_exact_replay.json (order 6468)"
@@ -1786,6 +1803,11 @@
     "6940": {
       "construction": "paley_II",
       "prime_power_q": 3469,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    "6972": {
+      "construction": "paley_I",
+      "prime_power_q": 6971,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "6976": {
@@ -1961,6 +1983,11 @@
       "construction": "independent_exact_replay",
       "source": "results/small_exact_replay.json (order 8500)"
     },
+    "8508": {
+      "construction": "paley_II",
+      "prime_power_q": 4253,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "8564": {
       "construction": "paley_I",
       "prime_power_q": 8563,
@@ -2080,6 +2107,11 @@
       "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13676/certificate.json",
       "t_matrix_order": 13
+    },
+    "10044": {
+      "construction": "paley_II",
+      "prime_power_q": 5021,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "10100": {
       "construction": "paley_I",
@@ -2600,6 +2632,11 @@
       },
       "williamson_type_order": 59
     },
+    "11580": {
+      "construction": "paley_I",
+      "prime_power_q": 11579,
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
     "11636": {
       "construction": "miyamoto",
       "ordinary_inputs": [
@@ -2851,19 +2888,6 @@
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18292/certificate.json",
       "t_matrix_order": 17
     },
-    "12588": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 524,
-        "prime_power": 523,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 4196,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
-      "t_matrix_order": 3
-    },
     "12628": {
       "construction": "paley_block_product",
       "prime_power_q": 307,
@@ -3075,13 +3099,6 @@
       },
       "williamson_type_order": 309
     },
-    "13612": {
-      "construction": "paley_block_product",
-      "prime_power_q": 331,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/28372/certificate.json",
-      "t_matrix_order": 41
-    },
     "13652": {
       "construction": "miyamoto",
       "ordinary_inputs": [
@@ -3176,13 +3193,6 @@
       "construction": "paley_I",
       "prime_power_q": 14107,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
-    },
-    "14124": {
-      "construction": "paley_block_product",
-      "prime_power_q": 1283,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/11572/certificate.json",
-      "t_matrix_order": 11
     },
     "14132": {
       "construction": "miyamoto",
@@ -3330,18 +3340,6 @@
       "prime_power_q": 7309,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
-    "14652": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
-      "t_matrix_order": 3,
-      "williamson_type_evidence": {
-        "order": 1221,
-        "prime_power_q": 2441,
-        "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
-      },
-      "williamson_type_order": 1221
-    },
     "14772": {
       "construction": "paley_I",
       "prime_power_q": 14771,
@@ -3480,14 +3478,6 @@
       },
       "williamson_type_order": 559
     },
-    "15676": {
-      "construction": "yamada_skew",
-      "input_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/skew/980/certificate.json",
-      "input_seed_order": 980,
-      "prime_power_q": 3917,
-      "source": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
-      "structured_input_order": 1960
-    },
     "15700": {
       "construction": "miyamoto_block_product",
       "seed_evidence": {
@@ -3500,11 +3490,6 @@
       "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T25.txt",
       "t_matrix_order": 25
-    },
-    "15740": {
-      "construction": "paley_I",
-      "prime_power_q": 15739,
-      "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "15788": {
       "construction": "paley_I",
@@ -3741,19 +3726,6 @@
       },
       "williamson_type_order": 379
     },
-    "16684": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 48,
-        "prime_power": 47,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 388,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T43.txt",
-      "t_matrix_order": 43
-    },
     "16724": {
       "construction": "miyamoto_block_product",
       "seed_evidence": {
@@ -3851,17 +3823,6 @@
       ],
       "prime_power_q": 4297,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
-    },
-    "17212": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13676/certificate.json",
-      "t_matrix_order": 13,
-      "williamson_type_evidence": {
-        "order": 331,
-        "source": "https://www.math74.com/Hadamard/Data/Williamson.txt (W(331))"
-      },
-      "williamson_type_order": 331
     },
     "17236": {
       "construction": "cooper_wallis_product",
@@ -4098,19 +4059,6 @@
       },
       "williamson_type_order": 1519
     },
-    "18236": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 48,
-        "prime_power": 47,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 388,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T47.txt",
-      "t_matrix_order": 47
-    },
     "18244": {
       "construction": "miyamoto",
       "ordinary_inputs": [
@@ -4252,19 +4200,6 @@
       "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10060/certificate.json",
       "t_matrix_order": 5
-    },
-    "18748": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 54,
-        "prime_power": 53,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 436,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T43.txt",
-      "t_matrix_order": 43
     },
     "18772": {
       "construction": "cooper_wallis_product",
@@ -4428,19 +4363,6 @@
       "prime_power_q": 4937,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
     },
-    "19756": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 224,
-        "prime_power": 223,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 1796,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/11572/certificate.json",
-      "t_matrix_order": 11
-    },
     "19780": {
       "construction": "paley_block_product",
       "prime_power_q": 859,
@@ -4549,14 +4471,6 @@
       "source": "https://arxiv.org/html/2610.27175v2#S4",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12052/certificate.json",
       "t_matrix_order": 23
-    },
-    "20460": {
-      "construction": "yamada_conference",
-      "input_evidence": "https://arxiv.org/html/2610.27175v2#S2",
-      "input_seed_order": 2558,
-      "prime_power_q": 5113,
-      "source": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
-      "structured_input_order": 2558
     },
     "20468": {
       "construction": "cooper_wallis_product",
@@ -4707,19 +4621,6 @@
       "source": "https://arxiv.org/html/2610.27175v2#S4",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10060/certificate.json",
       "t_matrix_order": 5
-    },
-    "21308": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 380,
-        "prime_power": 379,
-        "proposition": 6,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 3044,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10444/certificate.json",
-      "t_matrix_order": 7
     },
     "21332": {
       "construction": "miyamoto",
@@ -4881,14 +4782,6 @@
       "construction": "paley_II",
       "prime_power_q": 11149,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
-    },
-    "22332": {
-      "construction": "yamada_skew",
-      "input_evidence": "https://arxiv.org/html/2610.27175v2#S2",
-      "input_seed_order": 2792,
-      "prime_power_q": 5581,
-      "source": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
-      "structured_input_order": 2792
     },
     "22340": {
       "construction": "miyamoto_block_product",
@@ -5069,13 +4962,6 @@
       "prime_power_q": 5857,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
     },
-    "23500": {
-      "construction": "paley_block_product",
-      "prime_power_q": 499,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T47.txt",
-      "t_matrix_order": 47
-    },
     "23508": {
       "construction": "cooper_wallis_product",
       "source": "https://doi.org/10.1017/S0004972700045019",
@@ -5087,11 +4973,6 @@
         "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
       },
       "williamson_type_order": 1959
-    },
-    "23532": {
-      "construction": "paley_I",
-      "prime_power_q": 23531,
-      "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "23548": {
       "construction": "cooper_wallis_product",
@@ -5312,18 +5193,6 @@
       "prime_power_q": 6221,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
     },
-    "24892": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10444/certificate.json",
-      "t_matrix_order": 7,
-      "williamson_type_evidence": {
-        "order": 889,
-        "prime_power_q": 1777,
-        "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
-      },
-      "williamson_type_order": 889
-    },
     "24900": {
       "construction": "cooper_wallis_product",
       "source": "https://doi.org/10.1017/S0004972700045019",
@@ -5349,19 +5218,6 @@
       ],
       "prime_power_q": 6241,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
-    },
-    "25068": {
-      "construction": "miyamoto_block_product",
-      "seed_evidence": {
-        "pair_length": 1044,
-        "prime_power": 2087,
-        "proposition": 8,
-        "source": "https://arxiv.org/abs/1508.00640"
-      },
-      "seed_order": 8356,
-      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
-      "t_matrix_order": 3
     },
     "25252": {
       "construction": "cooper_wallis_product",
@@ -5396,13 +5252,6 @@
       ],
       "prime_power_q": 6337,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
-    },
-    "25404": {
-      "construction": "paley_block_product",
-      "prime_power_q": 8467,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
-      "t_matrix_order": 3
     },
     "25452": {
       "construction": "yamada_conference",
@@ -5468,17 +5317,6 @@
       "prime_power_q": 6473,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
     },
-    "25916": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://www.math74.com/Hadamard/Data/T-sequences.txt (T(209))",
-      "t_matrix_order": 209,
-      "williamson_type_evidence": {
-        "order": 31,
-        "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18724/certificate.json"
-      },
-      "williamson_type_order": 31
-    },
     "25924": {
       "construction": "miyamoto",
       "ordinary_inputs": [
@@ -5535,11 +5373,6 @@
       "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/18292/certificate.json",
       "t_matrix_order": 17
-    },
-    "26540": {
-      "construction": "paley_I",
-      "prime_power_q": 26539,
-      "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "26580": {
       "construction": "cooper_wallis_product",
@@ -5796,13 +5629,6 @@
       "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T47.txt",
       "t_matrix_order": 47
     },
-    "28140": {
-      "construction": "paley_block_product",
-      "prime_power_q": 4019,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10444/certificate.json",
-      "t_matrix_order": 7
-    },
     "28324": {
       "construction": "miyamoto_block_product",
       "seed_evidence": {
@@ -5835,13 +5661,6 @@
       "construction": "paley_II",
       "prime_power_q": 14221,
       "source": "https://arxiv.org/html/2610.27175v2#S2"
-    },
-    "28476": {
-      "construction": "paley_block_product",
-      "prime_power_q": 9491,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/13092/certificate.json",
-      "t_matrix_order": 3
     },
     "28484": {
       "construction": "miyamoto",
@@ -5991,13 +5810,6 @@
         "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
       },
       "williamson_type_order": 2455
-    },
-    "29500": {
-      "construction": "paley_block_product",
-      "prime_power_q": 499,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/30916/certificate.json",
-      "t_matrix_order": 59
     },
     "29524": {
       "construction": "paley_block_product",
@@ -6220,11 +6032,6 @@
         "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
       },
       "williamson_type_order": 2631
-    },
-    "31668": {
-      "construction": "paley_I",
-      "prime_power_q": 31667,
-      "source": "https://arxiv.org/html/2610.27175v2#S2"
     },
     "31732": {
       "construction": "miyamoto",
@@ -6450,20 +6257,6 @@
       },
       "williamson_type_order": 2791
     },
-    "33580": {
-      "construction": "paley_block_product",
-      "prime_power_q": 1459,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/12052/certificate.json",
-      "t_matrix_order": 23
-    },
-    "33596": {
-      "construction": "paley_block_product",
-      "prime_power_q": 907,
-      "source": "https://arxiv.org/html/2610.27175v2#S4",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T37.txt",
-      "t_matrix_order": 37
-    },
     "33748": {
       "construction": "paley_block_product",
       "prime_power_q": 3067,
@@ -6497,17 +6290,6 @@
         "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
       },
       "williamson_type_order": 1219
-    },
-    "34228": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/t-matrices/T43.txt",
-      "t_matrix_order": 43,
-      "williamson_type_evidence": {
-        "order": 199,
-        "source": "https://www.math74.com/Hadamard/Data/Williamson.txt (W(199))"
-      },
-      "williamson_type_order": 199
     },
     "34292": {
       "construction": "miyamoto",
@@ -6894,18 +6676,6 @@
       ],
       "prime_power_q": 10037,
       "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
-    },
-    "40220": {
-      "construction": "cooper_wallis_product",
-      "source": "https://doi.org/10.1017/S0004972700045019",
-      "t_matrix_evidence": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/10060/certificate.json",
-      "t_matrix_order": 5,
-      "williamson_type_evidence": {
-        "order": 2011,
-        "prime_power_q": 4021,
-        "source": "https://doi.org/10.1016/0097-3165(72)90095-7"
-      },
-      "williamson_type_order": 2011
     },
     "40660": {
       "construction": "cooper_wallis_product",

@@ -1,0 +1,68 @@
+{
+  "order": 2876,
+  "group": [
+    359
+  ],
+  "modulus": 512,
+  "lift_width": 1,
+  "fields": [
+    359
+  ],
+  "indices": [
+    2
+  ],
+  "cyclic_factors": [],
+  "anchors": [
+    0,
+    1,
+    358,
+    12,
+    347
+  ],
+  "orbit_sizes": [
+    1,
+    1,
+    14,
+    13,
+    7,
+    10,
+    1,
+    11,
+    7,
+    10,
+    16,
+    8,
+    11,
+    14,
+    11,
+    11,
+    14,
+    13,
+    7,
+    7,
+    14,
+    13,
+    11,
+    16,
+    7,
+    1,
+    10,
+    11,
+    1,
+    11,
+    11,
+    14,
+    8,
+    10,
+    13,
+    7,
+    14
+  ],
+  "nonzero_shift_forms": 179,
+  "seconds_limit": 1450.0,
+  "random_seed": 202710101,
+  "workers": 1,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 1450.0214159000002,
+  "conflicts": 19058
+}

@@ -1,0 +1,54 @@
+{
+  "order": 2876,
+  "prime": 719,
+  "group": [
+    719
+  ],
+  "anchors": [
+    0,
+    1,
+    4,
+    11
+  ],
+  "modulus": 512,
+  "orbit_sizes": [
+    51,
+    42,
+    41,
+    45,
+    42,
+    44,
+    45,
+    1,
+    48,
+    1,
+    35,
+    50,
+    52,
+    42,
+    1,
+    50,
+    43,
+    1,
+    41,
+    44
+  ],
+  "distinct_shift_equations": 359,
+  "seconds_limit": 1450.0,
+  "random_seed": 202703101,
+  "workers": 1,
+  "equations_by_modulus": {
+    "128": 155,
+    "64": 0,
+    "32": 0,
+    "16": 0,
+    "8": 0,
+    "4": 0,
+    "2": 0
+  },
+  "status": "INFEASIBLE",
+  "elapsed_seconds": 8.1904237,
+  "conflicts": 2258,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

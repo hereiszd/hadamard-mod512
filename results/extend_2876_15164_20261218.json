@@ -1,0 +1,182 @@
+{
+  "order": 15164,
+  "seed_order": 2876,
+  "rank": 4,
+  "p": 3073,
+  "group": [
+    7,
+    439
+  ],
+  "field_orders": [
+    7,
+    439
+  ],
+  "index": null,
+  "coset_indices": [
+    2,
+    6
+  ],
+  "modulus": 512,
+  "masks": [
+    693674,
+    510720,
+    1222528,
+    728704
+  ],
+  "seed": {
+    "matrix_seed": {
+      "kind": "math74",
+      "source": "https://www.math74.com/Hadamard/02/Hadamard_2876.png",
+      "matrix_sha256": "3888b1d05a89d81235853c1cb33948385904ad1c79ec9fc60890b69b6cd52705"
+    }
+  },
+  "corner": {
+    "rows": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "columns": [
+      14,
+      17,
+      2,
+      16
+    ],
+    "column_signs": [
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "structured_gram": {
+    "modulus": 512,
+    "word_sums": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "rows": {
+      "seed_exact_gcd": 0,
+      "seed_gram_exact": true,
+      "shift_count": 3073,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 200,
+      "mod512": true
+    },
+    "columns": {
+      "seed_exact_gcd": 0,
+      "seed_gram_exact": true,
+      "shift_count": 3073,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 200,
+      "mod512": true
+    }
+  },
+  "cyclic_paf": [
+    [
+      -312,
+      2628
+    ],
+    [
+      1736,
+      438
+    ],
+    [
+      7880,
+      6
+    ]
+  ],
+  "full_matrix": {
+    "order": 15164,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "b196d214ab9f99170be50a9bdfac234ab078eb312ffcaeb9aa1f9f99593544ab",
+    "rows": {
+      "diagonal": 15164,
+      "pairs_checked": 114965866,
+      "off_diagonal": [
+        [
+          -12288,
+          229435
+        ],
+        [
+          -6144,
+          1031040
+        ],
+        [
+          0,
+          93679102
+        ],
+        [
+          2560,
+          16151688
+        ],
+        [
+          4608,
+          2691948
+        ],
+        [
+          6144,
+          804480
+        ],
+        [
+          10752,
+          36876
+        ],
+        [
+          12288,
+          341297
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "33b1574cd2c5e35faf4b2eba18fd415e48a6d05b73c952f531f2867532733c0f",
+    "columns": {
+      "diagonal": 15164,
+      "pairs_checked": 114965866,
+      "off_diagonal": [
+        [
+          -12288,
+          285606
+        ],
+        [
+          -6144,
+          919652
+        ],
+        [
+          0,
+          93676258
+        ],
+        [
+          2560,
+          16151688
+        ],
+        [
+          4608,
+          2691948
+        ],
+        [
+          6144,
+          919660
+        ],
+        [
+          10752,
+          36876
+        ],
+        [
+          12288,
+          284178
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

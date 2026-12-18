@@ -1,0 +1,1265 @@
+[
+  {
+    "order": 2876,
+    "prime": 719,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 25,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 25
+    },
+    "columns": {
+      "excluded_through": 25
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 32,
+        "first_permitted_edits": 32,
+        "line_norm_example": [
+          5,
+          3,
+          3,
+          26
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 33,
+        "first_permitted_edits": 33,
+        "line_norm_example": [
+          5,
+          3,
+          3,
+          26
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          359,
+          358,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 357,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          307,
+          358,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          359,
+          359,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 358,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          317,
+          366,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          360,
+          359,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 359,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          317,
+          366,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          717,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 715,
+        "minimum_from_colour_counts": 33,
+        "first_permitted_edits": 34,
+        "line_norm_example": [
+          678,
+          1,
+          5,
+          23
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          718,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 717,
+        "minimum_from_colour_counts": 32,
+        "first_permitted_edits": 34,
+        "line_norm_example": [
+          678,
+          1,
+          5,
+          23
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          719,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 719,
+        "minimum_from_colour_counts": 33,
+        "first_permitted_edits": 35,
+        "line_norm_example": [
+          678,
+          1,
+          5,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "order": 3004,
+    "prime": 751,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 29,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 29
+    },
+    "columns": {
+      "excluded_through": 29
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 33,
+        "first_permitted_edits": 33,
+        "line_norm_example": [
+          2,
+          3,
+          3,
+          27
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 34,
+        "first_permitted_edits": 34,
+        "line_norm_example": [
+          2,
+          3,
+          3,
+          27
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          375,
+          374,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 373,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 31,
+        "line_norm_example": [
+          317,
+          374,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          375,
+          375,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 374,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 30,
+        "line_norm_example": [
+          317,
+          374,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          376,
+          375,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 375,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 31,
+        "line_norm_example": [
+          317,
+          374,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          749,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 747,
+        "minimum_from_colour_counts": 34,
+        "first_permitted_edits": 42,
+        "line_norm_example": [
+          693,
+          3,
+          3,
+          22
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          750,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 749,
+        "minimum_from_colour_counts": 33,
+        "first_permitted_edits": 42,
+        "line_norm_example": [
+          693,
+          3,
+          3,
+          22
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          751,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 751,
+        "minimum_from_colour_counts": 34,
+        "first_permitted_edits": 43,
+        "line_norm_example": [
+          693,
+          3,
+          3,
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "order": 4348,
+    "prime": 1087,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 24,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 24
+    },
+    "columns": {
+      "excluded_through": 24
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 40,
+        "first_permitted_edits": 40,
+        "line_norm_example": [
+          1,
+          1,
+          5,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 41,
+        "first_permitted_edits": 41,
+        "line_norm_example": [
+          1,
+          1,
+          5,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          543,
+          542,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 541,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          510,
+          555,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          543,
+          543,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 542,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 25,
+        "line_norm_example": [
+          510,
+          555,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          544,
+          543,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 543,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          510,
+          555,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1085,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1083,
+        "minimum_from_colour_counts": 41,
+        "first_permitted_edits": 41,
+        "line_norm_example": [
+          1055,
+          1,
+          2,
+          11
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1086,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1085,
+        "minimum_from_colour_counts": 40,
+        "first_permitted_edits": 40,
+        "line_norm_example": [
+          1055,
+          1,
+          2,
+          11
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1087,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1087,
+        "minimum_from_colour_counts": 41,
+        "first_permitted_edits": 41,
+        "line_norm_example": [
+          1055,
+          1,
+          2,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "order": 5276,
+    "prime": 1319,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 26,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 26
+    },
+    "columns": {
+      "excluded_through": 26
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 44,
+        "first_permitted_edits": 44,
+        "line_norm_example": [
+          1,
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 45,
+        "line_norm_example": [
+          1,
+          1,
+          1,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          659,
+          658,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 657,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          673,
+          626,
+          3,
+          5
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          659,
+          659,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 658,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          626,
+          673,
+          3,
+          5
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          660,
+          659,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 659,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          673,
+          626,
+          3,
+          5
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1317,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1315,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 45,
+        "line_norm_example": [
+          1257,
+          2,
+          3,
+          3
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1318,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1317,
+        "minimum_from_colour_counts": 44,
+        "first_permitted_edits": 44,
+        "line_norm_example": [
+          1263,
+          1,
+          1,
+          2
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1319,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1319,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 45,
+        "line_norm_example": [
+          1263,
+          1,
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "order": 5308,
+    "prime": 1327,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 25,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 25
+    },
+    "columns": {
+      "excluded_through": 25
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 44,
+        "first_permitted_edits": 44,
+        "line_norm_example": [
+          1,
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 45,
+        "line_norm_example": [
+          1,
+          1,
+          3,
+          6
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          663,
+          662,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 661,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          674,
+          629,
+          1,
+          7
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          663,
+          663,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 662,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          629,
+          674,
+          1,
+          7
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          664,
+          663,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 663,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 26,
+        "line_norm_example": [
+          674,
+          629,
+          1,
+          7
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1325,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1323,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 46,
+        "line_norm_example": [
+          1263,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1326,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1325,
+        "minimum_from_colour_counts": 44,
+        "first_permitted_edits": 46,
+        "line_norm_example": [
+          1263,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1327,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1327,
+        "minimum_from_colour_counts": 45,
+        "first_permitted_edits": 47,
+        "line_norm_example": [
+          1263,
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "order": 5892,
+    "prime": 491,
+    "williamson_order": 3,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 26,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 26
+    },
+    "columns": {
+      "excluded_through": 26
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 27,
+        "first_permitted_edits": 27,
+        "line_norm_example": [
+          1,
+          0,
+          7,
+          21
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 28,
+        "first_permitted_edits": 28,
+        "line_norm_example": [
+          1,
+          0,
+          7,
+          21
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          245,
+          244,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 243,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 30,
+        "line_norm_example": [
+          193,
+          237,
+          0,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          245,
+          245,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 244,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 29,
+        "line_norm_example": [
+          197,
+          247,
+          1,
+          0
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          246,
+          245,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 245,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 30,
+        "line_norm_example": [
+          197,
+          247,
+          0,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          489,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 487,
+        "minimum_from_colour_counts": 28,
+        "first_permitted_edits": 50,
+        "line_norm_example": [
+          433,
+          3,
+          8,
+          33
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          490,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 489,
+        "minimum_from_colour_counts": 27,
+        "first_permitted_edits": 50,
+        "line_norm_example": [
+          433,
+          3,
+          8,
+          33
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          491,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 491,
+        "minimum_from_colour_counts": 28,
+        "first_permitted_edits": 51,
+        "line_norm_example": [
+          433,
+          3,
+          8,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "order": 7916,
+    "prime": 1979,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 22,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 22
+    },
+    "columns": {
+      "excluded_through": 22
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 54,
+        "first_permitted_edits": 54,
+        "line_norm_example": [
+          0,
+          1,
+          1,
+          21
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 55,
+        "first_permitted_edits": 55,
+        "line_norm_example": [
+          0,
+          1,
+          1,
+          21
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          989,
+          988,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 987,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 24,
+        "line_norm_example": [
+          945,
+          987,
+          0,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          989,
+          989,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 988,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 23,
+        "line_norm_example": [
+          945,
+          987,
+          1,
+          0
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          990,
+          989,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 989,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 24,
+        "line_norm_example": [
+          945,
+          987,
+          0,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1977,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1975,
+        "minimum_from_colour_counts": 55,
+        "first_permitted_edits": 55,
+        "line_norm_example": [
+          1884,
+          1,
+          1,
+          13
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1978,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1977,
+        "minimum_from_colour_counts": 54,
+        "first_permitted_edits": 54,
+        "line_norm_example": [
+          1884,
+          1,
+          1,
+          13
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1979,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 1979,
+        "minimum_from_colour_counts": 55,
+        "first_permitted_edits": 55,
+        "line_norm_example": [
+          1884,
+          1,
+          1,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "order": 11548,
+    "prime": 2887,
+    "williamson_order": 1,
+    "index": 2,
+    "max_edits_checked": 64,
+    "excluded_through": 23,
+    "status": "PARTIAL",
+    "rows": {
+      "excluded_through": 23
+    },
+    "columns": {
+      "excluded_through": 23
+    },
+    "profiles": [
+      {
+        "baseline_absolute_totals": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 65,
+        "first_permitted_edits": null,
+        "line_norm_example": null
+      },
+      {
+        "baseline_absolute_totals": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": -1,
+        "minimum_from_colour_counts": 66,
+        "first_permitted_edits": null,
+        "line_norm_example": null
+      },
+      {
+        "baseline_absolute_totals": [
+          1443,
+          1442,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 1441,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 25,
+        "line_norm_example": [
+          1407,
+          1454,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1443,
+          1443,
+          1,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 1442,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 24,
+        "line_norm_example": [
+          1407,
+          1454,
+          1,
+          1
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          1444,
+          1443,
+          0,
+          0
+        ],
+        "bulk_colours": 2,
+        "baseline_autocorrelation": 1443,
+        "minimum_from_colour_counts": 0,
+        "first_permitted_edits": 25,
+        "line_norm_example": [
+          1405,
+          1451,
+          1,
+          2
+        ]
+      },
+      {
+        "baseline_absolute_totals": [
+          2885,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 2883,
+        "minimum_from_colour_counts": 66,
+        "first_permitted_edits": null,
+        "line_norm_example": null
+      },
+      {
+        "baseline_absolute_totals": [
+          2886,
+          1,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 2885,
+        "minimum_from_colour_counts": 65,
+        "first_permitted_edits": null,
+        "line_norm_example": null
+      },
+      {
+        "baseline_absolute_totals": [
+          2887,
+          0,
+          0,
+          0
+        ],
+        "bulk_colours": 1,
+        "baseline_autocorrelation": 2887,
+        "minimum_from_colour_counts": 66,
+        "first_permitted_edits": null,
+        "line_norm_example": null
+      }
+    ]
+  }
+]

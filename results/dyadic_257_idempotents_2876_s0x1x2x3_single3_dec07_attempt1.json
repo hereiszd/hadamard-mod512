@@ -1,0 +1,28 @@
+{
+  "group": [
+    257
+  ],
+  "rank": 8,
+  "modulus": 512,
+  "component_count": 16,
+  "component_shifts": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "assignments": 229582512,
+  "singleton_shift": 3,
+  "status": "EXCLUDED",
+  "assignments_examined": 229582512,
+  "balanced_candidates": 45498405,
+  "negative_support_extending_residue_mod32": {},
+  "order": 2876,
+  "seed_order": 828,
+  "seconds_limit": 480.0,
+  "random_seed": 202662311,
+  "elapsed_seconds": 237.60726080002496,
+  "assignment_state": "COMPLETE",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

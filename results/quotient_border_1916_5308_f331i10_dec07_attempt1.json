@@ -1,0 +1,46 @@
+{
+  "order": 5308,
+  "group": [
+    2,
+    2,
+    331
+  ],
+  "modulus": 512,
+  "border": 12,
+  "frame_order": 1916,
+  "quotient": [
+    2,
+    2
+  ],
+  "fields": [
+    331
+  ],
+  "indices": [
+    10
+  ],
+  "border_source_sha256": "585d38c51a7a47d5729269d94f5b796ca6df2e176f35b5556df71a737474521c",
+  "split": [],
+  "inner_binary": 0,
+  "line_norm_modulus": 512,
+  "refined_shift_orbits": 0,
+  "orbits_per_fibre": 11,
+  "compressed_offset_counts": [
+    11,
+    11,
+    11,
+    22
+  ],
+  "nonzero_shift_forms": 23,
+  "seconds_limit": 500.0,
+  "random_seed": 202663091,
+  "workers": 1,
+  "norm_compatible_offset_counts": [
+    11,
+    11,
+    11,
+    22
+  ],
+  "status": "UNKNOWN",
+  "elapsed_seconds": 500.02838210000004,
+  "conflicts": 358901
+}

@@ -1,0 +1,284 @@
+{
+  "residue": 332,
+  "period": 7168,
+  "phase_starts": [
+    332,
+    844,
+    1356,
+    1868,
+    2380,
+    2892,
+    3404,
+    3916,
+    4428,
+    4940,
+    5452,
+    5964,
+    6476,
+    6988
+  ],
+  "corner": {
+    "group": [
+      11,
+      163
+    ],
+    "masks": [
+      0,
+      510,
+      58,
+      58
+    ],
+    "sums": [
+      1793,
+      -1791,
+      1,
+      1
+    ],
+    "substitution": 7168,
+    "rows": {
+      "shift_count": 1793,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 184
+    },
+    "columns": {
+      "shift_count": 1793,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 184
+    }
+  },
+  "modular": {
+    "6476": {
+      "rows": {
+        "pairs": 20966050,
+        "gcd": 512,
+        "inner_products": [
+          [
+            -512,
+            764568
+          ],
+          [
+            0,
+            14197830
+          ],
+          [
+            512,
+            764568
+          ],
+          [
+            5120,
+            1529136
+          ],
+          [
+            5632,
+            3416908
+          ],
+          [
+            6144,
+            293040
+          ]
+        ]
+      },
+      "columns": {
+        "pairs": 20966050,
+        "gcd": 512,
+        "inner_products": [
+          [
+            -512,
+            764568
+          ],
+          [
+            0,
+            14197830
+          ],
+          [
+            512,
+            764568
+          ],
+          [
+            5120,
+            1529136
+          ],
+          [
+            5632,
+            3416908
+          ],
+          [
+            6144,
+            293040
+          ]
+        ]
+      }
+    },
+    "6988": {
+      "rows": {
+        "pairs": 24412578,
+        "gcd": 512,
+        "inner_products": [
+          [
+            -1024,
+            1310180
+          ],
+          [
+            -512,
+            2620360
+          ],
+          [
+            0,
+            10450974
+          ],
+          [
+            512,
+            2620360
+          ],
+          [
+            1024,
+            1310180
+          ],
+          [
+            4096,
+            1444804
+          ],
+          [
+            5120,
+            2620360
+          ],
+          [
+            5632,
+            1442400
+          ],
+          [
+            6144,
+            475240
+          ],
+          [
+            6656,
+            117720
+          ]
+        ]
+      },
+      "columns": {
+        "pairs": 24412578,
+        "gcd": 512,
+        "inner_products": [
+          [
+            -1024,
+            1310180
+          ],
+          [
+            -512,
+            2620360
+          ],
+          [
+            0,
+            10450974
+          ],
+          [
+            512,
+            2620360
+          ],
+          [
+            1024,
+            1310180
+          ],
+          [
+            4096,
+            1444804
+          ],
+          [
+            5120,
+            2620360
+          ],
+          [
+            5632,
+            1442400
+          ],
+          [
+            6144,
+            475240
+          ],
+          [
+            6656,
+            117720
+          ]
+        ]
+      }
+    }
+  },
+  "exact_inputs": [
+    {
+      "order": 332,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 844,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 1356,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 1868,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 2380,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 2380)"
+    },
+    {
+      "order": 2892,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 2892)"
+    },
+    {
+      "order": 3404,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 3404)"
+    },
+    {
+      "order": 3916,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 3916)"
+    },
+    {
+      "order": 4428,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 4940,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 4940)"
+    },
+    {
+      "order": 5452,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 5452)"
+    },
+    {
+      "order": 5964,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 5964)"
+    }
+  ],
+  "exact_replay": "tools/audit_research.py"
+}

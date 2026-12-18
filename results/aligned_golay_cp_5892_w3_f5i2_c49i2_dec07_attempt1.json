@@ -1,0 +1,47 @@
+{
+  "order": 5892,
+  "group": [
+    5,
+    49
+  ],
+  "modulus": 512,
+  "lift_width": 3,
+  "fields": [
+    5,
+    49
+  ],
+  "indices": [
+    2,
+    2
+  ],
+  "cyclic_factors": [
+    49
+  ],
+  "anchors": [],
+  "orbit_sizes": [
+    1,
+    21,
+    21,
+    3,
+    3,
+    2,
+    42,
+    42,
+    6,
+    6,
+    2,
+    42,
+    42,
+    6,
+    6
+  ],
+  "nonzero_shift_forms": 8,
+  "seconds_limit": 920.0,
+  "random_seed": 202704091,
+  "workers": 1,
+  "status": "INFEASIBLE",
+  "elapsed_seconds": 3.3476774000000002,
+  "conflicts": 447,
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

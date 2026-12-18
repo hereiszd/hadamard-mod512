@@ -1,0 +1,71 @@
+{
+  "source": "results/short_legendre_8684_i2_20261218.jsonl",
+  "order": 8684,
+  "prime": 167,
+  "layers": 13,
+  "generator": 5,
+  "index": 2,
+  "masks": [
+    534457377677,
+    464009859459,
+    539257150848,
+    122252956592
+  ],
+  "modulus": 512,
+  "sums": [
+    331,
+    995,
+    -493,
+    -161
+  ],
+  "correlation_counts": [
+    [
+      0,
+      2004
+    ],
+    [
+      8192,
+      166
+    ]
+  ],
+  "full_matrix": {
+    "order": 8684,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "923fe6ec3fb3b2a86b6e5c39fc76e188a5eaded169aa99d679730e6cd03b92b5",
+    "rows": {
+      "diagonal": 8684,
+      "pairs_checked": 37701586,
+      "off_diagonal": [
+        [
+          0,
+          36980814
+        ],
+        [
+          8192,
+          720772
+        ]
+      ],
+      "gcd": 8192,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "835207c1202018c7bdb0a4efde06cf84df4eedff0b245e82dfb48f7407b01f33",
+    "columns": {
+      "diagonal": 8684,
+      "pairs_checked": 37701586,
+      "off_diagonal": [
+        [
+          0,
+          36980814
+        ],
+        [
+          8192,
+          720772
+        ]
+      ],
+      "gcd": 8192,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

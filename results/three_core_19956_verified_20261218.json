@@ -1,0 +1,71 @@
+{
+  "source": "results/three_core_19956_i6_20261218.jsonl",
+  "order": 19956,
+  "prime": 1663,
+  "layers": 3,
+  "generator": 3,
+  "index": 6,
+  "masks": [
+    70954,
+    78621,
+    68305,
+    2040
+  ],
+  "modulus": 512,
+  "sums": [
+    1111,
+    555,
+    2215,
+    1109
+  ],
+  "correlation_counts": [
+    [
+      0,
+      3326
+    ],
+    [
+      4608,
+      1662
+    ]
+  ],
+  "full_matrix": {
+    "order": 19956,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "0076c67a8a3ac90ad7227ad337c83f4de935ba1ee97d03c89e1d62d385283c87",
+    "rows": {
+      "diagonal": 19956,
+      "pairs_checked": 199110990,
+      "off_diagonal": [
+        [
+          0,
+          182527554
+        ],
+        [
+          4608,
+          16583436
+        ]
+      ],
+      "gcd": 4608,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "eda66fb59c1772fcfa54681f48e5161c0c57b1657403e524471e3e1a27bb49b3",
+    "columns": {
+      "diagonal": 19956,
+      "pairs_checked": 199110990,
+      "off_diagonal": [
+        [
+          0,
+          182527554
+        ],
+        [
+          4608,
+          16583436
+        ]
+      ],
+      "gcd": 4608,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

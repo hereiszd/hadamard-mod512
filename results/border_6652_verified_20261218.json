@@ -1,0 +1,83 @@
+{
+  "source": "results/six_lifts_6652_i4.jsonl",
+  "order": 6652,
+  "q": 277,
+  "generator": 5,
+  "index": 4,
+  "masks": [
+    345833935,
+    86519287,
+    293788223,
+    56497950
+  ],
+  "sums": [
+    2,
+    0,
+    0,
+    0
+  ],
+  "paf_counts": [
+    [
+      -1028,
+      552
+    ],
+    [
+      -4,
+      833
+    ],
+    [
+      2044,
+      276
+    ]
+  ],
+  "modulus": 512,
+  "layers": 6,
+  "full_matrix": {
+    "order": 6652,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "daa110dd8e421a96c6dd8f1a8ea9c1b664fd03d47a3db808da9900bbb8bdd9e3",
+    "rows": {
+      "diagonal": 6652,
+      "pairs_checked": 22121226,
+      "off_diagonal": [
+        [
+          -1024,
+          1834848
+        ],
+        [
+          0,
+          19368954
+        ],
+        [
+          2048,
+          917424
+        ]
+      ],
+      "gcd": 1024,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "76ebced068e4ad62ee135e80af62f712b5952b0579780929f8262cf8533867c1",
+    "columns": {
+      "diagonal": 6652,
+      "pairs_checked": 22121226,
+      "off_diagonal": [
+        [
+          -1024,
+          1834848
+        ],
+        [
+          0,
+          19368954
+        ],
+        [
+          2048,
+          917424
+        ]
+      ],
+      "gcd": 1024,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

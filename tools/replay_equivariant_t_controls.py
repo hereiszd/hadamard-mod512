@@ -1,8 +1,4 @@
-"""Reconstruct the two periodic T inputs in Kolpakov's Appendix A.1.
-
-The signed values in CASES transcribe Alexander Kolpakov's Appendix A.1 tables
-in Butson towers and high-rank Hadamard matrices, v4 (CC BY-SA 4.0).
-"""
+"""Reconstruct the two periodic T inputs in Kolpakov's Appendix A.1."""
 
 import argparse
 import json

@@ -13,6 +13,7 @@ from replay_conference_factors import field_labels
 
 
 RECEIPT = Path("results/t_double_point_20261208.json")
+OPPOSITE_RECEIPT = Path("results/t_opposite_points_20261209.json")
 RANK_PRIME = 257
 
 
@@ -85,6 +86,32 @@ def study():
     return [check(p, w, index) for p, w in TARGETS for index in range(1, 71) if (p - 1) % index == 0]
 
 
+def opposite_points(p, w, index):
+    labels, reference = orbit_data(p, index)
+    rows = np.arange(p - 1)
+    shifts = rows + 1
+    forms = np.zeros((p - 1, index + 2), dtype=np.int64)
+    for direction in (1, -1):
+        forms[rows, labels[(1 + direction * shifts) % p]] += 1
+    forms[[1, p - 3], -1] = 1
+    differences = np.unique(forms - forms[reference], axis=0)
+    rank = rank_mod_prime(differences, RANK_PRIME)
+    if rank == index + 1:
+        orbit = (p - 1) // index
+        excluded = least_edit_bound(index, orbit, 0)[0] is None
+        status = "EXCLUDED" if excluded else "EQUIVALENT_TO_UNSPLIT"
+    else:
+        status = "UNDECIDED_BY_RANK"
+    return {"order": 4*p*w, "prime": p, "williamson_order": w, "index": index, "points": [1, p-1],
+            "rank_prime": RANK_PRIME, "variables": differences.shape[1], "distinct_equations": len(differences),
+            "rank": rank, "status": status, "rows": status, "columns": status}
+
+
+def opposite_study():
+    return [opposite_points(p, w, index) for p, w in TARGETS
+            for index in range(1, 71) if (p - 1) % index == 0]
+
+
 def check_ratios(p, index, stop_file=None):
     ranks = Counter()
     undetermined = []
@@ -113,11 +140,15 @@ def main():
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--output", type=Path)
     mode.add_argument("--replay", type=Path)
-    parser.add_argument("--nonopposite-pairs", action="store_true")
+    scope = parser.add_mutually_exclusive_group()
+    scope.add_argument("--nonopposite-pairs", action="store_true")
+    scope.add_argument("--opposite-pairs", action="store_true")
     parser.add_argument("--stop-file", type=Path)
     args = parser.parse_args()
     if args.nonopposite_pairs:
         records = [check_ratios(p, index, args.stop_file) for p,index in ((2887,26),(751,30),(751,50))]
+    elif args.opposite_pairs:
+        records = opposite_study()
     else:
         records = study()
     if args.replay:

@@ -1,0 +1,22 @@
+{
+  "order": 2876,
+  "group": [
+    19,
+    9,
+    3
+  ],
+  "modulus": 512,
+  "rank": 4,
+  "seed_order": 828,
+  "inner_group": "9x3",
+  "outer_step": 2,
+  "inner_step": 2,
+  "orbit_count": 69,
+  "symmetric": false,
+  "seconds_limit": 600.0,
+  "random_seed": 202662091,
+  "method": "CP-SAT",
+  "status": "UNKNOWN",
+  "elapsed_seconds": 600.0880817000001,
+  "conflicts": 23107
+}

@@ -129,7 +129,24 @@ def check_direct_inflations(bases, path, replay):
 
 
 def main():
+    from check_aligned_golay_bases import replay as replay_aligned_bases
+    from check_cyclic_2876_three_pairs import EVIDENCE as three_pair_quotients, replay as replay_three_pair_quotients
+    from check_cyclic_four_two_doublings import (
+        EVIDENCE as four_pair_path, PROJECTIONS as four_pair_projections,
+        projection_study as four_pair_projection_replay, replay as four_pair_replay,
+    )
+    from check_cyclic_four_unit_doubling import EVIDENCE as four_unit_path, replay as replay_four_unit
+    from replay_aligned_golay_border import RECEIPT as aligned_border_path, controls as aligned_border_replay
+    from check_near_skew_3004_projection import RECEIPT as near_skew_projection_path, study as near_skew_projection
+    from check_near_skew_resumed_projections import (
+        RECEIPT as resumed_projection_path, study as resumed_projection_replay,
+    )
+    from check_near_symmetric_3004_projection import (
+        RECEIPT as near_symmetric_path, study as near_symmetric_replay,
+    )
+    from check_quadratic_t_radius import RECEIPT as quadratic_radius_path, study as quadratic_radius_replay
     from check_t_double_point import RECEIPT as t_double_path, study as t_double_replay
+    from check_t_double_point import OPPOSITE_RECEIPT as t_opposite_path, opposite_study
     from check_t_orbit_norm import RECEIPT as t_orbit_path, study as t_orbit_replay
     from reduction import read_controls, write_ledger
     from replay_conference_progressions import RECEIPT as conference_path, replay as conference_replay
@@ -137,6 +154,11 @@ def main():
     from replay_direct_inflations import RECEIPT as inflation_path, replay as inflation_replay
     from replay_rank_four_extensions import RESULT as rank_four_path, replay as rank_four_replay
     from replay_realified_inflations import RECEIPT as realified_path, replay as realified_replay
+    from replay_cyclic_2876_three_pairs import EVIDENCE as three_pair_full, replay as replay_three_pair_full
+    from search_cyclic_asymmetry import replay as replay_cyclic_asymmetry
+    from replay_cyclic_3004_three_pairs import RECEIPT as three_pair_path, study as three_pair_replay
+    from replay_cyclic_5892_three_pairs import QUOTIENTS as three_pair_5892_path, replay as replay_three_pair_5892
+    from search_dyadic_257_idempotents import triple_summary
 
     ledger=read_json(RESULTS/"mod512_research_ledger.json")
     with (RESULTS/"gap_report.csv").open(encoding="utf-8",newline="") as stream:
@@ -145,6 +167,13 @@ def main():
     from replay_matveev_5036 import OUT as matveev_record, study as replay_matveev
     matveev = replay_matveev()
     assert matveev == read_json(matveev_record)
+    from replay_matveev_5308 import OUT as record5308, study as replay5308
+    exact5308 = replay5308()
+    assert exact5308 == read_json(record5308)
+    assert bases[5308]["status"] == "verified_exact"
+    assert bases[5308]["matrix_sha256"] == exact5308["matrix_sha256"]
+    alternatives = ledger["alternative_witnesses"]["5308"]
+    assert alternatives["external_exact"] == {k:exact5308[k] for k in ("source","doi","matrix_sha256","status")}
     if 5036 in bases:
         assert bases[5036]["status"] == "verified_exact"
         assert bases[5036]["matrix_sha256"] == matveev["matrix_sha256"]
@@ -154,11 +183,41 @@ def main():
     conferences=check_progressions(conference_path, conference_replay)
     direct=check_progressions(direct_path, direct_replay)
     corners = write_ledger(RESULTS, read_controls(RESULTS), check_corner_covers=True)
+    from certified_cyclotomic import records as cyclic_records
+    cyclic = cyclic_records(RESULTS,check_hash=True)
+    for n,proof in cyclic.items():
+        if n==5308:
+            assert proof == alternatives["project_modular"]
+            assert proof["matrix_sha256"] != exact5308["matrix_sha256"]
+            assert proof["status"]=="verified_mod512_two_sided"
+        elif n in bases:
+            assert bases[n]["matrix_sha256"]==proof["matrix_sha256"]
+            assert bases[n]["status"]==proof["status"]
+        elif n%512 in corners:
+            cover = corners[n%512]
+            seed = cover["seeds"][str(n%cover["period"])]
+            assert seed["order"]<=n
+            if seed["order"]==n:
+                assert seed["matrix_sha256"]==proof["matrix_sha256"]
     closed,minimum=check_rows(ledger,bases,marks,{"conference_progression_cover":conferences,
                                                "direct_inflation_cover":direct,
                                                "corner_progression_cover":corners})
     conference_count=check_conference_patches(bases)
     direct_count=check_direct_inflations(bases,inflation_path,inflation_replay)
+    from extend_2876_15164 import OUT as crt_path, structure as crt_structure
+    if crt_path.exists():
+        from contextlib import redirect_stdout
+        from io import StringIO
+        from verify_breakthroughs import check316
+        with redirect_stdout(StringIO()):
+            check316(RESULTS)
+        case = read_json(crt_path)
+        full = case.pop("full_matrix")
+        assert case == crt_structure()[0] and full["order"] == 15164
+        for side in ("rows", "columns"):
+            assert full[side]["pairs_checked"] == 15164*15163//2
+            assert full[side]["bad_pairs_mod512"] == 0 and full[side]["gcd"] == 512
+        direct_count += 1
     realified_count=check_direct_inflations(bases,realified_path,realified_replay)
     rank_four_count = 0
     if rank_four_path.exists():
@@ -179,6 +238,97 @@ def main():
         t_double = t_double_replay()
         assert t_double == read_json(t_double_path)
         t_double_count = len(t_double)
+    t_opposite_count = 0
+    if t_opposite_path.exists():
+        t_opposite = opposite_study()
+        assert t_opposite == read_json(t_opposite_path)
+        t_opposite_count = len(t_opposite)
+    quadratic_radius_count = 0
+    if quadratic_radius_path.exists():
+        radii = quadratic_radius_replay()
+        assert radii == read_json(quadratic_radius_path)
+        quadratic_radius_count = len(radii)
+    asymmetry_path = RESULTS / "cyclic_asymmetry_20261209.jsonl"
+    asymmetry_count = replay_cyclic_asymmetry(asymmetry_path, lambda: False) if asymmetry_path.exists() else 0
+    near_skew_projection_count = 0
+    if near_skew_projection_path.exists():
+        projection = near_skew_projection()
+        assert projection == read_json(near_skew_projection_path)
+        near_skew_projection_count = len(projection["quotient_projections"])
+    resumed_projection_count = 0
+    if resumed_projection_path.exists():
+        projections = resumed_projection_replay()
+        assert projections == read_json(resumed_projection_path)
+        resumed_projection_count = len(projections)
+    three_pair_count = 0
+    if three_pair_path.exists():
+        projections = three_pair_replay()
+        assert projections == read_json(three_pair_path)
+        three_pair_count = projections["orbits"]
+    three_pair_2876 = 0
+    if three_pair_quotients.exists():
+        quotients = replay_three_pair_quotients(three_pair_quotients)
+        three_pair_2876 = quotients["excluded_by_quotient"] + quotients["previously_excluded_doubling"]
+        if three_pair_full.exists():
+            outcomes = replay_three_pair_full(three_pair_full)["outcomes"]
+            assert sum(outcomes.values()) <= quotients["unresolved"]
+            three_pair_2876 += outcomes.get("EXCLUDED_BY_PARITY", 0) + outcomes.get("EXCLUDED", 0)
+    four_pair_excluded = {}
+    if four_pair_path.exists():
+        for order, outcomes in four_pair_replay(four_pair_path)["outcomes"].items():
+            four_pair_excluded[order] = sum(count for status, count in outcomes.items() if status.startswith("EXCLUDED"))
+        if four_pair_projections.exists():
+            projections = four_pair_projection_replay(four_pair_path)
+            assert projections == read_json(four_pair_projections)
+            four_pair_excluded[3004] += len(projections["cases"])
+    four_unit_excluded = {}
+    if four_unit_path.exists():
+        for order, outcomes in replay_four_unit()["outcomes"].items():
+            four_unit_excluded[order] = sum(count for status, count in outcomes.items() if status.startswith("EXCLUDED"))
+    single_pair_path = RESULTS / "cyclic_asymmetry_2876_single_pair_20261210.jsonl"
+    single_pair_2876 = replay_cyclic_asymmetry(single_pair_path, lambda: False) if single_pair_path.exists() else 0
+    three_pair_5892 = replay_three_pair_5892()["excluded"] if three_pair_5892_path.exists() else 0
+    for path in RESULTS.glob("aligned_golay_cp_[0-9]*_dec07_attempt[0-9]*.json"):
+        receipt = read_json(path)
+        if receipt["status"] in {"FEASIBLE", "OPTIMAL"}:
+            from search_aligned_golay_cpsat import replay as replay_aligned_solver
+
+            assert replay_aligned_solver(receipt)["full_matrix"] == receipt["full_matrix"], path
+    equivariant_t_controls = 0
+    if (RESULTS / "kolpakov_equivariant_t_controls_20261210.json").exists():
+        from replay_equivariant_t_controls import RECEIPT as equivariant_t_path, study as equivariant_t_study
+
+        controls = equivariant_t_study()
+        assert controls == read_json(equivariant_t_path)
+        equivariant_t_controls = len(controls)
+    for path in RESULTS.glob("equivariant_t_cp_[0-9]*_dec07_attempt[0-9]*.json"):
+        receipt = read_json(path)
+        if receipt["status"] in {"FEASIBLE", "OPTIMAL"}:
+            from search_equivariant_t_cpsat import replay as replay_equivariant_t
+
+            assert replay_equivariant_t(receipt)["full_matrix"] == receipt["full_matrix"], path
+    aligned_count = 0
+    for evidence in ("aligned_golay_bases_20261210.json", "aligned_golay_bases_extended_20261210.json"):
+        evidence_path = RESULTS / evidence
+        if evidence_path.exists():
+            aligned_count += replay_aligned_bases(evidence_path)
+    aligned_border_count = 0
+    if aligned_border_path.exists():
+        certificate = read_json(aligned_border_path)
+        controls = aligned_border_replay(certificate["frame"], certificate["base95"])
+        assert controls == certificate["controls"]
+        aligned_border_count = len(controls)
+    near_symmetric_count = 0
+    if near_symmetric_path.exists():
+        projections = near_symmetric_replay()
+        assert projections == read_json(near_symmetric_path)
+        near_symmetric_count = len(projections)
+    dyadic_triples_path = RESULTS / "dyadic_257_triple_summary_20261209.json"
+    dyadic_triple_count = 0
+    if dyadic_triples_path.exists():
+        triples = triple_summary(RESULTS)
+        assert triples == read_json(dyadic_triples_path)
+        dyadic_triple_count = triples["affine_representatives_completed"]
     for path in (*Path(".").glob("*.md"), INPUTS/"README.md"):
         for target in re.findall(r"\]\(([^()]+)\)",path.read_text(encoding="utf-8")):
             if not target.startswith(("http://","https://","#")):
@@ -189,12 +339,30 @@ def main():
         "complete_residues":closed, "smallest_gap":minimum,
         "source_hashes_checked":checked,"optional_rasters_available_by_download":downloadable,
         "matveev_5036":{side:matveev[side] for side in ("rows","columns")},
+        "matveev_5308":{side:exact5308[side] for side in ("rows","columns")},
+        "cyclotomic_gram_checks":cyclic,
         "replicated_conference_witnesses":conference_count,
         "direct_inflation_witnesses":direct_count,
         "realified_inflation_witnesses":realified_count,
         "rank_four_corner_extensions":rank_four_count,
         "t_orbit_norm_scopes":t_orbit_count,
         "t_double_point_scopes":t_double_count,
+        "t_opposite_point_scopes":t_opposite_count,
+        "quadratic_t_edit_bounds":quadratic_radius_count,
+        "cyclic_asymmetry_scopes":asymmetry_count,
+        "near_skew_3004_quotient_projections":near_skew_projection_count,
+        "near_symmetric_3004_excluded_projections": near_symmetric_count,
+        "near_skew_resumed_excluded_scopes": resumed_projection_count,
+        "near_skew_3004_three_pair_orbits": three_pair_count,
+        "near_skew_2876_three_pair_excluded_orbits": three_pair_2876,
+        "near_skew_5892_three_pair_excluded_orbits": three_pair_5892,
+        "near_skew_four_pair_two_doublings_excluded_orbits": four_pair_excluded,
+        "near_skew_four_pair_unit_doubling_excluded_positions": four_unit_excluded,
+        "single_unequal_pair_2876_orbits": single_pair_2876,
+        "aligned_golay_base_scopes": aligned_count,
+        "aligned_golay_width_three_controls": aligned_border_count,
+        "equivariant_t_exact_controls": equivariant_t_controls,
+        "dyadic_257_triple_scopes":dyadic_triple_count,
         "conference_progressions":len(conferences),
         "direct_inflation_progressions":len(direct),
         "corner_progressions":len(corners),

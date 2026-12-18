@@ -1,0 +1,26 @@
+{
+  "group": [
+    257
+  ],
+  "rank": 8,
+  "modulus": 512,
+  "component_count": 16,
+  "component_shifts": [
+    0,
+    1,
+    37
+  ],
+  "assignments": 43046721,
+  "status": "EXCLUDED",
+  "assignments_examined": 43046721,
+  "balanced_candidates": 8191830,
+  "negative_support_extending_residue_mod32": {},
+  "order": 3004,
+  "seed_order": 956,
+  "seconds_limit": 100.0,
+  "random_seed": 202665311,
+  "elapsed_seconds": 31.417854800005443,
+  "assignment_state": "COMPLETE",
+  "rows": "EXCLUDED",
+  "columns": "EXCLUDED"
+}

@@ -6,9 +6,13 @@ $$
 HH^\mathsf T \equiv H^\mathsf T H \equiv nI \pmod{512}.
 $$
 
-截至北京时间 2026 年 12 月 17 日，已覆盖所有小于 3452 的正四倍数阶。当前有限归约覆盖 **1640/1688** 个基例，完整余类 **44/64**，缺 **48** 阶，最小 **3452**。[本期审计](results/audit_20261217_5036.json)
+**64/64 个余类全部覆盖，有限基例 1422/1422，未决阶数为零。** 2026 年 12 月 18 日的全账审计与逐相位检查均通过。按此前清单复核为 1476/1476，其中 54 项已转入递推起点。结合 Yum 的双侧模 256 定理和二阶张量构造，覆盖每个正四倍数阶的双侧模 512 条件。普通 Hadamard 猜想不在这个结论内。
 
-[Matveev 的 5036 阶矩阵](updates/2026-12-17-5036.md)和 [Hanson 的 3884 阶构造](updates/2026-12-14.md)已通过行、列整数正交复算。3004 阶保留 Verma 的原证书。余类 300 尚缺 9004 和 21292，二者相差一个递推周期。[5308 阶的 157 符号族已排除](updates/2026-12-15-5308.md)。[181 符号族的四类混合对称](updates/2026-12-17-5308.md)也已分别排除行、列整数解。下一批先查 9004 的分层提升，并跟踪 3452 的新证据。[接续入口](PLAN.md#当前检查点) · [八个目标阶的参数与边界](updates/2026-12-14-projections.md)
+[证明和复算说明](updates/2026-12-18-all64.md) · [最终审计](results/audit_20261218_all64.json) · [1517 个相位](results/finite_coverage_20261218.json) · [原表对照](results/checkpoint_1476_20261218.csv) · [最后七阶独立核验包](results/last_seven_mod512_20261218.zip)
+
+[12 月 18 日简报](updates/2026-12-18.md) · [5308 阶双证书](updates/2026-12-18-5308.md) · [多组构造](updates/2026-12-18-multigroup.md)
+
+完整复算前用 Python 3.14 和 NumPy、Pillow、OR-Tools，运行 `python -B tools/restore_math74.py --download` 按[公开清单](results/math74_external_20261218.json)恢复 349 个外部输入。已有离线副本时可改用 `--from-dir` 加目录。按[复算说明](updates/2026-12-18-all64.md)核对双侧证书和递推。
 
 [角块递推](results/corner_progressions.json) · [标记扩阶](results/marked_progressions.json) · [会议矩阵证书](results/conference_patches.json) · [直接扩阶](results/direct_inflation_witnesses.json) · [13604 阶证书](results/realified_inflation_witnesses.json) · [归约总账](results/mod512_research_ledger.json) · [基例表](results/gap_report.csv)
 
@@ -16,7 +20,7 @@ $$
 
 | 内容 | 记录 |
 | --- | --- |
-| 每日研究简报 | [12 月 17 日](updates/2026-12-17.md) · [12 月 16 日补发](updates/2026-12-16.md) · [2026 年 12 月 15 日](updates/2026-12-15.md) · [2026 年 12 月 14 日](updates/2026-12-14.md) · [2026 年 12 月 13 日](updates/2026-12-13.md) · [12 月 11 日](updates/2026-12-11.md) · [12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
+| 每日研究简报 | [12 月 18 日](updates/2026-12-18.md) · [12 月 17 日](updates/2026-12-17.md) · [12 月 16 日补发](updates/2026-12-16.md) · [2026 年 12 月 15 日](updates/2026-12-15.md) · [2026 年 12 月 14 日](updates/2026-12-14.md) · [2026 年 12 月 13 日](updates/2026-12-13.md) · [12 月 11 日](updates/2026-12-11.md) · [12 月 10 日](updates/2026-12-10.md) · [12 月 8 日](updates/2026-12-08.md) · [12 月 7 日](updates/2026-12-07.md) · [12 月 6 日](updates/2026-12-06.md) |
 | 研究目标与下一批检查点 | [研究计划](PLAN.md) |
 | 拼接归约、2676 阶双侧证书、2876 阶公开模 256 对照 | [初版阶段报告](RESEARCH_REPORT.md) |
 | 新的斜输入、会议矩阵、序列配对及扩大搜索范围 | [12 月 5 日续研记录](CONTINUATION_2026-12-05.md) |

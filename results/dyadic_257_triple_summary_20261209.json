@@ -1,0 +1,445 @@
+{
+  "group": [
+    257
+  ],
+  "rank": 8,
+  "modulus": 512,
+  "component_count": 16,
+  "affine_representatives_expected": 43,
+  "affine_representatives_completed": 43,
+  "assignments_examined": 1851009003,
+  "balanced_candidates": 359004887,
+  "remaining_affine_representatives": [],
+  "rows": [
+    {
+      "shifts": [
+        0,
+        1,
+        2
+      ],
+      "evidence": "results/dyadic_257_components_012_20261209.json",
+      "balanced_candidates": 8218830,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        3
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x3_dec07_attempt1.json",
+      "balanced_candidates": 8213127,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        4
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x4_dec07_attempt1.json",
+      "balanced_candidates": 8401762,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        5
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x5_dec07_attempt1.json",
+      "balanced_candidates": 8336036,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        6
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x6_dec07_attempt1.json",
+      "balanced_candidates": 8325778,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        7
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x7_dec07_attempt1.json",
+      "balanced_candidates": 8431915,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        8
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x8_dec07_attempt1.json",
+      "balanced_candidates": 8561081,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        9
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x9_dec07_attempt1.json",
+      "balanced_candidates": 8539403,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        10
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x10_dec07_attempt1.json",
+      "balanced_candidates": 8380663,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        11
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x11_dec07_attempt1.json",
+      "balanced_candidates": 8463176,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        12
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x12_dec07_attempt1.json",
+      "balanced_candidates": 8319705,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        13
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x13_dec07_attempt1.json",
+      "balanced_candidates": 8364947,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        14
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x14_dec07_attempt1.json",
+      "balanced_candidates": 8570909,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        15
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x15_dec07_attempt1.json",
+      "balanced_candidates": 8471388,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        16
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x16_dec07_attempt1.json",
+      "balanced_candidates": 8351284,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        18
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x18_dec07_attempt1.json",
+      "balanced_candidates": 8516625,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        19
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x19_dec07_attempt1.json",
+      "balanced_candidates": 8289519,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        20
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x20_dec07_attempt1.json",
+      "balanced_candidates": 8444664,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        21
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x21_dec07_attempt1.json",
+      "balanced_candidates": 8307999,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        22
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x22_dec07_attempt1.json",
+      "balanced_candidates": 8497261,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        23
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x23_dec07_attempt1.json",
+      "balanced_candidates": 8252607,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        24
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x24_dec07_attempt1.json",
+      "balanced_candidates": 8196162,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        25
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x25_dec07_attempt1.json",
+      "balanced_candidates": 8208207,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        26
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x26_dec07_attempt1.json",
+      "balanced_candidates": 8221531,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        29
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x29_dec07_attempt1.json",
+      "balanced_candidates": 8140448,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        30
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x30_dec07_attempt1.json",
+      "balanced_candidates": 8155213,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        31
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x31_dec07_attempt1.json",
+      "balanced_candidates": 8227855,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        34
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x34_dec07_attempt1.json",
+      "balanced_candidates": 8326191,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        37
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x37_dec07_attempt1.json",
+      "balanced_candidates": 8191830,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        38
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x38_dec07_attempt1.json",
+      "balanced_candidates": 8257573,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        39
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x39_dec07_attempt1.json",
+      "balanced_candidates": 8480953,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        40
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x40_dec07_attempt1.json",
+      "balanced_candidates": 8409643,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        41
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x41_dec07_attempt1.json",
+      "balanced_candidates": 8319579,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        42
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x42_dec07_attempt1.json",
+      "balanced_candidates": 8257928,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        47
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x47_dec07_attempt1.json",
+      "balanced_candidates": 8604468,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        48
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x48_dec07_attempt1.json",
+      "balanced_candidates": 8294011,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        52
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x52_dec07_attempt1.json",
+      "balanced_candidates": 7998068,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        53
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x53_dec07_attempt1.json",
+      "balanced_candidates": 8391451,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        54
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x54_dec07_attempt1.json",
+      "balanced_candidates": 8472493,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        66
+      ],
+      "evidence": "results/dyadic_257_idempotents_4348_s0x1x66_dec07_attempt1.json",
+      "balanced_candidates": 8395649,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        81
+      ],
+      "evidence": "results/dyadic_257_idempotents_3004_s0x1x81_dec07_attempt1.json",
+      "balanced_candidates": 8474146,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        99
+      ],
+      "evidence": "results/dyadic_257_idempotents_5308_s0x1x99_dec07_attempt1.json",
+      "balanced_candidates": 8381525,
+      "overlap_residues_mod32": []
+    },
+    {
+      "shifts": [
+        0,
+        1,
+        114
+      ],
+      "evidence": "results/dyadic_257_idempotents_2876_s0x1x114_dec07_attempt1.json",
+      "balanced_candidates": 8341284,
+      "overlap_residues_mod32": []
+    }
+  ]
+}

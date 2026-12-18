@@ -1,0 +1,111 @@
+{
+  "order": 11212,
+  "modulus": 512,
+  "groups": [
+    {
+      "copies": 8,
+      "q": 181,
+      "g": 2,
+      "index": 12,
+      "masks": [
+        5417,
+        7753,
+        8055,
+        8191
+      ],
+      "sums": [
+        29,
+        -1,
+        -121,
+        -181
+      ],
+      "correlations": [
+        [
+          264,
+          180
+        ]
+      ]
+    },
+    {
+      "copies": 5,
+      "q": 271,
+      "g": 6,
+      "index": 18,
+      "masks": [
+        147557,
+        463121,
+        491995,
+        517749
+      ],
+      "sums": [
+        119,
+        89,
+        -31,
+        -91
+      ],
+      "correlations": [
+        [
+          112,
+          270
+        ]
+      ]
+    }
+  ],
+  "status": "PROVED",
+  "full_matrix": {
+    "order": 11212,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "73016f350d149fed2d25c1427c5f2aa12510f93754476268e2a999fc7b2fd38c",
+    "rows": {
+      "diagonal": 11212,
+      "pairs_checked": 62848866,
+      "off_diagonal": [
+        [
+          0,
+          47140854
+        ],
+        [
+          9216,
+          14455032
+        ],
+        [
+          10240,
+          731700
+        ],
+        [
+          10752,
+          521280
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "78bb5ff40f170203343bdc2e7924877e600b467da06daeca96ffc48d32cbf664",
+    "columns": {
+      "diagonal": 11212,
+      "pairs_checked": 62848866,
+      "off_diagonal": [
+        [
+          0,
+          47140854
+        ],
+        [
+          9216,
+          14455032
+        ],
+        [
+          10240,
+          731700
+        ],
+        [
+          10752,
+          521280
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "order": 5308,
+  "status": "verified_exact",
+  "source": "results/matveev_5308_exact_20261218.json",
+  "construction": "Yuriy Matveev, Verified Normalized Hadamard Matrix of Order 5308",
+  "doi": "10.6084/m9.figshare.35366776.v1",
+  "license": "CC BY 4.0",
+  "source_url": "https://ndownloader.figshare.com/files/72711151",
+  "npz_sha256": "b314c91177daef4b86562bd3f9de9ba55a09993965ca0a28b6e45827595c41ad",
+  "ascii_sha256": "c58bf0a7c5a1717e3e4c8de0d57dd335207e530206ea9732f6716e98f072a8b5",
+  "normalized": true,
+  "matrix_sha256": "db37d89bc5d11bf90da2f75dc7e838f58d1e55183491d5aabb8a2f496906d1fb",
+  "columns_sha256": "d5619f9b08af2e5609eb3066f797cd41b4cbf360f011b2d2cf2caef93c5a4cfb",
+  "rows": {
+    "pairs_checked": 14084778,
+    "diagonal": 5308,
+    "max_abs_off_diagonal": 0,
+    "bad_pairs_mod512": 0,
+    "mod512": true
+  },
+  "columns": {
+    "pairs_checked": 14084778,
+    "diagonal": 5308,
+    "max_abs_off_diagonal": 0,
+    "bad_pairs_mod512": 0,
+    "mod512": true
+  },
+  "rows_gcd": 0,
+  "columns_gcd": 0
+}

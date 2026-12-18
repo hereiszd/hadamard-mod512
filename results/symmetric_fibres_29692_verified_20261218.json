@@ -1,0 +1,71 @@
+{
+  "source": "results/symmetric_fibres_29692_i2_20261218.jsonl",
+  "order": 29692,
+  "prime": 571,
+  "layers": 13,
+  "generator": 3,
+  "index": 2,
+  "masks": [
+    68240134086,
+    365731498152,
+    512498445052,
+    274216271836
+  ],
+  "modulus": 512,
+  "sums": [
+    -1713,
+    -565,
+    -1143,
+    -1143
+  ],
+  "correlation_counts": [
+    [
+      0,
+      6852
+    ],
+    [
+      10240,
+      570
+    ]
+  ],
+  "full_matrix": {
+    "order": 29692,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "132b505bbe62e23845e22c4e90991bc837b3b665e3a804d90867e0707613f9d6",
+    "rows": {
+      "diagonal": 29692,
+      "pairs_checked": 440792586,
+      "off_diagonal": [
+        [
+          0,
+          432330366
+        ],
+        [
+          10240,
+          8462220
+        ]
+      ],
+      "gcd": 10240,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "0e3decbc134bd3b71c0b3aa725029d7073ae6c3aceb7a0edae0df893c9b1fba1",
+    "columns": {
+      "diagonal": 29692,
+      "pairs_checked": 440792586,
+      "off_diagonal": [
+        [
+          0,
+          432330366
+        ],
+        [
+          10240,
+          8462220
+        ]
+      ],
+      "gcd": 10240,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

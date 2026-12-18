@@ -1,0 +1,41 @@
+{
+  "order": 3004,
+  "group": [
+    3003
+  ],
+  "modulus": 512,
+  "opposite_pair": [
+    33,
+    2970
+  ],
+  "seconds_limit": 480.0,
+  "random_seed": 202664271,
+  "workers": 1,
+  "symmetric_doubling_orbits": 42,
+  "parity_dimension": 37,
+  "status": "UNKNOWN",
+  "elapsed_seconds": 480.0960049,
+  "solves": 1,
+  "conflicts": 34758,
+  "projected_shifts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    11,
+    13,
+    21,
+    33,
+    39,
+    66,
+    77,
+    91,
+    143,
+    231,
+    273,
+    429,
+    1001
+  ]
+}

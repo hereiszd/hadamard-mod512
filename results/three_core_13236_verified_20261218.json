@@ -1,0 +1,71 @@
+{
+  "source": "results/large_cycle_13236a_20261218.jsonl",
+  "order": 13236,
+  "prime": 1103,
+  "layers": 3,
+  "generator": 5,
+  "index": 38,
+  "masks": [
+    446102989478,
+    166153499473114484112975738609461674,
+    166153499472812252658072502546989962,
+    166153499472812252658072635653594224
+  ],
+  "modulus": 512,
+  "sums": [
+    1859,
+    -2553,
+    407,
+    -173
+  ],
+  "correlation_counts": [
+    [
+      0,
+      2206
+    ],
+    [
+      9216,
+      1102
+    ]
+  ],
+  "full_matrix": {
+    "order": 13236,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "35b2db64355365458bc640363e8e4fcfa01ea7d1b77e6eeb41aa75b8a8e3f1c3",
+    "rows": {
+      "diagonal": 13236,
+      "pairs_checked": 87589230,
+      "off_diagonal": [
+        [
+          0,
+          80296194
+        ],
+        [
+          9216,
+          7293036
+        ]
+      ],
+      "gcd": 9216,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "8a73e599051ed16a83546028451c75122971e302b0dfe95eb0762097d4f60531",
+    "columns": {
+      "diagonal": 13236,
+      "pairs_checked": 87589230,
+      "off_diagonal": [
+        [
+          0,
+          80296194
+        ],
+        [
+          9216,
+          7293036
+        ]
+      ],
+      "gcd": 9216,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

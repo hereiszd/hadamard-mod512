@@ -227,6 +227,17 @@ def verify_structured_gram(case, orders):
         raise ValueError("the stored skew cores or seed mark did not replay")
     if "paley_seed" in case:
         exact = paley_seed_grams(*case["paley_seed"])
+    elif h == 2396 and case.get("matrix_seed", {}).get("kind") == "hanson":
+        # This seed is stored as signed text, outside the raster catalogue.
+        matrix = read_seed(h, "hanson", case["matrix_seed"]["matrix_sha256"])
+        exact = {}
+        for side, data in (("rows", matrix), ("columns", matrix.T)):
+            packed = np.packbits(data < 0, axis=1, bitorder="little")
+            words = [int.from_bytes(row, "little") for row in packed]
+            for i, x in enumerate(words):
+                if any(2 * (x ^ words[j]).bit_count() != h for j in range(i)):
+                    raise ValueError(f"Hanson seed failed on {side}")
+            exact[side] = {"seed_pairs_checked": h*(h-1)//2}
     else:
         seed = raster_receipts().get(str(h), {})
         if (case.get("matrix_seed", {}).get("kind") != "math74"

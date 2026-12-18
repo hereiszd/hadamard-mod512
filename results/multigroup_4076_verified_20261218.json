@@ -1,0 +1,119 @@
+{
+  "order": 4076,
+  "modulus": 512,
+  "groups": [
+    {
+      "copies": 3,
+      "q": 199,
+      "g": 3,
+      "index": 18,
+      "masks": [
+        113630,
+        472575,
+        22,
+        458734
+      ],
+      "sums": [
+        -87,
+        -111,
+        133,
+        -153
+      ],
+      "correlations": [
+        [
+          304,
+          198
+        ]
+      ]
+    },
+    {
+      "copies": 2,
+      "q": 211,
+      "g": 2,
+      "index": 30,
+      "masks": [
+        41,
+        1945599659,
+        2128281556,
+        503246847
+      ],
+      "sums": [
+        181,
+        -99,
+        -111,
+        -141
+      ],
+      "correlations": [
+        [
+          352,
+          210
+        ]
+      ]
+    }
+  ],
+  "status": "PROVED",
+  "full_matrix": {
+    "order": 4076,
+    "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+    "sha256_packed_rows": "809d07e5df538964022ebbe4b5a36d40ef3d95a99520bf50306d574145f6bdc6",
+    "rows": {
+      "diagonal": 4076,
+      "pairs_checked": 8304850,
+      "off_diagonal": [
+        [
+          -512,
+          1007736
+        ],
+        [
+          0,
+          4214694
+        ],
+        [
+          512,
+          1007736
+        ],
+        [
+          2048,
+          1661032
+        ],
+        [
+          3584,
+          413652
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    },
+    "sha256_packed_columns": "5c40d02b54eb7d1569734a9fbe420a0afc44b622834b43dfd9b6f10aa807cedf",
+    "columns": {
+      "diagonal": 4076,
+      "pairs_checked": 8304850,
+      "off_diagonal": [
+        [
+          -512,
+          1007736
+        ],
+        [
+          0,
+          4214694
+        ],
+        [
+          512,
+          1007736
+        ],
+        [
+          2048,
+          1661032
+        ],
+        [
+          3584,
+          413652
+        ]
+      ],
+      "gcd": 512,
+      "bad_pairs_mod512": 0,
+      "mod512": true
+    }
+  }
+}

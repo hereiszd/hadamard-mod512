@@ -1,0 +1,1410 @@
+[
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [],
+    "mod16_obstruction_quotient": 3,
+    "reason": "no_unequal_pairs"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1
+    ],
+    "quotient_tests": [
+      {
+        "quotient": 33,
+        "fibre_size": 91,
+        "root_counts": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "bounded_roots": 2,
+        "zero_fibre_compatible_roots": 1,
+        "line_sum_compatible_roots": 0
+      }
+    ]
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      3
+    ],
+    "mod16_obstruction_quotient": 3,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      11
+    ],
+    "mod16_obstruction_quotient": 11,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      33
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      39
+    ],
+    "mod16_obstruction_quotient": 39,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      91
+    ],
+    "mod16_obstruction_quotient": 91,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      143
+    ],
+    "mod16_obstruction_quotient": 143,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231
+    ],
+    "mod16_obstruction_quotient": 231,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      273
+    ],
+    "mod16_obstruction_quotient": 273,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      429
+    ],
+    "mod16_obstruction_quotient": 429,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1001
+    ],
+    "mod16_obstruction_quotient": 1001,
+    "reason": "pair_vanishes"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      274
+    ],
+    "mod16_obstruction_quotient": 273,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      727
+    ],
+    "mod16_obstruction_quotient": 91,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      1000
+    ],
+    "mod16_obstruction_quotient": 1001,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      1002
+    ],
+    "mod16_obstruction_quotient": 1001,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      1156
+    ],
+    "mod16_obstruction_quotient": 231,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      1,
+      1275
+    ],
+    "mod16_obstruction_quotient": 91,
+    "reason": "pairs_coincide"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      3,
+      465
+    ],
+    "mod16_obstruction_quotient": 3,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      3,
+      822
+    ],
+    "mod16_obstruction_quotient": 3,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      84
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      455
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      532
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      609
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      917
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      994
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      1001
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      1008
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      1085
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      7,
+      1232
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      11,
+      704
+    ],
+    "mod16_obstruction_quotient": 11,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      11,
+      990
+    ],
+    "mod16_obstruction_quotient": 11,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      11,
+      1012
+    ],
+    "mod16_obstruction_quotient": 11,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      231
+    ],
+    "quotient_tests": [
+      {
+        "pair_sign": 1,
+        "quotient": 33,
+        "fibre_size": 91,
+        "root_counts": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "bounded_roots": 2,
+        "zero_fibre_compatible_roots": 1,
+        "line_sum_compatible_roots": 0
+      },
+      {
+        "pair_sign": -1,
+        "quotient": 33,
+        "fibre_size": 91,
+        "root_counts": [
+          32,
+          32,
+          32,
+          32,
+          32,
+          32,
+          32
+        ],
+        "bounded_roots": 2,
+        "zero_fibre_compatible_roots": 1,
+        "line_sum_compatible_roots": 0
+      }
+    ]
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      442
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      559
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      988
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      1014
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      13,
+      1443
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      42
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      126
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      210
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      357
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      462
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      483
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      567
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      588
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      672
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      693
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      735
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      819
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      1281
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      21,
+      1365
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      33,
+      462
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      33,
+      726
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      33,
+      891
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      33,
+      1155
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      39,
+      231
+    ],
+    "mod16_obstruction_quotient": 3,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      39,
+      780
+    ],
+    "mod16_obstruction_quotient": 39,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      39,
+      858
+    ],
+    "mod16_obstruction_quotient": 39,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      39,
+      1092
+    ],
+    "mod16_obstruction_quotient": 39,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      91
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      154
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      539
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      693
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      924
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      1001
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      77,
+      1232
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      91,
+      231
+    ],
+    "mod16_obstruction_quotient": 7,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      91,
+      429
+    ],
+    "mod16_obstruction_quotient": 13,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      91,
+      1001
+    ],
+    "mod16_obstruction_quotient": 91,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      91,
+      1092
+    ],
+    "mod16_obstruction_quotient": 91,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      143,
+      231
+    ],
+    "mod16_obstruction_quotient": 11,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      143,
+      858
+    ],
+    "mod16_obstruction_quotient": 143,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231,
+      273
+    ],
+    "mod16_obstruction_quotient": 21,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231,
+      429
+    ],
+    "mod16_obstruction_quotient": 33,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231,
+      462
+    ],
+    "mod16_obstruction_quotient": 231,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231,
+      693
+    ],
+    "mod16_obstruction_quotient": 231,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      231,
+      1001
+    ],
+    "mod16_obstruction_quotient": 77,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      273,
+      429
+    ],
+    "mod16_obstruction_quotient": 39,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      273,
+      546
+    ],
+    "mod16_obstruction_quotient": 273,
+    "reason": "both_pairs_vanish"
+  },
+  {
+    "order": 3004,
+    "group": [
+      3003
+    ],
+    "modulus": 512,
+    "status": "EXCLUDED",
+    "rows": "EXCLUDED",
+    "columns": "EXCLUDED",
+    "unequal_opposite_pairs": [
+      429,
+      1001
+    ],
+    "mod16_obstruction_quotient": 143,
+    "reason": "both_pairs_vanish"
+  }
+]

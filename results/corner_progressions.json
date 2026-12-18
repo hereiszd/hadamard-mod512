@@ -996,6 +996,16 @@
         "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
         "construction": "miyamoto_block_product"
       },
+      "11548": {
+        "order": 11548,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_11548_verified_20261217.json",
+        "construction": "Goethals-Seidel over GF(2887), coset index 26",
+        "prime_power_q": 2887,
+        "rows_gcd": 2560,
+        "columns_gcd": 2560,
+        "matrix_sha256": "36ccfa8fd15c5acb451730e40048a796fa768293d6e0a0542bc42fdf65212888"
+      },
       "12060": {
         "order": 12060,
         "status": "proved_exact",
@@ -1221,16 +1231,10 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_II",
         "prime_power_q": 14221
-      },
-      "11548": {
-        "order": 40220,
-        "status": "proved_exact",
-        "source": "https://doi.org/10.1017/S0004972700045019",
-        "construction": "cooper_wallis_product"
       }
     },
     "certificate": {
-      "T": 12060,
+      "T": 284,
       "phase_seeds": {
         "284": 284,
         "796": 796,
@@ -1254,6 +1258,7 @@
         "10012": 10012,
         "10524": 10524,
         "11036": 11036,
+        "11548": 11548,
         "12060": 12060,
         "12572": 12572,
         "13084": 13084,
@@ -1286,8 +1291,7 @@
         "26908": 26908,
         "27420": 27420,
         "27932": 27932,
-        "28444": 28444,
-        "11548": 40220
+        "28444": 28444
       },
       "rows": {
         "shift_count": 7169,
@@ -1457,6 +1461,16 @@
         "columns_gcd": 0,
         "matrix_sha256": "6685bcf12120a5204cc7a5f78b906308feb69e7d868add223b4e52aa334c10d5"
       },
+      "9004": {
+        "order": 9004,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_9004_verified_20261217.json",
+        "construction": "Goethals-Seidel over GF(2251), coset index 18",
+        "prime_power_q": 2251,
+        "rows_gcd": 1024,
+        "columns_gcd": 1024,
+        "matrix_sha256": "a543765cd0dc3a2fe55ecaa874a565de3f9615f6fd69a8ff60c486b21dc398bf"
+      },
       "9516": {
         "order": 9516,
         "status": "verified_exact",
@@ -1497,17 +1511,10 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_II",
         "prime_power_q": 6037
-      },
-      "9004": {
-        "order": 33580,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S4",
-        "construction": "paley_block_product",
-        "prime_power_q": 1459
       }
     },
     "certificate": {
-      "T": 21804,
+      "T": 300,
       "phase_seeds": {
         "300": 300,
         "812": 812,
@@ -1526,13 +1533,13 @@
         "7468": 7468,
         "7980": 7980,
         "8492": 8492,
+        "9004": 9004,
         "9516": 9516,
         "10028": 10028,
         "10540": 10540,
         "11052": 11052,
         "11564": 11564,
-        "12076": 12076,
-        "9004": 33580
+        "12076": 12076
       },
       "rows": {
         "shift_count": 3073,
@@ -1545,6 +1552,453 @@
         "diagonal_block_count": 4,
         "off_diagonal_block_count": 6,
         "patch_nonzero_shift_mod512": 216
+      }
+    }
+  },
+  {
+    "residue": 316,
+    "period": 12288,
+    "template_source": "results/extend_2876_15164_20261218.json",
+    "template": {
+      "coset_indices": [
+        2,
+        6
+      ],
+      "field_orders": [
+        7,
+        439
+      ],
+      "group": [
+        7,
+        439
+      ],
+      "index": null,
+      "masks": [
+        693674,
+        510720,
+        1222528,
+        728704
+      ],
+      "p": 3073
+    },
+    "seeds": {
+      "316": {
+        "order": 316,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 157
+      },
+      "828": {
+        "order": 828,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_I",
+        "prime_power_q": 827
+      },
+      "1340": {
+        "order": 1340,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 1340)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "9b0d7d1b74cffc1dbf41a82719307e4a282a378c80496ad2c3ab2b4f9da70c08"
+      },
+      "1852": {
+        "order": 1852,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 1852)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "c8eb78eeb9fca3fc58851fd688d3b0b6313aea6881c387ab7e8ec3bfc55e0db5"
+      },
+      "2364": {
+        "order": 2364,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 1181
+      },
+      "2876": {
+        "order": 2876,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 2876)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "3888b1d05a89d81235853c1cb33948385904ad1c79ec9fc60890b69b6cd52705"
+      },
+      "3388": {
+        "order": 3388,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 1693
+      },
+      "3900": {
+        "order": 3900,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 1949
+      },
+      "4412": {
+        "order": 4412,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 4412)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "99f64c58fd04e04b0f353e1b830a8cfd0a1c7a6263f90b52ae3b0770dd07f8db"
+      },
+      "4924": {
+        "order": 4924,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 4924)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "a98f4c16361485975e4e0d5e80963891f84613b42daa5c06b7a3b2cce090592f"
+      },
+      "5436": {
+        "order": 5436,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 5436)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "dbd4838a24c5f2ab6bc13ccda331383e665593e56f9bf84fb561a2ca97526c4a"
+      },
+      "5948": {
+        "order": 5948,
+        "status": "verified_mod512_two_sided",
+        "source": "results/border_5948_verified_20261218.json",
+        "construction": "width-four bordered Goethals-Seidel over C2 x GF(743), coset index 14",
+        "prime_power_q": 743,
+        "rows_gcd": 1536,
+        "columns_gcd": 1536,
+        "matrix_sha256": "2e8f1efbdbb1988e23f887522c7af7c031cb0735639c5536ae614a8ff6bc9d3e"
+      },
+      "6460": {
+        "order": 6460,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 3229
+      },
+      "6972": {
+        "order": 6972,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_I",
+        "prime_power_q": 6971
+      },
+      "7484": {
+        "order": 7484,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_7484_verified_20261218.json",
+        "construction": "Goethals-Seidel over GF(1871), coset index 34",
+        "prime_power_q": 1871,
+        "rows_gcd": 1024,
+        "columns_gcd": 1024,
+        "matrix_sha256": "9b531cb59f477e4eb0d22d637e1136225d75d9136296f15c0ea0f5dc681f71c1"
+      },
+      "7996": {
+        "order": 7996,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 7996)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "b45204a76cf04df7c922a9af234217c60c8d004e2401c32af733c473366f1bae"
+      },
+      "8508": {
+        "order": 8508,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 4253
+      },
+      "9020": {
+        "order": 9020,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 9020)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "ca48bd83e6f7f6b8159bedb3c1097624da4df006c742b94293c9162fc301ac6b"
+      },
+      "9532": {
+        "order": 9532,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_9532_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 2*GF(289) + 5*GF(361)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "daa8478f846d6fe49db8268c9f4bb9a80ebbd5fbc45bddf43b99c23edff69136"
+      },
+      "10044": {
+        "order": 10044,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 5021
+      },
+      "10556": {
+        "order": 10556,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S4",
+        "construction": "paley_block_product",
+        "prime_power_q": 811
+      },
+      "11068": {
+        "order": 11068,
+        "status": "verified_mod512_two_sided",
+        "source": "results/border_11068_verified_20261218.json",
+        "construction": "width-four bordered Goethals-Seidel over C6 x GF(461), coset index 4",
+        "prime_power_q": 461,
+        "rows_gcd": 1024,
+        "columns_gcd": 1024,
+        "matrix_sha256": "1c2c25fa6a5c01cbc2a3e164535670da78da5a3a433d6895c85fe8d0da834bf4"
+      },
+      "11580": {
+        "order": 11580,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_I",
+        "prime_power_q": 11579
+      },
+      "12092": {
+        "order": 12092,
+        "status": "verified_mod512_two_sided",
+        "source": "results/conference_patches.json",
+        "construction": "replicated Paley conference",
+        "prime_power_q": 1949,
+        "proof_seed_order": 3900,
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "6ffb29744e81f36605f641ff6624007f13bfbfb5ba4d008a0701f0c8e74039a2"
+      }
+    },
+    "certificate": {
+      "T": 316,
+      "phase_seeds": {
+        "316": 316,
+        "828": 828,
+        "1340": 1340,
+        "1852": 1852,
+        "2364": 2364,
+        "2876": 2876,
+        "3388": 3388,
+        "3900": 3900,
+        "4412": 4412,
+        "4924": 4924,
+        "5436": 5436,
+        "5948": 5948,
+        "6460": 6460,
+        "6972": 6972,
+        "7484": 7484,
+        "7996": 7996,
+        "8508": 8508,
+        "9020": 9020,
+        "9532": 9532,
+        "10044": 10044,
+        "10556": 10556,
+        "11068": 11068,
+        "11580": 11580,
+        "12092": 12092
+      },
+      "rows": {
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 200
+      },
+      "columns": {
+        "shift_count": 3073,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 200
+      }
+    }
+  },
+  {
+    "residue": 332,
+    "period": 7168,
+    "template_source": "results/direct_inflation_progressions.json",
+    "template": {
+      "coset_indices": [
+        2,
+        2
+      ],
+      "group": [
+        11,
+        163
+      ],
+      "index": null,
+      "masks": [
+        0,
+        510,
+        58,
+        58
+      ],
+      "p": 1793,
+      "shifts": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "seeds": {
+      "332": {
+        "order": 332,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_I",
+        "prime_power_q": 331
+      },
+      "844": {
+        "order": 844,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 421
+      },
+      "1356": {
+        "order": 1356,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 677
+      },
+      "1868": {
+        "order": 1868,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_I",
+        "prime_power_q": 1867
+      },
+      "2380": {
+        "order": 2380,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 2380)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "616f6f6db8e46a9fff3f870e9a8fb83b238c7f744035fdb50289bea0eaadbc44"
+      },
+      "2892": {
+        "order": 2892,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 2892)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "33bd1cb70d9dd9f7004062a547b2ac2870bf23f8a23b38a5025b6893dfd4d1d7"
+      },
+      "3404": {
+        "order": 3404,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 3404)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "5eed8bd7c96d96f3bfb645cff27e79746c5fb435c1008569814ecb5e4634ce1f"
+      },
+      "3916": {
+        "order": 3916,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 3916)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "8805cfa19dac23971c98edc930998c2a4fd25fbdc1d1703cf7ed8c743ddc4c01"
+      },
+      "4428": {
+        "order": 4428,
+        "status": "proved_exact",
+        "source": "https://arxiv.org/html/2610.27175v2#S2",
+        "construction": "paley_II",
+        "prime_power_q": 2213
+      },
+      "4940": {
+        "order": 4940,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 4940)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "64ba89b8bdedad6a4dc65f36cc7cefcbc2c7aeed4c20f791fe2a83f969e054e8"
+      },
+      "5452": {
+        "order": 5452,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 5452)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "8fa177aefed4a6d739e49f294a8559947dba767b632eb691c21c6442dd6791d0"
+      },
+      "5964": {
+        "order": 5964,
+        "status": "verified_exact",
+        "source": "results/small_exact_replay.json (order 5964)",
+        "construction": "Math74 explicit ordinary Hadamard",
+        "rows_gcd": 0,
+        "columns_gcd": 0,
+        "matrix_sha256": "1cb3a1b93b58b685f0c7fbc4064bfaa34bc5ef1a64bfc6eeecd2e07f060b8a10"
+      },
+      "6476": {
+        "order": 6476,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_6476_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 12*(GF(3) x GF(37)) + 1*(GF(7) x GF(41))",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "2a7c736133c733378ee8260d560421abd543556e598df2102ad339398a57f1f9"
+      },
+      "6988": {
+        "order": 6988,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_6988_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 5*GF(109) + 2*GF(601)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "501fe9240db286fa9f85c46f9f142f15cf5a73b0081b4ff377b6cbc1760a8a1a"
+      }
+    },
+    "certificate": {
+      "T": 332,
+      "phase_seeds": {
+        "332": 332,
+        "844": 844,
+        "1356": 1356,
+        "1868": 1868,
+        "2380": 2380,
+        "2892": 2892,
+        "3404": 3404,
+        "3916": 3916,
+        "4428": 4428,
+        "4940": 4940,
+        "5452": 5452,
+        "5964": 5964,
+        "6476": 6476,
+        "6988": 6988
+      },
+      "rows": {
+        "shift_count": 1793,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 184
+      },
+      "columns": {
+        "shift_count": 1793,
+        "diagonal_block_count": 4,
+        "off_diagonal_block_count": 6,
+        "patch_nonzero_shift_mod512": 184
       }
     }
   },
@@ -1875,6 +2329,16 @@
         "construction": "paley_I",
         "prime_power_q": 2939
       },
+      "3452": {
+        "order": 3452,
+        "status": "verified_mod512_two_sided",
+        "source": "results/border_3452_verified_20261217.json",
+        "construction": "width-four bordered Goethals-Seidel over C2 x GF(431), coset index 10",
+        "prime_power_q": 431,
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "ea8ffbdbdfd94899de739717e11d0726db08b3c0e7cc6ca6e0261a7a534dd57d"
+      },
       "3964": {
         "order": 3964,
         "status": "verified_exact",
@@ -1960,6 +2424,16 @@
         "columns_gcd": 0,
         "matrix_sha256": "7f1ff070ddbc220623e2c766f0a638fa19c7b2d1d38cd07a59e60e316a6cd8d1"
       },
+      "9596": {
+        "order": 9596,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_9596_verified_20261217.json",
+        "construction": "Goethals-Seidel over GF(2399), coset index 22",
+        "prime_power_q": 2399,
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "32be7bb70ac5e3613b59f5dd1a43113200978bdbaca2821bcb2f827c9f9b161e"
+      },
       "10108": {
         "order": 10108,
         "status": "proved_exact",
@@ -1993,25 +2467,10 @@
         "source": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
         "construction": "yamada_skew",
         "prime_power_q": 3037
-      },
-      "3452": {
-        "order": 15740,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S2",
-        "construction": "paley_I",
-        "prime_power_q": 15739
-      },
-      "9596": {
-        "order": 21884,
-        "status": "proved_mod512_two_sided",
-        "source": "results/marked_progressions.json",
-        "construction": "weight-19 marked progression",
-        "proof_seed_order": 11644,
-        "proof_step": 10240
       }
     },
     "certificate": {
-      "T": 10108,
+      "T": 380,
       "phase_seeds": {
         "380": 380,
         "892": 892,
@@ -2019,6 +2478,7 @@
         "1916": 1916,
         "2428": 2428,
         "2940": 2940,
+        "3452": 3452,
         "3964": 3964,
         "4476": 4476,
         "4988": 4988,
@@ -2030,13 +2490,12 @@
         "8060": 8060,
         "8572": 8572,
         "9084": 9084,
+        "9596": 9596,
         "10108": 10108,
         "10620": 10620,
         "11132": 11132,
         "11644": 11644,
-        "12156": 12156,
-        "3452": 15740,
-        "9596": 21884
+        "12156": 12156
       },
       "rows": {
         "shift_count": 3073,
@@ -2422,6 +2881,15 @@
         "construction": "paley_II",
         "prime_power_q": 3797
       },
+      "8108": {
+        "order": 8108,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_8108_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 3*(GF(13) x GF(13)) + 5*(GF(16) x GF(19))",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "bb0e771591f99ed3b0afe3320f2bf9c090b37139b55aaf999d51bbed4ec06112"
+      },
       "8620": {
         "order": 8620,
         "status": "verified_exact",
@@ -2485,6 +2953,15 @@
         "status": "proved_exact",
         "source": "https://doi.org/10.1017/S0004972700045019",
         "construction": "cooper_wallis_product"
+      },
+      "13228": {
+        "order": 13228,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_13228_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 11*(GF(7) x GF(19)) + 4*GF(461)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "9e76899421421a09b6605188ee8edf269f856c5748c5c1bcde825a96491c285d"
       },
       "13740": {
         "order": 13740,
@@ -2554,24 +3031,10 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_II",
         "prime_power_q": 9173
-      },
-      "8108": {
-        "order": 26540,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S2",
-        "construction": "paley_I",
-        "prime_power_q": 26539
-      },
-      "13228": {
-        "order": 31660,
-        "status": "proved_mod512_two_sided",
-        "source": "results/product_fibre_templates.json (outer 5, inner 47 mod 512)",
-        "construction": "quadratic fibres over Z/5 x GF(1583)",
-        "prime_power_q": 1583
       }
     },
     "certificate": {
-      "T": 13740,
+      "T": 428,
       "phase_seeds": {
         "428": 428,
         "940": 940,
@@ -2588,6 +3051,7 @@
         "6572": 6572,
         "7084": 7084,
         "7596": 7596,
+        "8108": 8108,
         "8620": 8620,
         "9132": 9132,
         "9644": 9644,
@@ -2597,6 +3061,7 @@
         "11692": 11692,
         "12204": 12204,
         "12716": 12716,
+        "13228": 13228,
         "13740": 13740,
         "14252": 14252,
         "14764": 14764,
@@ -2606,9 +3071,7 @@
         "16812": 16812,
         "17324": 17324,
         "17836": 17836,
-        "18348": 18348,
-        "8108": 26540,
-        "13228": 31660
+        "18348": 18348
       },
       "rows": {
         "shift_count": 4609,
@@ -2836,6 +3299,16 @@
         "construction": "paley_II",
         "prime_power_q": 6361
       },
+      "13236": {
+        "order": 13236,
+        "status": "verified_mod512_two_sided",
+        "source": "results/three_core_13236_verified_20261218.json",
+        "construction": "Goethals-Seidel over C3 x GF(1103), coset index 38",
+        "prime_power_q": 1103,
+        "rows_gcd": 9216,
+        "columns_gcd": 9216,
+        "matrix_sha256": "35b2db64355365458bc640363e8e4fcfa01ea7d1b77e6eeb41aa75b8a8e3f1c3"
+      },
       "13748": {
         "order": 13748,
         "status": "proved_mod512_two_sided",
@@ -2863,6 +3336,16 @@
         "source": "https://doi.org/10.1016/0097-3165(91)90008-5",
         "construction": "miyamoto",
         "prime_power_q": 3821
+      },
+      "15796": {
+        "order": 15796,
+        "status": "verified_mod512_two_sided",
+        "source": "results/sparse_fibres_15796_verified_20261218.json",
+        "construction": "Goethals-Seidel over C11 x GF(359), coset index 2",
+        "prime_power_q": 359,
+        "rows_gcd": 1024,
+        "columns_gcd": 1024,
+        "matrix_sha256": "5365cfde487cc4cb80b7fa1ecfda3cbad6c28397a1a1eaef9763f44c4bc26893"
       },
       "16308": {
         "order": 16308,
@@ -2896,23 +3379,10 @@
         "status": "proved_exact",
         "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
         "construction": "miyamoto_block_product"
-      },
-      "13236": {
-        "order": 31668,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S2",
-        "construction": "paley_I",
-        "prime_power_q": 31667
-      },
-      "15796": {
-        "order": 34228,
-        "status": "proved_exact",
-        "source": "https://doi.org/10.1017/S0004972700045019",
-        "construction": "cooper_wallis_product"
       }
     },
     "certificate": {
-      "T": 16308,
+      "T": 436,
       "phase_seeds": {
         "436": 436,
         "948": 948,
@@ -2939,17 +3409,17 @@
         "11700": 11700,
         "12212": 12212,
         "12724": 12724,
+        "13236": 13236,
         "13748": 13748,
         "14260": 14260,
         "14772": 14772,
         "15284": 15284,
+        "15796": 15796,
         "16308": 16308,
         "16820": 16820,
         "17332": 17332,
         "17844": 17844,
-        "18356": 18356,
-        "13236": 31668,
-        "15796": 34228
+        "18356": 18356
       },
       "rows": {
         "shift_count": 4609,
@@ -3246,6 +3716,15 @@
         "construction": "paley_II",
         "prime_power_q": 3557
       },
+      "7628": {
+        "order": 7628,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_7628_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 1*GF(613) + 2*GF(647)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "79651a9ebe25509937abde8f3c4870326706d270ba0939e86a1271bfb3d805d3"
+      },
       "8140": {
         "order": 8140,
         "status": "verified_exact",
@@ -3290,6 +3769,15 @@
         "source": "https://doi.org/10.1017/S0004972700045019",
         "construction": "cooper_wallis_product"
       },
+      "11212": {
+        "order": 11212,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_11212_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 8*GF(181) + 5*GF(271)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "73016f350d149fed2d25c1427c5f2aa12510f93754476268e2a999fc7b2fd38c"
+      },
       "11724": {
         "order": 11724,
         "status": "proved_exact",
@@ -3304,25 +3792,10 @@
         "construction": "group-developed Goethals-Seidel",
         "rows_gcd": 0,
         "columns_gcd": 0
-      },
-      "7628": {
-        "order": 19916,
-        "status": "verified_exact",
-        "source": "results/classical_gs_replay.json (order 19916)",
-        "construction": "group-developed Goethals-Seidel",
-        "rows_gcd": 0,
-        "columns_gcd": 0
-      },
-      "11212": {
-        "order": 23500,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S4",
-        "construction": "paley_block_product",
-        "prime_power_q": 499
       }
     },
     "certificate": {
-      "T": 11724,
+      "T": 460,
       "phase_seeds": {
         "460": 460,
         "972": 972,
@@ -3338,16 +3811,16 @@
         "6092": 6092,
         "6604": 6604,
         "7116": 7116,
+        "7628": 7628,
         "8140": 8140,
         "8652": 8652,
         "9164": 9164,
         "9676": 9676,
         "10188": 10188,
         "10700": 10700,
+        "11212": 11212,
         "11724": 11724,
-        "12236": 12236,
-        "7628": 19916,
-        "11212": 23500
+        "12236": 12236
       },
       "rows": {
         "shift_count": 3073,
@@ -3446,6 +3919,15 @@
         "rows_gcd": 0,
         "columns_gcd": 0
       },
+      "4076": {
+        "order": 4076,
+        "status": "verified_mod512_two_sided",
+        "source": "results/multigroup_4076_verified_20261218.json",
+        "construction": "multi-group Goethals-Seidel on 3*GF(199) + 2*GF(211)",
+        "rows_gcd": 512,
+        "columns_gcd": 512,
+        "matrix_sha256": "809d07e5df538964022ebbe4b5a36d40ef3d95a99520bf50306d574145f6bdc6"
+      },
       "4588": {
         "order": 4588,
         "status": "proved_exact",
@@ -3483,6 +3965,16 @@
         "rows_gcd": 0,
         "columns_gcd": 0
       },
+      "7148": {
+        "order": 7148,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_7148_verified_20261218.json",
+        "construction": "Goethals-Seidel over GF(1787), coset index 38",
+        "prime_power_q": 1787,
+        "rows_gcd": 1536,
+        "columns_gcd": 1536,
+        "matrix_sha256": "a46315abf1b948ae2983e547723a625717d225a050d2b77fc514d978d34f3ff4"
+      },
       "7660": {
         "order": 7660,
         "status": "verified_exact",
@@ -3497,6 +3989,16 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_I",
         "prime_power_q": 8171
+      },
+      "8684": {
+        "order": 8684,
+        "status": "verified_mod512_two_sided",
+        "source": "results/short_legendre_8684_verified_20261218.json",
+        "construction": "Goethals-Seidel over C13 x GF(167), coset index 2",
+        "prime_power_q": 167,
+        "rows_gcd": 8192,
+        "columns_gcd": 8192,
+        "matrix_sha256": "923fe6ec3fb3b2a86b6e5c39fc76e188a5eaded169aa99d679730e6cd03b92b5"
       },
       "9196": {
         "order": 9196,
@@ -3533,6 +4035,16 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_I",
         "prime_power_q": 11243
+      },
+      "11756": {
+        "order": 11756,
+        "status": "verified_mod512_two_sided",
+        "source": "results/cyclo_11756_verified_20261217.json",
+        "construction": "Goethals-Seidel over GF(2939), coset index 26",
+        "prime_power_q": 2939,
+        "rows_gcd": 2048,
+        "columns_gcd": 2048,
+        "matrix_sha256": "5ad3c20c13b8ed019bbf7fbbf286dc5e88b69559019224f4700a53624a0a0971"
       },
       "12268": {
         "order": 12268,
@@ -3598,37 +4110,10 @@
         "source": "https://arxiv.org/html/2610.27175v2#S2",
         "construction": "paley_I",
         "prime_power_q": 16363
-      },
-      "4076": {
-        "order": 20460,
-        "status": "proved_exact",
-        "source": "https://www.cambridge.org/core/journals/journal-of-the-australian-mathematical-society/article/some-new-series-of-hadamard-matrices/2CF4B3D949273D45717E6F5FED183827",
-        "construction": "yamada_conference",
-        "prime_power_q": 5113
-      },
-      "7148": {
-        "order": 23532,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S2",
-        "construction": "paley_I",
-        "prime_power_q": 23531
-      },
-      "8684": {
-        "order": 25068,
-        "status": "proved_exact",
-        "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md",
-        "construction": "miyamoto_block_product"
-      },
-      "11756": {
-        "order": 28140,
-        "status": "proved_exact",
-        "source": "https://arxiv.org/html/2610.27175v2#S4",
-        "construction": "paley_block_product",
-        "prime_power_q": 4019
       }
     },
     "certificate": {
-      "T": 12268,
+      "T": 492,
       "phase_seeds": {
         "492": 492,
         "1004": 1004,
@@ -3637,18 +4122,22 @@
         "2540": 2540,
         "3052": 3052,
         "3564": 3564,
+        "4076": 4076,
         "4588": 4588,
         "5100": 5100,
         "5612": 5612,
         "6124": 6124,
         "6636": 6636,
+        "7148": 7148,
         "7660": 7660,
         "8172": 8172,
+        "8684": 8684,
         "9196": 9196,
         "9708": 9708,
         "10220": 10220,
         "10732": 10732,
         "11244": 11244,
+        "11756": 11756,
         "12268": 12268,
         "12780": 12780,
         "13292": 13292,
@@ -3657,11 +4146,7 @@
         "14828": 14828,
         "15340": 15340,
         "15852": 15852,
-        "16364": 16364,
-        "4076": 20460,
-        "7148": 23532,
-        "8684": 25068,
-        "11756": 28140
+        "16364": 16364
       },
       "rows": {
         "shift_count": 4097,
