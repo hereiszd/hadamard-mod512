@@ -1,0 +1,22 @@
+{
+  "title": "Two-sided Hadamard matrices modulo 512 at every order divisible by four",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "This draft gives a computer-assisted construction of sign matrices of every positive order divisible by four satisfying both Gram congruences modulo 512. Doubling a result of Yum covers multiples of eight. For the remaining 64 residue classes, the proof combines finite starting data with repeatable constructions. The reduced list contains 1,422 orders below the class thresholds. The supplement includes coverage records, verification scripts and a separate standard-library check of the last seven witnesses. Full replay requires 349 external Math74 files specified by URL and SHA-256 in external.json. See README.txt in mod512-evidence.zip for instructions.",
+  "creators": [
+    {
+      "name": "Gu, Yuyi"
+    }
+  ],
+  "keywords": [
+    "modular Hadamard matrices",
+    "Goethals-Seidel arrays",
+    "finite fields",
+    "combinatorial designs",
+    "computer-assisted proof"
+  ],
+  "access_right": "open",
+  "version": "v0.1-draft",
+  "language": "eng",
+  "publication_date": "2026-12-18"
+}
