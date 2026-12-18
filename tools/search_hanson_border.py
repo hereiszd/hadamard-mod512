@@ -16,6 +16,7 @@ from replay_conference_factors import product_labels
 from search_2876 import group_tables, words_for
 from search_bordered_cosets import partition as field_partition
 from search_bordered_cosets import shift_quadratic, terms_by_shift
+from search_quadratic_translate_gs import partition as translated_partition
 from search_split_fibre import watch
 
 
@@ -140,8 +141,15 @@ def verify_matrix(words, group, cosets, blocks, quotient, modulus=MODULUS):
     return report
 
 
-def partition(fields, indices, quotient, split=(), inner_binary=0):
-    if split:
+def partition(fields, indices, quotient, split=(), inner_binary=0, anchors=()):
+    if anchors:
+        if not fields or indices[-1] != 2 or split:
+            raise ValueError("quadratic-character anchors require index two on the last prime field")
+        group, prefix = product_labels(fields[:-1], indices[:-1])
+        last = translated_partition(fields[-1], anchors)
+        inner = (int(last.max()+1) * prefix[:, None] + last[None, :]).ravel()
+        group = (*group, fields[-1])
+    elif split:
         (_, *group), inner = field_partition(1, fields, indices, split, False)
     else:
         group, inner = product_labels(fields, indices)
@@ -257,7 +265,8 @@ def support_model(compressed, adjustments, weights, forms, order, norm_period, e
 def replay(receipt):
     quotient, _, _, _, blocks, baseline, digest = read_border(receipt.get("frame_order", 2396))
     group, cosets, labels, _ = partition(receipt["fields"], receipt["indices"], quotient,
-                                        receipt.get("split", ()), receipt.get("inner_binary", 0))
+                                        receipt.get("split", ()), receipt.get("inner_binary", 0),
+                                        receipt.get("anchors", ()))
     border = blocks[0].shape[0]
     if (list(group) != receipt["group"] or 4 * len(cosets) + border != receipt["order"]
             or digest != receipt["border_source_sha256"]):
@@ -278,7 +287,8 @@ def search(args):
     quotient, _, _, _, blocks, compressed, digest = read_border(args.frame)
     split = getattr(args, "split", ())
     inner_binary = getattr(args, "inner_binary", 0)
-    group, cosets, labels, weights = partition(args.fields, args.indices, quotient, split, inner_binary)
+    anchors = getattr(args, "anchors", ())
+    group, cosets, labels, weights = partition(args.fields, args.indices, quotient, split, inner_binary, anchors)
     border = blocks[0].shape[0]
     order = 4 * len(cosets) + border
     if order != args.order:
@@ -303,6 +313,8 @@ def search(args):
                "orbits_per_fibre": len(weights), "compressed_offset_counts": [len(o) for o in options],
                "nonzero_shift_forms": len(forms) if forms is not None else None,
                "seconds_limit": args.seconds, "random_seed": args.random_seed, "workers": 1}
+    if anchors:
+        receipt["anchors"] = list(anchors)
     if forms is None or not all(options):
         reason = "conflicting_shift_forms" if forms is None else "empty_fibre_sum_profile"
         return {**receipt, "status": "EXCLUDED", "rows": "EXCLUDED", "columns": "EXCLUDED",
@@ -346,7 +358,9 @@ def main():
     parser.add_argument("--order", type=int)
     parser.add_argument("--fields", nargs="+", type=int)
     parser.add_argument("--indices", nargs="+", type=int)
-    parser.add_argument("--split", nargs="+", type=int, default=[])
+    refinement = parser.add_mutually_exclusive_group()
+    refinement.add_argument("--split", nargs="+", type=int, default=[])
+    refinement.add_argument("--anchors", nargs="+", type=int, default=[])
     parser.add_argument("--inner-binary", type=int, default=0)
     parser.add_argument("--seconds", type=float)
     parser.add_argument("--random-seed", type=int, default=0)

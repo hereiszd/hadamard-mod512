@@ -3,3 +3,5 @@
 *.packed -text !eol
 # Preserve the SHA-256 in the finite coverage receipt.
 /results/mod512_research_ledger.json -text !eol whitespace=cr-at-eol
+# Keep the released manuscript and checksum manifest byte-for-byte.
+/paper/zenodo/** -text !eol whitespace=cr-at-eol

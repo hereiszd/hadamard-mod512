@@ -1,0 +1,133 @@
+[
+  {
+    "order": 4076,
+    "frame": 1916,
+    "group": [
+      2,
+      2,
+      2,
+      127
+    ],
+    "index": 6,
+    "restriction": "exact frame sums plus one offset per word",
+    "test_norm": 266337148,
+    "test_weights": [
+      1174607876,
+      623337268,
+      -2064282292
+    ],
+    "v_lags": [
+      [
+        -8,
+        -8,
+        -8
+      ]
+    ],
+    "pattern_counts": {
+      "origin_patterns": 26,
+      "energy": 26,
+      "power_and_line_sums": 1
+    },
+    "final_checks": [
+      {
+        "principal_means": 24,
+        "negative_per_channel": 18,
+        "tuples": 104976,
+        "integral": 33744,
+        "compatible": 0
+      }
+    ],
+    "status": "EXCLUDED_IN_FAMILY"
+  },
+  {
+    "order": 7148,
+    "frame": 1916,
+    "group": [
+      2,
+      2,
+      2,
+      223
+    ],
+    "index": 6,
+    "restriction": "exact frame sums plus one offset per word",
+    "test_norm": 467634086,
+    "test_weights": [
+      4467002882,
+      -1990809692,
+      -2943827276
+    ],
+    "v_lags": [
+      [
+        -136,
+        120,
+        -8
+      ],
+      [
+        -8,
+        -136,
+        120
+      ],
+      [
+        -8,
+        -8,
+        -8
+      ],
+      [
+        120,
+        -8,
+        -136
+      ]
+    ],
+    "pattern_counts": {
+      "origin_patterns": 165
+    },
+    "final_checks": [],
+    "status": "EXCLUDED_IN_FAMILY"
+  },
+  {
+    "order": 8684,
+    "frame": 1916,
+    "group": [
+      2,
+      2,
+      2,
+      271
+    ],
+    "index": 6,
+    "restriction": "exact frame sums plus one offset per word",
+    "test_norm": 568331978,
+    "test_weights": [
+      3771218010,
+      2003070928,
+      -6342620916
+    ],
+    "v_lags": [
+      [
+        -136,
+        120,
+        -8
+      ],
+      [
+        -8,
+        -136,
+        120
+      ],
+      [
+        -8,
+        -8,
+        -8
+      ],
+      [
+        120,
+        -8,
+        -136
+      ]
+    ],
+    "pattern_counts": {
+      "origin_patterns": 84,
+      "energy": 36
+    },
+    "final_checks": [],
+    "status": "EXCLUDED_IN_FAMILY"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "order": 5276,
+  "frame": 1388,
+  "group": [
+    6,
+    3,
+    73
+  ],
+  "indices": [
+    2,
+    2
+  ],
+  "lag_zero": "results/wide_six_5276_lag0_20261218.json",
+  "project_onto_q": [],
+  "then_onto_p": []
+}

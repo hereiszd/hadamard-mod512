@@ -1,0 +1,31 @@
+{
+  "order": 5276,
+  "frame": 1916,
+  "group": [
+    2,
+    2,
+    7,
+    47
+  ],
+  "indices": [
+    2,
+    2
+  ],
+  "nonprincipal_residues": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "line_modulus": 256,
+  "words": [
+    6644,
+    1902
+  ],
+  "pairs": 22289048,
+  "nonprincipal_rows": 1137164,
+  "representatives": 1068774,
+  "status": "NO_HIT",
+  "triples": 1354272,
+  "principal_targets": 4938
+}

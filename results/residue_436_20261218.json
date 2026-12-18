@@ -1,0 +1,390 @@
+{
+  "residue": 436,
+  "period": 18432,
+  "phase_starts": [
+    436,
+    948,
+    1460,
+    1972,
+    2484,
+    2996,
+    3508,
+    4020,
+    4532,
+    5044,
+    5556,
+    6068,
+    6580,
+    7092,
+    7604,
+    8116,
+    8628,
+    9140,
+    9652,
+    10164,
+    10676,
+    11188,
+    11700,
+    12212,
+    12724,
+    13236,
+    13748,
+    14260,
+    14772,
+    15284,
+    15796,
+    16308,
+    16820,
+    17332,
+    17844,
+    18356
+  ],
+  "corner": {
+    "group": [
+      11,
+      419
+    ],
+    "masks": [
+      0,
+      58,
+      154,
+      510
+    ],
+    "sums": [
+      4609,
+      1,
+      1,
+      -4607
+    ],
+    "substitution": 18432,
+    "rows": {
+      "shift_count": 4609,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 80
+    },
+    "columns": {
+      "shift_count": 4609,
+      "diagonal_block_count": 4,
+      "off_diagonal_block_count": 6,
+      "patch_nonzero_shift_mod512": 80
+    }
+  },
+  "modular": {
+    "13236": {
+      "rows": {
+        "gcd": 9216,
+        "pairs": 87589230,
+        "inner_products": [
+          [
+            0,
+            80296194
+          ],
+          [
+            9216,
+            7293036
+          ]
+        ]
+      },
+      "columns": {
+        "gcd": 9216,
+        "pairs": 87589230,
+        "inner_products": [
+          [
+            0,
+            80296194
+          ],
+          [
+            9216,
+            7293036
+          ]
+        ]
+      }
+    },
+    "13748": {
+      "rows": {
+        "gcd": 11264,
+        "pairs": 94496878,
+        "inner_products": [
+          [
+            0,
+            91128618
+          ],
+          [
+            11264,
+            3368260
+          ]
+        ]
+      },
+      "columns": {
+        "gcd": 11264,
+        "pairs": 94496878,
+        "inner_products": [
+          [
+            0,
+            91128618
+          ],
+          [
+            11264,
+            3368260
+          ]
+        ]
+      }
+    },
+    "15796": {
+      "rows": {
+        "gcd": 1024,
+        "pairs": 124748910,
+        "inner_products": [
+          [
+            0,
+            121921426
+          ],
+          [
+            1024,
+            2827484
+          ]
+        ]
+      },
+      "columns": {
+        "gcd": 1024,
+        "pairs": 124748910,
+        "inner_products": [
+          [
+            0,
+            121921426
+          ],
+          [
+            1024,
+            2827484
+          ]
+        ]
+      }
+    },
+    "17844": {
+      "rows": {
+        "gcd": 14848,
+        "pairs": 159195246,
+        "inner_products": [
+          [
+            0,
+            145937154
+          ],
+          [
+            14848,
+            13258092
+          ]
+        ]
+      },
+      "columns": {
+        "gcd": 14848,
+        "pairs": 159195246,
+        "inner_products": [
+          [
+            0,
+            145937154
+          ],
+          [
+            14848,
+            13258092
+          ]
+        ]
+      }
+    }
+  },
+  "exact_inputs": [
+    {
+      "order": 436,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 436)"
+    },
+    {
+      "order": 948,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 1460,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 1972,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 1972)"
+    },
+    {
+      "order": 2484,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 2484)"
+    },
+    {
+      "order": 2996,
+      "status": "verified_exact",
+      "construction": "group-developed Goethals-Seidel",
+      "source": "results/classical_gs_replay.json (order 2996)"
+    },
+    {
+      "order": 3508,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 4020,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 4532,
+      "status": "verified_exact",
+      "construction": "group-developed Goethals-Seidel",
+      "source": "results/classical_gs_replay.json (order 4532)"
+    },
+    {
+      "order": 5044,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 5556,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 6068,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 6580,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 6580)"
+    },
+    {
+      "order": 7092,
+      "status": "verified_exact",
+      "construction": "group-developed Goethals-Seidel",
+      "source": "results/classical_gs_replay.json (order 7092)"
+    },
+    {
+      "order": 7604,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 8116,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 8628,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 9140,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 9140)"
+    },
+    {
+      "order": 9652,
+      "status": "verified_exact",
+      "construction": "Math74 explicit ordinary Hadamard",
+      "source": "results/small_exact_replay.json (order 9652)"
+    },
+    {
+      "order": 10164,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 10676,
+      "status": "proved_exact",
+      "construction": "miyamoto_block_product",
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md"
+    },
+    {
+      "order": 11188,
+      "status": "proved_exact",
+      "construction": "miyamoto",
+      "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
+    },
+    {
+      "order": 11700,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 12212,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 12724,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 14260,
+      "status": "proved_exact",
+      "construction": "paley_II",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 14772,
+      "status": "proved_exact",
+      "construction": "paley_I",
+      "source": "https://arxiv.org/html/2610.27175v2#S2"
+    },
+    {
+      "order": 15284,
+      "status": "proved_exact",
+      "construction": "miyamoto",
+      "source": "https://doi.org/10.1016/0097-3165(91)90008-5"
+    },
+    {
+      "order": 16308,
+      "status": "verified_exact",
+      "construction": "group-developed Goethals-Seidel",
+      "source": "results/classical_gs_replay.json (order 16308)"
+    },
+    {
+      "order": 16820,
+      "status": "proved_exact",
+      "construction": "cooper_wallis_product",
+      "source": "https://doi.org/10.1017/S0004972700045019"
+    },
+    {
+      "order": 17332,
+      "status": "proved_exact",
+      "construction": "cooper_wallis_product",
+      "source": "https://doi.org/10.1017/S0004972700045019"
+    },
+    {
+      "order": 18356,
+      "status": "proved_exact",
+      "construction": "miyamoto_block_product",
+      "source": "https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/hadamard/MIYAMOTO_BLOCKS.md"
+    }
+  ],
+  "exact_replay": "tools/audit_research.py"
+}

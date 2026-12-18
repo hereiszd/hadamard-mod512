@@ -1,0 +1,329 @@
+{
+  "residue": 252,
+  "step": 12800,
+  "orders": [
+    252,
+    764,
+    1276,
+    1788,
+    2300,
+    2812,
+    3324,
+    3836,
+    4348,
+    4860,
+    5372,
+    5884,
+    6396,
+    6908,
+    7420,
+    7932,
+    8444,
+    8956,
+    9468,
+    9980,
+    10492,
+    11004,
+    11516,
+    12028,
+    12540
+  ],
+  "counts": {
+    "proved_exact": 10,
+    "verified_exact": 12,
+    "verified_mod512_two_sided": 3
+  },
+  "coupling": {
+    "b": 52,
+    "d": 1,
+    "rows": true,
+    "columns": true
+  },
+  "modular_bases": {
+    "4348": {
+      "order": 4348,
+      "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+      "sha256_packed_rows": "ca9f06b3d0656f2accb5fc6c61cab0b531d8c61339064374b2248421a2c214d5",
+      "rows": {
+        "diagonal": 4348,
+        "pairs_checked": 9450378,
+        "off_diagonal": [
+          [
+            0,
+            7108938
+          ],
+          [
+            512,
+            2341440
+          ]
+        ],
+        "gcd": 512,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      },
+      "sha256_packed_columns": "c0e472eba22d7e8e378b1beb82957389dafb41612a83d95c135b0bc3bf3ec9aa",
+      "columns": {
+        "diagonal": 4348,
+        "pairs_checked": 9450378,
+        "off_diagonal": [
+          [
+            0,
+            7108938
+          ],
+          [
+            512,
+            2341440
+          ]
+        ],
+        "gcd": 512,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      }
+    },
+    "5884": {
+      "order": 5884,
+      "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+      "sha256_packed_rows": "ea493bc469ec38e0db7027a67303b7a71602a762c910d29f07d905aff10a53dd",
+      "rows": {
+        "diagonal": 5884,
+        "pairs_checked": 17307786,
+        "off_diagonal": [
+          [
+            -5120,
+            259
+          ],
+          [
+            -4096,
+            2674
+          ],
+          [
+            -3072,
+            12176
+          ],
+          [
+            -2048,
+            33432
+          ],
+          [
+            -1024,
+            58413
+          ],
+          [
+            -512,
+            1937088
+          ],
+          [
+            0,
+            11912781
+          ],
+          [
+            512,
+            1930932
+          ],
+          [
+            1024,
+            1305010
+          ],
+          [
+            2048,
+            33180
+          ],
+          [
+            3072,
+            12229
+          ],
+          [
+            4096,
+            2666
+          ],
+          [
+            5120,
+            256
+          ],
+          [
+            5632,
+            66690
+          ]
+        ],
+        "gcd": 512,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      },
+      "sha256_packed_columns": "ff685623598600c056959407b06f72be545e0b916844633eafb3a2fd4efb106b",
+      "columns": {
+        "diagonal": 5884,
+        "pairs_checked": 17307786,
+        "off_diagonal": [
+          [
+            -5120,
+            262
+          ],
+          [
+            -4096,
+            2752
+          ],
+          [
+            -3072,
+            12338
+          ],
+          [
+            -2048,
+            32772
+          ],
+          [
+            -1024,
+            58675
+          ],
+          [
+            -512,
+            1910412
+          ],
+          [
+            0,
+            11912929
+          ],
+          [
+            512,
+            1957608
+          ],
+          [
+            1024,
+            1304985
+          ],
+          [
+            2048,
+            33300
+          ],
+          [
+            3072,
+            12171
+          ],
+          [
+            4096,
+            2620
+          ],
+          [
+            5120,
+            272
+          ],
+          [
+            5632,
+            66690
+          ]
+        ],
+        "gcd": 512,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      }
+    },
+    "11516": {
+      "order": 11516,
+      "encoding": "row-major, negative=1, LSB first, zero-pad each row",
+      "sha256_packed_rows": "bc57fff15fdac77db24842ec29a8b5de1bb4c3bca0fc52f36d64572b992c5798",
+      "rows": {
+        "diagonal": 11516,
+        "pairs_checked": 66303370,
+        "off_diagonal": [
+          [
+            -8192,
+            21223
+          ],
+          [
+            -6144,
+            171332
+          ],
+          [
+            -4096,
+            601521
+          ],
+          [
+            -2048,
+            8007584
+          ],
+          [
+            0,
+            44517659
+          ],
+          [
+            2048,
+            7994074
+          ],
+          [
+            4096,
+            599443
+          ],
+          [
+            5120,
+            4034400
+          ],
+          [
+            6144,
+            170898
+          ],
+          [
+            8192,
+            21236
+          ],
+          [
+            11264,
+            164000
+          ]
+        ],
+        "gcd": 1024,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      },
+      "sha256_packed_columns": "b978d816ff32dc032f181b14666b09ecac0d32cfdeeb6af5458460c3a88c54e5",
+      "columns": {
+        "diagonal": 11516,
+        "pairs_checked": 66303370,
+        "off_diagonal": [
+          [
+            -6144,
+            42966
+          ],
+          [
+            -4096,
+            300253
+          ],
+          [
+            -2048,
+            7700900
+          ],
+          [
+            0,
+            44515132
+          ],
+          [
+            2048,
+            8301730
+          ],
+          [
+            4096,
+            903059
+          ],
+          [
+            5120,
+            4034400
+          ],
+          [
+            6144,
+            298932
+          ],
+          [
+            8192,
+            41998
+          ],
+          [
+            11264,
+            164000
+          ]
+        ],
+        "gcd": 1024,
+        "bad_pairs_mod512": 0,
+        "mod512": true
+      }
+    }
+  },
+  "exact_dependencies": "gap_report.csv and audit_20261218_252.json"
+}

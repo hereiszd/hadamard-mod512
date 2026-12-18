@@ -7,3 +7,12 @@ __pycache__/
 .venv-*/
 *.pyc
 *.tmp
+
+# External inputs and local run state
+/data/sources/math74/
+/results/*_local.json
+/results/*quota*pause*.json
+/results/*_pause_*.json
+/replay.json
+/zenodo/work/
+/zenodo/mod512-local-inputs.zip

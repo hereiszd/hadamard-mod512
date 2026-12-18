@@ -1,0 +1,143 @@
+{
+  "order": 4348,
+  "scope": "K,E,F width four, C6 x F181, index four in each layer",
+  "line_patterns_rows": 9,
+  "line_patterns_columns": 9,
+  "families": [
+    {
+      "first": -894,
+      "others_absolute": 896,
+      "catalogue": [
+        4,
+        13
+      ],
+      "counts": {},
+      "signatures": 0,
+      "B0": [],
+      "exclusions": {},
+      "details": []
+    },
+    {
+      "first": 2,
+      "others_absolute": 0,
+      "catalogue": [
+        1922,
+        1533
+      ],
+      "counts": {
+        "paired": 604448,
+        "centres": 100304
+      },
+      "signatures": 148,
+      "B0": [
+        [
+          4,
+          1
+        ],
+        [
+          14,
+          21
+        ],
+        [
+          16,
+          49
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          20,
+          2
+        ],
+        [
+          24,
+          3
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          28,
+          16
+        ],
+        [
+          30,
+          2
+        ]
+      ],
+      "exclusions": {
+        "C3": 1,
+        "diagonal_parity": 77,
+        "nonconstant": 68,
+        "alternating": 1,
+        "entry_bound": 1
+      },
+      "details": [
+        {
+          "reason": "C3",
+          "T": [
+            95784,
+            -23764,
+            -23764,
+            -724
+          ],
+          "e": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            4,
+            -1,
+            -1,
+            0
+          ],
+          "norm": 17797438,
+          "correlation": 74335754,
+          "quadratic_form": -7848839928
+        },
+        {
+          "reason": "alternating",
+          "T": [
+            372264,
+            -185044,
+            -724,
+            -724
+          ],
+          "e": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "B": [
+            16,
+            -8,
+            0,
+            0
+          ],
+          "minimum": 110520,
+          "available": 45360
+        }
+      ]
+    },
+    {
+      "first": 898,
+      "others_absolute": 896,
+      "catalogue": [
+        33,
+        13
+      ],
+      "counts": {},
+      "signatures": 0,
+      "B0": [],
+      "exclusions": {},
+      "details": []
+    }
+  ],
+  "rows_remaining": 0,
+  "columns_remaining": 0
+}

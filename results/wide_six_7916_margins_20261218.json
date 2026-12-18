@@ -1,0 +1,114 @@
+{
+  "order": 7916,
+  "frame": 1388,
+  "group": [
+    6,
+    7,
+    47
+  ],
+  "indices": [
+    2,
+    2
+  ],
+  "centres": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      -1,
+      -1
+    ],
+    [
+      1,
+      1,
+      -1,
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1,
+      1,
+      1,
+      -1
+    ]
+  ],
+  "restriction": "layer sums S[i,t]+c[i] exactly, quadratic classes and zero on both fields",
+  "reduced_offsets": 16993,
+  "lag_zero": 293,
+  "onto47_success_or_deferred": 39,
+  "deferred_rejected_onto7": [
+    [
+      142,
+      -6,
+      6,
+      0
+    ]
+  ],
+  "both_projections": [
+    {
+      "offsets": [
+        0,
+        -52,
+        6,
+        0
+      ],
+      "onto7_keys": 8,
+      "onto47_keys": 442,
+      "onto7_words": 8448,
+      "onto47_words": 814080,
+      "joint": 0
+    },
+    {
+      "offsets": [
+        0,
+        -6,
+        -138,
+        0
+      ],
+      "onto7_keys": 23,
+      "onto47_keys": 28009,
+      "onto7_words": 38400,
+      "onto47_words": 39172224,
+      "joint": 0
+    },
+    {
+      "offsets": [
+        0,
+        -6,
+        52,
+        0
+      ],
+      "onto7_keys": 8,
+      "onto47_keys": 361,
+      "onto7_words": 8448,
+      "onto47_words": 880128,
+      "joint": 0
+    },
+    {
+      "offsets": [
+        0,
+        138,
+        6,
+        0
+      ],
+      "onto7_keys": 59,
+      "onto47_keys": 36468,
+      "onto7_words": 62976,
+      "onto47_words": 52337920,
+      "joint": 0
+    }
+  ],
+  "status": "EXCLUDED_IN_FAMILY"
+}

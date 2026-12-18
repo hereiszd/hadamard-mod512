@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using this research."
+title: "Two-sided Hadamard matrices modulo 512 at every order divisible by four"
+authors:
+  - family-names: Gu
+    given-names: Yuyi
+repository-code: "https://github.com/hereiszd/hadamard-mod512"
+preferred-citation:
+  type: unpublished
+  title: "Two-sided Hadamard matrices modulo 512 at every order divisible by four"
+  authors:
+    - family-names: Gu
+      given-names: Yuyi
+  year: 2026
+  doi: "10.5281/zenodo.24886262"
+  url: "https://doi.org/10.5281/zenodo.24886262"
+  notes: "Research preprint, Zenodo"
+  version: "1.0"

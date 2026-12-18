@@ -1,0 +1,25 @@
+{
+  "order": 5276,
+  "group": [
+    2,
+    2,
+    7,
+    47
+  ],
+  "frame": 1916,
+  "indices": [
+    2,
+    2
+  ],
+  "nonprincipal_sums": [
+    1,
+    1,
+    1,
+    0
+  ],
+  "nonprincipal_rows": 126686,
+  "representatives": 113667,
+  "status": "NO_HIT",
+  "triples": 1354240,
+  "principal_targets": 4922
+}
