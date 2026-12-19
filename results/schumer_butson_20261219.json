@@ -1,0 +1,190 @@
+{
+  "source": "https://hexagonmath.org/src/2612.04056v1",
+  "sha256_json": {
+    "certificates": "d7f0a05ca535ab7117fce3ada114223402ad40c69ace8517123c357be413ca80"
+  },
+  "matrices": {
+    "BH106_twisted_1": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "ec3092cc867a9aac907cae8555c801fe26df48c766c196dc6d12a4bb075383ad"
+    },
+    "BH106_twisted_2": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "ab9bb1f39e641d2c257bbd7b5996d28b53aa9a411a5a32ab87bed98b136a621b"
+    },
+    "BH106_twisted_3": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "0d380b58e1422c145e24aa7592bc00a313500ccfd6353c661e3ec009b36b237d"
+    },
+    "BH106_bordered_1": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "f0a8afa3a2b8660c336cdd9bbc9282f18c90e610935159192ce10050f5259fef"
+    },
+    "BH106_bordered_2": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "ea8da0e84fd4a41680dfea03026bf6e71edeb50535be6634e3a5025c0aa8865b"
+    },
+    "BH106_bordered_3": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "fece6ee04653b6a00640ed53585ffce3c146a475facbb383783ab164357ec2b2"
+    },
+    "BH106_bordered_4": {
+      "order": 106,
+      "rows": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 106,
+        "pairs_checked": 5565,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "9484c927ed85cb0a7fdb8616c116c4b4788efe73c8ef8684a82fe87b2d79b2c3"
+    },
+    "BH118_1": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "4e0aad3ba9843d95edc0771e9edf4581cd4b6bf3ada18aa19eea347449b2e69c"
+    },
+    "BH118_2": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "bae180a730249871ecf7018fab30fd6d083c29e156a1e5843ebfa0dc22cbdc47"
+    },
+    "BH118_3": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "507102ca707a8467c321bb63f5d1d4257d2545bcc23d371dad14a0a3ad7d3c4b"
+    },
+    "BH118_4": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "dee2185200afc6d60a72d40912a1330c5b7cbe4a9b525ec1c6c50622242cd42b"
+    },
+    "BH118_5": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "154d3c8d7b08a2c02f781cb817fd27c95216d745e6a221e4f02cce722be3d55c"
+    },
+    "BH118_6": {
+      "order": 118,
+      "rows": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "columns": {
+        "diagonal": 118,
+        "pairs_checked": 6903,
+        "nonzero_off_diagonal": 0
+      },
+      "exponents_sha256": "b7ebb395542bc3c9f7653c25a1f9e8a79a07e09f9a4ba5697188866b43c30099"
+    }
+  }
+}

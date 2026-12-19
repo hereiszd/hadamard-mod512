@@ -1,5 +1,7 @@
 # Two-sided Hadamard matrices modulo 512
 
+[12 月 19 日公式勘误与复算](updates/2026-12-19.md) · [6852 阶双侧整数证书](results/schumer_real_20261219.json)
+
 **Every positive order divisible by four admits a sign matrix satisfying both Gram congruences modulo 512.** This repository accompanies Yuyi Gu’s computer-assisted proof. The ordinary Hadamard conjecture remains open.
 
 [Paper (PDF)](paper/zenodo/mod512.pdf) · [LaTeX](paper/zenodo/mod512.tex) · [Zenodo preprint](https://doi.org/10.5281/zenodo.24886262) · [Reproduction guide](REPRODUCING.md) · [Release files](https://github.com/hereiszd/hadamard-mod512/releases/tag/v0.1-draft)

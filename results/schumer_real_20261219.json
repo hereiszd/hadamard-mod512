@@ -1,0 +1,43 @@
+{
+  "source": "https://hexagonmath.org/src/2612.04079v2",
+  "sha256_json": {
+    "array": "4ff30f3b913646e8187af62ddc5e6d68115c6b591d55a5c74215abbdae1979d2",
+    "quadruples": "35a20e562fb9edf9280953765aeb1624dc9caf67747c24a8af4a4f7d1cc93efb"
+  },
+  "first": {
+    "order": 6852,
+    "shifts": 570,
+    "rows": {
+      "pairs_checked": 23471526,
+      "diagonal": 6852,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "packed_sha256": "b8191769d70fee1cdf0fd4aa7da23cd9ffe5f673821942ec69f28e3db2783cda"
+    },
+    "columns": {
+      "pairs_checked": 23471526,
+      "diagonal": 6852,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "packed_sha256": "db811dd55b078e0435cb5302b03ef3330dc8350ea0441f12c4a28f397fa72b10"
+    }
+  },
+  "second": {
+    "order": 6852,
+    "shifts": 570,
+    "rows": {
+      "pairs_checked": 23471526,
+      "diagonal": 6852,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "packed_sha256": "1ead5ddf7dda4ce2abeb2e9e237cadb061f5bdcc95770fb152cc77bc5b913eb4"
+    },
+    "columns": {
+      "pairs_checked": 23471526,
+      "diagonal": 6852,
+      "max_abs_off_diagonal": 0,
+      "bad_pairs_mod512": 0,
+      "packed_sha256": "d449c188f45d2b175f1192b98d31b09c988ed0baf8dea4aa6b8104779e31316a"
+    }
+  }
+}

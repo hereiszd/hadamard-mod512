@@ -1,0 +1,32 @@
+{
+  "patches": {
+    "records": 171,
+    "blocks": 283,
+    "affected": []
+  },
+  "progressions": {
+    "records": 17,
+    "blocks": 36,
+    "affected": [
+      [
+        12,
+        1,
+        129
+      ]
+    ]
+  },
+  "rows": {
+    "diagonal": 129,
+    "off_diagonal": 125,
+    "original_diagonal": 1,
+    "original_off_diagonal": 253,
+    "pairs_checked": 8256
+  },
+  "columns": {
+    "diagonal": 129,
+    "off_diagonal": 125,
+    "original_diagonal": 1,
+    "original_off_diagonal": 253,
+    "pairs_checked": 8256
+  }
+}
